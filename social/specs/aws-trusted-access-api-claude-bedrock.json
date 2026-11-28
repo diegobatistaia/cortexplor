@@ -1,0 +1,100 @@
+{
+  "slug": "aws-trusted-access-api-claude-bedrock",
+  "lang": "en",
+  "date": "28 Nov 2026",
+  "no": 164,
+  "category": "Applications",
+  "kicker": "Product · AWS",
+  "headline": "AWS launches trusted access API for Claude",
+  "headline_hl": "trusted access",
+  "dek": "AWS announced two public-preview programs for Bedrock customers.",
+  "image": {
+    "path": "assets/img/aws-trusted-access-api-claude-bedrock-c231b2c6.jpg",
+    "credit": "Growtika / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "AWS<br>BEDROCK",
+  "sources": [
+    "AWS Machine Learning"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "The announcement",
+    "body": [
+      "AWS announced an API that centralizes trusted access programs for models on Bedrock (AWS Machine Learning).",
+      "Two programs for Claude enter public preview: EFS and EDC."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How they work",
+    "body": "Both run the same automated safety monitoring, according to AWS.",
+    "points": [
+      {
+        "h": "EFS",
+        "t": "Retained data stays in the customer's own account, under its key (AWS Machine Learning)."
+      },
+      {
+        "h": "EDC",
+        "t": "Retained data sits in Amazon-managed storage (AWS Machine Learning)."
+      },
+      {
+        "h": "Review",
+        "t": "The customer's team reviews each flagged case (AWS Machine Learning)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "Why it matters",
+    "body": [
+      "Before, each provider needed its own enrollment process (AWS Machine Learning).",
+      "Now discovery, requests and enrollment sit in one place in Bedrock."
+    ],
+    "stat": {
+      "big": "24 hours",
+      "cap": "without the key, it stops (AWS Machine Learning)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Access",
+        "t": "Admins decide who enrolls through IAM policies (AWS Machine Learning)."
+      },
+      {
+        "h": "Pricing",
+        "t": "AWS did not disclose program pricing."
+      },
+      {
+        "h": "Others",
+        "t": "More providers may appear in the same panel (AWS Machine Learning)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "AWS launched a trusted access API for Claude on Amazon Bedrock.",
+    "body": [
+      "According to AWS, the API puts discovery, requests and enrollment for model access programs in one place. Two of them, EFS and EDC, enter public preview for customers running Claude through Amazon's cloud.",
+      "The difference is where retained data lives: in the customer's own account under its key, or in Amazon-managed storage (AWS Machine Learning). The company says that data is never used to train models. Program pricing was not disclosed. The full story is at the link in bio."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#aws",
+      "#bedrock",
+      "#claude"
+    ]
+  },
+  "alt": [
+    "Slide 1: cover about the AWS trusted access API for Claude",
+    "Slide 2: the AWS announcement",
+    "Slide 3: how EFS and EDC work",
+    "Slide 4: why the API matters for companies",
+    "Slide 5: access, pricing and new providers",
+    "Slide 6: source AWS Machine Learning"
+  ]
+}

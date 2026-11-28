@@ -1,0 +1,108 @@
+{
+  "lang": "en",
+  "slug": "aws-trusted-access-api-claude-bedrock",
+  "story_id": "6ee96643f7cc2351",
+  "title": "AWS Launches Trusted Access API for Claude on Bedrock",
+  "dek": "Enterprise Frontier Safeguards and Enterprise Data Controls enter public preview for companies running Claude through Amazon's cloud, according to AWS.",
+  "meta_description": "AWS launches a trusted access API on Amazon Bedrock and opens a public preview of two extra security controls for Claude models, according to the company.",
+  "keyword": "amazon bedrock claude trusted access",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "aws",
+    "amazon",
+    "anthropic",
+    "claude",
+    "security"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Amazon Web Services (AWS) launched an API that centralizes access to privileged programs for AI models inside Amazon Bedrock, its cloud AI platform, according to an AWS announcement published on November 24. Alongside the API, AWS opened a public preview of two programs built for Anthropic's Claude models: Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC).",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to AWS, frontier AI labs apply stricter safety-monitoring policies to their most capable models, and those policies still apply inside Bedrock. The new trusted access program API lets customers discover, request, and enroll in these programs through one consistent flow instead of negotiating separately with each model provider. AWS says administrators control who can enroll using existing identity and access management (IAM) policies and service control policies.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "What EFS and EDC cover",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "EFS and EDC were built in partnership between AWS and Anthropic, according to AWS, and apply to Claude Fable and Claude Mythos, plus Claude Opus 5.5 and Claude Sonnet 5.5 used through the Cyber Verification Program (CVP). In both programs, automated safety monitoring looks for patterns that only surface across many requests, such as intentional misuse that could lead to serious harm or agents acting beyond what a user asked for, the company says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The difference between the two programs is where retained data lives, according to AWS. With EFS, a customer's retained inputs and outputs stay inside that customer's own AWS account, in an Amazon S3 bucket protected by a customer-controlled AWS KMS key; AWS says that access can be revoked at any time, but Bedrock stops serving the covered models 24 hours after losing access to that key or bucket. With EDC, retained data sits in Amazon-managed storage with Amazon-managed keys, so the customer does not need to set up its own bucket or key.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "AWS says its own human reviewers do not read EFS content, and that no AWS or Anthropic staff access retained inputs or outputs under either program. The company adds that this data is never used to train models. When the automated system flags a pattern, it generates a summary called a Case, with references to the related transcripts; the customer's own team reviews each Case and records whether a policy violation occurred.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to AWS, EFS was built with input from more than 100 customers, including a quarter of the Fortune 100 and companies in sectors with strict data-visibility rules, such as healthcare, financial services, and law. Customers eligible for both programs can request access to each through a single enrollment application, the company says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The enrollment process itself runs through the same API, according to AWS. A customer account, every account inside an AWS Organizations setup, or a single Amazon Bedrock project can check its status for an offering: eligible means the customer can enroll directly, while requestable means the model provider, or AWS acting on the provider's behalf, must approve eligibility first. Enrolling is a separate step in which the customer accepts the offering's own terms, and AWS says a customer can opt out of either program at any time.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "AWS recommends EDC for customers whose policy allows retained data to stay in Amazon-managed storage, encrypted with AWS-managed keys, according to the company. Customers whose policy instead requires that data to remain inside their own AWS account, under a key they control, already have that option through EFS, as described above. Both programs run the same automated safety monitoring behind the two different storage setups, AWS says.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it, and where: Amazon Bedrock customers eligible for trusted access programs, approved at the account, organization, or project level, according to AWS.",
+        "Since when: the trusted access program API is generally available; EFS and EDC entered public preview with AWS's November 24, 2026 announcement.",
+        "What it costs: AWS did not disclose program pricing in the announcement.",
+        "What changes: enrollment used to require a separate process per model provider; the new API now puts discovery, requests, and enrollment in one place inside Bedrock, according to AWS.",
+        "Who is affected: companies running Claude Fable, Claude Mythos, Claude Opus 5.5, and Claude Sonnet 5.5 through Amazon Bedrock, particularly in regulated sectors such as healthcare, financial services, and law, according to AWS."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "According to AWS, as more model providers add similar trusted access offerings, those will appear in the same panel, with no change to the customer's enrollment flow.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "cloud security data encryption server racks",
+    "alt": "Illustration of a digital vault connected to cloud servers",
+    "path": "/assets/img/aws-trusted-access-api-claude-bedrock-c231b2c6.jpg",
+    "credit": "Growtika / Unsplash",
+    "author": "Growtika",
+    "author_url": "https://unsplash.com/@growtika?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/cloud-icon-with-data-and-padlock-8zB4P0eafrs"
+  },
+  "sources": [
+    {
+      "name": "AWS Machine Learning",
+      "owner": "amazon",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-11-28T21:47:53+00:00",
+  "updated_at": "2026-11-28T21:47:53+00:00"
+}

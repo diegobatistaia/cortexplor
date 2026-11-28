@@ -1,0 +1,100 @@
+{
+  "slug": "aws-api-acesso-confiavel-claude-bedrock",
+  "lang": "pt",
+  "date": "28 nov 2026",
+  "no": 167,
+  "category": "Aplicações",
+  "kicker": "Produto · AWS",
+  "headline": "AWS lança API de acesso confiável para o Claude",
+  "headline_hl": "acesso confiável",
+  "dek": "A AWS anunciou dois programas em pré-visualização pública para clientes do Bedrock.",
+  "image": {
+    "path": "assets/img/aws-api-acesso-confiavel-claude-bedrock-c231b2c6.jpg",
+    "credit": "Growtika / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "AWS<br>BEDROCK",
+  "sources": [
+    "AWS Machine Learning"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "O anúncio",
+    "body": [
+      "A AWS anunciou uma API que reúne os programas de acesso confiável a modelos no Bedrock (AWS Machine Learning).",
+      "Dois programas para o Claude entram em pré-visualização pública: EFS e EDC."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "Como funcionam",
+    "body": "Os dois usam o mesmo monitoramento automatizado de segurança, segundo a AWS.",
+    "points": [
+      {
+        "h": "EFS",
+        "t": "Dados retidos ficam na conta do próprio cliente, com chave dele (AWS Machine Learning)."
+      },
+      {
+        "h": "EDC",
+        "t": "Dados retidos ficam em armazenamento gerenciado pela Amazon (AWS Machine Learning)."
+      },
+      {
+        "h": "Revisão",
+        "t": "A equipe do cliente revisa cada caso sinalizado (AWS Machine Learning)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Por que importa",
+    "body": [
+      "Antes, cada provedor exigia um processo próprio de habilitação (AWS Machine Learning).",
+      "Agora descoberta, pedido e inscrição ficam em um só lugar do Bedrock."
+    ],
+    "stat": {
+      "big": "24 horas",
+      "cap": "sem a chave, para o serviço (AWS Machine Learning)"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "O que vem agora",
+    "items": [
+      {
+        "h": "Acesso",
+        "t": "Administradores decidem quem se inscreve por políticas de IAM (AWS Machine Learning)."
+      },
+      {
+        "h": "Preço",
+        "t": "A AWS não informou preço dos programas no anúncio."
+      },
+      {
+        "h": "Outros",
+        "t": "Novos provedores podem aparecer no mesmo painel (AWS Machine Learning)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A AWS lançou uma API de acesso confiável para o Claude no Amazon Bedrock.",
+    "body": [
+      "Segundo a AWS, a API reúne em um só lugar a descoberta, o pedido e a inscrição em programas de acesso a modelos. Dois deles, o EFS e o EDC, entram em pré-visualização pública para clientes que usam o Claude pela nuvem da Amazon.",
+      "A diferença está em onde os dados retidos ficam: na conta do próprio cliente, com chave dele, ou em armazenamento gerenciado pela Amazon (AWS Machine Learning). A empresa diz que esses dados nunca treinam modelos. O preço dos programas não foi informado. Texto completo no link da bio."
+    ],
+    "cta_variant": "A",
+    "cta": "Sua empresa preferiria guardar os dados retidos da IA na própria conta?",
+    "hashtags": [
+      "#cortexplor",
+      "#aws",
+      "#bedrock",
+      "#claude"
+    ]
+  },
+  "alt": [
+    "Slide 1: capa sobre a API de acesso confiável da AWS para o Claude",
+    "Slide 2: o anúncio da AWS",
+    "Slide 3: como funcionam o EFS e o EDC",
+    "Slide 4: por que a API importa para empresas",
+    "Slide 5: acesso, preço e novos provedores",
+    "Slide 6: fonte AWS Machine Learning"
+  ]
+}
