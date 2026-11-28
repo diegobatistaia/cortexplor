@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:16:09+00:00",
+  "generated_at": "2026-11-28T20:42:33+00:00",
   "posts_per_language_today": 2,
   "daily_cap_per_language": 4,
   "already_written_today": 2,
@@ -79,56 +79,6 @@
     160
   ],
   "stories": [
-    {
-      "story_id": "4b1a47543c2549af",
-      "title": "How Microsoft Discovery helps scientists learn from failure and find new possibilities",
-      "summary": "The post How Microsoft Discovery helps scientists learn from failure and find new possibilities appeared first on Source .",
-      "owners": [
-        "microsoft"
-      ],
-      "primary_owners": [
-        "microsoft"
-      ],
-      "fingerprints": [
-        "c9245829b0444b42"
-      ],
-      "sources": [
-        {
-          "name": "Microsoft Source",
-          "owner": "microsoft",
-          "url": "https://techcommunity.microsoft.com/blog/microsoft-discovery-blog/three-things-you-should-know-about-microsoft-discovery/4574970",
-          "title": "How Microsoft Discovery helps scientists learn from failure and find new possibilities",
-          "published_at": "2026-11-23T19:32:13+00:00",
-          "kind": "primary",
-          "text": ""
-        }
-      ]
-    },
-    {
-      "story_id": "c618698a58ecd73b",
-      "title": "3 questions that can help universities turn AI experiments into results",
-      "summary": "The post 3 questions that can help universities turn AI experiments into results appeared first on Source .",
-      "owners": [
-        "microsoft"
-      ],
-      "primary_owners": [
-        "microsoft"
-      ],
-      "fingerprints": [
-        "d65823e2d1173234"
-      ],
-      "sources": [
-        {
-          "name": "Microsoft Source",
-          "owner": "microsoft",
-          "url": "https://www.microsoft.com/en-us/education/blog/2026/11/how-higher-education-leaders-can-turn-institutional-intelligence-into-impact/",
-          "title": "3 questions that can help universities turn AI experiments into results",
-          "published_at": "2026-11-23T19:37:01+00:00",
-          "kind": "primary",
-          "text": ""
-        }
-      ]
-    },
     {
       "story_id": "3e1677a0cd56da01",
       "title": "How Intentful uses dots to make more time for growth",
@@ -226,6 +176,56 @@
           "published_at": "2026-11-24T00:00:00+00:00",
           "kind": "primary",
           "text": "Preemptible compute is now generally available on Together GPU Clusters, on Kubernetes and Slurm clusters in all regions. Preemptible nodes give teams a lower-cost way to run interruption-tolerant work — short experiments, inference bursts, batch jobs — on the same GPU infrastructure they already use, billed sub-hourly at a flat 50% of the on-demand rate. You can add preemptible capacity to a new or existing cluster starting today. Preemptible compute adds a second compute type to Together GPU Clusters. Standard nodes are fulfilled synchronously and are never preempted. Preemptible nodes use the same NVIDIA accelerated compute, draw from un-used capacity, and can be reclaimed when that capacity is needed elsewhere. Preemptible nodes are billed at a flat 50% of the on-demand rate. The rate remains fixed rather than moving with a spot market. When a node is reclaimed, the cluster follows a five-minute drain (maximum 5 minutes) sequence: The cluster retains its preemptible target after the node is removed and automatically refills toward that target as capacity becomes available. You do not need to request replacement capacity. Billing is sub-hourly, with usage metered every one to two minutes. A node that runs for 12 minutes is billed for approximately 12 minutes. Preemptible nodes are not a separate cluster type. They join your existing cluster, labeled together.ai/compute-class=preemptible , so interruptible workers run on discounted capacity while coordinators, login pods, and serving replicas stay on standard nodes. The five-minute reclamation sequence makes recovery behavior the deciding factor. Work that can resume, retry, or requeue can use preemptible capacity while critical components should remain on standard nodes. Short experiments. Ablations, config sweeps, quick fine-tunes, evals, distillation, and batch inference are good candidates when the work can resume from a checkpoint or retry after a worker disappears. Frameworks such as Ray Train and PyTorch Lightning resume from the latest checkpoint without intervention. As a reference point, a full weight model checkpoint for GLM5.3 Flash, 321B parameter model is roughly 3.5TB which would take between 22s to 4mins to write to a parallel filesystem even at degraded performance. Leaving headroom inside the five-minute drain window. Temporary bursts. When batch or internal inference demand spikes, add cheaper preemptible nodes to absorb the burst and non-critical workloads instead of holding standard capacity sized for your peak or risking burst standard compute availability. Interrupted requests requeue; user-facing replicas remain on standard nodes. The common thread: work that is chunked, checkpointed, or retryable. Multi-day runs without checkpointing and strict-SLO serving with no fallback are not a fit. Together has a strong culture dogfooding , several internal research, dev/test and non-critical production workloads at Together are based on our preemptible compute based GPU clusters enabling us to leverage our spare capacity across product teams. After the workload is prepared for preemption, setup has two parts: set the preemptible target and schedule eligible work onto the labeled nodes. You can set the target when creating a cluster or on a cluster that is already running, using the Together Cloud console, CLI, or API. The API reports both the requested target, desired_preemptible_gpus , and the capacity currently live, allocated_preemptible_gpus . Because preemptible nodes draw from unused capacity, allocated capacity can remain below the desired target when capacity is tight. Choose your standard node count, then add a preemptible target on top. Scale up the preemptible target when you need additional worker capacity, then lower it when the work is complete. The cluster remains running throughout. Preemption notices are delivered as SIGTERM to the pod, as Kubernetes events ( reason=TogetherPreemptionNotified ), in the console's Event Timeline, and via the Together API's node_lifecycle_events — handling patterns are covered in the docs . Preemptible compute is generally available on Kubernetes and Slurm clusters."
+        }
+      ]
+    },
+    {
+      "story_id": "6ee96643f7cc2351",
+      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+      "summary": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic's Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), which give you control over your data when you use Claude Fable models.",
+      "owners": [
+        "amazon"
+      ],
+      "primary_owners": [
+        "amazon"
+      ],
+      "fingerprints": [
+        "25e97c2ec05c1288"
+      ],
+      "sources": [
+        {
+          "name": "AWS Machine Learning",
+          "owner": "amazon",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/",
+          "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+          "published_at": "2026-11-24T05:01:14+00:00",
+          "kind": "primary",
+          "text": "Today we are announcing the general availability of the trusted access program API on Amazon Bedrock . The API gives you one place to discover, request, and enroll in model provider trusted access programs. We are also announcing the public preview of the first two offerings for Claude models: Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC). Both are available on Amazon Bedrock, including Claude Fable, Claude Mythos, and Claude Opus 5.5 and Sonnet 5.5 used through the Cyber Verification Program (CVP). Frontier AI labs require stricter safety monitoring policies to their most capable models, and those policies still apply on Amazon Bedrock. For eligible customers, model providers also offer customers more control on how those policies are met, such as where retained data is stored and how it is reviewed. Each offering has its own terms, approvals, and settings. The Amazon Bedrock trusted access program API gives every provider offering one consistent Amazon Bedrock experience. Your teams discover offerings, check eligibility, and enroll in the same way for every provider. Your administrators decide who can enroll, using existing IAM policies and service control policies. As more model providers add offerings, those appear in the same place. EFS and EDC were built in partnership between AWS and Anthropic. They let you access Anthropic’s most capable models safely, from both a model use and a customer data perspective. With both EFS and EDC, when automated safety monitoring finds a risk, it creates a Safety Case for your team to review. With EFS, customers store their data in their own AWS account, and prompts and completions are not retained by Anthropic or Amazon Bedrock. With EDC, retained data is stored in Amazon-managed storage instead of your account and prompts and completions are not retained by Anthropic. One application gives access to both offerings. In this post, we explain how the trusted access program API works, then walk through EFS and EDC storage options and setup. A trusted access program is a named provider program that gives customers more control of safety reviews and access to model capabilities in exchange for accepting the program’s terms. Amazon Bedrock trusted access program API now gives you one place to find the model and use case programs available to your account. EFS and EDC are the first offerings available today. Offerings that providers add later appear in the same place and follow the same steps. Anyone with access to the trusted access program API can list the offerings and check their status for an account, an organization in AWS Organizations, or an Amazon Bedrock project. The status tells you what to do next. eligible means you’re eligible for the offering and can enroll, requestable means you need approval for eligibility first, and the statusReason field in the response explains how to request it. The model provider (or AWS, as authorized by the model provider) approves your eligibility. Enrolling is a separate step where you accept the offering’s terms imposed by the provider. You enroll at the scope where you were approved: an account, every account in an organization from the management account, or a single project. You can opt out at any time. Each step is a call to the trusted access program API, so you control who can enroll with AWS Identity and Access Management (IAM) policies and service control policies (SCPs). More information is available in the trusted access programs documentation . With Enterprise Frontier Safeguards (EFS), you can retain your data in your own AWS environment with full control. It is designed with over 100 customers, including a quarter of the Fortune 100 and many companies in industries with strict rules on data visibility, like healthcare, financial services, and law. Automated safety monitoring looks for patterns that only show up across many requests. These include intentional misuse that could lead to serious harm, such as offensive cyber operations. They also include agents that go beyond what a user asked for, such as using a software exploit to reach an internal system. On Amazon Bedrock, AWS operates EFS and the customer inputs and outputs stay within the customer’s AWS account. Only automated safety monitoring within AWS reads the retained inputs and outputs. AWS human reviewers don’t review content for EFS. Your review stays with you. Neither AWS nor Anthropic humans access your retained inputs or outputs. Your inputs and outputs are never used for training. Amazon Bedrock reaches your AWS Key Management Service (AWS KMS) key and Amazon Simple Storage Service (Amazon S3) bucket as a single AWS service principal and only through the key policy and bucket policy that you write. You can remove that access at any time, but Amazon Bedrock stops serving the covered models 24 hours after it loses access to your key or bucket. When you call a covered model including Claude Fable, Claude Mythos, and Claude Opus 5.5 and Sonnet 5.5 used through the Cyber Verification Program (CVP): A Case summarizes what automated safety monitoring found and references the related transcripts. Retained records arrive under the transcripts/ prefix in your bucket, and case files arrive under review-cases/ . Your team reviews each Case and writes a response file to review-responses/ , stating whether it found a violation ( violation or no_violation ) and, for a violation, the applicable policy category. EDC offers the same automated safety monitoring as EFS and human review of flagged activity stays with your team. Unlike EFS, EDC stores retained data in Amazon managed storage, encrypted with AWS managed keys, so there’s no bucket or key to set up. Eligible customers can access both EFS and EDC through a single enrollment application. If your policy allows retained data to stay in Amazon-managed storage and encrypted with AWS-managed keys, enroll in EDC. If your policy instead requires retained data to be encrypte"
+        }
+      ]
+    },
+    {
+      "story_id": "3830eb01bc1b56e0",
+      "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+      "summary": "Muse, Meta’s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from your email and calendar to the retailer apps you shop on. Handing tasks to an AI agent is new for most of...",
+      "owners": [
+        "meta"
+      ],
+      "primary_owners": [
+        "meta"
+      ],
+      "fingerprints": [
+        "ab631f8c46ba171c"
+      ],
+      "sources": [
+        {
+          "name": "Meta Newsroom",
+          "owner": "meta",
+          "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+          "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control",
+          "published_at": "2026-11-24T06:00:04+00:00",
+          "kind": "primary",
+          "text": "Muse, Meta’s personal AI agent, is now available to adults in the UK. Think of it as a helping hand for the jobs that pile up, like chasing a refund, renewing car insurance or keeping on top of the school calendar. To get those jobs done you can connect Muse to the apps you already use, from your email and calendar to the retailer apps you shop on. Handing tasks to an AI agent is new for most of us, and we know it’s an act of trust. That’s why we’ve designed Muse so you stay in control at every step. Here’s how. Once you’ve decided what Muse is connected to and what you want it to do, with your oversight, it can handle tasks like searching, comparing and planning for you. But before it does anything like sending an email or buying something, it shows you exactly what it’s about to do and waits for your go-ahead. A separate security agent checks Muse’s actions and the information it sends out against the permissions you’ve granted. You can also choose how often it checks in with you in Settings. Muse only works with the apps and services you choose to connect it to, and you control the access it gets. For example, you can let it read your email without allowing it to send anything. When you connect an app, Muse uses information from it to help with the tasks you give it: connecting your email lets Muse proactively review your email to let you know of anything important, not download your whole inbox – unless that’s what you ask it to do. And if your Muse asks for extra permissions, only grant the access you’re comfortable with. When Muse needs your permission, the options depend on what you’ve asked it to do. Purchases need your approval every time. For other tasks, you can choose whether to allow Muse to take steps without asking each time and how long your permission lasts. Each yes covers only what you approved, and you can change or remove access, or disconnect a service, whenever you want. You can sign up to Muse using a new account, or sign up with your existing Meta account. Facebook, Instagram and Threads are connected automatically if you have your accounts in the same Accounts Center. Muse can use what you can already see on these apps to help you – like turning a recipe Reel you’ve saved into a shopping list. It can only see what you can see, you can manage your accounts at any time in the Accounts Centre. Muse remembers what matters to you, so you don’t have to repeat yourself. You can see and edit what it remembers at any time, tell it to forget a topic or a person, or reset Muse to delete all your Muse data and start again. Muse keeps a full record of everything it has done and plans to do next, along with every permission you’ve approved. When it’s using the web for you, you can watch it work and take over at any point. You can also ask your Muse what it’s doing and what it can access. Ultimately, you stay in control — you tell your Muse what actions to take, what permissions it has and review its output. When you connect an app or service, credentials such as usernames and passwords are stored in a secure credentials store. Muse can use the Secure Credentials Store to complete an authorised action without the AI model seeing your password. If you connect your email, Muse also ignores one-time codes and password-reset links. Your conversations with Muse, and the information it keeps for you, aren’t shared with Meta’s advertising systems. You also choose whether your interactions with Muse are used to develop and improve Meta’s AI. This setting is on when you start, and you can turn it off at any time in Settings under Data controls. If you leave it on, we remove certain details, like names, email addresses and phone numbers. We don’t use interactions containing your private messages, such as emails or Instagram Direct Messages, to develop and improve our AI models. Muse may also encounter information about people who don’t use it. For example, a calendar invite or email you’ve connected might include someone else’s name or details. When we process information about people who don’t use Muse from external sources, we don’t link it to any Meta account, and we don’t store it in a way that allows Meta to reasonably identify which information belongs to a particular person. You can read more in our Help Centre guide . We’ve engaged constructively with the appropriate regulatory authorities and will continue to do so. For more detail, read How We Built Safety Into Muse , How We Designed Muse and our Help Centre guide, How Muse handles your privacy, safety and security ."
         }
       ]
     }
