@@ -1,0 +1,38 @@
+{
+  "lang": "es",
+  "slug": "aws-api-acceso-confiable-claude-bedrock",
+  "story_id": "6ee96643f7cc2351",
+  "title": "AWS lanza una API de acceso confiable para Claude en Bedrock",
+  "dek": "Enterprise Frontier Safeguards y Enterprise Data Controls entran en vista previa pública para empresas que usan Claude en la nube de Amazon, según AWS.",
+  "meta_description": "AWS lanza una API de acceso confiable en Amazon Bedrock y abre la vista previa de dos controles extra de seguridad para los modelos Claude, según la empresa.",
+  "keyword": "amazon bedrock claude seguridad",
+  "category": "aplicacoes",
+  "tags": ["ia", "aws", "amazon", "anthropic", "claude", "seguridad"],
+  "body": [
+    {"type": "p", "text": "Amazon Web Services (AWS) lanzó una API que centraliza el acceso a los programas de acceso privilegiado para modelos de inteligencia artificial dentro de Amazon Bedrock, su plataforma de nube para IA, según un comunicado de la propia AWS publicado el 24 de noviembre. Junto con la API, la empresa abrió la vista previa pública de dos programas pensados para los modelos Claude, de Anthropic: Enterprise Frontier Safeguards (EFS) y Enterprise Data Controls (EDC).", "items": []},
+    {"type": "p", "text": "Según AWS, los laboratorios de IA de frontera aplican políticas de monitoreo de seguridad más estrictas a sus modelos más capaces, y esas políticas siguen vigentes dentro de Bedrock. La nueva API del programa de acceso confiable permite que las empresas clientes descubran, soliciten y se inscriban en estos programas de forma estandarizada, en lugar de negociar por separado con cada proveedor de modelos. La compañía afirma que los administradores deciden quién puede inscribirse mediante políticas ya existentes de gestión de identidad y acceso (IAM) y de control de servicios.", "items": []},
+    {"type": "h2", "text": "Qué cubren el EFS y el EDC", "items": []},
+    {"type": "p", "text": "El EFS y el EDC se construyeron en alianza entre AWS y Anthropic, según AWS, y se aplican a Claude Fable y Claude Mythos, además de Claude Opus 5.5 y Claude Sonnet 5.5 usados a través del Cyber Verification Program (CVP). En ambos programas, un sistema automatizado de monitoreo de seguridad busca patrones que solo aparecen al comparar muchas solicitudes entre sí, como el uso indebido intencional que podría causar daño grave, o agentes que actúan más allá de lo que pidió el usuario, según la empresa.", "items": []},
+    {"type": "p", "text": "La diferencia entre los dos programas está en dónde se guardan los datos retenidos, según AWS. Con el EFS, las entradas y salidas retenidas del cliente permanecen dentro de su propia cuenta de AWS, en un bucket de Amazon S3 protegido por una clave de AWS KMS que controla el propio cliente; la empresa dice que ese acceso puede revocarse en cualquier momento, pero que Bedrock deja de servir los modelos cubiertos 24 horas después de perder el acceso a esa clave o ese bucket. Con el EDC, los datos retenidos quedan en un almacenamiento administrado por Amazon, con claves también administradas por Amazon, sin que el cliente tenga que configurar su propio bucket o clave.", "items": []},
+    {"type": "p", "text": "Según AWS, revisores humanos de la propia Amazon no leen el contenido retenido por el EFS, y ni el personal de AWS ni el de Anthropic accede a las entradas o salidas retenidas de ninguno de los dos programas. La empresa agrega que esos datos nunca se usan para entrenar modelos. Cuando el sistema automatizado detecta un patrón, genera un resumen llamado Case, con referencias a las transcripciones relacionadas; el equipo del propio cliente revisa cada Case y registra si hubo o no una violación de política.", "items": []},
+    {"type": "p", "text": "AWS dice que el EFS se desarrolló con la participación de más de 100 clientes, incluido un cuarto de las empresas de la lista Fortune 100 y compañías de sectores con reglas estrictas sobre visibilidad de datos, como salud, servicios financieros y derecho. Los clientes elegibles para ambos programas pueden solicitar acceso a los dos mediante una sola solicitud de inscripción, según la empresa.", "items": []},
+    {"type": "h2", "text": "En la práctica", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Quién puede usarlo y dónde: clientes de Amazon Bedrock elegibles para los programas de acceso confiable, aprobados a nivel de cuenta, organización o proyecto, según AWS.",
+      "Desde cuándo: la API del programa de acceso confiable ya está disponible de forma general; el EFS y el EDC entraron en vista previa pública con el comunicado del 24 de noviembre de 2026.",
+      "Cuánto cuesta: AWS no informó un precio específico para la inscripción en el comunicado.",
+      "Qué cambia: antes, cada proveedor de modelos exigía un proceso propio de habilitación para controles extra de seguridad; ahora la API reúne el descubrimiento, la solicitud y la inscripción en un solo lugar dentro de Bedrock, según AWS.",
+      "Quién se ve afectado: empresas que usan Claude Fable, Claude Mythos, Claude Opus 5.5 y Claude Sonnet 5.5 a través de Amazon Bedrock, sobre todo en sectores regulados como salud, servicios financieros y derecho, según AWS."
+    ]},
+    {"type": "p", "text": "Según AWS, a medida que más proveedores de modelos añadan programas similares de acceso confiable, esas opciones aparecerán en el mismo panel, sin cambios en el flujo de inscripción para el cliente.", "items": []}
+  ],
+  "image": {
+    "query": "cloud security data encryption server racks",
+    "alt": "Ilustración de una bóveda digital conectada a servidores en la nube"
+  },
+  "sources": [
+    {"name": "AWS Machine Learning", "owner": "amazon", "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/", "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models"}
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
