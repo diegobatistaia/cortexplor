@@ -7,34 +7,101 @@
   "meta_description": "A Meta leva o Muse, seu agente pessoal de inteligência artificial, ao Reino Unido, com aprovação obrigatória do usuário antes de cada ação, segundo a empresa.",
   "keyword": "muse reino unido meta",
   "category": "aplicacoes",
-  "tags": ["ia", "meta", "muse", "agentes", "reino-unido"],
+  "tags": [
+    "ia",
+    "meta",
+    "muse",
+    "agentes",
+    "reino-unido"
+  ],
   "body": [
-    {"type": "p", "text": "A Meta levou o Muse, seu agente pessoal de inteligência artificial, para o Reino Unido. O assistente passa a estar disponível para usuários adultos no país, segundo comunicado da própria empresa publicado em 24 de novembro. É o quarto mercado confirmado pela Meta para o Muse, depois dos Estados Unidos, de Singapura e da Austrália, como o <a href=\"https://cortexplor.com/pt/meta-leva-muse-para-a-australia/\">Cortexplor mostrou</a> na expansão mais recente.", "items": []},
-    {"type": "p", "text": "Segundo a Meta, o Muse ajuda em tarefas que se acumulam no dia a dia, como cobrar um reembolso, renovar o seguro do carro ou acompanhar o calendário escolar dos filhos. Para isso, o usuário conecta o agente a aplicativos que já usa, do e-mail e do calendário a aplicativos de loja, e o Muse passa a pesquisar, comparar e planejar em nome da pessoa, sempre sob supervisão dela.", "items": []},
-    {"type": "h2", "text": "Como a Meta diz manter o usuário no controle", "items": []},
-    {"type": "p", "text": "Antes de qualquer ação como enviar um e-mail ou fazer uma compra, o Muse mostra exatamente o que está prestes a fazer e espera a confirmação do usuário, segundo a empresa. Um agente de segurança separado verifica se as ações do Muse e as informações que ele envia respeitam as permissões concedidas, e o usuário escolhe em Configurações com que frequência o agente deve confirmar antes de agir.", "items": []},
-    {"type": "p", "text": "O Muse só funciona com os aplicativos e serviços que o usuário escolhe conectar, segundo a Meta. É possível, por exemplo, liberar a leitura do e-mail sem autorizar o envio de mensagens. Ao conectar o e-mail, a empresa diz que o Muse passa a revisar a caixa de entrada para avisar sobre algo importante, sem baixar a caixa inteira, a menos que o usuário peça isso explicitamente. Compras feitas pelo agente exigem aprovação a cada vez; para outras tarefas, o usuário escolhe se o Muse pode agir sem perguntar de novo e por quanto tempo essa permissão vale, podendo revogar o acesso ou desconectar um serviço quando quiser, segundo a empresa.", "items": []},
-    {"type": "h2", "text": "Cadastro, memória e privacidade", "items": []},
-    {"type": "p", "text": "O cadastro pode ser feito com uma conta nova ou com a conta Meta que o usuário já tenha, segundo a empresa. Se Facebook, Instagram e Threads estiverem na mesma Central de Contas, eles se conectam automaticamente, e o Muse pode usar o que a pessoa já vê nesses aplicativos — como transformar um Reels de receita salvo em lista de compras —, mas só vê o que o próprio usuário também vê, afirma a Meta. O agente guarda informações que considera relevantes sobre o usuário, que pode vê-las, editá-las, apagar um assunto específico ou zerar toda a memória do Muse.", "items": []},
-    {"type": "p", "text": "Segundo a Meta, as credenciais de login de cada serviço conectado ficam num Secure Credentials Store separado, de forma que o modelo de IA nunca vê a senha do usuário; se o e-mail estiver conectado, o Muse também ignora códigos de uso único e links de redefinição de senha. A empresa afirma que as conversas com o Muse e as informações que ele guarda não são compartilhadas com os sistemas de publicidade da Meta, e que o uso dessas interações para desenvolver a própria IA da empresa vem ativado por padrão, mas pode ser desligado em Configurações, na seção de controles de dados; mensagens privadas, como e-mails e mensagens diretas do Instagram, nunca entram nesse treinamento, segundo a Meta.", "items": []},
-    {"type": "p", "text": "Quando o Muse encontra dados de alguém que não usa a ferramenta — o nome de um convidado num compromisso de agenda, por exemplo —, a Meta diz que essas informações não são associadas a nenhuma conta da empresa nem guardadas de um jeito que permita identificar a pessoa. A empresa afirma ainda ter se engajado com autoridades reguladoras sobre o Muse e dizer que vai continuar fazendo isso.", "items": []},
-    {"type": "h2", "text": "Na prática", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quem pode usar e onde: adultos no Reino Unido, pelo aplicativo ou com a conta Meta existente, segundo a empresa; a liberação para outros países não tem data.",
-      "Desde quando: a partir do comunicado da Meta, publicado em 24 de novembro de 2026.",
-      "Quanto custa: a Meta não informou preço no comunicado sobre o Reino Unido.",
-      "O que muda: o Reino Unido se torna o quarto mercado confirmado do Muse, depois dos Estados Unidos, de Singapura e da Austrália.",
-      "Quem é afetado: usuários adultos no Reino Unido que conectarem o Muse a e-mail, calendário, Facebook, Instagram, Threads ou aplicativos de loja."
-    ]},
-    {"type": "p", "text": "A Meta não informou se e quando o Muse chega a outros mercados, incluindo o Brasil.", "items": []}
+    {
+      "type": "p",
+      "text": "A Meta levou o Muse, seu agente pessoal de inteligência artificial, para o Reino Unido. O assistente passa a estar disponível para usuários adultos no país, segundo comunicado da própria empresa publicado em 24 de novembro. É o quarto mercado confirmado pela Meta para o Muse, depois dos Estados Unidos, de Singapura e da Austrália, como o <a href=\"https://cortexplor.com/pt/meta-leva-muse-para-a-australia/\">Cortexplor mostrou</a> na expansão mais recente.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Meta, o Muse ajuda em tarefas que se acumulam no dia a dia, como cobrar um reembolso, renovar o seguro do carro ou acompanhar o calendário escolar dos filhos. Para isso, o usuário conecta o agente a aplicativos que já usa, do e-mail e do calendário a aplicativos de loja, e o Muse passa a pesquisar, comparar e planejar em nome da pessoa, sempre sob supervisão dela.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como a Meta diz manter o usuário no controle",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Antes de qualquer ação como enviar um e-mail ou fazer uma compra, o Muse mostra exatamente o que está prestes a fazer e espera a confirmação do usuário, segundo a empresa. Um agente de segurança separado verifica se as ações do Muse e as informações que ele envia respeitam as permissões concedidas, e o usuário escolhe em Configurações com que frequência o agente deve confirmar antes de agir.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Muse só funciona com os aplicativos e serviços que o usuário escolhe conectar, segundo a Meta. É possível, por exemplo, liberar a leitura do e-mail sem autorizar o envio de mensagens. Ao conectar o e-mail, a empresa diz que o Muse passa a revisar a caixa de entrada para avisar sobre algo importante, sem baixar a caixa inteira, a menos que o usuário peça isso explicitamente. Compras feitas pelo agente exigem aprovação a cada vez; para outras tarefas, o usuário escolhe se o Muse pode agir sem perguntar de novo e por quanto tempo essa permissão vale, podendo revogar o acesso ou desconectar um serviço quando quiser, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Cadastro, memória e privacidade",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O cadastro pode ser feito com uma conta nova ou com a conta Meta que o usuário já tenha, segundo a empresa. Se Facebook, Instagram e Threads estiverem na mesma Central de Contas, eles se conectam automaticamente, e o Muse pode usar o que a pessoa já vê nesses aplicativos — como transformar um Reels de receita salvo em lista de compras —, mas só vê o que o próprio usuário também vê, afirma a Meta. O agente guarda informações que considera relevantes sobre o usuário, que pode vê-las, editá-las, apagar um assunto específico ou zerar toda a memória do Muse.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Meta, as credenciais de login de cada serviço conectado ficam num Secure Credentials Store separado, de forma que o modelo de IA nunca vê a senha do usuário; se o e-mail estiver conectado, o Muse também ignora códigos de uso único e links de redefinição de senha. A empresa afirma que as conversas com o Muse e as informações que ele guarda não são compartilhadas com os sistemas de publicidade da Meta, e que o uso dessas interações para desenvolver a própria IA da empresa vem ativado por padrão, mas pode ser desligado em Configurações, na seção de controles de dados; mensagens privadas, como e-mails e mensagens diretas do Instagram, nunca entram nesse treinamento, segundo a Meta.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Quando o Muse encontra dados de alguém que não usa a ferramenta — o nome de um convidado num compromisso de agenda, por exemplo —, a Meta diz que essas informações não são associadas a nenhuma conta da empresa nem guardadas de um jeito que permita identificar a pessoa. A empresa afirma ainda ter se engajado com autoridades reguladoras sobre o Muse e dizer que vai continuar fazendo isso.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar e onde: adultos no Reino Unido, pelo aplicativo ou com a conta Meta existente, segundo a empresa; a liberação para outros países não tem data.",
+        "Desde quando: a partir do comunicado da Meta, publicado em 24 de novembro de 2026.",
+        "Quanto custa: a Meta não informou preço no comunicado sobre o Reino Unido.",
+        "O que muda: o Reino Unido se torna o quarto mercado confirmado do Muse, depois dos Estados Unidos, de Singapura e da Austrália.",
+        "Quem é afetado: usuários adultos no Reino Unido que conectarem o Muse a e-mail, calendário, Facebook, Instagram, Threads ou aplicativos de loja."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A Meta não informou se e quando o Muse chega a outros mercados, incluindo o Brasil.",
+      "items": []
+    }
   ],
   "image": {
     "query": "person using smartphone personal assistant app London city",
-    "alt": "Pessoa usando um aplicativo de assistente pessoal no celular, com Londres ao fundo"
+    "alt": "Pessoa usando um aplicativo de assistente pessoal no celular, com Londres ao fundo",
+    "path": "/assets/img/meta-leva-muse-ao-reino-unido-57381c86.jpg",
+    "credit": "Annika Wischnewsky / Unsplash",
+    "author": "Annika Wischnewsky",
+    "author_url": "https://unsplash.com/@wischn?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-man-standing-in-front-of-a-city-skyline-holding-a-cell-phone-DRPnNDbDt7k"
   },
   "sources": [
-    {"name": "Meta Newsroom", "owner": "meta", "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/", "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control"}
+    {
+      "name": "Meta Newsroom",
+      "owner": "meta",
+      "url": "https://about.fb.com/news/2026/11/muse-now-available-in-the-uk-muse-does-the-work-you-stay-in-control/",
+      "title": "Muse Now Available in the UK: Muse Does the Work, You Stay in Control"
+    }
   ],
   "fonte_unica": "anuncio_oficial",
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-11-28T21:47:53+00:00",
+  "updated_at": "2026-11-28T21:47:53+00:00"
 }
