@@ -1,0 +1,94 @@
+{
+  "lang": "en",
+  "slug": "openai-astra-codex-exoplanets",
+  "story_id": "07b6ce6710237049",
+  "title": "Amateur astronomers use OpenAI tools to flag exoplanet candidates",
+  "dek": "Kevin Bond and Ethan Byrd found candidate signals in Kepler and TESS telescope data; one was independently confirmed by a SETI Institute astronomer.",
+  "meta_description": "Two amateur astronomers used OpenAI's Codex and Astra tools to search for exoplanets in public telescope data, with one signal confirmed by a SETI astronomer.",
+  "keyword": "OpenAI Astra exoplanets",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "openai",
+    "astra",
+    "codex",
+    "astronomy"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Two amateur astronomers used OpenAI's Codex and Astra tools to search for signs of planets in public space telescope data, the company says. Working independently of each other, their searches turned up possible exoplanets that are now being reviewed by professional astronomers, according to OpenAI.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Kevin Bond, an OpenAI engineer, used Codex — the company's AI coding tool — to search data from roughly 100,000 stars observed by NASA's Kepler Space Telescope, which operated from 2009 to 2018. Ethan Byrd, founder of email infrastructure startup Primitive, worked separately and used Astra to analyze data from about 19 million stars, drawn from the TESS telescope and other public archives, OpenAI says.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "How the search works",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The most common way to find an exoplanet is to watch for a transit: when a planet passes in front of its star from Earth's point of view, it blocks a tiny fraction of the star's light. On a graph of brightness over time, that shows up as a small, recurring dip. According to OpenAI, Bond used Codex to compare published detection methods, combine them into a search program, and test whether code changes improved the results — one AI agent scanned the light curves for signals, while another ran more detailed checks on the candidates it flagged.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Bond's search flagged more than 200 signals, including 10 from already-confirmed planets, which OpenAI says gave him confidence the program could recognize the kind of signal he was looking for. Two stars stood out: KIC 5689121, which showed a brightness dip every 13.8 days consistent with a planet about 2.4 times Earth's diameter, and KIC 6691030, with a dip every 4.8 days consistent with a planet smaller than Neptune. An astronomer at the SETI Institute ran an independent search on the same data and found both signals without OpenAI's involvement, the company says.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Candidates under review",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Byrd used Astra to run two searches: a broad one for exoplanet candidates, and another focused on habitable zones — the range of distances from a star where a planet could maintain liquid water on its surface. According to OpenAI, Byrd's first pass through the data turned up 49 candidates. He sent one of the strongest to researchers on NASA's TESS mission, where it awaits further analysis, with two more candidates still awaiting submission.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "OpenAI says confirming what actually causes a signal can take months or years: astronomers have to rule out other explanations, such as two stars passing in front of each other along the same line of sight or a temperature shift in the telescope's own instruments, before attributing a brightness dip to a planet.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "OpenAI notes that owning a telescope is not required to take part in this kind of search: NASA's Exoplanet Watch program lets people request public telescope data and learn to build a star's brightness light curve.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "What it is: an OpenAI case study about two amateur astronomers who used the company's Codex and Astra tools to search for exoplanets in public NASA telescope data.",
+        "Who did it: Kevin Bond, an OpenAI engineer, and Ethan Byrd, founder of startup Primitive, worked independently of each other.",
+        "Context: the Astra tool used in the searches is the same model OpenAI calls GPT-6 Astra, launched in September 2026 and described by <a href=\"https://cortexplor.com/en/openai-launches-gpt-6-astra/\">Cortexplor</a> as the most capable model the company had put into wide use at the time.",
+        "What was found: two candidate signals in Kepler telescope data, independently confirmed by a SETI Institute astronomer, plus TESS telescope candidates awaiting NASA review.",
+        "Status: none of the candidates has been confirmed as a planet — confirmation depends on further observation and can take months or years, according to the company."
+      ]
+    }
+  ],
+  "image": {
+    "query": "telescope night sky stars space",
+    "alt": "Starry night sky viewed through a telescope searching for exoplanets"
+  },
+  "sources": [
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "title": "Searching for distant planets with Astra"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
