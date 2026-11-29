@@ -1,0 +1,99 @@
+{
+  "lang": "en",
+  "slug": "roboflow-label-by-example-feature",
+  "story_id": "b4d13f8ee7be78c4",
+  "title": "Roboflow Adds Few-Shot Labeled Examples to Its Auto Label Tool",
+  "dek": "Label by Example shows the auto-labeling model a handful of the user's own labeled images to fix ambiguous class names, the company says.",
+  "meta_description": "Roboflow launched Label by Example, a feature that uses a handful of user-labeled images to guide automatic labeling inside its Auto Label tool today.",
+  "keyword": "automatic image labeling",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "roboflow",
+    "computer-vision"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Roboflow launched Label by Example, a switch inside its Auto Label tool that shows the auto-labeling model a few of the user's own already-labeled images to guide how it labels new ones, according to a company blog post published on November 24, 2026.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The original Auto Label works from a text prompt: the user types the name of the object class, and a vision-language model, such as Gemini or GPT, draws boxes around matching objects. The company says this works well when the class name describes what the object looks like, such as \"car\" or \"forklift\".",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The problem shows up when a class name is a code or abbreviation that does not describe the object's appearance. Roboflow points to \"PIP\", the name of a finger joint used in hand X-rays, and \"fishplate\", the metal piece that joins railway tracks. According to the company, in those cases the model does not know exactly where the box should end, and the labels come back wrong. Fixing that previously meant going back to drawing boxes by hand, the kind of manual work Auto Label was built to remove in the first place, the company says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "With Label by Example turned on, Roboflow picks up to ten already-labeled images from the user's own project and shows them to the vision-language model alongside the image being labeled. If the model misses an object in the preview, the user can flag it manually, and that image becomes another example for future labeling runs, the company says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company also says each model provider receives the examples in a different format, chosen through its own accuracy and cost testing. For GPT-6.1 Terra, Roboflow says it compared sending cropped images against whole boxed images: crops scored the same F1 score (0.68 versus 0.69) at two-thirds of the price, so crops became the default for GPT models.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "The feature is already available to Auto Label users, on object detection projects, according to Roboflow.",
+        "Turning Label by Example on adds no extra charge: the company says that with the switch off, Auto Label bills exactly what it did before.",
+        "The model sees at most ten example images per labeling run, combining the ones Roboflow picks automatically and the ones the user flags by hand.",
+        "In the first 60 hours after launch, 447 people turned the feature on, according to the company."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Roboflow presents results from its own benchmark, called RF20-VL and built from Roboflow Universe datasets, covering cases where the class name says little about the object: hand X-rays, railway parts and wood defects. The metric used is F1, which measures the balance between correct and incorrect labels in a dataset — the closer to 1, the better the result.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to the company, every model tested improved after receiving the examples, gaining 0.12 to 0.22 F1 points on average. On the hand X-ray test, GPT-6.2 Astra went from 0.43 to 0.89, and GPT-6.1 Terra nearly tripled its score, from 0.22 to 0.60, based on data released by Roboflow.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company also says the examples narrow the gap between competing models: without examples, Gemini 4 Carbon beat GPT-6.2 Astra by 0.25 F1 points on X-rays; with examples, the gap dropped to 0.02. In an in-app test, Roboflow says it checked six hand X-rays with GPT-6.2 Sol: without examples, 40 of 102 boxes matched the dataset's own labels; with three example images, that rose to 85.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Roboflow says the feature works on top of the same provider models Auto Label already supported, so teams do not need to switch tools or retrain anything to use it. The company frames Label by Example as a way to make auto-labeling useful for projects with specialized or inconsistent class names, rather than only for objects a vision-language model can already recognize from a plain English name.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "artificial intelligence image labeling software interface",
+    "alt": "Software interface showing bounding boxes from automatic image labeling by artificial intelligence",
+    "path": "/assets/img/roboflow-label-by-example-feature-e16e1019.jpg",
+    "credit": "Growtika / Unsplash",
+    "author": "Growtika",
+    "author_url": "https://unsplash.com/@growtika?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/an-abstract-image-of-a-sphere-with-dots-and-lines-nGoCBxiaRO0"
+  },
+  "sources": [
+    {
+      "name": "Roboflow",
+      "owner": "roboflow",
+      "url": "https://roboflow.com/blog/label-by-example",
+      "title": "Label by Example: Few-Shot Auto Labeling from Your Own Labeled Images"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-11-29T21:44:54+00:00",
+  "updated_at": "2026-11-29T21:44:54+00:00"
+}

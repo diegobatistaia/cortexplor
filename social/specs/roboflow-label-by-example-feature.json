@@ -1,0 +1,100 @@
+{
+  "slug": "roboflow-label-by-example-feature",
+  "lang": "en",
+  "date": "29 Nov 2026",
+  "no": 169,
+  "category": "Applications",
+  "kicker": "Product · Roboflow",
+  "headline": "Roboflow launches Label by Example for labeling",
+  "headline_hl": "Label by Example",
+  "dek": "According to Roboflow, a few labeled images fix the Auto Label tool's automatic labeling.",
+  "image": {
+    "path": "assets/img/roboflow-label-by-example-feature-e16e1019.jpg",
+    "credit": "Growtika / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "ROBOFLOW<br>AUTO LABEL",
+  "sources": [
+    "Roboflow"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "The launch",
+    "body": [
+      "Roboflow launched Label by Example, a switch inside its Auto Label tool (Roboflow).",
+      "It uses the user's own labeled images as examples to guide new labeling."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "The problem it solves",
+    "body": "Auto Label errs when a class name does not describe the object, the company says.",
+    "points": [
+      {
+        "h": "Before",
+        "t": "The model got only the class name, like PIP or fishplate (Roboflow)."
+      },
+      {
+        "h": "Now",
+        "t": "Roboflow shows example images from the user's own project (Roboflow)."
+      },
+      {
+        "h": "Fixes",
+        "t": "Errors flagged by hand become new examples (Roboflow)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "The results",
+    "body": [
+      "On its own benchmark, every model tested improved with the examples (Roboflow).",
+      "On hand X-rays, GPT-6.2 Astra jumped sharply on the F1 metric (Roboflow)."
+    ],
+    "stat": {
+      "big": "0.89",
+      "cap": "GPT-6.2 Astra's F1 on X-rays (Roboflow)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Cost",
+        "t": "Turning it on adds no extra charge, says Roboflow."
+      },
+      {
+        "h": "Limit",
+        "t": "The model sees at most ten example images (Roboflow)."
+      },
+      {
+        "h": "Uptake",
+        "t": "People turned the feature on in the first hours (Roboflow)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Roboflow launched Label by Example to improve automatic image labeling.",
+    "body": [
+      "According to the company, the feature shows the model up to ten of the user's own labeled images, which helps when the class name does not describe the object, as with hand X-rays or railway parts.",
+      "On its own benchmark, every model tested improved with the examples, and GPT-6.2 Astra rose from 0.43 to 0.89 on F1 for X-rays (Roboflow). The company says the feature adds no extra charge and works on the same models Auto Label already supported. The full story is at the link in bio."
+    ],
+    "cta_variant": "A",
+    "cta": "Would a few examples be enough to trust automatic labels in your data?",
+    "hashtags": [
+      "#cortexplor",
+      "#roboflow",
+      "#computervision",
+      "#autolabel"
+    ]
+  },
+  "alt": [
+    "Slide 1: cover about Roboflow's Label by Example",
+    "Slide 2: the launch inside Auto Label",
+    "Slide 3: the problem with vague class names",
+    "Slide 4: Roboflow benchmark results",
+    "Slide 5: cost, limit and uptake",
+    "Slide 6: source Roboflow"
+  ]
+}

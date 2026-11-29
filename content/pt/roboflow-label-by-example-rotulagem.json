@@ -1,0 +1,94 @@
+{
+  "lang": "pt",
+  "slug": "roboflow-label-by-example-rotulagem",
+  "story_id": "b4d13f8ee7be78c4",
+  "title": "Roboflow lança recurso que melhora rotulagem automática de imagens",
+  "dek": "O Label by Example usa poucas imagens já rotuladas pelo usuário para corrigir a rotulagem automática do Auto Label, segundo a empresa.",
+  "meta_description": "A Roboflow lançou o Label by Example, recurso que usa poucas imagens já rotuladas pelo próprio usuário para guiar a rotulagem automática no Auto Label.",
+  "keyword": "rotulagem automática de imagens",
+  "category": "aplicacoes",
+  "tags": [
+    "ia",
+    "roboflow",
+    "visao-computacional"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A Roboflow lançou o Label by Example, um interruptor dentro da ferramenta Auto Label que usa imagens já rotuladas pelo próprio usuário como exemplo para guiar a rotulagem automática de novas imagens, segundo comunicado da empresa publicado em 24 de novembro de 2026.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Auto Label original funciona a partir de um prompt de texto: o usuário digita o nome da classe que quer encontrar, e um modelo de linguagem visual, como o Gemini ou o GPT, desenha as caixas de rotulagem ao redor dos objetos. A empresa afirma que isso funciona bem quando o nome da classe descreve o objeto, como \"carro\" ou \"empilhadeira\".",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O problema aparece quando o nome da classe é um código ou uma abreviação que não descreve a aparência do objeto. A Roboflow cita como exemplo \"PIP\", sigla de uma articulação do dedo usada em raios X de mão, e \"fishplate\", a peça metálica que une trilhos de ferrovia. Segundo a empresa, nesses casos o modelo não sabe exatamente onde a caixa deve terminar e devolve rotulagens incorretas.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Com o Label by Example ativado, a Roboflow seleciona até dez imagens já rotuladas do próprio projeto do usuário e as mostra ao modelo de linguagem visual junto com a imagem que precisa ser rotulada. Se o modelo erra um objeto na pré-visualização, o usuário pode marcar o erro manualmente, e aquela imagem passa a servir de exemplo nas rotulagens seguintes, de acordo com a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa diz ainda que cada fornecedor de modelo recebe os exemplos em um formato diferente, escolhido por teste de precisão e custo. Para o GPT-6.1 Terra, a Roboflow afirma ter comparado enviar recortes das imagens ou as imagens inteiras marcadas: os recortes tiveram a mesma pontuação na métrica F1 (0,68 contra 0,69) a dois terços do preço, por isso passaram a ser o padrão para modelos da família GPT.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "O recurso já está disponível para quem usa o Auto Label, em projetos de detecção de objetos, segundo a Roboflow.",
+        "Ativar o Label by Example não gera cobrança extra: a empresa diz que, com o interruptor desligado, o Auto Label cobra exatamente o mesmo valor de antes.",
+        "O modelo vê no máximo dez imagens de exemplo por rotulagem, somando as escolhidas automaticamente pela Roboflow e as marcadas manualmente pelo usuário.",
+        "Nas primeiras 60 horas após o lançamento, 447 pessoas ativaram o recurso, segundo a empresa."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A Roboflow apresenta resultados de um benchmark próprio, batizado RF20-VL e construído a partir de bases de dados da Roboflow Universe, com casos em que o nome da classe diz pouco sobre o objeto: raios X de mão, peças de ferrovia e defeitos em madeira. A métrica usada é o F1, que mede o equilíbrio entre acertos e erros de uma rotulagem — quanto mais perto de 1, melhor o resultado.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a empresa, todos os modelos testados melhoraram o desempenho ao receber os exemplos, com ganhos de 0,12 a 0,22 ponto de F1 na média. No teste com raios X de mão, o GPT-6.2 Astra passou de 0,43 para 0,89, e o GPT-6.1 Terra quase triplicou o resultado, de 0,22 para 0,60, de acordo com dados divulgados pela Roboflow.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa também afirma que os exemplos reduzem a distância entre modelos concorrentes: sem exemplos, o Gemini 4 Carbon superava o GPT-6.2 Astra em 0,25 ponto de F1 nos raios X; com exemplos, a diferença caiu para 0,02. Em um teste dentro do próprio produto, a Roboflow diz ter avaliado seis raios X de mão com o GPT-6.2 Sol: sem exemplos, 40 das 102 caixas de rotulagem bateram com o gabarito do conjunto de dados; com três imagens de exemplo, o número subiu para 85.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "artificial intelligence image labeling software interface",
+    "alt": "Interface de software mostrando caixas de rotulagem automática de imagens por inteligência artificial",
+    "path": "/assets/img/roboflow-label-by-example-rotulagem-e16e1019.jpg",
+    "credit": "Growtika / Unsplash",
+    "author": "Growtika",
+    "author_url": "https://unsplash.com/@growtika?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/an-abstract-image-of-a-sphere-with-dots-and-lines-nGoCBxiaRO0"
+  },
+  "sources": [
+    {
+      "name": "Roboflow",
+      "owner": "roboflow",
+      "url": "https://roboflow.com/blog/label-by-example",
+      "title": "Label by Example: Few-Shot Auto Labeling from Your Own Labeled Images"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-11-29T21:44:53+00:00",
+  "updated_at": "2026-11-29T21:44:53+00:00"
+}

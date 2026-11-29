@@ -1,0 +1,100 @@
+{
+  "slug": "roboflow-label-by-example-rotulagem",
+  "lang": "pt",
+  "date": "29 nov 2026",
+  "no": 172,
+  "category": "Aplicações",
+  "kicker": "Produto · Roboflow",
+  "headline": "Roboflow lança Label by Example para rotular imagens",
+  "headline_hl": "Label by Example",
+  "dek": "Segundo a Roboflow, poucas imagens já rotuladas corrigem a rotulagem automática do Auto Label.",
+  "image": {
+    "path": "assets/img/roboflow-label-by-example-rotulagem-e16e1019.jpg",
+    "credit": "Growtika / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "ROBOFLOW<br>AUTO LABEL",
+  "sources": [
+    "Roboflow"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "O lançamento",
+    "body": [
+      "A Roboflow lançou o Label by Example, um interruptor dentro da ferramenta Auto Label (Roboflow).",
+      "Ele usa imagens já rotuladas pelo usuário como exemplo para guiar novas rotulagens."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "O problema que resolve",
+    "body": "O Auto Label erra quando o nome da classe não descreve o objeto, diz a empresa.",
+    "points": [
+      {
+        "h": "Antes",
+        "t": "O modelo recebia só o nome da classe, como PIP ou fishplate (Roboflow)."
+      },
+      {
+        "h": "Agora",
+        "t": "A Roboflow mostra imagens de exemplo do próprio projeto (Roboflow)."
+      },
+      {
+        "h": "Correção",
+        "t": "Erros marcados à mão viram novos exemplos (Roboflow)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Os resultados",
+    "body": [
+      "Em um benchmark próprio, todos os modelos testados melhoraram com os exemplos (Roboflow).",
+      "Nos raios X de mão, o GPT-6.2 Astra subiu bastante na métrica F1 (Roboflow)."
+    ],
+    "stat": {
+      "big": "0,89",
+      "cap": "F1 do GPT-6.2 Astra nos raios X (Roboflow)"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "O que vem agora",
+    "items": [
+      {
+        "h": "Custo",
+        "t": "Ativar o recurso não gera cobrança extra, diz a Roboflow."
+      },
+      {
+        "h": "Limite",
+        "t": "O modelo vê no máximo dez imagens de exemplo (Roboflow)."
+      },
+      {
+        "h": "Adoção",
+        "t": "Pessoas ativaram o recurso nas primeiras horas (Roboflow)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A Roboflow lançou o Label by Example para melhorar a rotulagem automática de imagens.",
+    "body": [
+      "Segundo a empresa, o recurso mostra ao modelo até dez imagens já rotuladas pelo próprio usuário, o que ajuda quando o nome da classe não descreve o objeto, como em raios X de mão ou peças de ferrovia.",
+      "Num benchmark próprio, todos os modelos testados melhoraram com os exemplos, e o GPT-6.2 Astra subiu de 0,43 para 0,89 na métrica F1 nos raios X (Roboflow). A empresa diz que o recurso não gera cobrança extra e funciona sobre os mesmos modelos do Auto Label. O texto completo está no link da bio."
+    ],
+    "cta_variant": "B",
+    "cta": "Salve para consultar depois e envie a quem acompanha IA.",
+    "hashtags": [
+      "#cortexplor",
+      "#roboflow",
+      "#visaocomputacional",
+      "#autolabel"
+    ]
+  },
+  "alt": [
+    "Slide 1: capa sobre o Label by Example da Roboflow",
+    "Slide 2: o lançamento no Auto Label",
+    "Slide 3: o problema dos nomes de classe pouco descritivos",
+    "Slide 4: resultados do benchmark da Roboflow",
+    "Slide 5: custo, limite e adoção",
+    "Slide 6: fonte Roboflow"
+  ]
+}
