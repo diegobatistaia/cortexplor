@@ -1,0 +1,100 @@
+{
+  "slug": "gpt-6-openai-designs-proteins",
+  "lang": "en",
+  "date": "29 Nov 2026",
+  "no": 166,
+  "category": "Models",
+  "kicker": "Research · OpenAI",
+  "headline": "OpenAI says GPT-6 designs proteins",
+  "headline_hl": "designs",
+  "dek": "According to OpenAI, the models used only reasoning and code, with no biology models.",
+  "image": {
+    "path": "assets/img/gpt-6-openai-designs-proteins-459ab9ad.jpg",
+    "credit": "Nick Design / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "OPENAI<br>GPT-6",
+  "sources": [
+    "OpenAI"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "What OpenAI claims",
+    "body": [
+      "OpenAI says GPT-6 models design protein structures using only reasoning and code (OpenAI).",
+      "A preprint describes it, and proteins showed signs of binding in lab tests."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it works",
+    "body": "A general model switches tasks just by changing the prompt, the company says.",
+    "points": [
+      {
+        "h": "Before",
+        "t": "Each specialized model accepted one kind of instruction (OpenAI)."
+      },
+      {
+        "h": "Now",
+        "t": "The same model changes tasks by changing the prompt text (OpenAI)."
+      },
+      {
+        "h": "Tests",
+        "t": "An internal model followed instructions with near-perfect fidelity (OpenAI)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "Mixed results",
+    "body": [
+      "GPT-6.2 scored slightly below RFdiffusion in computational tests (OpenAI).",
+      "A newer internal model beat RFdiffusion on the same measure, OpenAI says."
+    ],
+    "stat": {
+      "big": "Nov. 24",
+      "cap": "date of the preprint (OpenAI)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Limit",
+        "t": "Predicting a full structure remains a weak spot (OpenAI)."
+      },
+      {
+        "h": "Support",
+        "t": "Specialized models still helped at some steps (OpenAI)."
+      },
+      {
+        "h": "Access",
+        "t": "Tests used a pre-release version, not a public one (OpenAI)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "OpenAI says GPT-6 designs proteins without help from specialized models.",
+    "body": [
+      "According to the company, the models can propose structures and amino acid sequences using only reasoning and code. In a preprint, OpenAI reports that proteins based on GPT-6.2's designs showed signs of binding to their targets in the lab.",
+      "The result is mixed: in computational tests, GPT-6.2 scored slightly below RFdiffusion, and a newer internal model beat it (OpenAI). Predicting a full structure remains a weak spot, and specialized models still helped at some steps. The full story is at the link in bio."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#openai",
+      "#gpt6",
+      "#proteindesign"
+    ]
+  },
+  "alt": [
+    "Slide 1: cover about GPT-6 designing proteins",
+    "Slide 2: what OpenAI claims in the preprint",
+    "Slide 3: how a general model switches tasks",
+    "Slide 4: mixed results against RFdiffusion",
+    "Slide 5: limits and access to the models",
+    "Slide 6: source OpenAI"
+  ]
+}

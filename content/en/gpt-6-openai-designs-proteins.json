@@ -1,0 +1,102 @@
+{
+  "lang": "en",
+  "slug": "gpt-6-openai-designs-proteins",
+  "story_id": "55588c32e03d2764",
+  "title": "OpenAI says GPT-6 models can design proteins without specialized tools",
+  "dek": "In a preprint, the company says an internal model outperformed RFdiffusion in quality tests, and proteins based on GPT-6.2's designs showed signs of binding in lab tests.",
+  "meta_description": "OpenAI says its GPT-6 models can design protein structures and amino acid sequences using only reasoning and code, without any specialized biology model.",
+  "keyword": "GPT-6 proteins",
+  "category": "modelos",
+  "tags": [
+    "ai",
+    "openai",
+    "gpt-6",
+    "biology",
+    "proteins"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "OpenAI says its GPT-6 family of models can design new protein shapes and the amino acid sequences that make them up using only reasoning and code, without calling on specialized biology models. The company describes the finding in a preprint published November 24, titled \"GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models.\"",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to OpenAI, researchers tested designs from a pre-release version of GPT-6.2 with research partner Onava. For each of five chosen targets, at least one protein based on the model's designs showed evidence of binding to its intended target, the company says. In a separate experiment, GPT-6.2 redesigned amino acid sequences for existing antibodies and minibinders — small proteins built to attach to a specific target — and many of the redesigned versions also bound to the same targets as the originals, according to OpenAI.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Why a general-purpose model matters here",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Proteins are chains of amino acids whose order determines the three-dimensional shape they fold into, and that shape determines what each protein does in the body, from carrying oxygen in blood to fighting infection. OpenAI says scientists usually start with a clear idea of what they want a protein to do, such as blocking a signal that helps cancer cells evade the immune system or helping capture carbon dioxide from the air — and the challenge is working out which three-dimensional shape and amino acid sequence would do that job.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Designing new proteins has typically required specialized models, each built for a particular kind of instruction and difficult to combine without deep expertise, OpenAI says. Each specialized model also accepts only certain kinds of inputs and constraints, according to the company, and cannot easily take on new kinds of instructions without changes to its own software or additional training. A general-purpose model like GPT-6 does not share that limitation: it can switch between different protein-design tasks just by changing the prompt, without retraining, according to the company.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "OpenAI says researchers guided the models at different scales, from a single bond between two atoms to the overall shape of an entire protein. In one test, they asked an internal model to design minibinders, specifying where each should attach to its target and how many helices or strands its structure should contain — and the company says the model followed those instructions \"with near-perfect fidelity\" in its three-dimensional designs.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Mixed results against specialized models",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "In computational quality comparisons, OpenAI says GPT-6.2's three-dimensional designs scored slightly lower than RFdiffusion, a specialized protein-design model, while a newer internal model outperformed RFdiffusion on the same measure. OpenAI also acknowledges a weak spot: predicting a protein's complete structure remains a task where its models underperform, according to the announcement.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The workflow still leans on specialized models at some steps. OpenAI says they helped supply amino acid sequences and select which candidates moved on to lab testing. In other words, GPT-6 does not fully replace specialized protein tools — but according to the company, it cuts the need for a dedicated model at every step of the process.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "What it is: OpenAI research showing GPT-6 family models can design protein structures and sequences using only reasoning and code, without a specialized biology model.",
+        "Who can use it: still a research setup — the tests used a pre-release version of GPT-6.2 and an internal model not available to the public, according to OpenAI.",
+        "Since when: the announcement and preprint were published November 24, 2026.",
+        "What changes: designing a protein used to require specialized models like RFdiffusion, each limited to one kind of instruction; now the same general-purpose model switches tasks just by changing the prompt, the company says.",
+        "Who is affected: biology researchers and labs developing proteins for drugs or other applications."
+      ]
+    }
+  ],
+  "image": {
+    "query": "protein molecule 3d structure science laboratory",
+    "alt": "Computer rendering of a folded protein molecule structure",
+    "path": "/assets/img/gpt-6-openai-designs-proteins-459ab9ad.jpg",
+    "credit": "Nick Design / Unsplash",
+    "author": "Nick Design",
+    "author_url": "https://unsplash.com/@nickshuperdesign?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-picture-of-a-group-of-balls-in-the-shape-of-a-spiral-qpqvditULV8"
+  },
+  "sources": [
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-11-29T10:52:13+00:00",
+  "updated_at": "2026-11-29T10:52:13+00:00"
+}

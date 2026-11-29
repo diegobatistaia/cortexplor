@@ -1,0 +1,102 @@
+{
+  "lang": "pt",
+  "slug": "gpt-6-openai-desenha-proteinas",
+  "story_id": "55588c32e03d2764",
+  "title": "OpenAI diz que GPT-6 desenha proteínas sem ajuda especializada",
+  "dek": "Em preprint, a empresa afirma que um modelo interno superou o RFdiffusion em testes de qualidade, e proteínas baseadas no GPT-6.2 mostraram sinais de ligação em laboratório.",
+  "meta_description": "A OpenAI afirma que modelos da família GPT-6 desenham estruturas e sequências de proteínas usando só raciocínio e código, sem modelo especializado em biologia.",
+  "keyword": "GPT-6 proteínas",
+  "category": "modelos",
+  "tags": [
+    "ia",
+    "openai",
+    "gpt-6",
+    "biologia",
+    "proteinas"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A OpenAI afirmou que os modelos da família GPT-6 conseguem desenhar novas estruturas de proteínas e as sequências de aminoácidos que as compõem usando apenas raciocínio e código, sem recorrer a modelos especializados em biologia. Segundo a empresa, a descoberta está descrita em um preprint publicado em 24 de novembro, intitulado \"GPT-6 as a Universal Foundation Model for Protein Biology: Beyond Specialized Models\".",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "De acordo com a OpenAI, pesquisadores testaram os desenhos de uma versão pré-lançamento do GPT-6.2 em parceria com o laboratório Onava. Para cada um de cinco alvos escolhidos, pelo menos uma proteína baseada nos desenhos do modelo mostrou evidência de ligação ao alvo pretendido, segundo a empresa. Em outro experimento, o GPT-6.2 redesenhou sequências de aminoácidos de anticorpos e \"minibinders\" (proteínas pequenas feitas para se prender a um alvo específico) já existentes, e muitas das versões redesenhadas também mostraram ligação aos mesmos alvos dos originais, afirma a OpenAI.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Por que isso é diferente de um modelo especializado",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Proteínas são cadeias de aminoácidos cuja ordem determina a forma tridimensional que assumem — e essa forma determina o que cada proteína faz no corpo, como carregar oxigênio no sangue ou combater infecções. Segundo a OpenAI, cientistas costumam ter uma ideia clara do que querem que uma proteína faça, como bloquear um sinal que ajuda células cancerígenas a escapar do sistema imunológico ou ajudar a capturar dióxido de carbono do ar — e o desafio é descobrir qual forma tridimensional e qual sequência de aminoácidos cumpririam essa função.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Até agora, pesquisadores dependiam de modelos especializados para desenhar essas estruturas, cada um aceitando um tipo específico de instrução e exigindo conhecimento técnico para combinar vários deles em um fluxo de trabalho, segundo a empresa. A OpenAI diz que um modelo de uso geral, como o GPT-6, pode alternar entre tarefas diferentes só trocando o texto do pedido, sem precisar de novo treinamento.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a OpenAI, pesquisadores guiaram os modelos em diferentes escalas: desde a ligação entre dois átomos específicos até a forma geral de uma proteína inteira. Em um teste, pediram que um modelo interno desenhasse \"minibinders\" indicando onde cada um deveria se prender ao alvo e quantas hélices ou fitas deveriam compor sua estrutura — e a empresa afirma que o modelo seguiu essas instruções \"com fidelidade quase perfeita\" nos desenhos tridimensionais.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Resultado misto frente a modelos especializados",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Em comparações computacionais de qualidade, a OpenAI afirma que os desenhos tridimensionais do GPT-6.2 tiveram pontuação um pouco abaixo do RFdiffusion, um modelo especializado em desenho de proteínas, enquanto um modelo interno mais recente da empresa superou o RFdiffusion na mesma medida. A própria OpenAI reconhece um ponto fraco: prever a estrutura completa de uma proteína continua sendo uma tarefa em que os modelos têm desempenho pior, segundo o anúncio.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O fluxo de trabalho ainda depende de modelos especializados em alguns pontos: segundo a empresa, eles ajudaram a fornecer sequências de aminoácidos e a selecionar quais candidatos seguiriam para os testes em laboratório. Ou seja, o GPT-6 não substitui completamente as ferramentas especializadas — mas, segundo a OpenAI, reduz a dependência delas em etapas que antes exigiam um modelo dedicado para cada tipo de pergunta.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "O que é: pesquisa da OpenAI mostrando que modelos da família GPT-6 desenham estruturas e sequências de proteínas usando só raciocínio e código, sem modelo especializado em biologia.",
+        "Quem pode usar: ainda é modelo de pesquisa — os testes usaram uma versão pré-lançamento do GPT-6.2 e um modelo interno não disponível ao público, segundo a OpenAI.",
+        "Desde quando: anúncio e preprint publicados em 24 de novembro de 2026.",
+        "O que muda: antes, desenhar uma proteína exigia modelos especializados como o RFdiffusion, cada um limitado a um tipo de instrução; agora, o mesmo modelo de uso geral muda de tarefa só com a troca do prompt, segundo a empresa.",
+        "Quem é afetado: pesquisadores de biologia e laboratórios que desenvolvem proteínas para medicamentos ou outras aplicações."
+      ]
+    }
+  ],
+  "image": {
+    "query": "protein molecule 3d structure science laboratory",
+    "alt": "Representação em computador de uma estrutura de proteína dobrada",
+    "path": "/assets/img/gpt-6-openai-desenha-proteinas-459ab9ad.jpg",
+    "credit": "Nick Design / Unsplash",
+    "author": "Nick Design",
+    "author_url": "https://unsplash.com/@nickshuperdesign?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-picture-of-a-group-of-balls-in-the-shape-of-a-spiral-qpqvditULV8"
+  },
+  "sources": [
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-11-29T10:52:12+00:00",
+  "updated_at": "2026-11-29T10:52:12+00:00"
+}
