@@ -1,0 +1,37 @@
+{
+  "lang": "es",
+  "slug": "roboflow-label-by-example-etiquetado",
+  "story_id": "b4d13f8ee7be78c4",
+  "title": "Roboflow lanza función que mejora el etiquetado automático de imágenes",
+  "dek": "Label by Example usa pocas imágenes ya etiquetadas por el usuario para corregir el etiquetado automático de Auto Label, según la empresa.",
+  "meta_description": "Roboflow lanzó Label by Example, función que usa pocas imágenes ya etiquetadas por el propio usuario para guiar el etiquetado automático en Auto Label.",
+  "keyword": "etiquetado automático de imágenes",
+  "category": "aplicacoes",
+  "tags": ["ia", "roboflow", "vision-por-computadora"],
+  "body": [
+    {"type": "p", "text": "Roboflow lanzó Label by Example, un interruptor dentro de su herramienta Auto Label que muestra al modelo de etiquetado automático unas pocas imágenes ya etiquetadas por el propio usuario para guiar cómo etiqueta las nuevas, según un comunicado de la empresa publicado el 24 de noviembre de 2026.", "items": []},
+    {"type": "p", "text": "El Auto Label original funciona a partir de una instrucción de texto: el usuario escribe el nombre de la clase que busca, y un modelo de lenguaje visual, como Gemini o GPT, dibuja los cuadros alrededor de los objetos. La empresa afirma que esto funciona bien cuando el nombre de la clase describe el aspecto del objeto, como \"auto\" o \"montacargas\".", "items": []},
+    {"type": "p", "text": "El problema aparece cuando el nombre de la clase es un código o una abreviatura que no describe el aspecto del objeto. Roboflow menciona como ejemplo \"PIP\", la sigla de una articulación del dedo usada en radiografías de mano, y \"fishplate\", la pieza metálica que une los rieles de una vía férrea. Según la empresa, en esos casos el modelo no sabe con exactitud dónde debe terminar el cuadro y devuelve etiquetas incorrectas.", "items": []},
+    {"type": "p", "text": "Con Label by Example activado, Roboflow selecciona hasta diez imágenes ya etiquetadas del propio proyecto del usuario y las muestra al modelo de lenguaje visual junto con la imagen que debe etiquetarse. Si el modelo pasa por alto un objeto en la vista previa, el usuario puede marcarlo manualmente, y esa imagen pasa a servir como ejemplo en los etiquetados siguientes, de acuerdo con la empresa.", "items": []},
+    {"type": "p", "text": "La empresa también dice que cada proveedor de modelos recibe los ejemplos en un formato distinto, elegido según sus propias pruebas de precisión y costo. Para GPT-6.1 Terra, Roboflow afirma haber comparado enviar recortes de las imágenes frente a las imágenes completas marcadas: los recortes obtuvieron la misma puntuación F1 (0,68 frente a 0,69) a dos tercios del precio, por lo que se volvieron el formato por defecto para los modelos de la familia GPT.", "items": []},
+    {"type": "h2", "text": "En la práctica", "items": []},
+    {"type": "list", "text": "", "items": [
+      "La función ya está disponible para quienes usan Auto Label, en proyectos de detección de objetos, según Roboflow.",
+      "Activar Label by Example no genera cobro adicional: la empresa dice que, con el interruptor apagado, Auto Label cobra exactamente lo mismo que antes.",
+      "El modelo ve como máximo diez imágenes de ejemplo por cada etiquetado, sumando las que elige Roboflow automáticamente y las que el usuario marca a mano.",
+      "En las primeras 60 horas tras el lanzamiento, 447 personas activaron la función, según la empresa."
+    ]},
+    {"type": "p", "text": "Roboflow presenta resultados de un benchmark propio, llamado RF20-VL y construido a partir de conjuntos de datos de Roboflow Universe, con casos en los que el nombre de la clase dice poco sobre el objeto: radiografías de mano, piezas de vía férrea y defectos en madera. La métrica usada es F1, que mide el equilibrio entre aciertos y errores de un etiquetado: cuanto más cerca de 1, mejor el resultado.", "items": []},
+    {"type": "p", "text": "Según la empresa, todos los modelos evaluados mejoraron su desempeño al recibir los ejemplos, con ganancias de 0,12 a 0,22 puntos de F1 en promedio. En la prueba con radiografías de mano, GPT-6.2 Astra pasó de 0,43 a 0,89, y GPT-6.1 Terra casi triplicó su resultado, de 0,22 a 0,60, de acuerdo con los datos divulgados por Roboflow.", "items": []},
+    {"type": "p", "text": "La empresa también afirma que los ejemplos reducen la distancia entre modelos competidores: sin ejemplos, Gemini 4 Carbon superaba a GPT-6.2 Astra por 0,25 puntos de F1 en las radiografías; con ejemplos, la diferencia bajó a 0,02. En una prueba dentro del propio producto, Roboflow dice haber evaluado seis radiografías de mano con GPT-6.2 Sol: sin ejemplos, 40 de los 102 cuadros coincidieron con las etiquetas originales del conjunto de datos; con tres imágenes de ejemplo, la cifra subió a 85.", "items": []}
+  ],
+  "image": {
+    "query": "artificial intelligence image labeling software interface",
+    "alt": "Interfaz de software que muestra cuadros de etiquetado automático de imágenes por inteligencia artificial"
+  },
+  "sources": [
+    {"name": "Roboflow", "owner": "roboflow", "url": "https://roboflow.com/blog/label-by-example", "title": "Label by Example: Few-Shot Auto Labeling from Your Own Labeled Images"}
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
