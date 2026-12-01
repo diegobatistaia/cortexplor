@@ -1,0 +1,119 @@
+{
+  "lang": "en",
+  "slug": "amazon-quick-docs-sheets-slides-agents",
+  "story_id": "aa68128321dcbcf0",
+  "title": "Amazon unveils Quick Docs, Sheets and Slides built around AI agents",
+  "dek": "The new apps join the AWS Quick platform in early access from December, putting Amazon in direct competition with Microsoft 365 and Google Workspace.",
+  "meta_description": "Amazon announced Quick Docs, Quick Sheets and Quick Slides, AI agent productivity apps in AWS Quick, with Docs in early access in December and the rest in 2027.",
+  "keyword": "Amazon Quick Docs",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "amazon",
+    "aws",
+    "productivity",
+    "agents"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Amazon on Monday announced three productivity apps aimed at Microsoft 365 and Google Workspace: Quick Docs for word processing, Quick Sheets for spreadsheets and Quick Slides for presentations, according to Tecmundo and Xataka. All three sit inside AWS Quick, the company's AI platform for the workplace.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The launch came at AWS re:Invent in Las Vegas, Xataka reported. The rollout is staggered. Quick Docs enters early access in December, while Quick Sheets and Quick Slides begin preview testing in January 2027, according to both outlets.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Agents with their own cursor",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Amazon's pitch rests on how AI agents, software that carries out tasks on its own from a request, fit into the file. According to the company, the apps were designed from the start for people and agents to work in the same document, rather than adding an assistant to an existing editor.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Xataka describes what that looks like. In a shared document, each person has a cursor, and so do the agents. They propose edits through tracked changes, leave comments and reply to existing ones, so human editors can see what the AI changed and review it before accepting.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The second element is live data from outside the file. Per Tecmundo, Quick can pull information from email, chat and other apps into a new document. Amazon's own example, cited by both outlets, is a salesperson asking an agent to update a paragraph on a slide using feedback a customer sent by email the week before.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Xataka adds an origin story: Swami Sivasubramanian, AWS vice president of agentic AI, told CNBC that the team started building Quick Docs after seeing that Word did not fit the way people were working with agents inside Amazon, which still uses Microsoft's apps. That account comes from the company.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Spreadsheets and the PC",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Quick Sheets will support more than 500 spreadsheet functions, according to Tecmundo and Xataka. Xataka reports it will also connect to enterprise data sources and propose updates to figures that stay linked to where the data came from, such as a sales-tracking sheet tied to a database.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Amazon also announced a partnership with HP to run part of the Quick agent's processing on some of the manufacturer's computers in 2027, both outlets reported. As Amazon explained to Tecmundo, planning happens in the cloud while most of the work runs on the PC, which the company says cuts token consumption, the unit language models use to measure and bill text.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The incumbents are moving too. Xataka notes that Microsoft made Copilot's agent features generally available across its main Office apps in April, and Google showed Gemini features in September that build spreadsheets from an organization's files. A Gartner analyst quoted by GeekWire, as cited by Xataka, said large enterprises are unlikely to leave Microsoft 365 or Google Workspace in the short term, partly because of the admin and data controls already built in, while smaller businesses may be more open to trying alternatives.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it: customers of the AWS Quick enterprise platform; no consumer version has been announced.",
+        "Quick Docs: early access from December 2026 for approved customers, according to Xataka.",
+        "Quick Sheets and Quick Slides: preview from January 2027.",
+        "Where it runs: in the browser, fully cloud-based, according to Tecmundo and Xataka.",
+        "Price: AWS told CNBC the apps carry no extra cost on top of an AWS Quick subscription, according to Xataka. The subscription price was not given in the sources.",
+        "File formats: the sources disagree. Xataka says Word, Excel and PowerPoint formats can be imported and exported; Tecmundo says format support was not disclosed.",
+        "On-device agent: coming to HP computers in 2027, with no specific models or dates announced."
+      ]
+    }
+  ],
+  "image": {
+    "query": "office laptop spreadsheet document",
+    "alt": "An open laptop on an office desk showing a document and a spreadsheet",
+    "path": "/assets/img/amazon-quick-docs-sheets-slides-agents-45502941.jpg",
+    "credit": "Carlos Muza / Unsplash",
+    "author": "Carlos Muza",
+    "author_url": "https://unsplash.com/@kmuza?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/laptop-computer-on-glass-top-table-hpjSkU2UYSU"
+  },
+  "sources": [
+    {
+      "name": "Tecmundo",
+      "owner": "nzn",
+      "url": "https://www.estadao.com.br/tecmundo/produto-e-review/amazon-lanca-apps-de-produtividade-com-ia-integrada-para-brigar-com-microsoft-e-google/",
+      "title": "Amazon lança apps de produtividade com IA para disputar com Microsoft e Google"
+    },
+    {
+      "name": "Xataka",
+      "owner": "webedia",
+      "url": "https://www.xataka.com/aplicaciones/microsoft-google-llevan-anos-dominando-ofimatica-amazon-acaba-presentar-sus-propias-alternativas-gran-apuesta-ia",
+      "title": "Microsoft y Google llevan años dominando la ofimática. Amazon acaba de presentar sus propias alternativas con una gran apuesta por la IA"
+    }
+  ],
+  "status": "published",
+  "published_at": "2026-12-01T16:07:28+00:00",
+  "updated_at": "2026-12-01T16:07:28+00:00"
+}
