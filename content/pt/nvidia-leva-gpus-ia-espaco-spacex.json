@@ -7,34 +7,110 @@
   "meta_description": "A Nvidia desenvolveu o Kyber Galaxy, sistema de 72 GPUs Rubin para rodar em órbita com a SpaceX a partir do ano que vem, segundo a CNBC e o The Verge.",
   "keyword": "Kyber Galaxy Nvidia",
   "category": "mercado",
-  "tags": ["ia", "nvidia", "spacex", "gpu", "data center"],
+  "tags": [
+    "ia",
+    "nvidia",
+    "spacex",
+    "gpu",
+    "data center"
+  ],
   "image": {
     "query": "data center satellite in orbit above earth with solar panels",
-    "alt": "Satélite de data center em órbita da Terra com painéis solares"
+    "alt": "Satélite de data center em órbita da Terra com painéis solares",
+    "path": "/assets/img/nvidia-leva-gpus-ia-espaco-spacex-236dfc57.jpg",
+    "credit": "NASA / Unsplash",
+    "author": "NASA",
+    "author_url": "https://unsplash.com/@nasa?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/view-of-earth-and-satellite-yZygONrUBe8"
   },
   "sources": [
-    {"name": "CNBC Technology", "owner": "nbcuniversal", "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html", "title": "Nvidia develops GPU system for space that will launch next year with SpaceX"},
-    {"name": "The Verge AI", "owner": "vox-media", "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space", "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year"}
+    {
+      "name": "CNBC Technology",
+      "owner": "nbcuniversal",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+      "title": "Nvidia develops GPU system for space that will launch next year with SpaceX"
+    },
+    {
+      "name": "The Verge AI",
+      "owner": "vox-media",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year"
+    }
   ],
   "body": [
-    {"type": "p", "text": "A Nvidia desenvolveu o Kyber Galaxy, um sistema de GPUs (processadores gráficos usados para treinar e rodar modelos de IA) projetado para operar em órbita, e vai lançá-lo ao espaço no ano que vem em parceria com a SpaceX, segundo a CNBC e o The Verge.", "items": []},
-    {"type": "p", "text": "O sistema reúne 72 GPUs Rubin, a linha mais recente de chips de IA da Nvidia, em uma versão compacta de cerca de um terço do tamanho do equipamento equivalente usado em data centers terrestres, de acordo com as duas fontes. A redução de tamanho foi necessária para que o conjunto funcione como carga útil de um lançamento comercial.", "items": []},
-    {"type": "h2", "text": "Refeito para resistir ao espaço", "items": []},
-    {"type": "p", "text": "Segundo o The Verge, os sistemas de resfriamento foram reprojetados para funcionar sem cabos e resistir à radiação, com circuitos de refrigeração líquida e radiadores que liberam calor diretamente no vácuo espacial. A CNBC acrescenta que a Nvidia também refez os sistemas térmico, mecânico e elétrico do equipamento para a nova função.", "items": []},
-    {"type": "p", "text": "Rodar data centers no espaço elimina a dependência de energia elétrica terrestre, já que a eletricidade vem de painéis solares com exposição solar contínua, disse Ian Buck, vice-presidente de computação de alta escala da Nvidia, em chamada com jornalistas citada pela CNBC. Segundo Buck, os novos data centers orbitais vão somar capacidade de inferência (o processamento usado para gerar respostas de modelos já treinados) para atender à demanda na Terra.", "items": []},
-    {"type": "h2", "text": "Parte da constelação Starmind da SpaceX", "items": []},
-    {"type": "p", "text": "De acordo com o The Verge, o Kyber Galaxy vai integrar o Starmind, projeto da SpaceX para lançar uma constelação de até 1 milhão de satélites com data centers de IA, que recebeu aprovação da Comissão Federal de Comunicações dos Estados Unidos (FCC). A ideia é usar energia solar captada no espaço para processar cargas de inteligência artificial que atendem usuários na Terra.", "items": []},
-    {"type": "p", "text": "O Google já colocou em órbita um primeiro satélite-servidor de IA dentro de um projeto próprio, o Project Suncatcher, segundo o The Verge. A reportagem cita que a Sociedade Astronômica Americana levantou preocupações de que o brilho refletido pelos satélites do Starmind pode afetar a observação do céu noturno e prejudicar pesquisas de astronomia.", "items": []},
-    {"type": "h2", "text": "Relação mais próxima entre Nvidia e SpaceX", "items": []},
-    {"type": "p", "text": "A parceria reforça a relação entre as duas empresas, segundo a CNBC. A SpaceX é uma grande cliente da Nvidia, e o fundador da SpaceX, Elon Musk, apoiou publicamente o CEO da Nvidia, Jensen Huang, chamando-o de \"insubstituível\" durante o afastamento temporário de Huang do cargo no mês passado. A CNBC também informa que a Nvidia é acionista da SpaceX e que a SpaceX revende capacidade computacional baseada em chips Nvidia para outras empresas de IA, caso da Anthropic.", "items": []},
-    {"type": "p", "text": "A reportagem lembra ainda que, em outubro, Musk afirmou que a SpaceX fechou um acordo de dívida de US$ 40 bilhões para comprar GPUs, com conclusão prevista para o primeiro semestre do ano que vem, e que o Financial Times relatou no mês passado que credores da empresa buscam garantias para não enviar esses chips, dados como colateral da dívida, para o espaço.", "items": []},
-    {"type": "h2", "text": "Na prática", "items": []},
-    {"type": "list", "text": "", "items": [
-      "O que é: um sistema de 72 GPUs Rubin da Nvidia, compactado para caber como carga útil de um lançamento espacial comercial.",
-      "Quando: a Nvidia e a SpaceX planejam lançar o primeiro Kyber Galaxy em órbita no ano que vem, segundo as duas fontes.",
-      "Para quem: não é um produto de consumo — a capacidade gerada deve servir à inferência de modelos de IA usados por empresas na Terra, segundo a CNBC.",
-      "Contexto: o sistema integra o Starmind, projeto da SpaceX de constelação de satélites de data center já aprovado pela FCC, de acordo com o The Verge."
-    ]}
+    {
+      "type": "p",
+      "text": "A Nvidia desenvolveu o Kyber Galaxy, um sistema de GPUs (processadores gráficos usados para treinar e rodar modelos de IA) projetado para operar em órbita, e vai lançá-lo ao espaço no ano que vem em parceria com a SpaceX, segundo a CNBC e o The Verge.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O sistema reúne 72 GPUs Rubin, a linha mais recente de chips de IA da Nvidia, em uma versão compacta de cerca de um terço do tamanho do equipamento equivalente usado em data centers terrestres, de acordo com as duas fontes. A redução de tamanho foi necessária para que o conjunto funcione como carga útil de um lançamento comercial.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Refeito para resistir ao espaço",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo o The Verge, os sistemas de resfriamento foram reprojetados para funcionar sem cabos e resistir à radiação, com circuitos de refrigeração líquida e radiadores que liberam calor diretamente no vácuo espacial. A CNBC acrescenta que a Nvidia também refez os sistemas térmico, mecânico e elétrico do equipamento para a nova função.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Rodar data centers no espaço elimina a dependência de energia elétrica terrestre, já que a eletricidade vem de painéis solares com exposição solar contínua, disse Ian Buck, vice-presidente de computação de alta escala da Nvidia, em chamada com jornalistas citada pela CNBC. Segundo Buck, os novos data centers orbitais vão somar capacidade de inferência (o processamento usado para gerar respostas de modelos já treinados) para atender à demanda na Terra.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Parte da constelação Starmind da SpaceX",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "De acordo com o The Verge, o Kyber Galaxy vai integrar o Starmind, projeto da SpaceX para lançar uma constelação de até 1 milhão de satélites com data centers de IA, que recebeu aprovação da Comissão Federal de Comunicações dos Estados Unidos (FCC). A ideia é usar energia solar captada no espaço para processar cargas de inteligência artificial que atendem usuários na Terra.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Google já colocou em órbita um primeiro satélite-servidor de IA dentro de um projeto próprio, o Project Suncatcher, segundo o The Verge. A reportagem cita que a Sociedade Astronômica Americana levantou preocupações de que o brilho refletido pelos satélites do Starmind pode afetar a observação do céu noturno e prejudicar pesquisas de astronomia.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Relação mais próxima entre Nvidia e SpaceX",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A parceria reforça a relação entre as duas empresas, segundo a CNBC. A SpaceX é uma grande cliente da Nvidia, e o fundador da SpaceX, Elon Musk, apoiou publicamente o CEO da Nvidia, Jensen Huang, chamando-o de \"insubstituível\" durante o afastamento temporário de Huang do cargo no mês passado. A CNBC também informa que a Nvidia é acionista da SpaceX e que a SpaceX revende capacidade computacional baseada em chips Nvidia para outras empresas de IA, caso da Anthropic.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A reportagem lembra ainda que, em outubro, Musk afirmou que a SpaceX fechou um acordo de dívida de US$ 40 bilhões para comprar GPUs, com conclusão prevista para o primeiro semestre do ano que vem, e que o Financial Times relatou no mês passado que credores da empresa buscam garantias para não enviar esses chips, dados como colateral da dívida, para o espaço.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "O que é: um sistema de 72 GPUs Rubin da Nvidia, compactado para caber como carga útil de um lançamento espacial comercial.",
+        "Quando: a Nvidia e a SpaceX planejam lançar o primeiro Kyber Galaxy em órbita no ano que vem, segundo as duas fontes.",
+        "Para quem: não é um produto de consumo — a capacidade gerada deve servir à inferência de modelos de IA usados por empresas na Terra, segundo a CNBC.",
+        "Contexto: o sistema integra o Starmind, projeto da SpaceX de constelação de satélites de data center já aprovado pela FCC, de acordo com o The Verge."
+      ]
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-01T21:47:16+00:00",
+  "updated_at": "2026-12-01T21:47:16+00:00"
 }

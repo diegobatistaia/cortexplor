@@ -7,35 +7,111 @@
   "meta_description": "A SpaceX renomeou o Cursor para Grok Build, com agentes até 10 vezes mais rápidos e o recurso Projects para equipes, segundo a Xataka e a Computer Hoy.",
   "keyword": "Grok Build",
   "category": "aplicacoes",
-  "tags": ["ia", "grok", "cursor", "spacex", "programacao"],
+  "tags": [
+    "ia",
+    "grok",
+    "cursor",
+    "spacex",
+    "programacao"
+  ],
   "body": [
-    {"type": "p", "text": "A SpaceX trocou o nome do Cursor para Grok Build, incorporando a ferramenta de programação com inteligência artificial ao ecossistema Grok, segundo a Xataka e a Computer Hoy. A mudança já está em vigor e vale para quem usa o programa hoje.", "items": []},
-    {"type": "p", "text": "O Cursor havia sido comprado pela SpaceX por cerca de US$ 60 bilhões em ações, em uma operação fechada em agosto, de acordo com a Xataka. A compra ocorreu porque a SpaceX já tinha sua própria ferramenta de programação, a Grok Build, e precisava decidir qual das duas manteria o nome. Optou pela marca própria.", "items": []},
-    {"type": "h2", "text": "O que muda na ferramenta", "items": []},
-    {"type": "p", "text": "Segundo a Computer Hoy, a empresa renovou a janela de agentes do programa, cuja capacidade de resposta triplicou, com ganhos de velocidade de três a dez vezes em relação à versão anterior, conforme números divulgados pela própria SpaceX. Para isso, os desenvolvedores moveram as operações mais pesadas para processos separados, que não travam a janela principal, eliminaram a dependência de componentes internos do Visual Studio Code nessa parte do programa e reduziram o consumo de memória RAM.", "items": []},
-    {"type": "p", "text": "A nova interface já está disponível em beta aberto e será liberada de forma gradual, de acordo com a Computer Hoy. A reportagem também diz que o editor de código, o histórico de conversas, os agentes que rodam na nuvem, o logotipo original e a compatibilidade com modelos de terceiros, como os da Anthropic e do Google, continuam os mesmos.", "items": []},
-    {"type": "h2", "text": "Projects: vários agentes, um projeto só", "items": []},
-    {"type": "p", "text": "A principal novidade é o Projects, um espaço onde integrantes de uma equipe compartilham informações e coordenam agentes de IA que trabalham no mesmo projeto ao mesmo tempo, segundo a Computer Hoy. Em um exemplo citado pela reportagem, um agente pode desenvolver a interface de uma loja virtual enquanto outro revisa o sistema de pagamentos e um terceiro testa o resultado por meio de um recurso chamado Computer Use, que permite interagir com aplicativos gráficos.", "items": []},
-    {"type": "p", "text": "A Computer Hoy afirma que a própria equipe da SpaceX usou o Projects para concluir em poucas semanas um trabalho que estava previsto para durar meses. Depois de revisados os resultados, um recurso chamado Apps permite publicar a aplicação criada por meio de um endereço na web.", "items": []},
-    {"type": "p", "text": "A ferramenta também ganhou um Agents SDK, para que programadores criem seus próprios agentes, e a possibilidade de executar tarefas por conexões SSH em computadores remotos, que continuam rodando mesmo depois que o notebook é fechado, de acordo com a Computer Hoy. A versão para terminal, chamada Grok Build TUI, passou a incluir modelos da Anthropic e do Google, além de modelos abertos, com funções de memória entre sessões e comunicação entre agentes.", "items": []},
-    {"type": "p", "text": "As novidades foram apresentadas por Michael Truell, cofundador do Cursor, e Andrew Milich, que atuou como responsável de engenharia da empresa, segundo a Computer Hoy. A reportagem também relaciona o lançamento a planos mais amplos da SpaceX: a empresa pretende acrescentar 10 GW de capacidade de computação ao longo de 2027 e lançar seu primeiro satélite Starmind, parte do projeto de data centers em órbita. A Computer Hoy acrescenta que ainda há incerteza sobre a disponibilidade futura dos modelos da OpenAI dentro do Grok Build, depois que a ampliação temporária do acordo de acesso entre as duas empresas foi anunciada em 12 de novembro.", "items": []},
-    {"type": "h2", "text": "Na prática", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quem pode usar: qualquer programador que já usava o Cursor passa a usar o Grok Build automaticamente, sem precisar reinstalar nada, segundo a Xataka.",
-      "Onde: aplicativo para Windows, macOS e Linux, além de versão para navegador, de acordo com a Computer Hoy.",
-      "Desde quando: a mudança de nome já é efetiva; a nova interface de agentes está em beta aberto, com lançamento gradual, segundo a Computer Hoy.",
-      "Quanto custa: preços e formas de cobrança por assinatura não mudam em relação ao Cursor, segundo a Xataka.",
-      "O que muda: agentes com resposta até três vezes mais rápida, recurso Projects para equipes, novo Agents SDK e suporte a tarefas remotas via SSH, conforme a Computer Hoy."
-    ]},
-    {"type": "p", "text": "A manutenção do nome Grok Build, e não Cursor, reflete a estratégia da SpaceX de reforçar a marca Grok diante de programadores que haviam migrado para concorrentes como o Claude Code e o Codex, segundo a análise da Xataka.", "items": []}
+    {
+      "type": "p",
+      "text": "A SpaceX trocou o nome do Cursor para Grok Build, incorporando a ferramenta de programação com inteligência artificial ao ecossistema Grok, segundo a Xataka e a Computer Hoy. A mudança já está em vigor e vale para quem usa o programa hoje.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Cursor havia sido comprado pela SpaceX por cerca de US$ 60 bilhões em ações, em uma operação fechada em agosto, de acordo com a Xataka. A compra ocorreu porque a SpaceX já tinha sua própria ferramenta de programação, a Grok Build, e precisava decidir qual das duas manteria o nome. Optou pela marca própria.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "O que muda na ferramenta",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Computer Hoy, a empresa renovou a janela de agentes do programa, cuja capacidade de resposta triplicou, com ganhos de velocidade de três a dez vezes em relação à versão anterior, conforme números divulgados pela própria SpaceX. Para isso, os desenvolvedores moveram as operações mais pesadas para processos separados, que não travam a janela principal, eliminaram a dependência de componentes internos do Visual Studio Code nessa parte do programa e reduziram o consumo de memória RAM.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A nova interface já está disponível em beta aberto e será liberada de forma gradual, de acordo com a Computer Hoy. A reportagem também diz que o editor de código, o histórico de conversas, os agentes que rodam na nuvem, o logotipo original e a compatibilidade com modelos de terceiros, como os da Anthropic e do Google, continuam os mesmos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Projects: vários agentes, um projeto só",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A principal novidade é o Projects, um espaço onde integrantes de uma equipe compartilham informações e coordenam agentes de IA que trabalham no mesmo projeto ao mesmo tempo, segundo a Computer Hoy. Em um exemplo citado pela reportagem, um agente pode desenvolver a interface de uma loja virtual enquanto outro revisa o sistema de pagamentos e um terceiro testa o resultado por meio de um recurso chamado Computer Use, que permite interagir com aplicativos gráficos.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Computer Hoy afirma que a própria equipe da SpaceX usou o Projects para concluir em poucas semanas um trabalho que estava previsto para durar meses. Depois de revisados os resultados, um recurso chamado Apps permite publicar a aplicação criada por meio de um endereço na web.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A ferramenta também ganhou um Agents SDK, para que programadores criem seus próprios agentes, e a possibilidade de executar tarefas por conexões SSH em computadores remotos, que continuam rodando mesmo depois que o notebook é fechado, de acordo com a Computer Hoy. A versão para terminal, chamada Grok Build TUI, passou a incluir modelos da Anthropic e do Google, além de modelos abertos, com funções de memória entre sessões e comunicação entre agentes.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "As novidades foram apresentadas por Michael Truell, cofundador do Cursor, e Andrew Milich, que atuou como responsável de engenharia da empresa, segundo a Computer Hoy. A reportagem também relaciona o lançamento a planos mais amplos da SpaceX: a empresa pretende acrescentar 10 GW de capacidade de computação ao longo de 2027 e lançar seu primeiro satélite Starmind, parte do projeto de data centers em órbita. A Computer Hoy acrescenta que ainda há incerteza sobre a disponibilidade futura dos modelos da OpenAI dentro do Grok Build, depois que a ampliação temporária do acordo de acesso entre as duas empresas foi anunciada em 12 de novembro.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar: qualquer programador que já usava o Cursor passa a usar o Grok Build automaticamente, sem precisar reinstalar nada, segundo a Xataka.",
+        "Onde: aplicativo para Windows, macOS e Linux, além de versão para navegador, de acordo com a Computer Hoy.",
+        "Desde quando: a mudança de nome já é efetiva; a nova interface de agentes está em beta aberto, com lançamento gradual, segundo a Computer Hoy.",
+        "Quanto custa: preços e formas de cobrança por assinatura não mudam em relação ao Cursor, segundo a Xataka.",
+        "O que muda: agentes com resposta até três vezes mais rápida, recurso Projects para equipes, novo Agents SDK e suporte a tarefas remotas via SSH, conforme a Computer Hoy."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A manutenção do nome Grok Build, e não Cursor, reflete a estratégia da SpaceX de reforçar a marca Grok diante de programadores que haviam migrado para concorrentes como o Claude Code e o Codex, segundo a análise da Xataka.",
+      "items": []
+    }
   ],
   "image": {
     "query": "software developer coding with AI assistant on laptop screen",
-    "alt": "Programador trabalhando com assistente de IA em tela de código"
+    "alt": "Programador trabalhando com assistente de IA em tela de código",
+    "path": "/assets/img/xai-renomeia-cursor-grok-build-c681a4d3.jpg",
+    "credit": "Jakub Żerdzicki / Unsplash",
+    "author": "Jakub Żerdzicki",
+    "author_url": "https://unsplash.com/@jakubzerdzicki?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/computer-screen-displaying-lines-of-code-n3ba57RKVNs"
   },
   "sources": [
-    {"name": "Computer Hoy", "owner": "henneo", "url": "https://computerhoy.20minutos.es/tecnologia/elon-musk-cambia-nombre-cursor-por-grok-build-herramienta-ia-para-programadores-promete-ser-tres-veces-mas-rapida_7067419_0.html", "title": "Elon Musk cambia el nombre de Cursor por Grok Build: la herramienta de IA para programadores promete ser tres veces más rápida"},
-    {"name": "Xataka", "owner": "webedia", "url": "https://www.xataka.com/aplicaciones/elon-musk-pago-60-000-millones-cursor-se-ha-quedado-todo-nombre-ahora-grok-build", "title": "Elon Musk pagó 60.000 millones por Cursor y se ha quedado con todo menos con el nombre: ahora es Grok Build"}
+    {
+      "name": "Computer Hoy",
+      "owner": "henneo",
+      "url": "https://computerhoy.20minutos.es/tecnologia/elon-musk-cambia-nombre-cursor-por-grok-build-herramienta-ia-para-programadores-promete-ser-tres-veces-mas-rapida_7067419_0.html",
+      "title": "Elon Musk cambia el nombre de Cursor por Grok Build: la herramienta de IA para programadores promete ser tres veces más rápida"
+    },
+    {
+      "name": "Xataka",
+      "owner": "webedia",
+      "url": "https://www.xataka.com/aplicaciones/elon-musk-pago-60-000-millones-cursor-se-ha-quedado-todo-nombre-ahora-grok-build",
+      "title": "Elon Musk pagó 60.000 millones por Cursor y se ha quedado con todo menos con el nombre: ahora es Grok Build"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-01T21:47:16+00:00",
+  "updated_at": "2026-12-01T21:47:16+00:00"
 }
