@@ -7,37 +7,118 @@
   "meta_description": "OpenAI activa el agente Dots de ChatGPT para los suscriptores del plan Plus y para usuarios de España, el Reino Unido y Suiza, según Xataka y TechCrunch.",
   "keyword": "Dots ChatGPT",
   "category": "aplicacoes",
-  "tags": ["ia", "openai", "chatgpt", "dots", "agentes"],
+  "tags": [
+    "ia",
+    "openai",
+    "chatgpt",
+    "dots",
+    "agentes"
+  ],
   "body": [
-    {"type": "p", "text": "OpenAI empezó a activar Dots, el agente de inteligencia artificial de ChatGPT, para suscriptores del plan Plus y para usuarios de España, el resto de la Unión Europea, el Reino Unido y Suiza este martes, según TechCrunch, TechRadar y Xataka. Hasta ahora, la función estaba limitada al plan Pro y no funcionaba en esa región.", "items": []},
-    {"type": "p", "text": "OpenAI <a href=\"https://cortexplor.com/es/openai-lanza-dots-agentes-permanentes-chatgpt/\">presentó Dots en septiembre</a>, restringido a sus planes más caros, según informó entonces TechCrunch. La novedad de hoy es doble: el agente llega al plan Plus, más económico que el Pro, y llega a una región que se había quedado fuera, según Xataka.", "items": []},
-    {"type": "h2", "text": "Qué hace Dots", "items": []},
-    {"type": "p", "text": "Dots funciona con su propio ordenador en la nube, separado del chat habitual de ChatGPT, según TechCrunch. El usuario conecta aplicaciones como Gmail, Google Drive, Slack, OpenTable e Instacart, y el agente ejecuta tareas por su cuenta, sin necesitar una orden en cada paso.", "items": []},
-    {"type": "p", "text": "Entre los ejemplos que citan TechCrunch y TechRadar están reservar mesa en un restaurante, hacer la compra, redactar correos y vigilar páginas web o precios para avisar de cualquier cambio. OpenAI recomienda Dots para tareas de más largo plazo, mientras que el chat normal sigue siendo la opción para preguntas puntuales, según TechRadar.", "items": []},
-    {"type": "p", "text": "TechCrunch añade que OpenAI está probando una vista de actividad para seguir y detener tareas en curso, además de permitir que el Dot inicie sesión en sitios web en nombre del usuario a través de gestores de contraseñas como 1Password.", "items": []},
-    {"type": "h2", "text": "Control del usuario y competencia", "items": []},
-    {"type": "p", "text": "Según TechRadar, quien usa Dots decide qué información puede consultar y recordar el agente, qué acciones puede ejecutar por su cuenta y cuáles necesitan autorización cada vez. El medio cita como ejemplo una reserva de restaurante: el agente encontró una mesa, pero esperó la confirmación del usuario antes de cerrarla.", "items": []},
-    {"type": "p", "text": "También se puede acceder al Dot fuera de la aplicación de ChatGPT: TechRadar señala que es posible hablar con él por llamada de voz, mensaje de texto, correo electrónico y Slack, además de la web y las aplicaciones de móvil y escritorio. OpenAI describe la función como un asistente que puede actuar como investigador, entrenador personal, compañero de equipo o conserje según la tarea, de acuerdo con el medio.", "items": []},
-    {"type": "p", "text": "Dots compite ahora de forma directa con otros agentes personales de IA que rivales de OpenAI lanzaron en los últimos meses, como Instinct, de xAI, y Muse, de Meta, según TechCrunch. La ampliación al plan Plus amplía el número de usuarios que OpenAI puede poner frente a esas herramientas de la competencia.", "items": []},
-    {"type": "p", "text": "TechCrunch informa de que OpenAI también está llevando Dots a sus planes empresariales y Premium, aunque la posibilidad de escribirle directamente al agente sigue limitada a algunos suscriptores Pro en Estados Unidos, Canadá y México. Xataka compara Dots con otros agentes del mercado, como Grok Bot, de xAI, y con herramientas que funcionan en el propio ordenador del usuario, como Hermes y OpenClaw.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quién puede usarlo: suscriptores de ChatGPT Plus y Pro de 18 años o más, según Xataka.",
-      "Dónde: España, el resto de la Unión Europea, el Reino Unido y Suiza, en la web, la app móvil y la de escritorio, según TechCrunch.",
-      "Desde cuándo: a partir de este martes, 2 de diciembre, con despliegue gradual — puede tardar en aparecer en algunas cuentas, según Xataka.",
-      "Cuánto cuesta: sin coste adicional; la función está incluida en las suscripciones Plus y Pro ya existentes.",
-      "Qué cambia: antes solo el plan Pro tenía acceso y la región estaba excluida; ahora el plan Plus también queda cubierto, según TechCrunch y Xataka.",
-      "Quién se queda fuera: los suscriptores del plan ChatGPT Go y los usuarios del plan gratuito, según Xataka."
-    ]}
+    {
+      "type": "p",
+      "text": "OpenAI empezó a activar Dots, el agente de inteligencia artificial de ChatGPT, para suscriptores del plan Plus y para usuarios de España, el resto de la Unión Europea, el Reino Unido y Suiza este martes, según TechCrunch, TechRadar y Xataka. Hasta ahora, la función estaba limitada al plan Pro y no funcionaba en esa región.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "OpenAI <a href=\"https://cortexplor.com/es/openai-lanza-dots-agentes-permanentes-chatgpt/\">presentó Dots en septiembre</a>, restringido a sus planes más caros, según informó entonces TechCrunch. La novedad de hoy es doble: el agente llega al plan Plus, más económico que el Pro, y llega a una región que se había quedado fuera, según Xataka.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Qué hace Dots",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Dots funciona con su propio ordenador en la nube, separado del chat habitual de ChatGPT, según TechCrunch. El usuario conecta aplicaciones como Gmail, Google Drive, Slack, OpenTable e Instacart, y el agente ejecuta tareas por su cuenta, sin necesitar una orden en cada paso.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Entre los ejemplos que citan TechCrunch y TechRadar están reservar mesa en un restaurante, hacer la compra, redactar correos y vigilar páginas web o precios para avisar de cualquier cambio. OpenAI recomienda Dots para tareas de más largo plazo, mientras que el chat normal sigue siendo la opción para preguntas puntuales, según TechRadar.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "TechCrunch añade que OpenAI está probando una vista de actividad para seguir y detener tareas en curso, además de permitir que el Dot inicie sesión en sitios web en nombre del usuario a través de gestores de contraseñas como 1Password.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Control del usuario y competencia",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según TechRadar, quien usa Dots decide qué información puede consultar y recordar el agente, qué acciones puede ejecutar por su cuenta y cuáles necesitan autorización cada vez. El medio cita como ejemplo una reserva de restaurante: el agente encontró una mesa, pero esperó la confirmación del usuario antes de cerrarla.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "También se puede acceder al Dot fuera de la aplicación de ChatGPT: TechRadar señala que es posible hablar con él por llamada de voz, mensaje de texto, correo electrónico y Slack, además de la web y las aplicaciones de móvil y escritorio. OpenAI describe la función como un asistente que puede actuar como investigador, entrenador personal, compañero de equipo o conserje según la tarea, de acuerdo con el medio.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Dots compite ahora de forma directa con otros agentes personales de IA que rivales de OpenAI lanzaron en los últimos meses, como Instinct, de xAI, y Muse, de Meta, según TechCrunch. La ampliación al plan Plus amplía el número de usuarios que OpenAI puede poner frente a esas herramientas de la competencia.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "TechCrunch informa de que OpenAI también está llevando Dots a sus planes empresariales y Premium, aunque la posibilidad de escribirle directamente al agente sigue limitada a algunos suscriptores Pro en Estados Unidos, Canadá y México. Xataka compara Dots con otros agentes del mercado, como Grok Bot, de xAI, y con herramientas que funcionan en el propio ordenador del usuario, como Hermes y OpenClaw.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién puede usarlo: suscriptores de ChatGPT Plus y Pro de 18 años o más, según Xataka.",
+        "Dónde: España, el resto de la Unión Europea, el Reino Unido y Suiza, en la web, la app móvil y la de escritorio, según TechCrunch.",
+        "Desde cuándo: a partir de este martes, 2 de diciembre, con despliegue gradual — puede tardar en aparecer en algunas cuentas, según Xataka.",
+        "Cuánto cuesta: sin coste adicional; la función está incluida en las suscripciones Plus y Pro ya existentes.",
+        "Qué cambia: antes solo el plan Pro tenía acceso y la región estaba excluida; ahora el plan Plus también queda cubierto, según TechCrunch y Xataka.",
+        "Quién se queda fuera: los suscriptores del plan ChatGPT Go y los usuarios del plan gratuito, según Xataka."
+      ]
+    }
   ],
   "image": {
     "query": "smartphone screen showing AI assistant chat app interface",
-    "alt": "Pantalla de móvil con una aplicación de asistente de inteligencia artificial abierta"
+    "alt": "Pantalla de móvil con una aplicación de asistente de inteligencia artificial abierta",
+    "path": "/assets/img/dots-chatgpt-llega-espana-plan-plus-cec8bfba.jpg",
+    "credit": "Zulfugar Karimov / Unsplash",
+    "author": "Zulfugar Karimov",
+    "author_url": "https://unsplash.com/@zulfugarkarimov?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/smartphone-screen-displaying-ai-assistant-interface-fEsi8nn6a1g"
   },
   "sources": [
-    {"name": "TechCrunch AI", "owner": "techcrunch", "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/", "title": "OpenAI rolls out Dots agent to ChatGPT Plus"},
-    {"name": "TechRadar", "owner": "future-plc", "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpts-new-dots-feature-launches-in-the-uk-and-eu-today-giving-you-an-ai-personal-assistant-that-works-for-you-24-7-and-mine-has-already-spotted-something-id-completely-missed", "title": "ChatGPT Dots launches in the UK and EU today"},
-    {"name": "Xataka", "owner": "webedia", "url": "https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente", "title": "Los Dots de ChatGPT por fin llegan a España: los usuarios Plus y Pro ya tienen acceso a su agente"}
+    {
+      "name": "TechCrunch AI",
+      "owner": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus"
+    },
+    {
+      "name": "TechRadar",
+      "owner": "future-plc",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpts-new-dots-feature-launches-in-the-uk-and-eu-today-giving-you-an-ai-personal-assistant-that-works-for-you-24-7-and-mine-has-already-spotted-something-id-completely-missed",
+      "title": "ChatGPT Dots launches in the UK and EU today"
+    },
+    {
+      "name": "Xataka",
+      "owner": "webedia",
+      "url": "https://www.xataka.com/robotica-e-ia/dots-chatgpt-fin-llegan-a-europa-usuarios-plus-pro-tienen-acceso-a-su-agente",
+      "title": "Los Dots de ChatGPT por fin llegan a España: los usuarios Plus y Pro ya tienen acceso a su agente"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-02T15:45:06+00:00",
+  "updated_at": "2026-12-02T15:45:06+00:00"
 }
