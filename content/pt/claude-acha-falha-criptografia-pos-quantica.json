@@ -1,0 +1,113 @@
+{
+  "lang": "pt",
+  "slug": "claude-acha-falha-criptografia-pos-quantica",
+  "story_id": "e90ff9e6dd79202e",
+  "title": "Claude ajuda a achar falha teórica em criptografia pós-quântica",
+  "dek": "A Anthropic diz que a descoberta não ameaça os sistemas atuais e recomenda manter a transição para os novos padrões, segundo a CNBC e o The Verge.",
+  "meta_description": "A Anthropic afirma que versões não lançadas do Claude encontraram falhas teóricas na criptografia pós-quântica, sem risco imediato, segundo CNBC e The Verge.",
+  "keyword": "criptografia pós-quântica",
+  "category": "modelos",
+  "tags": [
+    "ia",
+    "anthropic",
+    "claude",
+    "criptografia",
+    "seguranca"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A Anthropic afirmou nesta segunda-feira (1º) que versões não lançadas do Claude ajudaram a identificar fragilidades teóricas em dois padrões de criptografia pós-quântica, mas que a descoberta não representa risco imediato aos sistemas de segurança atuais, segundo a CNBC e o The Verge.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa publicou quatro artigos teóricos sobre o assunto na noite de segunda-feira, depois de compartilhar os resultados com criptógrafos de fora da empresa e com o governo dos Estados Unidos, de acordo com a CNBC. Antes da publicação, a Anthropic também levou os achados a um grupo chamado Cryptography Incident Review Group (CIRG), formado por pesquisadores de instituições como Stanford, MIT e IBM Research, segundo o The Verge.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Em comunicado divulgado na segunda-feira, o CIRG disse que os resultados ficam muito abaixo de comprometer os padrões atuais do National Institute of Standards and Technology (NIST), a agência americana que define esses parâmetros, e recomendou que a indústria continue a transição para a criptografia pós-quântica — a família de métodos pensada para resistir a ataques de futuros computadores quânticos, segundo o The Verge.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Um fim de semana de rumor",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A notícia chegou depois de dois dias de especulação on-line. No fim de semana, um engenheiro da Anthropic publicou na rede social X uma mensagem enigmática sobre o CIRG, com um link para um site com poucas informações, e isso bastou para disparar rumores de que a empresa teria quebrado o RSA-2048, um dos algoritmos mais usados para proteger comunicações e dados financeiros na internet, segundo o The Verge.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Nomes conhecidos do setor, incluindo Elon Musk, disseram ter ouvido falar da suposta quebra. Um criptógrafo identificado como Nadim Kobeissi afirmou já ter visto uma versão do artigo da Anthropic e disse que o tema não tinha relação com o RSA. Os quatro artigos publicados na segunda-feira confirmaram essa versão: o alvo são algoritmos baseados em reticulados (lattices), não o RSA, segundo o The Verge.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "O que a Anthropic diz ter encontrado",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a CNBC, os dois padrões citados pela empresa são o ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism) e o ML-DSA (Module-Lattice-Based Digital Signature Algorithm) — mecanismos pensados para proteger comunicações criptografadas contra ataques do tipo \"colher agora, decifrar depois\", em que dados são armazenados hoje na expectativa de serem quebrados quando computadores quânticos existirem. O método encontrado pela Anthropic ainda exige um custo computacional alto demais para ameaçar esses padrões nas configurações atuais, segundo a reportagem, que cita o especialista Ben Mudie, da Tenable.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A CNBC também informou que não há evidência pública de que a inteligência artificial consiga acelerar uma busca por força bruta na função criptográfica SHA-256, usada em verificações de integridade de dados e em sistemas como o bitcoin. Mudie estimou que um computador comum, testando um trilhão de tentativas por segundo, levaria algo como 10^57 anos para achar um arquivo que bata com uma impressão digital SHA-256 conhecida; um computador quântico com o mesmo ritmo de busca reduziria esse tempo para cerca de 10^19 anos — ainda assim, cerca de 800 milhões de vezes a idade do universo.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Pedido de transparência",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O comunicado do CIRG também pediu que laboratórios de inteligência artificial trabalhem com a comunidade de criptografia para testar sistemas atuais e futuros, e sejam transparentes sobre o que tentaram, quais sistemas resistiram aos ataques e quanto esforço foi dedicado a cada tentativa, segundo o The Verge.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "O alvo são os padrões ML-KEM e ML-DSA, usados na criptografia pós-quântica — não o RSA, apesar do rumor do fim de semana, segundo a CNBC e o The Verge.",
+        "A Anthropic diz que a fragilidade é teórica e não ameaça sistemas em uso hoje.",
+        "O CIRG recomenda que empresas e governos continuem migrando para os padrões pós-quânticos do NIST, sem esperar por uma ameaça concreta.",
+        "Computadores quânticos capazes de explorar esse tipo de falha ainda não existem; especialistas citados pelo The Verge estimam prazos de 5 a 30 anos para que surjam, se surgirem."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A Anthropic não detalhou, nos materiais citados pelas duas reportagens, se pretende continuar testando outros padrões de criptografia com versões futuras do Claude.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "quantum computer cybersecurity encryption abstract",
+    "alt": "Representação abstrata de circuitos eletrônicos associada à criptografia e à computação quântica"
+  },
+  "sources": [
+    {
+      "name": "CNBC",
+      "owner": "nbcuniversal",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat"
+    },
+    {
+      "name": "The Verge",
+      "owner": "vox-media",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "title": "Anthropic says its AI hasn't broken current encryption standards"
+    }
+  ],
+  "status": "draft"
+}
