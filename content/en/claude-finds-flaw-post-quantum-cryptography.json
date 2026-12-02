@@ -1,0 +1,113 @@
+{
+  "lang": "en",
+  "slug": "claude-finds-flaw-post-quantum-cryptography",
+  "story_id": "e90ff9e6dd79202e",
+  "title": "Claude helps find theoretical flaw in post-quantum cryptography",
+  "dek": "Anthropic says the finding doesn't threaten today's systems and recommends staying the course on the shift to post-quantum standards, according to CNBC and The Verge.",
+  "meta_description": "Anthropic says unreleased Claude versions found theoretical flaws in post-quantum cryptography, posing no immediate risk, according to CNBC and The Verge.",
+  "keyword": "post-quantum cryptography",
+  "category": "modelos",
+  "tags": [
+    "ai",
+    "anthropic",
+    "claude",
+    "cryptography",
+    "security"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Anthropic said on Monday that unreleased versions of Claude helped uncover theoretical weaknesses in two post-quantum cryptography standards, though the findings pose no immediate threat to today's security systems, according to CNBC and The Verge.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company published four theoretical papers on the results, after sharing them first with outside cryptographers and the U.S. government, CNBC reported. Before going public, Anthropic also brought the findings to the Cryptography Incident Review Group (CIRG), a panel of researchers from institutions including Stanford, MIT and IBM Research, The Verge reported.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "In a statement published Monday, CIRG said the results fall far short of compromising the current standards set by the National Institute of Standards and Technology (NIST), and recommended that the industry keep moving toward post-quantum cryptography — the family of methods designed to withstand attacks from future quantum computers, according to The Verge.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "A weekend of rumors",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The announcement followed two days of online speculation. Over the weekend, an Anthropic engineer posted a cryptic message about CIRG on X, linking to a barebones website, and that alone was enough to fuel rumors that the company had cracked RSA-2048, one of the most widely used algorithms protecting internet communications and financial data, The Verge reported.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Prominent tech figures, including Elon Musk, said they had heard about the supposed break. A cryptographer identified as Nadim Kobeissi said he had already seen a version of Anthropic's paper and that it had nothing to do with RSA. The four papers published Monday backed that account: the target is lattice-based algorithms, not RSA, according to The Verge.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "What Anthropic says it found",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to CNBC, the two standards Anthropic named are ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism) and ML-DSA (Module-Lattice-Based Digital Signature Algorithm) — mechanisms meant to protect encrypted communications against so-called \"harvest now, decrypt later\" attacks, in which data collected today is stored in the hope it can be broken once quantum computers exist. The method Anthropic found is still too computationally expensive to threaten those standards at their current settings, the outlet reported, citing Tenable field CTO Ben Mudie.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Mudie told CNBC that AI and quantum computers carry different kinds of risk: AI can help find software bugs that attackers may exploit today, while a sufficiently powerful quantum computer could eventually break some older cryptographic systems and expose data recorded earlier. CNBC also reported there is no public evidence that AI can speed up a brute-force attack on SHA-256, the cryptographic hash function used in data-integrity checks and systems such as Bitcoin. Mudie estimated that an ordinary computer checking a trillion guesses per second would need roughly 10^57 years to find a file matching a known SHA-256 fingerprint; a quantum computer running the same trillion-steps-per-second search would cut that to about 10^19 years — still some 800 million times the age of the universe.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "A call for transparency",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "CIRG's statement also urged AI labs to work with the cryptography community to stress-test current and future systems, and to be transparent about what they tried, which systems resisted attack, and how much effort went into each attempt, The Verge reported.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "The target is the ML-KEM and ML-DSA post-quantum standards, not RSA, despite the weekend's rumors, according to CNBC and The Verge.",
+        "Anthropic says the weakness is theoretical and does not threaten systems in use today.",
+        "CIRG recommends that companies and governments keep migrating to NIST's post-quantum standards rather than wait for a concrete threat to appear.",
+        "Quantum computers capable of exploiting this kind of flaw don't exist yet; experts cited by The Verge put the timeline at 5 to 30 years, if they arrive at all."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Anthropic did not say, in the materials cited by either outlet, whether it plans to keep testing other cryptographic standards with future versions of Claude.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "quantum computer cybersecurity encryption abstract",
+    "alt": "Abstract illustration of computer circuits representing cryptography and quantum computing"
+  },
+  "sources": [
+    {
+      "name": "CNBC",
+      "owner": "nbcuniversal",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat"
+    },
+    {
+      "name": "The Verge",
+      "owner": "vox-media",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "title": "Anthropic says its AI hasn't broken current encryption standards"
+    }
+  ],
+  "status": "draft"
+}

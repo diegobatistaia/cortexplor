@@ -1,0 +1,103 @@
+{
+  "lang": "pt",
+  "slug": "google-deepmind-lanca-cellgemma-cancer",
+  "story_id": "12805331188e46ba",
+  "title": "Google DeepMind lança CellGemma, modelo aberto contra o câncer",
+  "dek": "O modelo gratuito simula como células reagem a remédios e ajudou a encontrar tratamento para tumores resistentes, segundo a DeepMind e o SiliconANGLE.",
+  "meta_description": "A Google DeepMind lançou o CellGemma, modelo aberto que simula reações de células humanas a remédios e ajudou a tratar tumores resistentes em laboratório.",
+  "keyword": "CellGemma",
+  "category": "modelos",
+  "tags": [
+    "ia",
+    "google",
+    "deepmind",
+    "modelos",
+    "saude"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A Google DeepMind apresentou em 1º de dezembro o CellGemma, um novo modelo aberto e leve que prevê como células humanas reagem a tratamentos candidatos, segundo a própria DeepMind e o site SiliconANGLE. A ferramenta deixa pesquisadores testar virtualmente milhares de remédios e alvos genéticos antes de ir para a bancada do laboratório.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O modelo é construído sobre a arquitetura Gemma 4 E4B e tem um sexto do tamanho do antecessor da DeepMind, o Cell2Sentence-Scale, de 27 bilhões de parâmetros, lançado no ano passado em parceria com a Universidade Yale, segundo as duas fontes. Apesar de menor, a DeepMind diz que o CellGemma captura quase 50% mais sinal biológico real do que uma média estatística simples — uma marca que, segundo o SiliconANGLE, nenhum modelo anterior da empresa tinha batido nos 32 testes de referência usados internamente.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como funciona",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O CellGemma foi treinado com mais de 564 milhões de estados de células, segundo a DeepMind e o SiliconANGLE, e consegue prever reações a quatro tipos de intervenção: drogas de molécula pequena, proteínas de sinalização imune (citocinas), edições genéticas feitas com CRISPR e dados reais de tumores de pacientes. O modelo também simula combinações de mudanças genéticas ao mesmo tempo, o que ajuda a mostrar como um câncer tenta driblar um tratamento abrindo caminhos alternativos.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Por ser compacto, o modelo roda em uma única GPU de estação de trabalho comum, sem depender de clusters caros de computação em nuvem. Segundo a DeepMind, essa escolha de design foi deliberada, para que cientistas consigam rodar simulações em grande escala de forma local, privada e barata.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para alcançar esse desempenho em um modelo pequeno, os pesquisadores Shekoofeh Azizi e Joelle Barral, da DeepMind, treinaram o CellGemma com um vocabulário de quase 20 mil tokens — um para cada gene humano conhecido —, o que permite ler cada célula como uma espécie de frase ordenada de genes ativos, segundo o SiliconANGLE. Cada uma dessas frases é combinada com o contexto biológico de cada droga, como a estrutura molecular ou a rede de proteínas em torno do alvo genético, para que o modelo preveja reações a tratamentos que nunca viu antes.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "O teste em laboratório",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Em parceria com pesquisadores acadêmicos, a DeepMind usou o CellGemma para rodar mais de 1 milhão de simulações virtuais cruzando quase 20 mil genes humanos e 15 mil drogas, em busca de formas de aumentar a presença da proteína GPNMB na superfície de células tumorais, segundo as duas fontes. O objetivo era sensibilizar tumores resistentes à imunoterapia CAR-T, técnica que modifica células de defesa do paciente para reconhecer e atacar um alvo específico na superfície do câncer.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "As drogas priorizadas pelo CellGemma foram testadas em linhagens de câncer de tireoide com pouca ou nenhuma GPNMB. Várias aumentaram a presença da proteína nas células tumorais, e esse pré-tratamento permitiu que células CAR-T voltadas para a GPNMB eliminassem tumores que, sozinhas, não conseguiam atacar, segundo a DeepMind e o SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "O CellGemma já está disponível com pesos abertos, sob licença Apache 2.0, para download no Hugging Face e pelo Google AI Studio, segundo o SiliconANGLE.",
+        "É gratuito e roda em uma única GPU de estação de trabalho, sem exigir nuvem paga.",
+        "Pesquisadores acadêmicos e cientistas computacionais de empresas farmacêuticas são o público apontado pela DeepMind.",
+        "Em relação ao modelo anterior da empresa, de 27 bilhões de parâmetros, o CellGemma é um sexto do tamanho e captura quase 50% mais sinal biológico, segundo a DeepMind e o SiliconANGLE."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A DeepMind não detalhou, nos materiais citados pelas duas fontes, se outros tipos de câncer além do câncer de tireoide já estão em teste com o modelo.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "dna cells microscope biology research",
+    "alt": "Ilustração de células humanas e moléculas associada a pesquisa biomédica com inteligência artificial"
+  },
+  "sources": [
+    {
+      "name": "Google DeepMind",
+      "owner": "alphabet",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/01/google-deepmind-launches-lightweight-cellgemma-model-to-accelerate-cancer-treatment-research/",
+      "title": "Google DeepMind launches lightweight CellGemma model to accelerate cancer treatment research"
+    }
+  ],
+  "status": "draft"
+}
