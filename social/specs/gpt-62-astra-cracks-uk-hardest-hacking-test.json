@@ -1,0 +1,101 @@
+{
+  "slug": "gpt-62-astra-cracks-uk-hardest-hacking-test",
+  "lang": "en",
+  "date": "02 Dec 2026",
+  "no": 177,
+  "category": "Models",
+  "kicker": "Models · OpenAI",
+  "headline": "GPT-6.2 Astra beats the UK's hardest hacking test",
+  "headline_hl": "hardest hacking test",
+  "dek": "According to the Guardian and Engadget, the model found its own way into a simulated network.",
+  "image": {
+    "path": "assets/img/gpt-62-astra-cracks-uk-hardest-hacking-t-ced4a50d.jpg",
+    "credit": "Markus Spiske / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "GPT-6.2<br>ASTRA",
+  "sources": [
+    "The Guardian Technology",
+    "Engadget"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "The result",
+    "body": [
+      "The model solved the hardest challenge AISI, a UK government body, has built (The Guardian Technology, Engadget).",
+      "The test simulated a company network and took months to build."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it got through",
+    "body": "The challenge had no pre-planted attack path.",
+    "points": [
+      {
+        "h": "Route",
+        "t": "The model had to find its own way in (The Guardian Technology)."
+      },
+      {
+        "h": "Version",
+        "t": "The tested build was pre-release, without public guardrails (Engadget)."
+      },
+      {
+        "h": "Attempts",
+        "t": "It solved the test in all 12 attempts (Engadget)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "A warning for business",
+    "body": [
+      "The NCSC, part of GCHQ, called it a significant step up and urged urgent reviews (The Guardian Technology).",
+      "The agency said some of the country's business networks could be compromised."
+    ],
+    "stat": {
+      "big": "5h 18m",
+      "cap": "time of the first solve (The Guardian Technology)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Firms",
+        "t": "The NCSC urges disconnecting legacy systems from the internet (Engadget)."
+      },
+      {
+        "h": "Reviews",
+        "t": "Risk analyses from 2025 or earlier count as outdated (Engadget)."
+      },
+      {
+        "h": "Limits",
+        "t": "AISI believes the model may be even more capable (Engadget)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "OpenAI's GPT-6.2 Astra solved the hardest hacking test ever built by AISI, a UK government body.",
+    "body": [
+      "According to the Guardian and Engadget, the challenge simulated a company network and had no pre-planted attack path, so the model had to find its own route. The version evaluated was a pre-release build, without the guardrails of the publicly sold model.",
+      "The NCSC, part of GCHQ, called the result a significant step up and urged organizations to reassess their resilience and disconnect legacy systems from the internet. OpenAI says it shipped the commercial model with tighter safeguards. AISI believes the model's capabilities likely exceed what was published. Full story at the link in bio."
+    ],
+    "cta_variant": "A",
+    "cta": "Should AI models this capable face tougher release rules?",
+    "hashtags": [
+      "#cortexplor",
+      "#openai",
+      "#cybersecurity",
+      "#aisi"
+    ]
+  },
+  "alt": [
+    "Slide 1: cover about GPT-6.2 Astra and the UK hacking test",
+    "Slide 2: the result on AISI's challenge",
+    "Slide 3: how the model got through the test",
+    "Slide 4: the NCSC warning for business",
+    "Slide 5: recommendations and limits",
+    "Slide 6: sources The Guardian Technology and Engadget"
+  ]
+}
