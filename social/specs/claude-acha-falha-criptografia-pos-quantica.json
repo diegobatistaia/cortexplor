@@ -1,0 +1,101 @@
+{
+  "slug": "claude-acha-falha-criptografia-pos-quantica",
+  "lang": "pt",
+  "date": "02 dez 2026",
+  "no": 177,
+  "category": "Modelos",
+  "kicker": "Modelos · Anthropic",
+  "headline": "Claude ajuda a achar falha teórica em criptografia",
+  "headline_hl": "falha teórica",
+  "dek": "Segundo a CNBC e o The Verge, a Anthropic diz que a descoberta não ameaça os sistemas atuais.",
+  "image": {
+    "path": "assets/img/claude-acha-falha-criptografia-pos-quant-15cc3479.jpg",
+    "credit": "FlyD / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "CLAUDE<br>E CRIPTOGRAFIA",
+  "sources": [
+    "CNBC",
+    "The Verge"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "O anúncio",
+    "body": [
+      "A Anthropic disse que versões não lançadas do Claude ajudaram a achar fragilidades teóricas (CNBC, The Verge).",
+      "Os quatro artigos publicados não indicam risco imediato aos sistemas atuais."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "O que foi achado",
+    "body": "A fragilidade está em dois padrões de criptografia pós-quântica.",
+    "points": [
+      {
+        "h": "Padrões",
+        "t": "Os alvos são o ML-KEM e o ML-DSA (CNBC)."
+      },
+      {
+        "h": "Método",
+        "t": "Ainda é caro demais para ameaçar os padrões atuais (CNBC)."
+      },
+      {
+        "h": "Revisão",
+        "t": "Um grupo de pesquisadores revisou antes da publicação (The Verge)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "O rumor sobre o RSA",
+    "body": [
+      "No fim de semana, circulou que a empresa teria quebrado o RSA-2048 (The Verge).",
+      "Os artigos mostram que o alvo são algoritmos de reticulados, não o RSA."
+    ],
+    "stat": {
+      "big": "RSA-2048",
+      "cap": "o rumor que os artigos descartaram (The Verge)"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "O que vem agora",
+    "items": [
+      {
+        "h": "Transição",
+        "t": "O grupo recomenda seguir para a criptografia pós-quântica (The Verge)."
+      },
+      {
+        "h": "Padrões",
+        "t": "O NIST define os padrões que seguem valendo (The Verge)."
+      },
+      {
+        "h": "Testes",
+        "t": "O grupo pede transparência dos laboratórios de IA (The Verge)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Versões não lançadas do Claude ajudaram a achar fragilidades teóricas em criptografia pós-quântica, segundo a Anthropic.",
+    "body": [
+      "Segundo a CNBC e o The Verge, a empresa publicou quatro artigos sobre fragilidades teóricas no ML-KEM e no ML-DSA, depois de compartilhar os resultados com criptógrafos externos e com o governo americano. O alvo não é o RSA, como rumores sugeriram.",
+      "O grupo de revisão que analisou os achados disse que os resultados ficam muito abaixo de comprometer os padrões do NIST e recomendou que a indústria siga a transição. A CNBC diz que o método ainda é caro demais para ameaçar os padrões atuais. Texto completo no link da bio."
+    ],
+    "cta_variant": "A",
+    "cta": "A IA deve ajudar a procurar falhas em padrões de segurança?",
+    "hashtags": [
+      "#cortexplor",
+      "#anthropic",
+      "#criptografia",
+      "#seguranca"
+    ]
+  },
+  "alt": [
+    "Slide 1: capa sobre o Claude e a falha teórica em criptografia",
+    "Slide 2: o anúncio da Anthropic",
+    "Slide 3: os padrões ML-KEM e ML-DSA",
+    "Slide 4: o rumor sobre o RSA-2048",
+    "Slide 5: transição, padrões e testes",
+    "Slide 6: fontes CNBC e The Verge"
+  ]
+}

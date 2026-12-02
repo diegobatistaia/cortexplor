@@ -1,0 +1,101 @@
+{
+  "slug": "google-deepmind-launches-cellgemma-cancer-model",
+  "lang": "en",
+  "date": "02 Dec 2026",
+  "no": 175,
+  "category": "Models",
+  "kicker": "Models · Google DeepMind",
+  "headline": "Google DeepMind launches CellGemma, an open cancer model",
+  "headline_hl": "CellGemma",
+  "dek": "According to DeepMind and SiliconANGLE, the free model simulates how cells respond to drugs.",
+  "image": {
+    "path": "assets/img/google-deepmind-launches-cellgemma-cance-92f12d4a.jpg",
+    "credit": "Warren Umoh / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "CELLGEMMA<br>VS CANCER",
+  "sources": [
+    "Google DeepMind",
+    "SiliconANGLE"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "The launch",
+    "body": [
+      "DeepMind introduced CellGemma, an open model that predicts how cells respond to treatments (Google DeepMind, SiliconANGLE).",
+      "Researchers can screen drugs virtually before moving to the lab."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it works",
+    "body": "The model reads each cell as a sentence of active genes.",
+    "points": [
+      {
+        "h": "Training",
+        "t": "It was trained on over 564 million cell states (Google DeepMind)."
+      },
+      {
+        "h": "Inputs",
+        "t": "It predicts responses to drugs, CRISPR, cytokines and tumor data (SiliconANGLE)."
+      },
+      {
+        "h": "Hardware",
+        "t": "It runs on a single workstation GPU (Google DeepMind)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "The lab test",
+    "body": [
+      "Over 1 million simulations looked for ways to raise GPNMB on tumors (SiliconANGLE).",
+      "Drugs the model flagged helped CAR T cells clear resistant tumors."
+    ],
+    "stat": {
+      "big": "564M",
+      "cap": "cell states used in training (Google DeepMind)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Cancers",
+        "t": "Only thyroid cancer was named in testing (SiliconANGLE)."
+      },
+      {
+        "h": "Access",
+        "t": "The model is open and light enough for local use (Google DeepMind)."
+      },
+      {
+        "h": "Scope",
+        "t": "DeepMind says oncology and beyond (Google DeepMind)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Google DeepMind launched CellGemma, an open model that predicts how human cells respond to cancer treatments.",
+    "body": [
+      "According to DeepMind and SiliconANGLE, the model is one-sixth the size of its predecessor and runs on a single workstation GPU. DeepMind says it captures nearly 50% more true biological signal than a simple statistical average, a bar no earlier model from the company had cleared.",
+      "Working with academic partners, the company used CellGemma to run more than 1 million virtual simulations looking for ways to sensitize tumors resistant to CAR T immunotherapy. The prioritized drugs were tested on thyroid cancer cells, and several raised the target protein. Full story at the link in bio."
+    ],
+    "cta_variant": "A",
+    "cta": "Should open AI models like this be released to every lab?",
+    "hashtags": [
+      "#cortexplor",
+      "#deepmind",
+      "#cellgemma",
+      "#cancer"
+    ]
+  },
+  "alt": [
+    "Slide 1: cover about DeepMind's CellGemma",
+    "Slide 2: the open model launch",
+    "Slide 3: how the model reads cells",
+    "Slide 4: the lab test with CAR T cells",
+    "Slide 5: cancers, access and scope",
+    "Slide 6: sources Google DeepMind and SiliconANGLE"
+  ]
+}

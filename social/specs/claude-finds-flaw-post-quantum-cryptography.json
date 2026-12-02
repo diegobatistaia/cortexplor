@@ -1,0 +1,101 @@
+{
+  "slug": "claude-finds-flaw-post-quantum-cryptography",
+  "lang": "en",
+  "date": "02 Dec 2026",
+  "no": 174,
+  "category": "Models",
+  "kicker": "Models · Anthropic",
+  "headline": "Claude helps find a theoretical flaw in cryptography",
+  "headline_hl": "theoretical flaw",
+  "dek": "According to CNBC and The Verge, Anthropic says the finding does not threaten today's systems.",
+  "image": {
+    "path": "assets/img/claude-finds-flaw-post-quantum-cryptogra-15cc3479.jpg",
+    "credit": "FlyD / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "CLAUDE<br>AND CRYPTO",
+  "sources": [
+    "CNBC",
+    "The Verge"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "The announcement",
+    "body": [
+      "Anthropic said unreleased Claude versions helped uncover theoretical weaknesses (CNBC, The Verge).",
+      "The four papers it published point to no immediate risk for current systems."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "What was found",
+    "body": "The weakness sits in two post-quantum cryptography standards.",
+    "points": [
+      {
+        "h": "Standards",
+        "t": "The targets are ML-KEM and ML-DSA (CNBC)."
+      },
+      {
+        "h": "Method",
+        "t": "It is still too costly to threaten current settings (CNBC)."
+      },
+      {
+        "h": "Review",
+        "t": "A panel of researchers reviewed it before release (The Verge)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "The RSA rumor",
+    "body": [
+      "Over the weekend, rumors said the company had broken RSA-2048 (The Verge).",
+      "The papers show the target is lattice-based algorithms, not RSA."
+    ],
+    "stat": {
+      "big": "RSA-2048",
+      "cap": "the rumor the papers ruled out (The Verge)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Transition",
+        "t": "The panel says to keep moving to post-quantum crypto (The Verge)."
+      },
+      {
+        "h": "Standards",
+        "t": "NIST's standards remain in force (The Verge)."
+      },
+      {
+        "h": "Testing",
+        "t": "The panel asks AI labs for transparency (The Verge)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Unreleased Claude versions helped uncover theoretical weaknesses in post-quantum cryptography, Anthropic says.",
+    "body": [
+      "According to CNBC and The Verge, the company published four papers on theoretical weaknesses in ML-KEM and ML-DSA, after sharing the results with outside cryptographers and the U.S. government. The target is lattice-based algorithms, not RSA.",
+      "The review panel that examined the findings said the results fall far short of compromising NIST's standards and recommended the industry keep moving through the transition. CNBC reports the method is still too costly to threaten current settings. Full story at the link in bio."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#anthropic",
+      "#cryptography",
+      "#security"
+    ]
+  },
+  "alt": [
+    "Slide 1: cover about Claude and a theoretical flaw in cryptography",
+    "Slide 2: Anthropic's announcement",
+    "Slide 3: the ML-KEM and ML-DSA standards",
+    "Slide 4: the RSA-2048 rumor",
+    "Slide 5: transition, standards and testing",
+    "Slide 6: sources CNBC and The Verge"
+  ]
+}
