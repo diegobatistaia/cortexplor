@@ -1,0 +1,111 @@
+{
+  "lang": "en",
+  "slug": "openai-aws-cybersecurity-models-bedrock",
+  "story_id": "b799d15ecc85803c",
+  "title": "OpenAI Deepens AWS Partnership With New Cybersecurity Tools",
+  "dek": "The company says the expansion gives AWS customers dedicated Cyber models on Bedrock, joint engineering teams, and up to $25 million in credits.",
+  "meta_description": "OpenAI is expanding its AWS partnership, adding Cyber models on Bedrock, joint engineering teams and up to $25 million in AWS credits, the company says.",
+  "keyword": "OpenAI AWS partnership cybersecurity",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "openai",
+    "aws",
+    "cybersecurity",
+    "enterprise"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "OpenAI announced an expanded partnership with Amazon Web Services (AWS) at the AWS re:Invent conference, according to a statement published by the company. The new offerings center on dedicated cybersecurity models available through Amazon Bedrock, a joint engineering program embedded in customer environments, and a multimillion-dollar pool of AWS credits that OpenAI itself is paying for.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to OpenAI, the Daybreak Red program now gives qualifying AWS customers a way in to GPT-6 Cyber, while a second track, Daybreak Blue, opens up GPT-6 Sol and GPT-6 Luna. The company describes these tools as built to find exploitable flaws in applications and test an organization's own defenses. A newer model, GPT-6.2 Cyber, will join Bedrock shortly, which OpenAI says will bring stronger performance on cyber tasks and more efficient use of tokens, the units of text a model processes per request.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "As a usage example, OpenAI points to JPMorgan Chase, which it says is already using the Cyber models on Bedrock for red teaming and penetration testing of its own systems. The company says the bank aims to shorten the time between spotting a potential weakness and evaluating a response to it, while JPMorgan's own security team decides which changes to actually make.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Up to $50,000 in credits per customer",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "To help companies get started with Daybreak, OpenAI is covering part of the bill itself: the company says it will fund a $25 million pool of AWS credits reserved for eligible customers in essential services industries. Each qualifying customer can draw up to $50,000 of that pool toward Daybreak models on Bedrock, and the credits expire on March 31, 2027, according to the company.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Flagging which flaws actually matter",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The partnership also connects Daybreak to AWS Continuum, a tool that flags vulnerabilities in code. OpenAI says Continuum checks a customer's actual AWS setup — things like how traffic moves through the network and who holds access rights — to work out which vulnerabilities could genuinely be exploited. The goal, the company says, is to help security teams decide when a risk is worth interrupting planned engineering work to fix.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Engineering teams inside the customer's own environment",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "AWS and OpenAI are also launching a joint engineering program. OpenAI claims this is the first time a cloud provider and an AI lab have put staff together on engineering teams embedded directly inside a customer's own systems, rather than having the customer migrate elsewhere. Those embedded teams combine staff from AWS, OpenAI, and OpenAI Deployment Company, and work with the data, systems, and access controls the customer already has in place.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "OpenAI also says it is bringing its models into customers' own data centers through Bedrock via AWS AI Factories. In that setup, AWS deploys and operates the dedicated infrastructure, while processing of prompts and responses happens inside the customer's own security perimeter. OpenAI pitches this option to governments and companies that must keep their data under tight rules on security, regulation, or where it is allowed to be stored, the company says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The expansion builds on earlier moves in the partnership. OpenAI says developers can already use Codex, its coding-focused model, on Bedrock, and that Bedrock Managed Agents for OpenAI, built for agents that keep context across longer tasks, is now in public preview. The company adds that AWS engineering teams already use Codex to build internal tools and keep code reviews moving, and that last month it became easier for companies to buy ChatGPT Enterprise through the AWS Marketplace.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it: eligible AWS customers, particularly in essential services industries; OpenAI names JPMorgan Chase as an enterprise example of the Cyber models in use.",
+        "Since when: Daybreak Red (GPT-6 Cyber) and Daybreak Blue (GPT-6 Sol, GPT-6 Luna) are already available on Bedrock; GPT-6.2 Cyber will follow shortly, with no date given by the company.",
+        "What it costs: a $25 million pool of AWS credits that OpenAI is funding, with up to $50,000 per eligible customer, valid through March 31, 2027, according to OpenAI.",
+        "What changes: cybersecurity now has dedicated models on Bedrock, joint engineering teams embedded in customer environments, and the option to run OpenAI models inside a customer's own data centers through AWS AI Factories."
+      ]
+    }
+  ],
+  "image": {
+    "query": "cloud computing cybersecurity data center servers",
+    "alt": "Illustration of connected data center server racks representing cloud infrastructure",
+    "path": "/assets/img/openai-aws-cybersecurity-models-bedrock-b2172212.jpg",
+    "credit": "Growtika / Unsplash",
+    "author": "Growtika",
+    "author_url": "https://unsplash.com/@growtika?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-computer-tower-with-a-purple-light-wlQUkvDhvQw"
+  },
+  "sources": [
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "title": "OpenAI and AWS expand partnership at re:Invent"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-12-03T15:49:28+00:00",
+  "updated_at": "2026-12-03T15:49:28+00:00"
+}
