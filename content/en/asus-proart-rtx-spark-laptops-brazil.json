@@ -7,31 +7,106 @@
   "meta_description": "ASUS launches the ProArt P16 laptop and GR1X mini PC in Brazil, the country's first computers built on Nvidia's RTX Spark chiplet for running AI locally.",
   "keyword": "Nvidia RTX Spark",
   "category": "mercado",
-  "tags": ["ai", "asus", "nvidia", "hardware", "local-ai"],
+  "tags": [
+    "ai",
+    "asus",
+    "nvidia",
+    "hardware",
+    "local-ai"
+  ],
   "body": [
-    {"type": "p", "text": "ASUS Brazil announced on Wednesday the country's first computers built on Nvidia's RTX Spark chiplet, which combines a processor, graphics chip and shared memory in a single component. The lineup has two products: the ProArt P16 laptop and the ProArt GR1X mini PC, according to Canaltech and Tecmundo.", "items": []},
-    {"type": "p", "text": "The ProArt P16 is already available through ASUS's official store and retailer Fast Shop at a suggested price of 39,999 reais. The ProArt GR1X arrives in the country in the second half of December, sold initially through retailer KaBuM!, at a suggested 49,999 reais, according to both outlets.", "items": []},
-    {"type": "h2", "text": "A chip built to run AI without the cloud", "items": []},
-    {"type": "p", "text": "Both machines run AI models locally, on the hardware itself, instead of sending data to outside servers — which preserves privacy and lets them work offline. That's possible thanks to the RTX Spark chiplet, which packs 6,144 CUDA cores and fifth-generation Tensor Cores with FP4 precision support, delivering up to 1 petaflop of AI processing with graphics performance comparable to a GeForce RTX 5070, according to Canaltech. Tecmundo adds that the chip pairs a Blackwell-generation GPU with a Grace processor of up to 20 Arm-based cores, linked through Nvidia's NVLink-C2C interconnect to share the same LPDDR5X memory pool.", "items": []},
-    {"type": "h2", "text": "A 16-inch laptop built for content creators", "items": []},
-    {"type": "p", "text": "The ProArt P16 has a 12.9mm aluminum chassis weighing 1.77kg and a 16-inch Tandem OLED touchscreen with 3,840-by-2,400 resolution, a 120Hz refresh rate and up to 1,600 nits of brightness, according to both outlets. It ships with 32GB of unified memory, up to 8TB of SSD storage and a 99.9Wh battery. Canaltech reports it also runs roughly 8-billion-parameter AI models locally for everyday tasks and sensitive data, and can tap the cloud for heavier models with the user's approval.", "items": []},
-    {"type": "h2", "text": "A mini PC built as a local AI server", "items": []},
-    {"type": "p", "text": "The ProArt GR1X is an ultra-compact mini PC weighing about 1.48kg, designed for studios that need a dedicated local-AI server, according to both outlets. It can run 24-to-35-billion-parameter language models continuously in the background, acting as a server for AI agents. Canaltech lists StoryCube, MuseTree, Nous Hermes, ComfyUI and ASUS's own Zenni Claw agent among the supported software. Both machines run native Windows 11 with CUDA acceleration, with no emulation or Linux dual-boot required, according to both outlets.", "items": []},
-    {"type": "p", "text": "According to Tecmundo, the ProArt GR1X ships with 64GB of unified memory, measures 150 by 150 by 51mm, and includes Wi-Fi 7, Bluetooth 5.4, a 10Gbps Ethernet port, four USB-C ports and an HDMI 2.1 output. The ProArt P16, meanwhile, has three USB4 ports with Thunderbolt 4 support, HDMI 2.1, an SD Express 7.0 card reader and Wi-Fi 7, per the same outlet.", "items": []},
-    {"type": "p", "text": "ASUS also considered bringing the smaller ProArt P14 to Brazil but opted to launch only the 16-inch model, Canaltech reported, citing an interview with an ASUS Brazil representative who said the company is working to eventually bring 128GB memory configurations of both the laptop and the mini PC to the country as well.", "items": []},
-    {"type": "h2", "text": "In practice", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Who can buy it: customers in Brazil, through ASUS's official store, Fast Shop (ProArt P16) or KaBuM! (ProArt GR1X).",
-      "Since when: the ProArt P16 is already on sale; the ProArt GR1X arrives in the second half of December 2026, per Canaltech.",
-      "What it costs: 39,999 reais for the ProArt P16 and 49,999 reais for the ProArt GR1X, suggested prices per Canaltech and Tecmundo.",
-      "What changes: it brings Nvidia's RTX Spark platform to Brazil, the same chip family that first shipped in laptops like Microsoft's Surface Laptop Ultra, as Cortexplor reported in October.",
-      "Who is affected: content creators, developers and anyone who wants to run AI locally without relying on the cloud."
-    ]}
+    {
+      "type": "p",
+      "text": "ASUS Brazil announced on Wednesday the country's first computers built on Nvidia's RTX Spark chiplet, which combines a processor, graphics chip and shared memory in a single component. The lineup has two products: the ProArt P16 laptop and the ProArt GR1X mini PC, according to Canaltech and Tecmundo.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The ProArt P16 is already available through ASUS's official store and retailer Fast Shop at a suggested price of 39,999 reais. The ProArt GR1X arrives in the country in the second half of December, sold initially through retailer KaBuM!, at a suggested 49,999 reais, according to both outlets.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "A chip built to run AI without the cloud",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Both machines run AI models locally, on the hardware itself, instead of sending data to outside servers — which preserves privacy and lets them work offline. That's possible thanks to the RTX Spark chiplet, which packs 6,144 CUDA cores and fifth-generation Tensor Cores with FP4 precision support, delivering up to 1 petaflop of AI processing with graphics performance comparable to a GeForce RTX 5070, according to Canaltech. Tecmundo adds that the chip pairs a Blackwell-generation GPU with a Grace processor of up to 20 Arm-based cores, linked through Nvidia's NVLink-C2C interconnect to share the same LPDDR5X memory pool.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "A 16-inch laptop built for content creators",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The ProArt P16 has a 12.9mm aluminum chassis weighing 1.77kg and a 16-inch Tandem OLED touchscreen with 3,840-by-2,400 resolution, a 120Hz refresh rate and up to 1,600 nits of brightness, according to both outlets. It ships with 32GB of unified memory, up to 8TB of SSD storage and a 99.9Wh battery. Canaltech reports it also runs roughly 8-billion-parameter AI models locally for everyday tasks and sensitive data, and can tap the cloud for heavier models with the user's approval.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "A mini PC built as a local AI server",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The ProArt GR1X is an ultra-compact mini PC weighing about 1.48kg, designed for studios that need a dedicated local-AI server, according to both outlets. It can run 24-to-35-billion-parameter language models continuously in the background, acting as a server for AI agents. Canaltech lists StoryCube, MuseTree, Nous Hermes, ComfyUI and ASUS's own Zenni Claw agent among the supported software. Both machines run native Windows 11 with CUDA acceleration, with no emulation or Linux dual-boot required, according to both outlets.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to Tecmundo, the ProArt GR1X ships with 64GB of unified memory, measures 150 by 150 by 51mm, and includes Wi-Fi 7, Bluetooth 5.4, a 10Gbps Ethernet port, four USB-C ports and an HDMI 2.1 output. The ProArt P16, meanwhile, has three USB4 ports with Thunderbolt 4 support, HDMI 2.1, an SD Express 7.0 card reader and Wi-Fi 7, per the same outlet.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "ASUS also considered bringing the smaller ProArt P14 to Brazil but opted to launch only the 16-inch model, Canaltech reported, citing an interview with an ASUS Brazil representative who said the company is working to eventually bring 128GB memory configurations of both the laptop and the mini PC to the country as well.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can buy it: customers in Brazil, through ASUS's official store, Fast Shop (ProArt P16) or KaBuM! (ProArt GR1X).",
+        "Since when: the ProArt P16 is already on sale; the ProArt GR1X arrives in the second half of December 2026, per Canaltech.",
+        "What it costs: 39,999 reais for the ProArt P16 and 49,999 reais for the ProArt GR1X, suggested prices per Canaltech and Tecmundo.",
+        "What changes: it brings Nvidia's RTX Spark platform to Brazil, the same chip family that first shipped in laptops like Microsoft's Surface Laptop Ultra, as Cortexplor reported in October.",
+        "Who is affected: content creators, developers and anyone who wants to run AI locally without relying on the cloud."
+      ]
+    }
   ],
-  "image": {"query": "laptop computer chip local AI hardware", "alt": "Modern laptop with a computing chip representing local artificial intelligence hardware"},
+  "image": {
+    "query": "laptop computer chip local AI hardware",
+    "alt": "Modern laptop with a computing chip representing local artificial intelligence hardware",
+    "path": "/assets/img/asus-proart-rtx-spark-laptops-brazil-b6baf6c3.jpg",
+    "credit": "Igor Omilaev / Unsplash",
+    "author": "Igor Omilaev",
+    "author_url": "https://unsplash.com/@omilaev?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-computer-chip-with-the-letter-a-on-top-of-it-eGGFZ5X2LnA"
+  },
   "sources": [
-    {"name": "Canaltech", "owner": "canaltech", "url": "https://canaltech.com.br/notebook/asus-anuncia-proart-p16-e-mini-pc-gr1x-no-brasil-com-chiplet-nvidia-rtx-spark-veja-precos/", "title": "ASUS anuncia ProArt P16 e mini PC GR1X no Brasil com chiplet Nvidia RTX Spark"},
-    {"name": "Tecmundo", "owner": "nzn", "url": "https://www.estadao.com.br/tecmundo/produto-e-review/asus-lanca-primeiros-pcs-com-nvidia-rtx-spark-por-ate-r-49-mil-no-brasil/", "title": "Asus lança primeiros PCs com Nvidia RTX Spark por até R$ 49 mil no Brasil"}
+    {
+      "name": "Canaltech",
+      "owner": "canaltech",
+      "url": "https://canaltech.com.br/notebook/asus-anuncia-proart-p16-e-mini-pc-gr1x-no-brasil-com-chiplet-nvidia-rtx-spark-veja-precos/",
+      "title": "ASUS anuncia ProArt P16 e mini PC GR1X no Brasil com chiplet Nvidia RTX Spark"
+    },
+    {
+      "name": "Tecmundo",
+      "owner": "nzn",
+      "url": "https://www.estadao.com.br/tecmundo/produto-e-review/asus-lanca-primeiros-pcs-com-nvidia-rtx-spark-por-ate-r-49-mil-no-brasil/",
+      "title": "Asus lança primeiros PCs com Nvidia RTX Spark por até R$ 49 mil no Brasil"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-04T10:49:37+00:00",
+  "updated_at": "2026-12-04T10:49:37+00:00"
 }

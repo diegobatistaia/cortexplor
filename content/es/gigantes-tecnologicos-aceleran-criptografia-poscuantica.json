@@ -7,31 +7,107 @@
   "meta_description": "Anthropic, OpenAI y otras seis tecnológicas respaldan la guía del gobierno de EE.UU. para acelerar la migración a la criptografía poscuántica, según comunicado.",
   "keyword": "criptografía poscuántica",
   "category": "politica",
-  "tags": ["ia", "anthropic", "openai", "ciberseguridad", "criptografia"],
+  "tags": [
+    "ia",
+    "anthropic",
+    "openai",
+    "ciberseguridad",
+    "criptografia"
+  ],
   "body": [
-    {"type": "p", "text": "Ocho empresas tecnológicas —Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle— firmaron esta semana un comunicado conjunto en apoyo a la guía del gobierno de Estados Unidos para acelerar la migración a la criptografía poscuántica, un conjunto de algoritmos diseñado para resistir ataques de computadoras cuánticas. El texto se publicó en los sitios de Anthropic y de OpenAI, y fue confirmado por SiliconANGLE.", "items": []},
-    {"type": "p", "text": "En el comunicado, las empresas dicen apoyar \"firmemente\" la guía del gobierno estadounidense para adoptar los algoritmos del estándar de criptografía poscuántica (PQC) del NIST, el instituto de estandarización técnica de Estados Unidos, y afirman que están trabajando para \"acelerar la migración lo antes posible\" en toda la internet.", "items": []},
-    {"type": "h2", "text": "Por qué la prisa ahora", "items": []},
-    {"type": "p", "text": "La guía que cita el comunicado llegó esta semana de agencias federales estadounidenses que pidieron actualizar \"con rapidez\" la infraestructura digital y la ciberseguridad del país, según SiliconANGLE. Una computadora cuántica suficientemente potente podría romper los algoritmos de cifrado que hoy protegen contraseñas, comunicaciones y transacciones financieras, pero esa máquina todavía no existe a esa escala. La publicación citó a Muhammad Yahya Patel, de la empresa de seguridad Huntress, quien describió la guía como una señal para empezar la migración ahora, mientras todavía hay tiempo, y no como una afirmación de que el cifrado actual ya esté roto.", "items": []},
-    {"type": "p", "text": "SiliconANGLE también señaló que la criptografía poscuántica podría ser un objetivo más difícil no solo para las computadoras cuánticas, sino también para los propios modelos de lenguaje, uno de los motivos que acercan a laboratorios de IA como Anthropic y OpenAI a este tema.", "items": []},
-    {"type": "h2", "text": "Cloudflare adelanta su plazo a 2027", "items": []},
-    {"type": "p", "text": "Cloudflare, una de las firmantes del comunicado, dijo a SiliconANGLE que adelantará de 2029 a fines de 2027 el plazo para concluir la migración de su red de distribución de contenido a la criptografía poscuántica. Nicole Carignan, vicepresidenta de seguridad y estrategia de IA de la empresa de seguridad Darktrace, dijo a la publicación que la atención reciente devolvió la preparación poscuántica al centro de las conversaciones entre ejecutivos y juntas directivas, después de que el tema suele perder prioridad frente a amenazas de seguridad más inmediatas.", "items": []},
-    {"type": "h2", "text": "La investigación de Anthropic que encendió la alarma", "items": []},
-    {"type": "p", "text": "Días antes del comunicado conjunto, Anthropic publicó una investigación sobre reticulados, estructuras matemáticas que usan los principales algoritmos de criptografía poscuántica, el ML-KEM y el ML-DSA, para proteger sus claves. La empresa describió un método más rápido para resolver un tipo específico de ese problema matemático, pero afirmó que el hallazgo no puede romper implementaciones reales, porque solo funciona con claves más grandes que las que usan las empresas en la práctica. Según SiliconANGLE, la repercusión de la investigación llamó la atención no solo de profesionales de seguridad, sino también de inversores en criptomonedas: el día en que se publicó el informe, el bitcoin cayó cerca de un 11% y el ether y la solana cayeron más de un 4%, ya que las billeteras digitales también dependen de algoritmos de cifrado para proteger los activos de los inversores.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quién firma: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle, según los comunicados publicados por Anthropic y OpenAI.",
-      "Desde cuándo: el comunicado conjunto se publicó el 2 de diciembre de 2026.",
-      "Qué cambia: Cloudflare adelantó de 2029 a fines de 2027 el plazo para concluir la migración de su red a la criptografía poscuántica, según SiliconANGLE.",
-      "El contexto: el comunicado llegó días después de que Anthropic publicara la investigación sobre reticulados que generó dudas sobre el impacto de la IA en el cifrado.",
-      "A quién afecta: empresas y gobiernos que usan la nube e infraestructura de estas ocho compañías, que ahora tienen un compromiso público de acelerar la adopción de los nuevos algoritmos."
-    ]}
+    {
+      "type": "p",
+      "text": "Ocho empresas tecnológicas —Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle— firmaron esta semana un comunicado conjunto en apoyo a la guía del gobierno de Estados Unidos para acelerar la migración a la criptografía poscuántica, un conjunto de algoritmos diseñado para resistir ataques de computadoras cuánticas. El texto se publicó en los sitios de Anthropic y de OpenAI, y fue confirmado por SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "En el comunicado, las empresas dicen apoyar \"firmemente\" la guía del gobierno estadounidense para adoptar los algoritmos del estándar de criptografía poscuántica (PQC) del NIST, el instituto de estandarización técnica de Estados Unidos, y afirman que están trabajando para \"acelerar la migración lo antes posible\" en toda la internet.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Por qué la prisa ahora",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La guía que cita el comunicado llegó esta semana de agencias federales estadounidenses que pidieron actualizar \"con rapidez\" la infraestructura digital y la ciberseguridad del país, según SiliconANGLE. Una computadora cuántica suficientemente potente podría romper los algoritmos de cifrado que hoy protegen contraseñas, comunicaciones y transacciones financieras, pero esa máquina todavía no existe a esa escala. La publicación citó a Muhammad Yahya Patel, de la empresa de seguridad Huntress, quien describió la guía como una señal para empezar la migración ahora, mientras todavía hay tiempo, y no como una afirmación de que el cifrado actual ya esté roto.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SiliconANGLE también señaló que la criptografía poscuántica podría ser un objetivo más difícil no solo para las computadoras cuánticas, sino también para los propios modelos de lenguaje, uno de los motivos que acercan a laboratorios de IA como Anthropic y OpenAI a este tema.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Cloudflare adelanta su plazo a 2027",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Cloudflare, una de las firmantes del comunicado, dijo a SiliconANGLE que adelantará de 2029 a fines de 2027 el plazo para concluir la migración de su red de distribución de contenido a la criptografía poscuántica. Nicole Carignan, vicepresidenta de seguridad y estrategia de IA de la empresa de seguridad Darktrace, dijo a la publicación que la atención reciente devolvió la preparación poscuántica al centro de las conversaciones entre ejecutivos y juntas directivas, después de que el tema suele perder prioridad frente a amenazas de seguridad más inmediatas.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "La investigación de Anthropic que encendió la alarma",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Días antes del comunicado conjunto, Anthropic publicó una investigación sobre reticulados, estructuras matemáticas que usan los principales algoritmos de criptografía poscuántica, el ML-KEM y el ML-DSA, para proteger sus claves. La empresa describió un método más rápido para resolver un tipo específico de ese problema matemático, pero afirmó que el hallazgo no puede romper implementaciones reales, porque solo funciona con claves más grandes que las que usan las empresas en la práctica. Según SiliconANGLE, la repercusión de la investigación llamó la atención no solo de profesionales de seguridad, sino también de inversores en criptomonedas: el día en que se publicó el informe, el bitcoin cayó cerca de un 11% y el ether y la solana cayeron más de un 4%, ya que las billeteras digitales también dependen de algoritmos de cifrado para proteger los activos de los inversores.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién firma: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle, según los comunicados publicados por Anthropic y OpenAI.",
+        "Desde cuándo: el comunicado conjunto se publicó el 2 de diciembre de 2026.",
+        "Qué cambia: Cloudflare adelantó de 2029 a fines de 2027 el plazo para concluir la migración de su red a la criptografía poscuántica, según SiliconANGLE.",
+        "El contexto: el comunicado llegó días después de que Anthropic publicara la investigación sobre reticulados que generó dudas sobre el impacto de la IA en el cifrado.",
+        "A quién afecta: empresas y gobiernos que usan la nube e infraestructura de estas ocho compañías, que ahora tienen un compromiso público de acelerar la adopción de los nuevos algoritmos."
+      ]
+    }
   ],
-  "image": {"query": "quantum computer encryption cybersecurity abstract", "alt": "Ilustración abstracta de un chip de computadora que representa el cifrado y la seguridad digital"},
+  "image": {
+    "query": "quantum computer encryption cybersecurity abstract",
+    "alt": "Ilustración abstracta de un chip de computadora que representa el cifrado y la seguridad digital",
+    "path": "/assets/img/gigantes-tecnologicos-aceleran-criptogra-df2db5c9.jpg",
+    "credit": "Zoha Gohar / Unsplash",
+    "author": "Zoha Gohar",
+    "author_url": "https://unsplash.com/@zoeey97?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/abstract-blue-and-yellow-glowing-lines-on-dark-background-WWlDskG5mY8"
+  },
   "sources": [
-    {"name": "Anthropic", "owner": "anthropic", "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography", "title": "Joint statement on transition to post-quantum cryptography"},
-    {"name": "OpenAI", "owner": "openai", "url": "https://openai.com/index/joint-statement-post-quantum-cryptography", "title": "Joint statement on transition to post-quantum cryptography"},
-    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/03/tech-giants-ai-labs-back-push-to-accelerate-post-quantum-cryptography-adoption/", "title": "Tech giants, AI labs back push to accelerate post-quantum cryptography adoption"}
+    {
+      "name": "Anthropic",
+      "owner": "anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography"
+    },
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "title": "Joint statement on transition to post-quantum cryptography"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/03/tech-giants-ai-labs-back-push-to-accelerate-post-quantum-cryptography-adoption/",
+      "title": "Tech giants, AI labs back push to accelerate post-quantum cryptography adoption"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-04T10:49:38+00:00",
+  "updated_at": "2026-12-04T10:49:38+00:00"
 }
