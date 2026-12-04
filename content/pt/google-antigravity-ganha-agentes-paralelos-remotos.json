@@ -1,0 +1,42 @@
+{
+  "lang": "pt",
+  "slug": "google-antigravity-ganha-agentes-paralelos-remotos",
+  "story_id": "af2fefb95deeb979",
+  "title": "Google Antigravity ganha orquestrador de agentes e tarefas remotas",
+  "dek": "Ferramenta de programação com IA do Google DeepMind passa a coordenar três modelos Gemini 4 dentro da mesma tarefa, segundo a empresa.",
+  "meta_description": "O Google Antigravity ganhou o Orchestrator, o /swarm e os Remote Agents, recursos que coordenam os modelos Gemini 4 em tarefas de programação, segundo o Google.",
+  "keyword": "Google Antigravity",
+  "category": "modelos",
+  "tags": ["ia", "google", "antigravity", "gemini", "programacao"],
+  "body": [
+    {"type": "p", "text": "O Google Antigravity, ferramenta de programação com inteligência artificial do Google DeepMind, ganhou três recursos agentes novos: Orchestrator, /swarm e Remote Agents, segundo comunicado da empresa. Os recursos foram apresentados em entrevista com Varun Mohan, que lidera o Antigravity dentro do Google DeepMind, publicada no blog oficial do Google.", "items": []},
+    {"type": "p", "text": "Os três recursos coordenam os modelos Gemini 4 Neon, Hydrogen e Carbon dentro de uma mesma tarefa de programação, segundo a empresa. Antes, ferramentas do tipo escolhiam um único modelo no início da tarefa e mantinham a sessão travada nele até o fim, o que falhava quando a complexidade do trabalho mudava no meio do caminho, afirmou Mohan.", "items": []},
+    {"type": "h2", "text": "Como funciona o Orchestrator", "items": []},
+    {"type": "p", "text": "O Orchestrator alterna dinamicamente entre os modelos Carbon e Hydrogen dentro de uma mesma tarefa, segundo a empresa. O Carbon mapeia a arquitetura do problema e monta um plano, que é passado ao Hydrogen para escrever código, atualizar pacotes e rodar testes; o Carbon volta a atuar se o Hydrogen encontrar dificuldades inesperadas.", "items": []},
+    {"type": "p", "text": "No benchmark Terminal-Bench 4.0, o Orchestrator atinge uma taxa de sucesso próxima à do Carbon isolado, mas termina as tarefas 19% mais rápido e usa 24% menos cota, de acordo com números divulgados pela própria empresa.", "items": []},
+    {"type": "h2", "text": "Vários agentes em paralelo e agentes remotos", "items": []},
+    {"type": "p", "text": "O recurso /swarm coordena uma equipe de agentes trabalhando em paralelo, cada um em um espaço de trabalho isolado, para que as edições não colidam entre si, segundo a empresa. Agentes verificadores rodam testes e contestam as alterações feitas pelos demais; é possível designar o Carbon para liderar a arquitetura e a verificação enquanto modelos mais rápidos cuidam de edições de rotina.", "items": []},
+    {"type": "p", "text": "Já os Remote Agents rodam de forma independente em máquinas virtuais na nuvem, o que permite iniciar um trabalho de refatoração ou uma nova funcionalidade, fechar o notebook e acompanhar o progresso depois, pelo navegador do celular ou do computador, segundo a empresa. Ao retomar, o desenvolvedor encontra os testes já passados e um pull request pronto para revisão.", "items": []},
+    {"type": "p", "text": "O Antigravity também ganhou um Plugin Marketplace, por meio do qual os agentes acessam diretamente mais de 50 ferramentas de desenvolvimento, serviços de nuvem e servidores MCP (Model Context Protocol, protocolo que permite a um agente de IA buscar informação e executar ações em outros sistemas), segundo a empresa.", "items": []},
+    {"type": "h2", "text": "Por que o código precisa ser desenhado para agentes", "items": []},
+    {"type": "p", "text": "Segundo Mohan, um agente de IA só é confiável quando recebe ciclos de verificação rápidos para testar o próprio trabalho: testes automatizados rápidos e previsíveis, sinais limpos de compilador e de lint (ferramentas que apontam erros de sintaxe e de estilo no código), ambientes de teste isolados e contexto de repositório claro, como guias reutilizáveis e especificações atualizadas. Sem esses elementos, um agente não consegue corrigir o próprio trabalho antes que um humano abra o código para revisão, afirmou o executivo.", "items": []},
+    {"type": "p", "text": "Mohan também afirmou que bancos de teste tradicionais de programação costumam ser limpos e isolados, com um único problema já definido e um teste pronto para avaliar a solução. O trabalho real de engenharia de software, segundo ele, lida com contratos implícitos fora do trecho de código em edição, dependências entre serviços diferentes e decisões sobre desempenho em escala. Por isso, o uso interno da própria equipe do Google, com mais de 100 mil funcionários testando o Antigravity em repositórios de produção, foi o principal campo de prova dos novos recursos, de acordo com a empresa.", "items": []},
+    {"type": "p", "text": "Mohan lidera o Antigravity depois de anos construindo ferramentas para desenvolvedores, segundo a entrevista publicada pelo Google. Ele contou que usa a própria ferramenta para iterar no desenvolvimento do Antigravity, incluindo a análise de dados sobre falhas relatadas por usuários.", "items": []},
+    {"type": "h2", "text": "Na prática", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Onde usar: aplicativo de desktop, interface de linha de comando (CLI) e extensões para editores de código, segundo a empresa.",
+      "Quem usa: a empresa afirma que mais de 100 mil funcionários do Google usam o Antigravity e o Gemini 4 diariamente em repositórios internos de produção.",
+      "O que muda: antes, a ferramenta travava a sessão inteira em um único modelo escolhido no início da tarefa; agora o Orchestrator troca de modelo durante a mesma tarefa, segundo a empresa.",
+      "Quem lidera: Varun Mohan, à frente do Google Antigravity no Google DeepMind."
+    ]}
+  ],
+  "image": {
+    "query": "software developer coding with multiple AI agent windows on screen",
+    "alt": "Desenvolvedor trabalhando em tela de computador com múltiplas janelas de código, representando agentes de IA em paralelo"
+  },
+  "sources": [
+    {"name": "Google AI", "owner": "alphabet", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/", "title": "How agents are reshaping software engineering"}
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
