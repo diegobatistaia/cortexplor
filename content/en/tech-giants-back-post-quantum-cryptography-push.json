@@ -1,0 +1,38 @@
+{
+  "lang": "en",
+  "slug": "tech-giants-back-post-quantum-cryptography-push",
+  "story_id": "620c3451ddc8e943",
+  "title": "Anthropic, OpenAI and 6 other firms back quantum-safe encryption push",
+  "dek": "The joint statement backs U.S. government guidance to speed up the shift, days after Anthropic's own lattice research put cryptographers on edge.",
+  "meta_description": "Anthropic, OpenAI, Google, Microsoft and four other tech firms back U.S. guidance to speed up adoption of post-quantum cryptography, joint statement says.",
+  "keyword": "post-quantum cryptography",
+  "category": "politica",
+  "tags": ["ai", "anthropic", "openai", "cybersecurity", "cryptography"],
+  "body": [
+    {"type": "p", "text": "Eight technology companies — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — signed a joint statement this week backing U.S. government guidance to accelerate the shift to post-quantum cryptography, a set of encryption algorithms designed to resist attacks from quantum computers. The statement was published on both Anthropic's and OpenAI's own sites and confirmed by SiliconANGLE.", "items": []},
+    {"type": "p", "text": "In the statement, the companies say they \"strongly support\" the U.S. government's guidance to move to the algorithms in the National Institute of Standards and Technology's post-quantum cryptography (PQC) standards, and that they are \"working to support organizations and governments in implementing this change across the internet\" as soon as possible.", "items": []},
+    {"type": "h2", "text": "Why the urgency now", "items": []},
+    {"type": "p", "text": "The guidance the companies cite came this week from U.S. federal agencies that urged the public and private sectors to \"expeditiously upgrade\" their digital infrastructure and cybersecurity capabilities, according to SiliconANGLE. A sufficiently powerful quantum computer could break the encryption algorithms that protect passwords, communications and financial transactions today — but no such machine exists yet at that scale. SiliconANGLE quoted Muhammad Yahya Patel of security firm Huntress, who described the guidance as a signal to start migrating now, while there is still time, not a claim that today's encryption is already broken.", "items": []},
+    {"type": "p", "text": "SiliconANGLE also noted that post-quantum cryptography could prove a tougher target not only for quantum computers but for large language models themselves — one reason AI labs such as Anthropic and OpenAI are closely tied to the issue.", "items": []},
+    {"type": "h2", "text": "Cloudflare moves its deadline to 2027", "items": []},
+    {"type": "p", "text": "Cloudflare, one of the statement's signatories, told SiliconANGLE it is moving up the deadline for migrating its content delivery network to post-quantum cryptography, from 2029 to the end of 2027. Nicole Carignan, senior vice president of security and AI strategy at cybersecurity firm Darktrace, told the outlet that the recent attention has brought post-quantum readiness back to the top of conversations among executives and boards, after the topic had often lost ground to more immediate security threats.", "items": []},
+    {"type": "p", "text": "SiliconANGLE described post-quantum cryptography as an umbrella term for encryption algorithms designed to withstand the more sophisticated cyberattacks that hackers could eventually launch with large-scale quantum computers. Many PQC algorithms protect data by hiding encryption keys behind mathematical puzzles built on lattices — geometric structures whose connecting points and lines conceal the keys needed to decrypt the protected data, according to the outlet.", "items": []},
+    {"type": "h2", "text": "The Anthropic research that set off the alarm", "items": []},
+    {"type": "p", "text": "Days before the joint statement, Anthropic published research on lattices — mathematical structures used to scramble the keys behind the leading post-quantum algorithms, ML-KEM and ML-DSA. The company described a faster method for solving one specific type of lattice math problem, but said the discovery cannot break real-world implementations, since it only works with encryption keys larger than those enterprises actually use. According to SiliconANGLE, the research drew attention from cryptocurrency investors as well as security professionals: on the day the report ran, bitcoin fell about 11% and ether and solana dropped more than 4%, since crypto wallets also rely on encryption algorithms to protect investors' holdings.", "items": []},
+    {"type": "h2", "text": "In practice", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Who's behind it: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, according to the statements published by Anthropic and OpenAI.",
+      "Since when: the joint statement was published on December 2, 2026.",
+      "What changes: Cloudflare moved its own migration deadline from 2029 to the end of 2027, per SiliconANGLE.",
+      "The context: the statement came days after Anthropic published the lattice research, which drew scrutiny over AI's potential impact on encryption.",
+      "Who is affected: companies and governments relying on the cloud and infrastructure of these eight firms, which now carry a public commitment to speed up adoption of the new algorithms."
+    ]}
+  ],
+  "image": {"query": "quantum computer encryption cybersecurity abstract", "alt": "Abstract illustration of a computer chip representing encryption and digital security"},
+  "sources": [
+    {"name": "Anthropic", "owner": "anthropic", "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography", "title": "Joint statement on transition to post-quantum cryptography"},
+    {"name": "OpenAI", "owner": "openai", "url": "https://openai.com/index/joint-statement-post-quantum-cryptography", "title": "Joint statement on transition to post-quantum cryptography"},
+    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/03/tech-giants-ai-labs-back-push-to-accelerate-post-quantum-cryptography-adoption/", "title": "Tech giants, AI labs back push to accelerate post-quantum cryptography adoption"}
+  ],
+  "status": "draft"
+}

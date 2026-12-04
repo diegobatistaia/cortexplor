@@ -1,0 +1,37 @@
+{
+  "lang": "pt",
+  "slug": "empresas-de-ia-aceleram-criptografia-pos-quantica",
+  "story_id": "620c3451ddc8e943",
+  "title": "Anthropic, OpenAI e mais 6 empresas apoiam criptografia pós-quântica",
+  "dek": "Comunicado conjunto apoia orientação do governo dos EUA para acelerar a migração, enquanto a Cloudflare antecipa seu próprio prazo para 2027.",
+  "meta_description": "Anthropic, OpenAI e outras seis empresas de tecnologia apoiam a migração para a criptografia pós-quântica pedida pelo governo dos EUA, dizem comunicados.",
+  "keyword": "criptografia pós-quântica",
+  "category": "politica",
+  "tags": ["ia", "anthropic", "openai", "ciberseguranca", "criptografia"],
+  "body": [
+    {"type": "p", "text": "Oito empresas de tecnologia — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle — assinaram nesta semana um comunicado conjunto em apoio à orientação do governo dos Estados Unidos para acelerar a migração para a criptografia pós-quântica, um conjunto de algoritmos criado para resistir a ataques de computadores quânticos. O texto foi publicado nos sites da Anthropic e da OpenAI e confirmado pela SiliconANGLE.", "items": []},
+    {"type": "p", "text": "No comunicado, as empresas dizem apoiar \"fortemente\" a orientação do governo americano para adotar os algoritmos do padrão de criptografia pós-quântica (PQC) do NIST, o instituto de padronização técnica dos Estados Unidos, e afirmam que estão trabalhando para \"acelerar a migração o mais rápido possível\" em toda a internet.", "items": []},
+    {"type": "h2", "text": "Por que a pressa agora", "items": []},
+    {"type": "p", "text": "A orientação citada pelo comunicado veio de agências federais americanas que pediram, nesta semana, a atualização \"expedita\" da infraestrutura digital e da segurança cibernética do país, segundo a SiliconANGLE. Um computador quântico suficientemente potente conseguiria quebrar os algoritmos de criptografia usados hoje para proteger senhas, comunicações e transações financeiras — mas essa máquina ainda não existe em escala capaz disso. A publicação citou Muhammad Yahya Patel, da empresa de segurança Huntress, que descreveu a orientação como um aviso para começar a migração agora, enquanto ainda há tempo, e não como uma afirmação de que a criptografia atual já esteja quebrada.", "items": []},
+    {"type": "p", "text": "A SiliconANGLE também observou que a criptografia pós-quântica pode se mostrar um alvo mais difícil não só para computadores quânticos, mas também para os próprios modelos de linguagem — um dos motivos que aproximam laboratórios de IA como a Anthropic e a OpenAI do tema.", "items": []},
+    {"type": "h2", "text": "Cloudflare antecipa prazo para 2027", "items": []},
+    {"type": "p", "text": "A Cloudflare, uma das signatárias do comunicado, informou à SiliconANGLE que vai antecipar de 2029 para o fim de 2027 o prazo em que pretende concluir a migração de sua rede de entrega de conteúdo para a criptografia pós-quântica. Nicole Carignan, vice-presidente de segurança e estratégia de IA da empresa de segurança Darktrace, disse à publicação que a atenção dada ao tema nas últimas semanas trouxe a prontidão pós-quântica de volta ao topo das conversas entre executivos e conselhos, já que o assunto costuma perder espaço para ameaças de segurança mais imediatas.", "items": []},
+    {"type": "h2", "text": "A pesquisa da Anthropic que acendeu o alerta", "items": []},
+    {"type": "p", "text": "Dias antes do comunicado conjunto, a Anthropic publicou uma pesquisa sobre reticulados — estruturas matemáticas usadas para embaralhar as chaves dos principais algoritmos de criptografia pós-quântica, o ML-KEM e o ML-DSA —, como o Cortexplor noticiou em 2 de dezembro. A empresa descreveu um método mais rápido para resolver um tipo específico desses problemas matemáticos, mas afirmou que a descoberta não é capaz de quebrar implementações reais, porque só funciona com chaves maiores do que as usadas na prática. Segundo a SiliconANGLE, a repercussão da pesquisa chamou a atenção não só de profissionais de segurança, mas também de investidores em criptomoedas: no dia em que a publicação saiu, o bitcoin caiu cerca de 11% e o ether e a solana caíram mais de 4%, já que as carteiras digitais também dependem de algoritmos de criptografia para proteger os ativos dos investidores.", "items": []},
+    {"type": "h2", "text": "Na prática", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Quem assina: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle, segundo os comunicados publicados pela Anthropic e pela OpenAI.",
+      "Desde quando: o comunicado conjunto foi publicado em 2 de dezembro de 2026.",
+      "O que muda: a Cloudflare antecipou de 2029 para o fim de 2027 o prazo para concluir a migração de sua rede para a criptografia pós-quântica, segundo a SiliconANGLE.",
+      "O contexto: o comunicado veio dias depois de a Anthropic publicar a pesquisa sobre reticulados que o Cortexplor cobriu em 2 de dezembro.",
+      "Quem é afetado: empresas e governos que usam a nuvem e a infraestrutura dessas oito companhias, que agora têm um compromisso público de acelerar a adoção dos novos algoritmos."
+    ]}
+  ],
+  "image": {"query": "quantum computer encryption cybersecurity abstract", "alt": "Ilustração abstrata de um chip de computador representando criptografia e segurança digital"},
+  "sources": [
+    {"name": "Anthropic", "owner": "anthropic", "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography", "title": "Joint statement on transition to post-quantum cryptography"},
+    {"name": "OpenAI", "owner": "openai", "url": "https://openai.com/index/joint-statement-post-quantum-cryptography", "title": "Joint statement on transition to post-quantum cryptography"},
+    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/03/tech-giants-ai-labs-back-push-to-accelerate-post-quantum-cryptography-adoption/", "title": "Tech giants, AI labs back push to accelerate post-quantum cryptography adoption"}
+  ],
+  "status": "draft"
+}
