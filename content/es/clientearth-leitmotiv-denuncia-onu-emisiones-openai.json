@@ -7,34 +7,110 @@
   "meta_description": "ClientEarth y Leitmotiv presentaron ante la ONU una denuncia de derechos humanos contra OpenAI por el impacto climático de sus centros de datos de IA.",
   "keyword": "denuncia ONU OpenAI emisiones",
   "category": "politica",
-  "tags": ["ia", "openai", "onu", "clima", "regulacion"],
+  "tags": [
+    "ia",
+    "openai",
+    "onu",
+    "clima",
+    "regulacion"
+  ],
   "body": [
-    {"type": "p", "text": "Las organizaciones ClientEarth, grupo jurídico del Reino Unido, y Leitmotiv, centro de política digital de los Países Bajos, presentaron ante el Consejo de Derechos Humanos de la ONU una denuncia contra OpenAI por el impacto climático de sus emisiones de gases de efecto invernadero, según la Wired y The Verge. La denuncia se envió al área de Procedimientos Especiales del Consejo, que reúne a expertos independientes encargados de investigar violaciones de derechos humanos.", "items": []},
-    {"type": "p", "text": "El texto afirma que OpenAI \"no está tomando medidas adecuadas para prevenir o mitigar los daños a los derechos humanos\" vinculados al cambio climático provocado por sus actividades, según el fragmento citado por ambas publicaciones. Según las organizaciones, la posición de la empresa \"en el centro del boom de la IA\" y su papel en la cadena de suministro del sector le dan responsabilidad directa sobre sus emisiones.", "items": []},
-    {"type": "h2", "text": "Las estimaciones de emisiones difieren entre las fuentes", "items": []},
-    {"type": "p", "text": "Las dos publicaciones citan cifras distintas para las posibles emisiones de OpenAI hacia 2030: la Wired informa más de 127 millones de toneladas de CO2 equivalente, mientras que The Verge cita 115,78 millones de toneladas, ambas atribuyendo el cálculo a la modelización de Leitmotiv. En los dos casos, el volumen se compara con la suma de las emisiones anuales de Noruega e Irlanda.", "items": []},
-    {"type": "p", "text": "La estimación considera no solo la electricidad que alimenta las operaciones de OpenAI, sino también la construcción de los centros de datos y la fabricación de componentes como las GPU (los procesadores usados para entrenar y ejecutar modelos de IA), según la Wired.", "items": []},
-    {"type": "h2", "text": "Qué puede generar la denuncia", "items": []},
-    {"type": "p", "text": "La denuncia no es vinculante y no obliga a OpenAI a presentarse ante ningún tribunal, según ambas publicaciones. Si el Consejo decide darle seguimiento al caso, podría enviar una carta a la empresa pidiendo más información sobre sus emisiones, de acuerdo con la Wired y The Verge. La abogada Natascha Hospedales, de ClientEarth, dijo a The Verge que una eventual respuesta del organismo de la ONU podría servir de base para futuras acciones legales contra empresas de IA.", "items": []},
-    {"type": "p", "text": "En un comunicado a ambas publicaciones, el portavoz de OpenAI Aaron McLear dijo que la empresa \"trabaja con socios que priorizan la energía limpia\" y que busca ayudar a las empresas eléctricas locales a sumar más energía limpia a la red en las regiones donde instala centros de datos.", "items": []},
-    {"type": "h2", "text": "Lo que dicen los expertos", "items": []},
-    {"type": "p", "text": "Monica Iyer, profesora de derecho internacional de los derechos humanos en la Georgia State University y exfuncionaria de la Oficina del Alto Comisionado de la ONU para los Derechos Humanos, dijo a la Wired que el mecanismo usado en esta denuncia se creó originalmente para registrar abusos cometidos por gobiernos. Según ella, el concepto de quién puede cometer una violación de derechos humanos se amplió desde la fundación de la ONU, en la década de 1940, hasta incluir a las empresas, y el cambio climático ha pasado a tratarse cada vez más como una cuestión de derechos humanos dentro de los mandatos de la ONU.", "items": []},
-    {"type": "p", "text": "Michael Gerrard, director del Sabin Center for Climate Change Law de la Universidad de Columbia, dijo a The Verge que la denuncia \"presenta un caso factual sólido y cita doctrinas importantes del derecho internacional\", aunque recordó que el Consejo de Derechos Humanos de la ONU no puede emitir decisiones vinculantes, solo dictámenes consultivos.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Lo que OpenAI divulga: la empresa no publica datos generales sobre sus emisiones de gases de efecto invernadero, a diferencia de Google y Microsoft, que asumieron compromisos alineados con el Acuerdo de París y publican informes de sostenibilidad, según The Verge.",
-      "Único dato público hasta ahora: OpenAI envió datos de emisiones de Alcance 1 y 2 (emisiones directas de la empresa y de la electricidad que compra) a los reguladores de California, para cumplir una ley estatal que entró en vigor en noviembre, según la Wired. La empresa no divulgó esas cifras a la prensa.",
-      "Quién presentó la denuncia: ClientEarth, grupo jurídico del Reino Unido, y Leitmotiv, centro de política digital de los Países Bajos.",
-      "Cuándo: la denuncia se presentó a inicios de diciembre de 2026, según ambas publicaciones."
-    ]}
+    {
+      "type": "p",
+      "text": "Las organizaciones ClientEarth, grupo jurídico del Reino Unido, y Leitmotiv, centro de política digital de los Países Bajos, presentaron ante el Consejo de Derechos Humanos de la ONU una denuncia contra OpenAI por el impacto climático de sus emisiones de gases de efecto invernadero, según la Wired y The Verge. La denuncia se envió al área de Procedimientos Especiales del Consejo, que reúne a expertos independientes encargados de investigar violaciones de derechos humanos.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El texto afirma que OpenAI \"no está tomando medidas adecuadas para prevenir o mitigar los daños a los derechos humanos\" vinculados al cambio climático provocado por sus actividades, según el fragmento citado por ambas publicaciones. Según las organizaciones, la posición de la empresa \"en el centro del boom de la IA\" y su papel en la cadena de suministro del sector le dan responsabilidad directa sobre sus emisiones.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Las estimaciones de emisiones difieren entre las fuentes",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Las dos publicaciones citan cifras distintas para las posibles emisiones de OpenAI hacia 2030: la Wired informa más de 127 millones de toneladas de CO2 equivalente, mientras que The Verge cita 115,78 millones de toneladas, ambas atribuyendo el cálculo a la modelización de Leitmotiv. En los dos casos, el volumen se compara con la suma de las emisiones anuales de Noruega e Irlanda.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La estimación considera no solo la electricidad que alimenta las operaciones de OpenAI, sino también la construcción de los centros de datos y la fabricación de componentes como las GPU (los procesadores usados para entrenar y ejecutar modelos de IA), según la Wired.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Qué puede generar la denuncia",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La denuncia no es vinculante y no obliga a OpenAI a presentarse ante ningún tribunal, según ambas publicaciones. Si el Consejo decide darle seguimiento al caso, podría enviar una carta a la empresa pidiendo más información sobre sus emisiones, de acuerdo con la Wired y The Verge. La abogada Natascha Hospedales, de ClientEarth, dijo a The Verge que una eventual respuesta del organismo de la ONU podría servir de base para futuras acciones legales contra empresas de IA.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "En un comunicado a ambas publicaciones, el portavoz de OpenAI Aaron McLear dijo que la empresa \"trabaja con socios que priorizan la energía limpia\" y que busca ayudar a las empresas eléctricas locales a sumar más energía limpia a la red en las regiones donde instala centros de datos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Lo que dicen los expertos",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Monica Iyer, profesora de derecho internacional de los derechos humanos en la Georgia State University y exfuncionaria de la Oficina del Alto Comisionado de la ONU para los Derechos Humanos, dijo a la Wired que el mecanismo usado en esta denuncia se creó originalmente para registrar abusos cometidos por gobiernos. Según ella, el concepto de quién puede cometer una violación de derechos humanos se amplió desde la fundación de la ONU, en la década de 1940, hasta incluir a las empresas, y el cambio climático ha pasado a tratarse cada vez más como una cuestión de derechos humanos dentro de los mandatos de la ONU.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Michael Gerrard, director del Sabin Center for Climate Change Law de la Universidad de Columbia, dijo a The Verge que la denuncia \"presenta un caso factual sólido y cita doctrinas importantes del derecho internacional\", aunque recordó que el Consejo de Derechos Humanos de la ONU no puede emitir decisiones vinculantes, solo dictámenes consultivos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Lo que OpenAI divulga: la empresa no publica datos generales sobre sus emisiones de gases de efecto invernadero, a diferencia de Google y Microsoft, que asumieron compromisos alineados con el Acuerdo de París y publican informes de sostenibilidad, según The Verge.",
+        "Único dato público hasta ahora: OpenAI envió datos de emisiones de Alcance 1 y 2 (emisiones directas de la empresa y de la electricidad que compra) a los reguladores de California, para cumplir una ley estatal que entró en vigor en noviembre, según la Wired. La empresa no divulgó esas cifras a la prensa.",
+        "Quién presentó la denuncia: ClientEarth, grupo jurídico del Reino Unido, y Leitmotiv, centro de política digital de los Países Bajos.",
+        "Cuándo: la denuncia se presentó a inicios de diciembre de 2026, según ambas publicaciones."
+      ]
+    }
   ],
   "image": {
     "query": "data center server racks with cooling pipes, industrial scale",
-    "alt": "Centro de datos con filas de servidores y tuberías de refrigeración, infraestructura ligada al consumo energético de la IA"
+    "alt": "Centro de datos con filas de servidores y tuberías de refrigeración, infraestructura ligada al consumo energético de la IA",
+    "path": "/assets/img/clientearth-leitmotiv-denuncia-onu-emisi-ed7afaa0.jpg",
+    "credit": "Kier in Sight Archives / Unsplash",
+    "author": "Kier in Sight Archives",
+    "author_url": "https://unsplash.com/@kierinsightarchives?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/cables-and-wires-on-display-panels-3Nwt6w-KU3E"
   },
   "sources": [
-    {"name": "Wired", "owner": "conde-nast", "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/", "title": "New Human Rights Complaint Targets OpenAI's Emissions"},
-    {"name": "The Verge", "owner": "vox-media", "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate", "title": "OpenAI slapped with a human rights complaint over its climate pollution"}
+    {
+      "name": "Wired",
+      "owner": "conde-nast",
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "title": "New Human Rights Complaint Targets OpenAI's Emissions"
+    },
+    {
+      "name": "The Verge",
+      "owner": "vox-media",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-04T21:46:23+00:00",
+  "updated_at": "2026-12-04T21:46:23+00:00"
 }

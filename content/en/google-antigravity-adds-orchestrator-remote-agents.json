@@ -7,36 +7,115 @@
   "meta_description": "Google Antigravity added Orchestrator, /swarm and Remote Agents, new features that coordinate its three Gemini 4 models during coding tasks, Google says.",
   "keyword": "Google Antigravity",
   "category": "modelos",
-  "tags": ["ai", "google", "antigravity", "gemini", "coding-agents"],
+  "tags": [
+    "ai",
+    "google",
+    "antigravity",
+    "gemini",
+    "coding-agents"
+  ],
   "body": [
-    {"type": "p", "text": "Google Antigravity, the AI coding tool built by Google DeepMind, has added three new agentic features: Orchestrator, /swarm and Remote Agents, according to a company announcement. The features were detailed in an interview with Varun Mohan, who leads Antigravity at Google DeepMind, published on Google's official blog.", "items": []},
-    {"type": "p", "text": "All three coordinate the Gemini 4 Neon, Hydrogen and Carbon models inside a single coding task, the company says. Previously, tools like this picked one model at the start of a task and locked the session to it, which broke down once task complexity shifted midway through, Mohan said.", "items": []},
-    {"type": "h2", "text": "How Orchestrator works", "items": []},
-    {"type": "p", "text": "Orchestrator dynamically switches between the Carbon and Hydrogen models inside the same task, according to the company. Carbon maps out the architecture of a problem and builds a plan, then hands it to Hydrogen to write code, update packages and run tests; Carbon steps back in if Hydrogen hits unexpected friction.", "items": []},
-    {"type": "p", "text": "On the Terminal-Bench 4.0 benchmark, Orchestrator reaches success rates close to Carbon alone while finishing tasks 19% faster and using 24% less quota, according to figures the company itself published.", "items": []},
-    {"type": "h2", "text": "Parallel agents and remote agents", "items": []},
-    {"type": "p", "text": "The /swarm feature coordinates a team of agents working in parallel, each in an isolated workspace so edits don't collide, the company says. Verifier agents run tests and challenge the changes made by the rest; developers can assign Carbon to lead architecture and verification while faster models handle routine edits.", "items": []},
-    {"type": "p", "text": "Remote Agents run independently in cloud virtual machines, letting a developer kick off a refactor or a new feature, close the laptop, and check progress later from a mobile or desktop browser, according to the company. On return, the developer finds passed tests and a pull request ready for review.", "items": []},
-    {"type": "p", "text": "Antigravity also gained a Plugin Marketplace, through which agents can pull context directly from more than 50 developer tools, cloud services and MCP servers (Model Context Protocol, a standard that lets an AI agent fetch information and take actions in other systems), the company says.", "items": []},
-    {"type": "h2", "text": "Why code needs to be designed for agents", "items": []},
-    {"type": "p", "text": "Mohan said an AI agent is only reliable when it gets fast feedback loops to verify its own work: fast, deterministic tests, clean compiler and lint signals (tools that flag syntax and style errors in code), isolated test environments, and clear repository context such as reusable guides and up-to-date specs. Without those pieces, an agent cannot catch and fix its own mistakes before a human opens the diff, he said.", "items": []},
-    {"type": "p", "text": "Mohan also said traditional coding benchmarks tend to be clean and self-contained, with one isolated bug and a pre-written test to grade the fix. Real production engineering, he said, involves implicit contracts outside the immediate code change, dependencies across different services, and performance trade-offs at scale. That is why internal use by Google's own staff, with more than 100,000 employees testing Antigravity on production repositories, became the main proving ground for the new features, according to the company.", "items": []},
-    {"type": "p", "text": "Mohan leads Antigravity after years spent building developer tools, according to the interview published by Google. He said he uses the tool himself to iterate on Antigravity's own development, including analyzing data about issues reported by users.", "items": []},
-    {"type": "h2", "text": "In practice", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Where to use it: the Antigravity desktop app, a command-line interface (CLI) and IDE extensions, per the company.",
-      "Who is using it: Google says more than 100,000 of its own employees use Antigravity and Gemini 4 daily across internal production repositories.",
-      "What changes: tools used to lock an entire session to one model chosen at the start; Orchestrator now switches models mid-task, the company says.",
-      "Who leads it: Varun Mohan, who heads Google Antigravity at Google DeepMind."
-    ]}
+    {
+      "type": "p",
+      "text": "Google Antigravity, the AI coding tool built by Google DeepMind, has added three new agentic features: Orchestrator, /swarm and Remote Agents, according to a company announcement. The features were detailed in an interview with Varun Mohan, who leads Antigravity at Google DeepMind, published on Google's official blog.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "All three coordinate the Gemini 4 Neon, Hydrogen and Carbon models inside a single coding task, the company says. Previously, tools like this picked one model at the start of a task and locked the session to it, which broke down once task complexity shifted midway through, Mohan said.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "How Orchestrator works",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Orchestrator dynamically switches between the Carbon and Hydrogen models inside the same task, according to the company. Carbon maps out the architecture of a problem and builds a plan, then hands it to Hydrogen to write code, update packages and run tests; Carbon steps back in if Hydrogen hits unexpected friction.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "On the Terminal-Bench 4.0 benchmark, Orchestrator reaches success rates close to Carbon alone while finishing tasks 19% faster and using 24% less quota, according to figures the company itself published.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Parallel agents and remote agents",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The /swarm feature coordinates a team of agents working in parallel, each in an isolated workspace so edits don't collide, the company says. Verifier agents run tests and challenge the changes made by the rest; developers can assign Carbon to lead architecture and verification while faster models handle routine edits.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Remote Agents run independently in cloud virtual machines, letting a developer kick off a refactor or a new feature, close the laptop, and check progress later from a mobile or desktop browser, according to the company. On return, the developer finds passed tests and a pull request ready for review.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Antigravity also gained a Plugin Marketplace, through which agents can pull context directly from more than 50 developer tools, cloud services and MCP servers (Model Context Protocol, a standard that lets an AI agent fetch information and take actions in other systems), the company says.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Why code needs to be designed for agents",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Mohan said an AI agent is only reliable when it gets fast feedback loops to verify its own work: fast, deterministic tests, clean compiler and lint signals (tools that flag syntax and style errors in code), isolated test environments, and clear repository context such as reusable guides and up-to-date specs. Without those pieces, an agent cannot catch and fix its own mistakes before a human opens the diff, he said.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Mohan also said traditional coding benchmarks tend to be clean and self-contained, with one isolated bug and a pre-written test to grade the fix. Real production engineering, he said, involves implicit contracts outside the immediate code change, dependencies across different services, and performance trade-offs at scale. That is why internal use by Google's own staff, with more than 100,000 employees testing Antigravity on production repositories, became the main proving ground for the new features, according to the company.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Mohan leads Antigravity after years spent building developer tools, according to the interview published by Google. He said he uses the tool himself to iterate on Antigravity's own development, including analyzing data about issues reported by users.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Where to use it: the Antigravity desktop app, a command-line interface (CLI) and IDE extensions, per the company.",
+        "Who is using it: Google says more than 100,000 of its own employees use Antigravity and Gemini 4 daily across internal production repositories.",
+        "What changes: tools used to lock an entire session to one model chosen at the start; Orchestrator now switches models mid-task, the company says.",
+        "Who leads it: Varun Mohan, who heads Google Antigravity at Google DeepMind."
+      ]
+    }
   ],
   "image": {
     "query": "software developer coding with multiple AI agent windows on screen",
-    "alt": "Developer working at a computer screen with multiple code windows open, representing parallel AI coding agents"
+    "alt": "Developer working at a computer screen with multiple code windows open, representing parallel AI coding agents",
+    "path": "/assets/img/google-antigravity-adds-orchestrator-rem-05e6c232.jpg",
+    "credit": "Jakub Żerdzicki / Unsplash",
+    "author": "Jakub Żerdzicki",
+    "author_url": "https://unsplash.com/@jakubzerdzicki?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/computer-screen-displaying-lines-of-code-n3ba57RKVNs"
   },
   "sources": [
-    {"name": "Google AI", "owner": "alphabet", "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/", "title": "How agents are reshaping software engineering"}
+    {
+      "name": "Google AI",
+      "owner": "alphabet",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "title": "How agents are reshaping software engineering"
+    }
   ],
   "fonte_unica": "anuncio_oficial",
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-04T21:46:23+00:00",
+  "updated_at": "2026-12-04T21:46:23+00:00"
 }
