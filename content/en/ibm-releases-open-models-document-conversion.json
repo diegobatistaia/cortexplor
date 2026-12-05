@@ -1,0 +1,43 @@
+{
+  "lang": "en",
+  "slug": "ibm-releases-open-models-document-conversion",
+  "story_id": "f79f7c941a11694f",
+  "title": "IBM releases open models that read whole documents at once",
+  "dek": "Granite Docling V2 turns full pages into structured documents, keeping tables, formulas and pictures intact, IBM says.",
+  "meta_description": "IBM released Granite Docling V2, two open AI models that turn full pages into structured documents in a single step, ready for search, RAG and AI agents.",
+  "keyword": "Granite Docling V2 IBM",
+  "category": "modelos",
+  "tags": ["ai", "ibm", "models", "open-source"],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {"type": "p", "text": "IBM released Granite Docling V2, two compact, open AI models that turn any page into a complete, structured document in a single step, according to a post from the company's Docling team published on the Hugging Face blog on November 30.", "items": []},
+    {"type": "p", "text": "The company says the models preserve the type, page position and reading order of every element in a document — headings, paragraphs, tables, formulas, code, lists and pictures — instead of flattening everything into plain text the way most conversion tools do, according to IBM.", "items": []},
+    {"type": "h2", "text": "Two sizes, one shared language", "items": []},
+    {"type": "p", "text": "Granite Docling V2 comes in two sizes: a 500-million-parameter model and a 2-billion-parameter model, according to IBM. The company says the 500-million model is faster than Granite Docling 258M, its own previous version, and that the new release follows SmolDocling and Granite Docling 258M.", "items": []},
+    {"type": "p", "text": "According to the company, the two new models set the accuracy-speed frontier across ten document conversion benchmarks: the 2-billion-parameter model is the most accurate in the family, while the 500-million model delivers close accuracy at a much higher speed.", "items": []},
+    {"type": "p", "text": "IBM says both models speak DocLang, an open document format developed by a working group founded by IBM, Nvidia, Red Hat, ABBYY and HumanSignal under LF AI & Data. According to the company, that means every element of a document — from a heading to a table — keeps its type and position in the output instead of being flattened into plain text.", "items": []},
+    {"type": "h2", "text": "From page to Markdown, HTML or JSON", "items": []},
+    {"type": "p", "text": "IBM says the output of Granite Docling V2 converts easily into Markdown, HTML or JSON using the Docling tool, formats ready to feed search systems, RAG (retrieval-augmented generation, where a model answers using documents it searches first) and AI agents. The company also says users can request just part of a page — its tables, formulas or text — instead of the whole page.", "items": []},
+    {"type": "p", "text": "According to the company, there are also \"Flash\" variants of both models — 2B Flash and 500M Flash — that deliver the same accuracy faster, and are already available in Docling for IBM watsonx and Docling for IBM watsonx Software.", "items": []},
+    {"type": "h2", "text": "Open license and where it runs", "items": []},
+    {"type": "p", "text": "IBM says both models are open under the Apache 2.0 license and run with the Hugging Face Transformers library, with vLLM for fast serving, with MLX-VLM on Apple silicon, and with the Docling tool itself. The company says developers can try the models in the Granite Docling V2 Playground, compare their performance in the Docling Benchmark Explorer, and read the full technical report, with more information available at docling.ai.", "items": []},
+    {"type": "h2", "text": "In practice", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Who can use it and where: any developer, through Hugging Face Transformers, vLLM, MLX-VLM or the Docling tool, according to IBM.",
+      "Since when: IBM says the models are available starting with the November 30 announcement.",
+      "Cost: the models are open under the Apache 2.0 license, with no licensing cost, according to the company.",
+      "What changes from the previous version: the 500-million-parameter model is faster than Granite Docling 258M, IBM's own earlier generation, while keeping close accuracy, according to the company.",
+      "Who is affected: developers building search, RAG and AI agent systems over documents with tables, formulas and pictures, the audience IBM says it targets with the release."
+    ]},
+    {"type": "p", "text": "The release lands amid intense competition among AI companies over models specialized in converting complex documents — with tables, formulas and pictures — into formats other AI systems can process.", "items": []},
+    {"type": "p", "text": "A conversion tool that flattens a page into plain text loses the shape of what it read: a table turns into a loose string of numbers, and a caption can no longer be told apart from a heading. Systems built for search, RAG or agents often need to know which number sits in which cell, or which line is a title rather than body text, to answer a question correctly — which is the gap IBM says Granite Docling V2 and the DocLang format are meant to close.", "items": []}
+  ],
+  "image": {
+    "query": "document scanning AI technology digital pages",
+    "alt": "Document pages being scanned and structured by an AI system"
+  },
+  "sources": [
+    {"name": "Hugging Face", "owner": "huggingface", "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models", "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"}
+  ],
+  "status": "draft"
+}
