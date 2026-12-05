@@ -1,0 +1,103 @@
+{
+  "slug": "anthropic-openai-speed-up-post-quantum-migration",
+  "lang": "en",
+  "date": "05 Dec 2026",
+  "no": 187,
+  "category": "Policy",
+  "kicker": "Policy · Anthropic and OpenAI",
+  "headline": "Anthropic and OpenAI speed up post-quantum migration",
+  "headline_hl": "post-quantum migration",
+  "dek": "The companies say testing found flaws in the math behind current cryptography.",
+  "image": {
+    "path": "assets/img/anthropic-openai-speed-up-post-quantum-m-09db69c2.jpg",
+    "credit": "FlyD / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "POST-QUANTUM<br>CRYPTO",
+  "sources": [
+    "Anthropic",
+    "OpenAI",
+    "The Verge",
+    "TechCrunch"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "The statement",
+    "body": [
+      "Anthropic and OpenAI said in a joint statement they found flaws in the math of some current cryptography (Anthropic, OpenAI).",
+      "The flaws surfaced while testing unreleased models."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "What they say",
+    "body": "The companies say the flaws always existed and AI only found them.",
+    "points": [
+      {
+        "h": "Standards",
+        "t": "They say NIST's post-quantum standards are not affected (OpenAI)."
+      },
+      {
+        "h": "Risk",
+        "t": "They say there is no immediate threat to the public (Anthropic)."
+      },
+      {
+        "h": "Government",
+        "t": "They say they alerted the US government promptly (Anthropic)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "The new deadline",
+    "body": [
+      "The companies say they moved their migration to the first half of 2027 (Anthropic, OpenAI).",
+      "Critical systems migrate before the rest."
+    ],
+    "stat": {
+      "big": "2027",
+      "cap": "new migration deadline, the company says (OpenAI)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Method",
+        "t": "The companies say they will not publish the method (Anthropic)."
+      },
+      {
+        "h": "Harvesting",
+        "t": "The NSA cited data collection to decrypt later (The Verge)."
+      },
+      {
+        "h": "Rumor",
+        "t": "A Cloudflare chief cited RSA, then deleted the post (TechCrunch)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Anthropic and OpenAI are speeding up the shift to post-quantum cryptography after testing found flaws in today's math.",
+    "body": [
+      "According to the companies' joint statement, the flaws surfaced in tests of unreleased models and have always existed: AI only found them. They say NIST's post-quantum standards are not affected and there is no immediate threat to the public.",
+      "Both say they alerted the US government and moved their own migration to the first half of 2027, with critical systems first. According to The Verge, the NSA noted bad actors are already collecting data to decrypt later. The companies will not publish the method. Full story at the link in bio."
+    ],
+    "cta_variant": "A",
+    "cta": "Should AI labs hunt for flaws in the cryptography we all rely on?",
+    "hashtags": [
+      "#cortexplor",
+      "#cryptography",
+      "#anthropic",
+      "#openai"
+    ]
+  },
+  "alt": [
+    "Slide 1: cover about Anthropic, OpenAI and post-quantum cryptography",
+    "Slide 2: the joint statement",
+    "Slide 3: what the companies say",
+    "Slide 4: the new migration deadline",
+    "Slide 5: method, data harvesting and a rumor",
+    "Slide 6: sources Anthropic, OpenAI, The Verge and TechCrunch"
+  ]
+}
