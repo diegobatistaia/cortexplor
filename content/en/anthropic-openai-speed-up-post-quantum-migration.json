@@ -1,0 +1,110 @@
+{
+  "lang": "en",
+  "slug": "anthropic-openai-speed-up-post-quantum-migration",
+  "story_id": "01942a43e62f0237",
+  "title": "Anthropic and OpenAI rush to migrate past weak internet cryptography",
+  "dek": "The companies say testing of unreleased models turned up flaws in the math behind current internet cryptography, and moved their own migration deadline up to 2027.",
+  "meta_description": "Anthropic and OpenAI found flaws in the math behind today's internet cryptography, and moved their own migration to post-quantum standards up to 2027.",
+  "keyword": "post-quantum cryptography",
+  "category": "politica",
+  "tags": [
+    "ai",
+    "anthropic",
+    "openai",
+    "cryptography",
+    "security"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Researchers at Anthropic and OpenAI separately found weaknesses in the math underlying some of the cryptography that protects the internet today, the two companies said in a joint statement published Saturday. The discoveries happened in recent months, while the companies were testing unreleased models.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to the statement, the weaknesses sit in the underlying mathematics of current cryptographic systems and \"have always existed\" — they were not created by AI, only found by it. Both companies say the findings do not affect the post-quantum standards set by NIST, the US standards body, and are not an immediate threat to the public.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Post-quantum cryptography is the set of algorithms designed to resist attacks from future quantum computers, which do not yet exist at a scale capable of breaking today's encryption. Anthropic and OpenAI say the new standards rely on different mathematical principles and do not share the weaknesses just found.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The companies say they promptly reported the weaknesses to the US government and consulted with officials on what to disclose and when. The National Security Agency had already referred to these discoveries in a December 2 announcement calling on industry to speed up the transition to post-quantum standards.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "In response, Anthropic and OpenAI say they are moving up their own migration: a timeline previously measured in several years now ends in the first half of 2027, with systems considered critical migrating earlier than the rest. The companies say they have also restricted access to details of the discovery, tightened security around their most capable models, and will not publish the method used to find the flaws or the exact discovery timeline.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to The Verge, the NSA noted that bad actors likely are already collecting encrypted data today with the intention of decrypting it later, once the necessary technology exists — a practice known in the security industry as \"harvest now, decrypt later.\"",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Speculation about which systems could be vulnerable rattled markets before the companies' own statement went out. According to TechCrunch, Cloudflare chief executive Matthew Prince suggested on social media that people should assume \"anything that uses RSA or Elliptic Curve cryptography\" — the two most common forms of public-key encryption on the internet — could be affected, then deleted the post. The speculation, per the outlet, helped trigger a sell-off in cryptocurrency prices as traders worried about an AI-driven threat to digital security. Neither Anthropic nor OpenAI has confirmed whether RSA or Elliptic Curve cryptography are among the systems affected.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to the statement, Anthropic and OpenAI test their own models' ability to break cryptographic systems before releasing them to the public, and it was during that process that the current flaws surfaced. The companies say finding a weakness early gives defenders time to prepare, and that a cryptographic system only earns trust by surviving repeated attempts to break it.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The companies also say the discovery is unrelated to Anthropic's recent papers on lattice cryptography, a separate line of research tied to the post-quantum standards themselves. According to the statement, Turing Award-winning cryptographer Shafi Goldwasser wrote this week that slowing down legitimate research on the subject will not stop other countries from reaching the same discoveries on their own — an argument the two companies cite to justify why they keep testing their own models for weaknesses.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who is affected: users and companies that rely on the cryptographic systems currently protecting the internet; the companies have not detailed the exact scope of the problem.",
+        "What changes: Anthropic and OpenAI's migration to post-quantum cryptography, previously planned for several years out, now ends in the first half of 2027, with critical systems migrating earlier.",
+        "Since when: the weaknesses were found \"in recent months,\" according to the companies, and the joint statement went out on December 5, 2026.",
+        "What is still unconfirmed: the method used to find the flaws, the exact discovery timeline, and which specific cryptographic systems, such as RSA, are vulnerable."
+      ]
+    }
+  ],
+  "image": {
+    "query": "cryptography lock digital security",
+    "alt": "Digital padlock representing internet encryption"
+  },
+  "sources": [
+    {
+      "name": "Anthropic",
+      "owner": "anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+    },
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+    },
+    {
+      "name": "The Verge",
+      "owner": "vox-media",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "title": "OpenAI and Anthropic found 'weaknesses' in internet cryptography"
+    },
+    {
+      "name": "TechCrunch",
+      "owner": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'"
+    }
+  ],
+  "status": "draft"
+}
