@@ -7,40 +7,130 @@
   "meta_description": "Google lanza un ajuste que mantiene activo el historial de Búsqueda, Maps y Shopping sin usar la actividad futura para entrenar modelos de IA, según la empresa.",
   "keyword": "historial de búsqueda entrenamiento de IA",
   "category": "aplicacoes",
-  "tags": ["ia", "google", "privacidad", "busqueda"],
+  "tags": [
+    "ia",
+    "google",
+    "privacidad",
+    "busqueda"
+  ],
   "fonte_unica": "anuncio_oficial",
   "body": [
-    {"type": "p", "text": "Google anunció un nuevo ajuste que separa el historial de actividad en Búsqueda, Maps y Shopping del uso de esos datos para entrenar modelos de inteligencia artificial generativa, según un comunicado publicado en el blog oficial de la empresa el 30 de noviembre.", "items": []},
-    {"type": "p", "text": "La empresa llama a la función control del Historial de Servicios de Búsqueda (Search Services History). Con él, los usuarios pueden mantener ese historial activado y, al mismo tiempo, elegir que su actividad futura no se use para entrenar modelos generativos, según Google.", "items": []},
-    {"type": "p", "text": "Hasta ahora, mantener el historial activo y permitir que esos datos entrenaran modelos de IA formaban parte del mismo interruptor, según la propia descripción de la empresa sobre la novedad. El cambio separa las dos cosas: se puede mantener el historial que alimenta funciones como sugerencias de búsqueda y el recuerdo de lugares visitados en Maps, sin que esa misma actividad futura también alimente el entrenamiento de los modelos.", "items": []},
-    {"type": "h2", "text": "Cómo funciona el nuevo control", "items": []},
-    {"type": "p", "text": "Según la empresa, el ajuste cubre la actividad dentro de lo que llama Servicios de Búsqueda: Google Búsqueda, Google Maps y Google Shopping. Google dice que el nuevo control aparece en la página de Historial de Servicios de Búsqueda, dentro de la configuración de la Cuenta de Google, donde el usuario puede revisarlo y ajustarlo.", "items": []},
-    {"type": "p", "text": "El anuncio no especifica si la actividad registrada antes del cambio también queda fuera del entrenamiento, o solo la actividad registrada después de que el usuario desactive la opción. El texto de Google habla solo de \"actividad futura\", sin referirse a la retroactividad.", "items": []},
-    {"type": "h2", "text": "Despliegue global, sin fechas por país", "items": []},
-    {"type": "p", "text": "Google informó que el nuevo control \"se implementará globalmente en los próximos meses\", sin mencionar países específicos ni un cronograma de disponibilidad. La empresa tampoco dijo si la función llega al mismo tiempo a cuentas personales y a cuentas de Google Workspace.", "items": []},
-    {"type": "h2", "text": "Por qué importa la separación", "items": []},
-    {"type": "p", "text": "El historial de actividad en Búsqueda, Maps y Shopping sirve, según la propia Google, para personalizar resultados: sugerencias de búsqueda más relevantes, memoria de lugares visitados en Maps, retomar listas de compras en Shopping. Antes de esta actualización, desactivar el uso de esos datos para entrenar IA también significaba perder esa personalización, porque ambas cosas dependían del mismo historial.", "items": []},
-    {"type": "p", "text": "Con el nuevo control, el usuario responde dos preguntas por separado en vez de una sola: si quiere mantener la personalización basada en el historial, y si quiere que esa misma actividad también alimente el entrenamiento de los modelos generativos de Google. Un único interruptor que antes decidía las dos cosas ahora decide solo una.", "items": []},
-    {"type": "h2", "text": "Lo que el comunicado no dice", "items": []},
-    {"type": "p", "text": "El texto de Google no detalla qué modelos de IA generativa se ven afectados por el ajuste, ni si el cambio también aplica a los datos recopilados antes del lanzamiento del nuevo control. La empresa tampoco dio un cronograma país por país, ni dijo si las cuentas personales o las de Workspace reciben la función primero.", "items": []},
-    {"type": "p", "text": "Tampoco hay, en el anuncio, ninguna estimación de cuántos usuarios ya adoptaron o adoptarán la nueva opción, ni comparación con controles similares de la competencia. Google se limita a describir qué hace el ajuste y dónde encontrarlo.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quién puede usarlo: cualquier usuario con Cuenta de Google que use Búsqueda, Maps o Shopping, según el comunicado.",
-      "Dónde está: en la página de Historial de Servicios de Búsqueda, dentro de la configuración de la Cuenta de Google.",
-      "Desde cuándo: Google dice que el despliegue es global y gradual, \"en los próximos meses\", sin fecha exacta.",
-      "Cuánto cuesta: es un ajuste de configuración, sin costo, dentro de productos de Google que ya son gratuitos.",
-      "Qué cambia: mantener el historial activo y dejarlo entrenar IA eran la misma opción; ahora son dos opciones separadas."
-    ]},
-    {"type": "p", "text": "El anuncio llega en un momento de creciente escrutinio sobre cómo las grandes empresas de tecnología usan los datos de actividad de los usuarios para entrenar sus modelos de inteligencia artificial generativa, un debate que ha llevado a reguladores y usuarios a exigir más transparencia a las plataformas.", "items": []},
-    {"type": "p", "text": "Para quienes usan Búsqueda, Maps o Shopping a diario, el efecto práctico es que desactivar el entrenamiento de IA ya no obliga a renunciar a la personalización. Quien quiera que Maps siga recordando los lugares visitados, o que Búsqueda siga ajustando sus sugerencias, ya no tiene que aceptar que esa misma actividad también sirva para entrenar modelos generativos, según cómo Google describe el nuevo control.", "items": []}
+    {
+      "type": "p",
+      "text": "Google anunció un nuevo ajuste que separa el historial de actividad en Búsqueda, Maps y Shopping del uso de esos datos para entrenar modelos de inteligencia artificial generativa, según un comunicado publicado en el blog oficial de la empresa el 30 de noviembre.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La empresa llama a la función control del Historial de Servicios de Búsqueda (Search Services History). Con él, los usuarios pueden mantener ese historial activado y, al mismo tiempo, elegir que su actividad futura no se use para entrenar modelos generativos, según Google.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Hasta ahora, mantener el historial activo y permitir que esos datos entrenaran modelos de IA formaban parte del mismo interruptor, según la propia descripción de la empresa sobre la novedad. El cambio separa las dos cosas: se puede mantener el historial que alimenta funciones como sugerencias de búsqueda y el recuerdo de lugares visitados en Maps, sin que esa misma actividad futura también alimente el entrenamiento de los modelos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Cómo funciona el nuevo control",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según la empresa, el ajuste cubre la actividad dentro de lo que llama Servicios de Búsqueda: Google Búsqueda, Google Maps y Google Shopping. Google dice que el nuevo control aparece en la página de Historial de Servicios de Búsqueda, dentro de la configuración de la Cuenta de Google, donde el usuario puede revisarlo y ajustarlo.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El anuncio no especifica si la actividad registrada antes del cambio también queda fuera del entrenamiento, o solo la actividad registrada después de que el usuario desactive la opción. El texto de Google habla solo de \"actividad futura\", sin referirse a la retroactividad.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Despliegue global, sin fechas por país",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google informó que el nuevo control \"se implementará globalmente en los próximos meses\", sin mencionar países específicos ni un cronograma de disponibilidad. La empresa tampoco dijo si la función llega al mismo tiempo a cuentas personales y a cuentas de Google Workspace.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Por qué importa la separación",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El historial de actividad en Búsqueda, Maps y Shopping sirve, según la propia Google, para personalizar resultados: sugerencias de búsqueda más relevantes, memoria de lugares visitados en Maps, retomar listas de compras en Shopping. Antes de esta actualización, desactivar el uso de esos datos para entrenar IA también significaba perder esa personalización, porque ambas cosas dependían del mismo historial.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Con el nuevo control, el usuario responde dos preguntas por separado en vez de una sola: si quiere mantener la personalización basada en el historial, y si quiere que esa misma actividad también alimente el entrenamiento de los modelos generativos de Google. Un único interruptor que antes decidía las dos cosas ahora decide solo una.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Lo que el comunicado no dice",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El texto de Google no detalla qué modelos de IA generativa se ven afectados por el ajuste, ni si el cambio también aplica a los datos recopilados antes del lanzamiento del nuevo control. La empresa tampoco dio un cronograma país por país, ni dijo si las cuentas personales o las de Workspace reciben la función primero.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Tampoco hay, en el anuncio, ninguna estimación de cuántos usuarios ya adoptaron o adoptarán la nueva opción, ni comparación con controles similares de la competencia. Google se limita a describir qué hace el ajuste y dónde encontrarlo.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién puede usarlo: cualquier usuario con Cuenta de Google que use Búsqueda, Maps o Shopping, según el comunicado.",
+        "Dónde está: en la página de Historial de Servicios de Búsqueda, dentro de la configuración de la Cuenta de Google.",
+        "Desde cuándo: Google dice que el despliegue es global y gradual, \"en los próximos meses\", sin fecha exacta.",
+        "Cuánto cuesta: es un ajuste de configuración, sin costo, dentro de productos de Google que ya son gratuitos.",
+        "Qué cambia: mantener el historial activo y dejarlo entrenar IA eran la misma opción; ahora son dos opciones separadas."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "El anuncio llega en un momento de creciente escrutinio sobre cómo las grandes empresas de tecnología usan los datos de actividad de los usuarios para entrenar sus modelos de inteligencia artificial generativa, un debate que ha llevado a reguladores y usuarios a exigir más transparencia a las plataformas.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para quienes usan Búsqueda, Maps o Shopping a diario, el efecto práctico es que desactivar el entrenamiento de IA ya no obliga a renunciar a la personalización. Quien quiera que Maps siga recordando los lugares visitados, o que Búsqueda siga ajustando sus sugerencias, ya no tiene que aceptar que esa misma actividad también sirva para entrenar modelos generativos, según cómo Google describe el nuevo control.",
+      "items": []
+    }
   ],
   "image": {
     "query": "google search settings privacy smartphone",
-    "alt": "Persona ajustando las opciones de privacidad de búsqueda en un smartphone"
+    "alt": "Persona ajustando las opciones de privacidad de búsqueda en un smartphone",
+    "path": "/assets/img/google-separa-historial-busqueda-entrena-9e613442.jpg",
+    "credit": "Vanja Matijevic / Unsplash",
+    "author": "Vanja Matijevic",
+    "author_url": "https://unsplash.com/@vanjamphotos?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-box-with-a-cell-phone-inside-of-it-ZBmRVj0MvS8"
   },
   "sources": [
-    {"name": "Google AI", "owner": "alphabet", "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/", "title": "We're rolling out a new model training control for Search Services History."}
+    {
+      "name": "Google AI",
+      "owner": "alphabet",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "title": "We're rolling out a new model training control for Search Services History."
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-05T15:49:11+00:00",
+  "updated_at": "2026-12-05T15:49:11+00:00"
 }
