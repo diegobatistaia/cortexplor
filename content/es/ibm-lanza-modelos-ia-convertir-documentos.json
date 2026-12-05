@@ -1,0 +1,43 @@
+{
+  "lang": "es",
+  "slug": "ibm-lanza-modelos-ia-convertir-documentos",
+  "story_id": "f79f7c941a11694f",
+  "title": "IBM lanza modelos abiertos que leen documentos completos",
+  "dek": "Granite Docling V2 convierte páginas completas en documentos estructurados, conservando tablas, fórmulas e imágenes, según IBM.",
+  "meta_description": "IBM lanzó Granite Docling V2, dos modelos abiertos de IA que convierten páginas completas en documentos estructurados, listos para búsqueda, RAG y agentes.",
+  "keyword": "Granite Docling V2 IBM",
+  "category": "modelos",
+  "tags": ["ia", "ibm", "modelos", "codigo-abierto"],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {"type": "p", "text": "IBM lanzó Granite Docling V2, dos modelos de inteligencia artificial compactos y abiertos que convierten cualquier página en un documento completo y estructurado en un solo paso, según un comunicado del equipo Docling de la empresa publicado en el blog de Hugging Face el 30 de noviembre.", "items": []},
+    {"type": "p", "text": "La empresa afirma que los modelos conservan el tipo, la posición en la página y el orden de lectura de cada elemento de un documento —títulos, párrafos, tablas, fórmulas, código, listas e imágenes— en lugar de convertir todo en texto corrido, como hacen la mayoría de las herramientas de conversión, según IBM.", "items": []},
+    {"type": "h2", "text": "Dos tamaños, un mismo lenguaje", "items": []},
+    {"type": "p", "text": "Granite Docling V2 viene en dos tamaños: un modelo de 500 millones de parámetros y otro de 2.000 millones, según IBM. La empresa dice que el modelo de 500 millones es más rápido que Granite Docling 258M, su versión anterior, y que el nuevo lanzamiento continúa a SmolDocling y Granite Docling 258M.", "items": []},
+    {"type": "p", "text": "Según la empresa, los dos modelos nuevos marcan la frontera entre precisión y velocidad en diez benchmarks de conversión de documentos: el modelo de 2.000 millones de parámetros es el más preciso de la familia, mientras que el de 500 millones ofrece una precisión cercana a mucha mayor velocidad.", "items": []},
+    {"type": "p", "text": "IBM afirma que ambos modelos usan DocLang, un formato abierto de documentos desarrollado por un grupo de trabajo fundado por IBM, Nvidia, Red Hat, ABBYY y HumanSignal bajo LF AI & Data. Según la empresa, esto significa que cada elemento del documento —de un título a una tabla— conserva su tipo y su posición en la salida, en lugar de quedar reducido a texto simple.", "items": []},
+    {"type": "h2", "text": "De la página a Markdown, HTML o JSON", "items": []},
+    {"type": "p", "text": "IBM dice que la salida de Granite Docling V2 se convierte fácilmente a Markdown, HTML o JSON usando la herramienta Docling, formatos listos para alimentar sistemas de búsqueda, RAG (generación de respuestas apoyada en documentos que el modelo busca primero) y agentes de IA. La empresa también afirma que se puede pedir solo una parte de una página —las tablas, las fórmulas o el texto— en lugar de la página completa.", "items": []},
+    {"type": "p", "text": "Según la empresa, también existen variantes \"Flash\" de ambos modelos —2B Flash y 500M Flash— que ofrecen la misma precisión en menos tiempo y ya están disponibles en Docling para IBM watsonx y en Docling para IBM watsonx Software.", "items": []},
+    {"type": "h2", "text": "Licencia abierta y dónde se ejecuta", "items": []},
+    {"type": "p", "text": "IBM afirma que los dos modelos son abiertos bajo licencia Apache 2.0 y se ejecutan con la biblioteca Hugging Face Transformers, con vLLM para servirlos en producción, con MLX-VLM en chips Apple Silicon, y con la propia herramienta Docling. La empresa dice que es posible probar los modelos en el Granite Docling V2 Playground, comparar su rendimiento en el Docling Benchmark Explorer y leer el informe técnico completo, con más información disponible en docling.ai.", "items": []},
+    {"type": "h2", "text": "En la práctica", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Quién puede usarlo y dónde: cualquier desarrollador, mediante Hugging Face Transformers, vLLM, MLX-VLM o la herramienta Docling, según IBM.",
+      "Desde cuándo: IBM dice que los modelos están disponibles desde el anuncio del 30 de noviembre.",
+      "Cuánto cuesta: los modelos son abiertos bajo licencia Apache 2.0, sin costo de licenciamiento, según la empresa.",
+      "Qué cambia respecto a la versión anterior: el modelo de 500 millones de parámetros es más rápido que Granite Docling 258M, la generación anterior de la propia IBM, manteniendo una precisión cercana, según la empresa.",
+      "Quién se ve afectado: desarrolladores que construyen sistemas de búsqueda, RAG y agentes de IA sobre documentos con tablas, fórmulas e imágenes, el público que IBM dice buscar con este lanzamiento."
+    ]},
+    {"type": "p", "text": "El lanzamiento llega en un momento de fuerte competencia entre empresas de IA por modelos especializados en convertir documentos complejos —con tablas, fórmulas e imágenes— en formatos que otros sistemas de inteligencia artificial pueden procesar.", "items": []},
+    {"type": "p", "text": "Una herramienta de conversión que reduce una página a texto simple pierde la forma de lo que leyó: una tabla se convierte en una cadena suelta de números, y una leyenda ya no se distingue de un título. Los sistemas de búsqueda, RAG o agentes suelen necesitar saber qué número está en qué celda, o qué línea es un título y no cuerpo de texto, para responder bien una pregunta, la brecha que IBM dice que Granite Docling V2 y el formato DocLang buscan cerrar.", "items": []}
+  ],
+  "image": {
+    "query": "document scanning AI technology digital pages",
+    "alt": "Páginas de un documento siendo escaneadas y estructuradas por un sistema de IA"
+  },
+  "sources": [
+    {"name": "Hugging Face", "owner": "huggingface", "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models", "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion"}
+  ],
+  "status": "draft"
+}

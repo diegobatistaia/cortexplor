@@ -1,0 +1,46 @@
+{
+  "lang": "en",
+  "slug": "google-decouples-search-history-ai-training",
+  "story_id": "d3b5029896613913",
+  "title": "Google decouples search history from its AI model training",
+  "dek": "A new setting lets users keep Search, Maps and Shopping history on without that activity training generative AI models, the company says.",
+  "meta_description": "Google is rolling out a new setting that keeps Search, Maps and Shopping history active while opting all future activity out of AI model training, it says.",
+  "keyword": "Google search history AI training",
+  "category": "aplicacoes",
+  "tags": ["ai", "google", "privacy", "search"],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {"type": "p", "text": "Google announced a new setting that separates activity history in Search, Maps and Shopping from the use of that data to train generative AI models, according to a post on the company's official blog on November 30.", "items": []},
+    {"type": "p", "text": "The company calls the feature a control for Search Services History. With it, users can keep that history turned on and, at the same time, choose to stop their future activity from being used to train generative models, Google says.", "items": []},
+    {"type": "p", "text": "Until now, keeping activity history on and allowing that data to train AI were tied to the same toggle, according to the company's own description of the update. The change separates the two: users can keep the history that powers features like search suggestions and Maps trip memory, without that same future activity also feeding model training.", "items": []},
+    {"type": "h2", "text": "How the new control works", "items": []},
+    {"type": "p", "text": "Google says the setting covers what it calls Search services: Google Search, Google Maps and Google Shopping. The company says the control appears on the Search Services History page inside Google Account settings, where users can review and adjust it.", "items": []},
+    {"type": "p", "text": "The announcement does not specify whether activity recorded before the change is also excluded from training, or only activity logged after a user turns the option off. Google's text refers only to \"future activity,\" without addressing retroactivity.", "items": []},
+    {"type": "h2", "text": "A global rollout with no fixed dates", "items": []},
+    {"type": "p", "text": "Google said the new control \"will be rolling out globally over the coming months,\" without naming specific countries or a release schedule. The company also did not say whether the feature reaches personal accounts and Google Workspace accounts at the same time.", "items": []},
+    {"type": "h2", "text": "Why the split matters", "items": []},
+    {"type": "p", "text": "Activity history in Search, Maps and Shopping powers personalization, by Google's own account: more relevant search suggestions, memory of places visited on Maps, resuming shopping lists. Before this update, opting out of AI training also meant losing that personalization, because both depended on the same history setting.", "items": []},
+    {"type": "p", "text": "With the new control, users answer two separate questions instead of one: whether to keep history-based personalization, and whether that same activity should also feed the training of Google's generative models. A single switch that used to decide both now decides only one.", "items": []},
+    {"type": "h2", "text": "What the announcement leaves out", "items": []},
+    {"type": "p", "text": "Google's post does not say which generative AI models are affected by the setting, or whether the change applies to data already collected before the control launched. The company also gave no country-by-country timeline, and did not say whether personal or Workspace accounts get the feature first.", "items": []},
+    {"type": "p", "text": "There is no estimate, in the announcement, of how many users have adopted or are expected to adopt the new option, and no comparison with similar controls offered by competitors. Google limits itself to describing what the setting does and where to find it.", "items": []},
+    {"type": "h2", "text": "In practice", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Who can use it: any Google Account user with activity in Search, Maps or Shopping, according to the announcement.",
+      "Where to find it: the Search Services History page inside Google Account settings.",
+      "Since when: Google says the rollout is global and gradual, \"over the coming months,\" with no exact date.",
+      "Cost: a settings change inside already free Google products, with no associated cost.",
+      "What changes: keeping history on and letting it train AI used to be one choice; now they are two separate ones."
+    ]},
+    {"type": "p", "text": "The announcement lands amid growing scrutiny of how large technology companies use user activity data to train their generative AI models, a debate that has pushed regulators and users to demand more transparency from platforms.", "items": []},
+    {"type": "p", "text": "For users who rely on Search, Maps or Shopping daily, the practical effect is that turning off AI training no longer forces a trade-off against personalization. Someone who wants Maps to keep remembering visited places, or Search to keep refining suggestions, no longer has to accept that the same activity will also be used to train generative models, according to how Google describes the new control.", "items": []}
+  ],
+  "image": {
+    "query": "google search settings privacy smartphone",
+    "alt": "Person adjusting search privacy settings on a smartphone screen"
+  },
+  "sources": [
+    {"name": "Google AI", "owner": "alphabet", "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/", "title": "We're rolling out a new model training control for Search Services History."}
+  ],
+  "status": "draft"
+}
