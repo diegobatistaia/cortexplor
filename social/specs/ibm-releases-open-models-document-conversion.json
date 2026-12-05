@@ -1,0 +1,100 @@
+{
+  "slug": "ibm-releases-open-models-document-conversion",
+  "lang": "en",
+  "date": "05 Dec 2026",
+  "no": 186,
+  "category": "Models",
+  "kicker": "Models · IBM",
+  "headline": "IBM releases open models that read whole documents",
+  "headline_hl": "open models",
+  "dek": "IBM says Granite Docling V2 turns pages into structured documents.",
+  "image": {
+    "path": "assets/img/ibm-releases-open-models-document-conver-6908d6be.jpg",
+    "credit": "Adi Goldstein / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "GRANITE<br>DOCLING V2",
+  "sources": [
+    "Hugging Face"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "The release",
+    "body": [
+      "IBM released Granite Docling V2, two compact, open AI models (Hugging Face).",
+      "They turn a page into a structured document in a single step."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "What they preserve",
+    "body": "The company says every element keeps its type, position and reading order.",
+    "points": [
+      {
+        "h": "Elements",
+        "t": "Headings, tables, formulas, code and pictures, IBM says (Hugging Face)."
+      },
+      {
+        "h": "Output",
+        "t": "It converts to Markdown, HTML or JSON, IBM says (Hugging Face)."
+      },
+      {
+        "h": "Partial",
+        "t": "Users can ask for just tables or formulas, IBM says (Hugging Face)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "Two sizes",
+    "body": [
+      "The larger model is the most accurate and the smaller is faster, IBM says (Hugging Face).",
+      "The company says both lead across ten conversion benchmarks."
+    ],
+    "stat": {
+      "big": "500M",
+      "cap": "parameters in the smaller model (Hugging Face)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "License",
+        "t": "The models are open under the Apache 2.0 license (Hugging Face)."
+      },
+      {
+        "h": "Running",
+        "t": "They run with Transformers, vLLM and MLX-VLM (Hugging Face)."
+      },
+      {
+        "h": "Flash",
+        "t": "Flash variants deliver the same accuracy faster (Hugging Face)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "IBM released Granite Docling V2, two open models that turn whole pages into structured documents.",
+    "body": [
+      "According to IBM's own post, the models preserve the type, position and reading order of headings, tables, formulas, code and pictures instead of flattening everything into plain text. The output converts to Markdown, HTML or JSON, ready for search systems, RAG and AI agents.",
+      "IBM says the larger model is the most accurate, the smaller one is much faster, and both are open under the Apache 2.0 license. The company says they lead the accuracy-speed frontier across ten conversion benchmarks. All figures come from IBM itself. Full story at the link in bio."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#ibm",
+      "#docling",
+      "#opensource"
+    ]
+  },
+  "alt": [
+    "Slide 1: cover about IBM's open document models",
+    "Slide 2: the Granite Docling V2 release",
+    "Slide 3: what the models preserve",
+    "Slide 4: the two sizes and the benchmarks",
+    "Slide 5: license, running and Flash variants",
+    "Slide 6: source Hugging Face"
+  ]
+}
