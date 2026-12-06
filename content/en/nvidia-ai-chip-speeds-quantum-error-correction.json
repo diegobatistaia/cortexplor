@@ -1,0 +1,98 @@
+{
+  "lang": "en",
+  "slug": "nvidia-ai-chip-speeds-quantum-error-correction",
+  "story_id": "70fe35aacc8bcc98",
+  "title": "NVIDIA Repurposes AI Inference Chip to Fix Quantum Errors",
+  "dek": "Groq 3 LPX, built for AI inference, now decodes quantum computing errors with up to 5x accuracy and nearly 14x speed, NVIDIA says.",
+  "meta_description": "NVIDIA says its Groq 3 LPX chip speeds up quantum error correction, cutting the physical qubits needed for useful quantum computing by over 20%, it says.",
+  "keyword": "NVIDIA Groq 3 LPX quantum computing",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "nvidia",
+    "quantum-computing",
+    "hardware"
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {
+      "type": "p",
+      "text": "NVIDIA says it has found a new way to speed up error correction in quantum computers using Groq 3 LPX, a chip originally built for AI inference — the stage where an already-trained model answers a request. According to the company, the system runs quantum error-correction decoding algorithms with up to 5 times higher accuracy and nearly 14 times faster performance than previous approaches.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Quantum computers rely on qubits, the basic units of quantum processing, which are fragile and prone to errors. Fixing those errors means decoding error signals and applying the right correction within microseconds — a task NVIDIA calls one of the industry's central bottlenecks. The company says fault-tolerant quantum computers will need anywhere from tens of thousands to millions of physical qubits, the noisy hardware components, to run reliably.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to NVIDIA, using Groq 3 LPX for this decoding cuts the number of physical qubits needed for useful quantum applications by more than 20%, which the company says speeds progress toward the U.S. government's Quantum Genesis goal of building scientifically relevant quantum computers by 2028. NVIDIA adds that the chip's programming flexibility lets researchers adopt new error-correction techniques through software updates instead of redesigning hardware, lowering cost and raising productivity, the company says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Speaking at NVIDIA's own GTC Washington, D.C. event, Sam Stanwyck, the company's director of quantum products, said LPX outperformed field-programmable gate arrays — the programmable chips previously used for this task — in tests on the Gross code and the surface code, two different approaches to quantum error correction. Stanwyck said today's typical quantum computer error rate is roughly one failure for every thousand operations.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "NVIDIA says software updates to its CUDA-Q QEC package, the company's quantum error-correction software, delivered six times the decoding throughput on the same Blackwell GPU compared with the leading alternative tested in the Gross-code benchmark. The company says the effort also draws on other in-house tools: TCBP-JOBS, which it says accelerates decoding by up to 13,000 times over alternatives, and GPU-accelerated Relay-BP decoders, which NVIDIA says are 15 times faster than other implementations.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "NVIDIA says Quantum Machines connected its OPX1000 quantum controller to CUDA-Q QEC decoders through NVQLink, NVIDIA's own reference architecture for linking quantum hardware to accelerated computing, enabling real-time error correction at the speed large-scale quantum systems require. The company adds that Quantinuum demonstrated real-time, GPU-accelerated decoding on its own Helios quantum processor, also using NVQLink.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to NVIDIA, Infleqtion will host a neutral-atom quantum computer at the NVIDIA Accelerated Quantum Research Center, the company's own research facility, connecting its Sqale system to a GB200 NVL72 supercomputer via NVQLink. IonQ had previously announced, per NVIDIA, that its Superion 256 system would also come to the center.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company says Atom Computing built a software agent, based on NVIDIA's own Ising calibration model, that can autonomously diagnose and fix an error in its neutral-atom hardware, restoring the system to peak fidelity without human intervention. NVIDIA says the model's openness let Atom Computing adapt it to its own equipment.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Working with Germany's Jülich Supercomputing Centre, NVIDIA says it simulated 104 qubits performing magic-state cultivation — a step that prepares the special quantum states needed for fault-tolerant computing — under realistic noise, using the JUPITER supercomputer, which runs on NVIDIA's own Grace Hopper chips. The company says the simulation helps confirm whether cost reductions found in the lab hold up on real hardware.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it: researchers and quantum-computing companies already working with NVIDIA's Groq 3 LPX systems, CUDA-Q QEC software and NVQLink architecture, according to the company.",
+        "Since when: the announcement was made at NVIDIA's own GTC Washington, D.C. event.",
+        "What changes: quantum error correction, which NVIDIA calls one of the field's central bottlenecks, now runs with up to 5x higher accuracy and nearly 14x the speed using Groq 3 LPX, cutting the physical qubits needed by more than 20%, the company says.",
+        "Who's affected: NVIDIA's named quantum-hardware partners, including Infleqtion, IonQ, Quantinuum and Atom Computing, plus researchers using the NVIDIA Accelerated Quantum Research Center."
+      ]
+    }
+  ],
+  "image": {
+    "query": "quantum computer chip hardware lab blue light",
+    "alt": "Quantum computing hardware in a research lab, illustrating NVIDIA's AI-chip-based error correction"
+  },
+  "sources": [
+    {
+      "name": "NVIDIA",
+      "owner": "nvidia",
+      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction"
+    },
+    {
+      "name": "NVIDIA",
+      "owner": "nvidia",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "title": "NVIDIA's Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline"
+    }
+  ],
+  "status": "draft"
+}

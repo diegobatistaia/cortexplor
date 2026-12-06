@@ -1,0 +1,98 @@
+{
+  "lang": "es",
+  "slug": "nvidia-chip-ia-acelera-correccion-errores-cuanticos",
+  "story_id": "70fe35aacc8bcc98",
+  "title": "NVIDIA reutiliza chip de IA para corregir errores cuánticos",
+  "dek": "El Groq 3 LPX, creado para inferencia de IA, decodifica errores de computación cuántica con hasta 5 veces más precisión, según NVIDIA.",
+  "meta_description": "NVIDIA afirma que su chip Groq 3 LPX acelera la corrección de errores cuánticos y reduce en más de 20% los qubits físicos necesarios, según la empresa.",
+  "keyword": "NVIDIA Groq 3 LPX computación cuántica",
+  "category": "aplicacoes",
+  "tags": [
+    "ia",
+    "nvidia",
+    "computacion-cuantica",
+    "hardware"
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {
+      "type": "p",
+      "text": "NVIDIA afirma haber encontrado una forma inédita de acelerar la corrección de errores en computadoras cuánticas usando el Groq 3 LPX, un chip creado originalmente para la inferencia de inteligencia artificial —la etapa en la que un modelo ya entrenado responde a una petición. Según la empresa, el sistema ejecuta los algoritmos de decodificación de errores cuánticos con hasta 5 veces más precisión y casi 14 veces más velocidad que los métodos anteriores.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Una computadora cuántica depende de los qubits, las unidades básicas del procesamiento cuántico, que son frágiles y acumulan errores con facilidad. Corregir esos errores exige decodificar las señales de error y aplicar la corrección adecuada en microsegundos, una tarea que NVIDIA describe como uno de los principales obstáculos del sector. La empresa afirma que las computadoras cuánticas tolerantes a fallos necesitarán entre decenas de miles y millones de qubits físicos, los componentes de hardware sujetos a ruido, para funcionar de forma confiable.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según NVIDIA, usar el Groq 3 LPX para esa decodificación reduce en más de 20% el número de qubits físicos necesarios para ejecutar aplicaciones cuánticas relevantes, lo que la empresa dice acelerar el cumplimiento de la meta del gobierno de Estados Unidos llamada Quantum Genesis, de contar con computadoras cuánticas científicamente relevantes para 2028. NVIDIA añade que la flexibilidad de programación del chip permite a los investigadores adoptar nuevas técnicas de corrección de errores mediante actualizaciones de software, sin rediseñar el hardware, lo que reduce costos y aumenta la productividad, según la compañía.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "En una presentación durante el evento GTC Washington, D.C., organizado por la propia NVIDIA, Sam Stanwyck, director de productos cuánticos de la empresa, dijo que el LPX superó a las FPGA —chips programables usados hasta ahora para esta tarea— en pruebas con el código de Gross y el código de superficie, dos enfoques distintos de corrección de errores cuánticos. Stanwyck afirmó que la tasa de error típica de una computadora cuántica hoy es de aproximadamente un fallo cada mil operaciones.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según NVIDIA, las actualizaciones de software en el paquete CUDA-Q QEC, su software de corrección de errores cuánticos, entregaron seis veces más rendimiento de decodificación en la misma GPU Blackwell, frente a la alternativa líder probada en el banco de pruebas del código de Gross. La empresa dice que el trabajo también se apoya en otras herramientas propias: el TCBP-JOBS, que acelera la decodificación hasta 13.000 veces frente a alternativas, y decodificadores Relay-BP acelerados por GPU, que NVIDIA dice son 15 veces más rápidos que otras implementaciones.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "NVIDIA afirma que Quantum Machines conectó su controlador cuántico OPX1000 a los decodificadores de CUDA-Q QEC mediante NVQLink, la arquitectura de referencia de la propia NVIDIA para vincular hardware cuántico con computación acelerada, lo que permite corrección de errores en tiempo real a la velocidad que exigen los sistemas cuánticos de gran escala. La empresa añade que Quantinuum demostró decodificación en tiempo real acelerada por GPU en su propio procesador cuántico Helios, también mediante NVQLink.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según NVIDIA, la empresa Infleqtion alojará una computadora cuántica de átomos neutros en el NVIDIA Accelerated Quantum Research Center, centro de investigación de la propia NVIDIA, conectando su sistema Sqale a un supercomputador GB200 NVL72 mediante NVQLink. IonQ había anunciado antes, según NVIDIA, que su sistema Superion 256 también llegaría al centro.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La empresa dice que Atom Computing construyó un agente de software, basado en el propio modelo de calibración Ising de NVIDIA, capaz de diagnosticar y corregir solo un error en su hardware de átomos neutros, devolviendo el sistema a su máxima fidelidad sin intervención humana. NVIDIA afirma que la apertura del modelo permitió a Atom Computing adaptarlo a su propio equipo.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "En colaboración con el centro alemán Jülich Supercomputing Centre, NVIDIA dice haber simulado 104 qubits realizando el proceso de cultivo de estados mágicos —paso que prepara los estados cuánticos especiales necesarios para la computación tolerante a fallos— bajo ruido realista, usando el supercomputador JUPITER, que funciona con chips Grace Hopper de la propia NVIDIA. La empresa afirma que la simulación ayuda a confirmar si las reducciones de costo halladas en laboratorio se mantienen en hardware real.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién puede usarlo: investigadores y empresas de computación cuántica que ya trabajan con los sistemas Groq 3 LPX, el software CUDA-Q QEC y la arquitectura NVQLink de NVIDIA, según la compañía.",
+        "Desde cuándo: el anuncio se hizo en el evento GTC Washington, D.C., organizado por la propia NVIDIA.",
+        "Qué cambia: la corrección de errores cuánticos, que NVIDIA señala como uno de los principales obstáculos del sector, pasa a funcionar con hasta 5 veces más precisión y casi 14 veces más velocidad usando el Groq 3 LPX, reduciendo más de 20% los qubits físicos necesarios, según la empresa.",
+        "Quién se ve afectado: socios de hardware cuántico mencionados por NVIDIA, como Infleqtion, IonQ, Quantinuum y Atom Computing, además de investigadores que usan el NVIDIA Accelerated Quantum Research Center."
+      ]
+    }
+  ],
+  "image": {
+    "query": "quantum computer chip hardware lab blue light",
+    "alt": "Hardware de computación cuántica en un laboratorio, sobre la corrección de errores con chip de IA de NVIDIA"
+  },
+  "sources": [
+    {
+      "name": "NVIDIA",
+      "owner": "nvidia",
+      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction"
+    },
+    {
+      "name": "NVIDIA",
+      "owner": "nvidia",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "title": "NVIDIA's Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline"
+    }
+  ],
+  "status": "draft"
+}
