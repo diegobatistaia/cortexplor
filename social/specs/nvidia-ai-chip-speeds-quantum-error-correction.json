@@ -1,0 +1,101 @@
+{
+  "slug": "nvidia-ai-chip-speeds-quantum-error-correction",
+  "lang": "en",
+  "date": "06 Dec 2026",
+  "no": 189,
+  "category": "Applications",
+  "kicker": "Quantum · NVIDIA",
+  "headline": "NVIDIA repurposes an AI chip to fix quantum errors",
+  "headline_hl": "AI chip",
+  "dek": "NVIDIA says its Groq 3 LPX decodes quantum errors faster.",
+  "image": {
+    "path": "assets/img/nvidia-ai-chip-speeds-quantum-error-corr-2c49353e.jpg",
+    "credit": "Adi Goldstein / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "GROQ 3<br>LPX",
+  "sources": [
+    "NVIDIA",
+    "NVIDIA"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "The announcement",
+    "body": [
+      "NVIDIA says Groq 3 LPX, built for AI inference, speeds up quantum error correction (NVIDIA).",
+      "The company says decoding runs with up to 5x higher accuracy (NVIDIA)."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it works",
+    "body": "The company says the chip decodes error signals within microseconds.",
+    "points": [
+      {
+        "h": "Task",
+        "t": "Decoding errors in fragile qubits, NVIDIA says (NVIDIA)."
+      },
+      {
+        "h": "Chip",
+        "t": "The company says LPX beat FPGAs on the Gross and surface codes (NVIDIA)."
+      },
+      {
+        "h": "Software",
+        "t": "New techniques arrive by update, with no hardware redesign (NVIDIA)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "The gain",
+    "body": [
+      "NVIDIA says the method cuts needed physical qubits by more than 20% (NVIDIA).",
+      "It also cites nearly 14x faster performance than earlier approaches (NVIDIA)."
+    ],
+    "stat": {
+      "big": "20%",
+      "cap": "fewer physical qubits, the company says (NVIDIA)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Goal",
+        "t": "The company ties the advance to the Quantum Genesis goal for 2028 (NVIDIA)."
+      },
+      {
+        "h": "Partners",
+        "t": "Quantinuum, Infleqtion and IonQ feature in NVIDIA's announcements (NVIDIA)."
+      },
+      {
+        "h": "Simulation",
+        "t": "NVIDIA says it simulated 104 qubits with Jülich (NVIDIA)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "NVIDIA says its Groq 3 LPX chip speeds up error correction in quantum computers.",
+    "body": [
+      "According to NVIDIA's own announcement, Groq 3 LPX, built for AI inference, decodes quantum errors with up to 5 times higher accuracy and nearly 14 times faster performance than earlier approaches. Qubits are fragile and pile up errors, and fixing them within microseconds is one of the biggest obstacles to useful quantum computers.",
+      "The company says the method cuts the physical qubits needed by more than 20% and that new techniques arrive through software updates, with no hardware redesign. It also cites work with Quantinuum, Infleqtion and IonQ. All figures come from NVIDIA itself. Full text at the link in bio."
+    ],
+    "cta_variant": "A",
+    "cta": "What would a useful quantum computer change first for you?",
+    "hashtags": [
+      "#cortexplor",
+      "#nvidia",
+      "#quantum",
+      "#groq"
+    ]
+  },
+  "alt": [
+    "Slide 1: cover on NVIDIA's AI chip for quantum error correction",
+    "Slide 2: the Groq 3 LPX announcement",
+    "Slide 3: how the chip decodes errors",
+    "Slide 4: fewer physical qubits needed",
+    "Slide 5: goal, partners and simulation",
+    "Slide 6: source NVIDIA"
+  ]
+}
