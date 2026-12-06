@@ -1,0 +1,116 @@
+{
+  "lang": "pt",
+  "slug": "nvidia-foxconn-fabrica-data-centers-14-dias",
+  "story_id": "6e1943f5ceb8a79a",
+  "title": "Nvidia leva a Foxconn para fabricar data center pré-fabricado",
+  "dek": "Contêiner DSX POD, montado pela Foxconn no Texas, vai de entregue a funcionando em até 14 dias, segundo a Nvidia.",
+  "meta_description": "A Nvidia anuncia que a Foxconn vai fabricar o DSX POD em Houston, data center pré-fabricado que liga em até 14 dias, e lança servidor para agentes de IA.",
+  "keyword": "data center pré-fabricado Nvidia",
+  "category": "mercado",
+  "tags": [
+    "ia",
+    "nvidia",
+    "infraestrutura",
+    "foxconn"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A Nvidia anunciou que a Foxconn será a primeira fabricante dos contêineres DSX POD, uma unidade pré-fabricada de data center, na fábrica da Foxconn em Houston, no Texas. O anúncio foi feito por Ian Buck, vice-presidente de computação de alto desempenho e hiperescala da Nvidia, durante uma apresentação na conferência GTC em Washington, segundo comunicado publicado no blog oficial da empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Nvidia, o DSX POD reúne sete racks do sistema Vera Rubin, já montados, cabeados e testados em fábrica, dentro de um contêiner refrigerado a líquido. A empresa afirma que esse formato reduz o tempo entre a entrega do equipamento e o início de operação para até 14 dias, contra cerca de seis meses em uma construção tradicional de data center.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Software para economizar energia",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Nvidia diz que o DSX POD vem com o software DSX MaxLPS, que direciona energia para os racks que mais precisam dela em cada momento. Segundo a empresa, isso entrega o mesmo desempenho usando cerca de 30% menos energia, e permite reduzir o consumo quando a rede elétrica local está sobrecarregada, devolvendo capacidade à rede nesses momentos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Novo servidor para agentes de IA",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Buck também apresentou o Vera RTX PRO Server, um sistema com duas CPUs Vera e oito GPUs Blackwell RTX, voltado a rodar ferramentas aceleradas por CUDA-X e processar os dados que agentes de inteligência artificial usam durante o trabalho, segundo a Nvidia. A empresa afirma que um único pedido feito a um agente pode gerar dezenas de subagentes e milhares de chamadas de inferência, produzindo dezenas de milhões de tokens, onde uma resposta simples de chatbot usa poucos milhares.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Parceria com a Cerebras",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Nvidia também anunciou uma parceria com a Cerebras para acelerar a inferência de agentes de IA, dividindo o trabalho entre os sistemas das duas empresas por meio do software Dynamo, da própria Nvidia. A companhia não detalhou, no comunicado, a divisão de receita ou o cronograma de implementação da parceria.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Vera Rubin já em todo hiperescalador",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo Buck, o sistema Vera Rubin, lançado este ano, teve a rampa de produção mais rápida da história da Nvidia: foi do primeiro rack de produção ao cliente em um mês, e hoje está presente em todos os hiperescaladores e nas principais \"neoclouds\" (provedoras de nuvem especializadas em IA). A empresa diz que o sistema despacha mais de 1.000 racks por mês e gera dez vezes mais tokens por megawatt do que a geração anterior, a Grace Blackwell.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem fabrica: a Foxconn, na fábrica de Houston, Texas, segundo a Nvidia.",
+        "Desde quando: a Nvidia não informou data de início da produção dos contêineres pela Foxconn.",
+        "O que muda: um data center que levava cerca de seis meses para ficar pronto passa a ficar operacional em até 14 dias, segundo a empresa.",
+        "Quem é afetado: empresas que operam data centers de IA em grande escala e dependem de implantação rápida de capacidade.",
+        "Outros lançamentos do mesmo evento: o servidor Vera RTX PRO Server e a parceria com a Cerebras para inferência de agentes."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Buck também citou, na mesma apresentação, a biblioteca cuPlasma, voltada a simulações de física de plasma para pesquisa de fusão nuclear, como parte do apoio da Nvidia à Missão Genesis do Departamento de Energia dos Estados Unidos. A empresa afirma participar dos 14 projetos da missão que já avançaram para a segunda fase, sem detalhar o papel específico de cada um.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa não informou, no comunicado, o preço do DSX POD nem quantas unidades a Foxconn vai produzir por mês em Houston. Também não há, no texto divulgado pela Nvidia, prazo para a chegada de contêineres fabricados pela Foxconn a clientes fora dos Estados Unidos.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "data center shipping container server racks liquid cooling",
+    "alt": "Contêiner de data center com racks de servidores refrigerados a líquido",
+    "path": "/assets/img/nvidia-foxconn-fabrica-data-centers-14-d-09c02b4a.jpg",
+    "credit": "Kvistholt Photography / Unsplash",
+    "author": "Kvistholt Photography",
+    "author_url": "https://unsplash.com/@freeche?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/photo-of-computer-cables-oZPwn40zCK4"
+  },
+  "sources": [
+    {
+      "name": "NVIDIA",
+      "owner": "nvidia",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "title": "NVIDIA's Ian Buck: America's SI Infrastructure Is Being Built at Home, and Headed to Orbit"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-12-06T21:47:28+00:00",
+  "updated_at": "2026-12-06T21:47:28+00:00"
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "roboflow-auto-labels-pose-keypoints-vlms",
+  "lang": "en",
+  "date": "06 Dec 2026",
+  "no": 192,
+  "category": "Applications",
+  "kicker": "Applications · Roboflow",
+  "headline": "Roboflow lets Gemini and GPT auto-label body poses",
+  "headline_hl": "auto-label body poses",
+  "dek": "Roboflow says Auto Label now marks skeletons without manual clicks.",
+  "image": {
+    "path": "assets/img/roboflow-auto-labels-pose-keypoints-vlms-6d8a1480.jpg",
+    "credit": "julien Tromeur / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "AUTO<br>LABEL",
+  "sources": [
+    "Roboflow"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "The feature",
+    "body": [
+      "Roboflow added vision-language models to pre-label pose keypoints (Roboflow).",
+      "The company says it marks body parts on people and animals without manual clicks (Roboflow)."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it works",
+    "body": "The company says users draw a skeleton and the model answers point by point.",
+    "points": [
+      {
+        "h": "Skeleton",
+        "t": "Users define the points and connections for the project, the company says (Roboflow)."
+      },
+      {
+        "h": "Models",
+        "t": "Gemini and GPT return each point's position, Roboflow says (Roboflow)."
+      },
+      {
+        "h": "Hidden",
+        "t": "Both flag when a point is not visible in the image (Roboflow)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "The problem",
+    "body": [
+      "Roboflow calls keypoints the slowest label to make by hand (Roboflow).",
+      "One person in the COCO format takes 17 clicks, the company says (Roboflow)."
+    ],
+    "stat": {
+      "big": "17 clicks",
+      "cap": "per person in the COCO format (Roboflow)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Examples",
+        "t": "Label by Example accepts already-labeled images as a reference (Roboflow)."
+      },
+      {
+        "h": "Review",
+        "t": "The company recommends fixing errors in human review (Roboflow)."
+      },
+      {
+        "h": "Training",
+        "t": "Then train the dedicated RF-DETR Pose model, Roboflow says (Roboflow)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Roboflow now lets Gemini and GPT auto-label pose keypoints in photos.",
+    "body": [
+      "According to Roboflow's own announcement, Auto Label now uses vision-language models to mark the position of shoulders, wrists and knees on people and animals, with no one clicking point by point. The company calls it the slowest label to make by hand: one person in the COCO format takes 17 clicks.",
+      "Users draw the project's skeleton and the model answers for each point, flagging hidden ones. Roboflow also launched Label by Example, which accepts already-labeled images as a reference, and recommends reviewing the output before training a dedicated model. All figures come from Roboflow itself. Full text at the link in bio."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#roboflow",
+      "#computervision",
+      "#gemini"
+    ]
+  },
+  "alt": [
+    "Slide 1: cover on Roboflow's automatic pose labeling",
+    "Slide 2: the Auto Label feature",
+    "Slide 3: how the skeleton becomes a label",
+    "Slide 4: 17 clicks per person",
+    "Slide 5: examples, review and training",
+    "Slide 6: source Roboflow"
+  ]
+}

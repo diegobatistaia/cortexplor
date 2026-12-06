@@ -1,0 +1,100 @@
+{
+  "slug": "roboflow-rotula-pontos-chave-poses-ia-generativa",
+  "lang": "pt",
+  "date": "06 dez 2026",
+  "no": 195,
+  "category": "Aplicações",
+  "kicker": "Aplicações · Roboflow",
+  "headline": "Roboflow usa Gemini e GPT para rotular poses sozinha",
+  "headline_hl": "rotular poses",
+  "dek": "Segundo a Roboflow, o Auto Label marca o esqueleto sem cliques manuais.",
+  "image": {
+    "path": "assets/img/roboflow-rotula-pontos-chave-poses-ia-ge-6d8a1480.jpg",
+    "credit": "julien Tromeur / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "AUTO<br>LABEL",
+  "sources": [
+    "Roboflow"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "O recurso",
+    "body": [
+      "A Roboflow lançou um recurso que usa modelos multimodais para rotular pontos-chave de poses (Roboflow).",
+      "A empresa diz que ele marca partes do corpo de pessoas e animais sem cliques manuais (Roboflow)."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "Como funciona",
+    "body": "Segundo a empresa, o usuário desenha o esqueleto e o modelo responde ponto a ponto.",
+    "points": [
+      {
+        "h": "Esqueleto",
+        "t": "O usuário define os pontos e as conexões do projeto, diz a empresa (Roboflow)."
+      },
+      {
+        "h": "Modelos",
+        "t": "O Gemini e o GPT devolvem a posição de cada ponto, segundo a Roboflow (Roboflow)."
+      },
+      {
+        "h": "Ocultos",
+        "t": "Os dois sinalizam quando um ponto não aparece na imagem (Roboflow)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "O problema",
+    "body": [
+      "A Roboflow diz que pontos-chave são o rótulo mais lento de fazer à mão (Roboflow).",
+      "Uma pessoa no formato COCO exige 17 cliques, segundo a empresa (Roboflow)."
+    ],
+    "stat": {
+      "big": "17 cliques",
+      "cap": "por pessoa no formato COCO (Roboflow)"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "O que vem agora",
+    "items": [
+      {
+        "h": "Exemplos",
+        "t": "O Label by Example aceita imagens já rotuladas como referência (Roboflow)."
+      },
+      {
+        "h": "Revisão",
+        "t": "A empresa recomenda corrigir os erros na revisão humana (Roboflow)."
+      },
+      {
+        "h": "Treino",
+        "t": "Depois, treinar o modelo dedicado RF-DETR Pose, diz a Roboflow (Roboflow)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A Roboflow lançou um recurso que rotula automaticamente pontos-chave de poses com Gemini e GPT.",
+    "body": [
+      "Segundo o comunicado da própria Roboflow, o Auto Label passou a usar modelos multimodais para marcar a posição de ombros, punhos e joelhos de pessoas e animais, sem marcação manual. A empresa diz que esse é o rótulo mais lento de fazer à mão: uma pessoa no formato COCO exige 17 cliques.",
+      "O usuário desenha o esqueleto do projeto e o modelo responde por cada ponto, sinalizando os ocultos. A empresa lançou também o Label by Example, que aceita imagens já rotuladas como referência, e recomenda revisar o resultado antes do treino. Os números são da Roboflow. Texto completo no link da bio."
+    ],
+    "cta_variant": "A",
+    "cta": "Rotular dados à mão ainda faz sentido no seu projeto de visão computacional?",
+    "hashtags": [
+      "#cortexplor",
+      "#roboflow",
+      "#visaocomputacional",
+      "#gemini"
+    ]
+  },
+  "alt": [
+    "Slide 1: capa sobre a rotulagem automática de poses da Roboflow",
+    "Slide 2: o recurso Auto Label",
+    "Slide 3: como o esqueleto vira rótulo",
+    "Slide 4: 17 cliques por pessoa",
+    "Slide 5: exemplos, revisão e treino",
+    "Slide 6: fonte Roboflow"
+  ]
+}
