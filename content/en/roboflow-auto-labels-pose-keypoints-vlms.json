@@ -1,0 +1,37 @@
+{
+  "lang": "en",
+  "slug": "roboflow-auto-labels-pose-keypoints-vlms",
+  "story_id": "18013026c17cfbe2",
+  "title": "Roboflow now lets Gemini and GPT auto-label pose keypoints",
+  "dek": "Computer vision platform adds vision-language models to its Auto Label tool, cutting the slowest annotation task in the field, the company says.",
+  "meta_description": "Roboflow's Auto Label now uses Gemini and GPT to pre-label pose keypoints for people and animals, the company says, before training a dedicated model.",
+  "keyword": "pose keypoint auto-labeling",
+  "category": "aplicacoes",
+  "tags": ["ai", "computer-vision", "roboflow", "automation"],
+  "body": [
+    {"type": "p", "text": "Roboflow has added vision-language models (VLMs, systems that read text and images in the same request) to its Auto Label tool so it can pre-label pose keypoints automatically, according to a post on the company's official blog. The feature marks the position of body parts on people and animals without a person clicking each point by hand.", "items": []},
+    {"type": "p", "text": "Keypoints are the dots used to teach a computer vision model where a joint is: a shoulder, a wrist, a knee. Roboflow says keypoints are the slowest label type to draw manually. One person in the COCO format, the field's reference standard, takes 17 clicks, each needing a visible-or-hidden flag on top. Every animal, tool or sports field needs its own skeleton of points.", "items": []},
+    {"type": "h2", "text": "How the feature works", "items": []},
+    {"type": "p", "text": "According to the company, a user first draws, inside Roboflow, the skeleton their project needs: the named points and the lines connecting them. Auto Label turns that drawing into a schema that forces the model to answer for every point by name, even when the answer is that the point is not visible in the image. Google's Gemini returns each point's position on a 0-to-1000 grid; OpenAI's GPT returns pixel coordinates. Both flag points the model judges to be occluded.", "items": []},
+    {"type": "h2", "text": "Accuracy differs by body part", "items": []},
+    {"type": "p", "text": "Roboflow tested the feature on photos from the COCO keypoints validation set, a benchmark with human-drawn labels, with no prior examples given to the model. The company says its Gemini 4 Argon model matched 91% to 95% of eye, nose and shoulder points within COCO's tolerance margin. Wrists, hips and ankles scored lower, between 81% and 90%, according to the same tests.", "items": []},
+    {"type": "p", "text": "For animals, Roboflow says a VLM is often the only way to get usable pre-labels on day one, because existing pose models for animals ship with a fixed skeleton that may not match a given project's points. The company tested the tool on five photos from the Horse Pose dataset on Roboflow Universe, which marks 16 points on the legs of dressage horses, with no examples provided beforehand.", "items": []},
+    {"type": "h2", "text": "Giving the model examples raises accuracy", "items": []},
+    {"type": "p", "text": "Roboflow also launched Label by Example, which lets a user feed the model up to ten already-labeled images as reference. The company says this raised Gemini 4 Argon's accuracy score on a 32-point soccer-pitch dataset from 0.885 to 0.913, with the share of points landing within 2% of image width rising from 82.9% to 86.8%. On people, dogs, hands and license plates, Roboflow says the gain stayed within the margin of noise, since the model already recognizes those points without help.", "items": []},
+    {"type": "h2", "text": "In practice", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Who can use it: any Roboflow account with a keypoint detection project, according to the company.",
+      "Since when: Roboflow did not give a specific launch date; the announcement describes the feature as already available.",
+      "Price: the company charges 1 credit per 1,000 images plus the underlying model's token cost converted to credits; for Gemini 4 Argon with three example images, Roboflow says its demo photos cost 16 to 21 credits per 1,000 images.",
+      "How to use it: through Roboflow's Python API with the model ids gemini-4-argon-keypoints, gpt-6-2-sol-keypoints and gpt-6-2-astra-keypoints, or through the Gemini and GPT blocks inside Roboflow Workflows, the company says.",
+      "What changes: before, every keypoint on every skeleton needed a manual click; now a VLM produces a first pass that a person can review before use."
+    ]},
+    {"type": "p", "text": "Roboflow recommends using the VLM to label a first batch, fixing whatever is wrong during review, then training a dedicated keypoint model, RF-DETR Pose, on the corrected data. The company says a model trained that way matches or beats the VLM's accuracy and runs 60 times faster and cheaper, since it does not depend on per-call token pricing.", "items": []}
+  ],
+  "image": {"query": "computer vision pose estimation keypoints annotation", "alt": "Skeleton of pose keypoints overlaid on a photo of a person for AI training"},
+  "sources": [
+    {"name": "Roboflow", "owner": "roboflow", "url": "https://roboflow.com/blog/auto-label-keypoints-with-vlms", "title": "Auto Label Keypoints with VLMs in Roboflow"}
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
