@@ -7,34 +7,115 @@
   "meta_description": "Nvidia anuncia que Foxconn fabricará su contenedor de data center DSX POD en Houston, que reduce el tiempo de montaje a 14 días, según la propia empresa.",
   "keyword": "data center prefabricado de IA",
   "category": "mercado",
-  "tags": ["ia", "nvidia", "infraestructura", "foxconn"],
-  "body": [
-    {"type": "p", "text": "Nvidia anunció que Foxconn será la primera fabricante de sus contenedores DSX POD, una unidad prefabricada de data center, en la planta de Foxconn en Houston, Texas. El anuncio lo hizo Ian Buck, vicepresidente de computación de alto rendimiento e hiperescala de Nvidia, durante una presentación en la conferencia GTC en Washington, según un comunicado publicado en el blog oficial de la empresa.", "items": []},
-    {"type": "p", "text": "Según Nvidia, el DSX POD reúne siete racks del sistema Vera Rubin, ya montados, cableados y probados en fábrica, dentro de un contenedor refrigerado por líquido. La empresa afirma que este formato reduce el tiempo entre la entrega del equipo y su puesta en marcha a hasta 14 días, frente a unos seis meses en una construcción tradicional de data center.", "items": []},
-    {"type": "h2", "text": "Un software para ahorrar energía", "items": []},
-    {"type": "p", "text": "Nvidia dice que el DSX POD incluye el software DSX MaxLPS, que dirige la energía hacia los racks que más la necesitan en cada momento. Según la empresa, esto entrega el mismo rendimiento usando alrededor de un 30% menos de energía, y permite reducir el consumo cuando la red eléctrica local está sobrecargada, devolviéndole capacidad a la red en esos momentos.", "items": []},
-    {"type": "h2", "text": "Un nuevo servidor para agentes de IA", "items": []},
-    {"type": "p", "text": "Buck también presentó el Vera RTX PRO Server, un sistema que combina dos CPU Vera con ocho GPU Blackwell RTX, pensado para ejecutar herramientas aceleradas por CUDA-X y procesar los datos que usan los agentes de inteligencia artificial mientras trabajan, según Nvidia. La empresa afirma que una sola solicitud a un agente puede generar decenas de subagentes y miles de llamadas de inferencia, produciendo decenas de millones de tokens, mientras que una respuesta simple de chatbot usa solo unos miles.", "items": []},
-    {"type": "h2", "text": "Una alianza con Cerebras", "items": []},
-    {"type": "p", "text": "Nvidia también anunció una alianza con Cerebras para acelerar la inferencia de agentes de IA, dividiendo la carga de trabajo entre los sistemas de ambas empresas mediante el software Dynamo, de la propia Nvidia. El comunicado no detalla el reparto de ingresos ni un cronograma para la puesta en marcha de la alianza.", "items": []},
-    {"type": "h2", "text": "El Vera Rubin ya está en todos los hiperescaladores", "items": []},
-    {"type": "p", "text": "Según Buck, el sistema Vera Rubin, lanzado este año, tuvo la rampa de producción más rápida en la historia de Nvidia: pasó de su primer rack de producción a clientes en un mes, y hoy está presente en todos los hiperescaladores y en las principales \"neoclouds\" (proveedores de nube especializados en IA). La empresa dice que el sistema despacha más de 1.000 racks al mes y genera diez veces más tokens por megavatio que la generación anterior, la Grace Blackwell.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quién lo fabrica: Foxconn, en su planta de Houston, Texas, según Nvidia.",
-      "Desde cuándo: Nvidia no dio una fecha de inicio para la producción de los contenedores por parte de Foxconn.",
-      "Qué cambia: un data center que antes tardaba unos seis meses en estar listo ahora puede funcionar en hasta 14 días, según la empresa.",
-      "A quién afecta: a las empresas que operan data centers de IA a gran escala y necesitan desplegar capacidad con rapidez.",
-      "Otros lanzamientos del mismo evento: el Vera RTX PRO Server y la alianza con Cerebras para inferencia de agentes."
-    ]},
-    {"type": "p", "text": "Buck también mencionó, en la misma presentación, la biblioteca cuPlasma, diseñada para simulaciones de física de plasma usadas en investigación de fusión nuclear, como parte del apoyo de Nvidia a la Misión Genesis del Departamento de Energía de Estados Unidos. La empresa dice que participa en los 14 proyectos de la misión que ya avanzaron a la segunda fase, sin detallar su papel específico en cada uno.", "items": []},
-    {"type": "p", "text": "Nvidia no reveló el precio del DSX POD ni cuántas unidades planea producir Foxconn por mes en Houston. El anuncio tampoco da un plazo para que los contenedores fabricados por Foxconn lleguen a clientes fuera de Estados Unidos.", "items": []},
-    {"type": "p", "text": "Buck dijo que los racks Vera Rubin dentro del DSX POD están pensados para trabajar junto a racks separados de CPU Vera, encargados de las llamadas a herramientas, el paso en el que un agente sale del modelo para ejecutar un programa o consultar una base de datos. Nvidia no precisó si la versión del DSX POD fabricada por Foxconn incluirá esos racks de CPU de forma predeterminada.", "items": []}
+  "tags": [
+    "ia",
+    "nvidia",
+    "infraestructura",
+    "foxconn"
   ],
-  "image": {"query": "data center shipping container server racks liquid cooling", "alt": "Contenedor de data center con racks de servidores refrigerados por líquido"},
+  "body": [
+    {
+      "type": "p",
+      "text": "Nvidia anunció que Foxconn será la primera fabricante de sus contenedores DSX POD, una unidad prefabricada de data center, en la planta de Foxconn en Houston, Texas. El anuncio lo hizo Ian Buck, vicepresidente de computación de alto rendimiento e hiperescala de Nvidia, durante una presentación en la conferencia GTC en Washington, según un comunicado publicado en el blog oficial de la empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Nvidia, el DSX POD reúne siete racks del sistema Vera Rubin, ya montados, cableados y probados en fábrica, dentro de un contenedor refrigerado por líquido. La empresa afirma que este formato reduce el tiempo entre la entrega del equipo y su puesta en marcha a hasta 14 días, frente a unos seis meses en una construcción tradicional de data center.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Un software para ahorrar energía",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Nvidia dice que el DSX POD incluye el software DSX MaxLPS, que dirige la energía hacia los racks que más la necesitan en cada momento. Según la empresa, esto entrega el mismo rendimiento usando alrededor de un 30% menos de energía, y permite reducir el consumo cuando la red eléctrica local está sobrecargada, devolviéndole capacidad a la red en esos momentos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Un nuevo servidor para agentes de IA",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Buck también presentó el Vera RTX PRO Server, un sistema que combina dos CPU Vera con ocho GPU Blackwell RTX, pensado para ejecutar herramientas aceleradas por CUDA-X y procesar los datos que usan los agentes de inteligencia artificial mientras trabajan, según Nvidia. La empresa afirma que una sola solicitud a un agente puede generar decenas de subagentes y miles de llamadas de inferencia, produciendo decenas de millones de tokens, mientras que una respuesta simple de chatbot usa solo unos miles.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Una alianza con Cerebras",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Nvidia también anunció una alianza con Cerebras para acelerar la inferencia de agentes de IA, dividiendo la carga de trabajo entre los sistemas de ambas empresas mediante el software Dynamo, de la propia Nvidia. El comunicado no detalla el reparto de ingresos ni un cronograma para la puesta en marcha de la alianza.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "El Vera Rubin ya está en todos los hiperescaladores",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Buck, el sistema Vera Rubin, lanzado este año, tuvo la rampa de producción más rápida en la historia de Nvidia: pasó de su primer rack de producción a clientes en un mes, y hoy está presente en todos los hiperescaladores y en las principales \"neoclouds\" (proveedores de nube especializados en IA). La empresa dice que el sistema despacha más de 1.000 racks al mes y genera diez veces más tokens por megavatio que la generación anterior, la Grace Blackwell.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién lo fabrica: Foxconn, en su planta de Houston, Texas, según Nvidia.",
+        "Desde cuándo: Nvidia no dio una fecha de inicio para la producción de los contenedores por parte de Foxconn.",
+        "Qué cambia: un data center que antes tardaba unos seis meses en estar listo ahora puede funcionar en hasta 14 días, según la empresa.",
+        "A quién afecta: a las empresas que operan data centers de IA a gran escala y necesitan desplegar capacidad con rapidez.",
+        "Otros lanzamientos del mismo evento: el Vera RTX PRO Server y la alianza con Cerebras para inferencia de agentes."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Buck también mencionó, en la misma presentación, la biblioteca cuPlasma, diseñada para simulaciones de física de plasma usadas en investigación de fusión nuclear, como parte del apoyo de Nvidia a la Misión Genesis del Departamento de Energía de Estados Unidos. La empresa dice que participa en los 14 proyectos de la misión que ya avanzaron a la segunda fase, sin detallar su papel específico en cada uno.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Nvidia no reveló el precio del DSX POD ni cuántas unidades planea producir Foxconn por mes en Houston. El anuncio tampoco da un plazo para que los contenedores fabricados por Foxconn lleguen a clientes fuera de Estados Unidos.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Buck dijo que los racks Vera Rubin dentro del DSX POD están pensados para trabajar junto a racks separados de CPU Vera, encargados de las llamadas a herramientas, el paso en el que un agente sale del modelo para ejecutar un programa o consultar una base de datos. Nvidia no precisó si la versión del DSX POD fabricada por Foxconn incluirá esos racks de CPU de forma predeterminada.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "data center shipping container server racks liquid cooling",
+    "alt": "Contenedor de data center con racks de servidores refrigerados por líquido",
+    "path": "/assets/img/nvidia-foxconn-data-center-prefabricado--09c02b4a.jpg",
+    "credit": "Kvistholt Photography / Unsplash",
+    "author": "Kvistholt Photography",
+    "author_url": "https://unsplash.com/@freeche?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/photo-of-computer-cables-oZPwn40zCK4"
+  },
   "sources": [
-    {"name": "NVIDIA", "owner": "nvidia", "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/", "title": "NVIDIA's Ian Buck: America's SI Infrastructure Is Being Built at Home, and Headed to Orbit"}
+    {
+      "name": "NVIDIA",
+      "owner": "nvidia",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "title": "NVIDIA's Ian Buck: America's SI Infrastructure Is Being Built at Home, and Headed to Orbit"
+    }
   ],
   "fonte_unica": "anuncio_oficial",
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-06T21:47:29+00:00",
+  "updated_at": "2026-12-06T21:47:29+00:00"
 }

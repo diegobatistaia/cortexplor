@@ -7,31 +7,100 @@
   "meta_description": "A Roboflow lança o Auto Label, recurso que usa Gemini e GPT para rotular pontos-chave de poses em pessoas e animais automaticamente, segundo a empresa.",
   "keyword": "rotulagem automática de pontos-chave",
   "category": "aplicacoes",
-  "tags": ["ia", "visao-computacional", "roboflow", "automacao"],
-  "body": [
-    {"type": "p", "text": "A Roboflow lançou um recurso que usa modelos multimodais (que interpretam texto e imagem no mesmo pedido) para rotular automaticamente pontos-chave de poses em fotos, segundo comunicado publicado no blog oficial da empresa. O recurso, chamado Auto Label, passa a identificar a posição de partes do corpo de pessoas e animais sem que alguém precise marcar cada ponto manualmente.", "items": []},
-    {"type": "p", "text": "Pontos-chave são as marcações usadas para ensinar um sistema de inteligência artificial a reconhecer a postura de um corpo: onde estão os ombros, os punhos, os joelhos. Segundo a Roboflow, esse é o tipo de rótulo mais lento de produzir à mão — uma única pessoa, no formato COCO usado como referência pela área, exige 17 cliques, cada um com uma marcação adicional de visível ou oculto. Cada animal, ferramenta ou campo esportivo precisa do próprio conjunto de pontos.", "items": []},
-    {"type": "h2", "text": "Como funciona", "items": []},
-    {"type": "p", "text": "De acordo com a empresa, o usuário já desenha, dentro da Roboflow, um esqueleto com os pontos e as conexões que seu projeto precisa. O Auto Label transforma esse desenho em um roteiro que obriga o modelo a responder por cada ponto, pelo nome, mesmo quando a resposta é dizer que aquele ponto não aparece na imagem. O Gemini, da Google, devolve a posição de cada ponto em uma escala de 0 a 1000; o GPT, da OpenAI, devolve em pixels. Os dois sinalizam quando um ponto está oculto na imagem.", "items": []},
-    {"type": "h2", "text": "Precisão varia por parte do corpo", "items": []},
-    {"type": "p", "text": "A Roboflow testou o recurso em fotos do conjunto de validação de pontos-chave do COCO, banco de imagens com marcações feitas por humanos, sem exemplos prévios. Segundo a empresa, o Gemini 4 Argon acertou entre 91% e 95% das marcações de olhos, nariz e ombros dentro da margem de tolerância do COCO. Punhos, quadris e tornozelos tiveram acerto menor, entre 81% e 90%, de acordo com os mesmos testes.", "items": []},
-    {"type": "p", "text": "Em animais, a empresa diz que o modelo multimodal costuma ser o único jeito de ter rótulos prontos no primeiro dia de um projeto, porque modelos de pose já treinados para animais vêm com um esqueleto fixo, que não necessariamente bate com o que cada projeto precisa. No teste com o conjunto Horse Pose, do banco Roboflow Universe, que marca 16 pontos nas pernas de cavalos de hipismo, a Roboflow aplicou o recurso em cinco fotos sem exemplo prévio.", "items": []},
-    {"type": "h2", "text": "Exemplos melhoram o resultado", "items": []},
-    {"type": "p", "text": "A empresa também lançou o recurso Label by Example, que deixa o usuário indicar até dez imagens já rotuladas como referência. Segundo a Roboflow, isso elevou a precisão do Gemini 4 Argon em um conjunto de imagens de campo de futebol, com 32 pontos-chave, de 0,885 para 0,913; a proporção de pontos dentro de 2% da largura da imagem subiu de 82,9% para 86,8%. Em pessoas, cães, mãos e placas de veículo, a empresa diz que o ganho ficou dentro da margem de erro, porque o modelo já reconhece esses pontos sem ajuda.", "items": []},
-    {"type": "h2", "text": "Na prática", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quem pode usar: qualquer conta Roboflow com um projeto de detecção de pontos-chave, segundo a empresa.",
-      "Desde quando: a Roboflow não informou data de lançamento específica; o comunicado descreve o recurso como já disponível.",
-      "Quanto custa: a empresa cobra 1 crédito por cada mil imagens, mais o custo do modelo convertido em créditos; nos testes com o Gemini 4 Argon e três imagens de exemplo, a Roboflow diz que o total ficou entre 16 e 21 créditos por mil imagens.",
-      "Como usar: via API em Python, com os identificadores gemini-4-argon-keypoints, gpt-6-2-sol-keypoints e gpt-6-2-astra-keypoints, ou pelos blocos de Gemini e GPT dentro das Workflows da própria Roboflow, segundo a empresa.",
-      "O que muda: antes, cada ponto de cada esqueleto exigia clique manual; agora um modelo multimodal gera a primeira versão, que pode ser revisada antes do uso."
-    ]},
-    {"type": "p", "text": "A Roboflow recomenda usar o modelo multimodal para montar o primeiro lote de dados, corrigir o que estiver errado na revisão e então treinar um modelo de pontos-chave dedicado, o RF-DETR Pose, com esse material corrigido. Segundo a empresa, o modelo treinado localmente iguala ou supera a precisão do modelo multimodal e roda 60 vezes mais rápido e mais barato, por não depender de token cobrado por uso.", "items": []}
+  "tags": [
+    "ia",
+    "visao-computacional",
+    "roboflow",
+    "automacao"
   ],
-  "image": {"query": "computer vision pose estimation keypoints annotation", "alt": "Esqueleto de pontos-chave sobreposto a uma foto de pessoa para treinar IA"},
+  "body": [
+    {
+      "type": "p",
+      "text": "A Roboflow lançou um recurso que usa modelos multimodais (que interpretam texto e imagem no mesmo pedido) para rotular automaticamente pontos-chave de poses em fotos, segundo comunicado publicado no blog oficial da empresa. O recurso, chamado Auto Label, passa a identificar a posição de partes do corpo de pessoas e animais sem que alguém precise marcar cada ponto manualmente.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Pontos-chave são as marcações usadas para ensinar um sistema de inteligência artificial a reconhecer a postura de um corpo: onde estão os ombros, os punhos, os joelhos. Segundo a Roboflow, esse é o tipo de rótulo mais lento de produzir à mão — uma única pessoa, no formato COCO usado como referência pela área, exige 17 cliques, cada um com uma marcação adicional de visível ou oculto. Cada animal, ferramenta ou campo esportivo precisa do próprio conjunto de pontos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como funciona",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "De acordo com a empresa, o usuário já desenha, dentro da Roboflow, um esqueleto com os pontos e as conexões que seu projeto precisa. O Auto Label transforma esse desenho em um roteiro que obriga o modelo a responder por cada ponto, pelo nome, mesmo quando a resposta é dizer que aquele ponto não aparece na imagem. O Gemini, da Google, devolve a posição de cada ponto em uma escala de 0 a 1000; o GPT, da OpenAI, devolve em pixels. Os dois sinalizam quando um ponto está oculto na imagem.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Precisão varia por parte do corpo",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Roboflow testou o recurso em fotos do conjunto de validação de pontos-chave do COCO, banco de imagens com marcações feitas por humanos, sem exemplos prévios. Segundo a empresa, o Gemini 4 Argon acertou entre 91% e 95% das marcações de olhos, nariz e ombros dentro da margem de tolerância do COCO. Punhos, quadris e tornozelos tiveram acerto menor, entre 81% e 90%, de acordo com os mesmos testes.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Em animais, a empresa diz que o modelo multimodal costuma ser o único jeito de ter rótulos prontos no primeiro dia de um projeto, porque modelos de pose já treinados para animais vêm com um esqueleto fixo, que não necessariamente bate com o que cada projeto precisa. No teste com o conjunto Horse Pose, do banco Roboflow Universe, que marca 16 pontos nas pernas de cavalos de hipismo, a Roboflow aplicou o recurso em cinco fotos sem exemplo prévio.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Exemplos melhoram o resultado",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa também lançou o recurso Label by Example, que deixa o usuário indicar até dez imagens já rotuladas como referência. Segundo a Roboflow, isso elevou a precisão do Gemini 4 Argon em um conjunto de imagens de campo de futebol, com 32 pontos-chave, de 0,885 para 0,913; a proporção de pontos dentro de 2% da largura da imagem subiu de 82,9% para 86,8%. Em pessoas, cães, mãos e placas de veículo, a empresa diz que o ganho ficou dentro da margem de erro, porque o modelo já reconhece esses pontos sem ajuda.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar: qualquer conta Roboflow com um projeto de detecção de pontos-chave, segundo a empresa.",
+        "Desde quando: a Roboflow não informou data de lançamento específica; o comunicado descreve o recurso como já disponível.",
+        "Quanto custa: a empresa cobra 1 crédito por cada mil imagens, mais o custo do modelo convertido em créditos; nos testes com o Gemini 4 Argon e três imagens de exemplo, a Roboflow diz que o total ficou entre 16 e 21 créditos por mil imagens.",
+        "Como usar: via API em Python, com os identificadores gemini-4-argon-keypoints, gpt-6-2-sol-keypoints e gpt-6-2-astra-keypoints, ou pelos blocos de Gemini e GPT dentro das Workflows da própria Roboflow, segundo a empresa.",
+        "O que muda: antes, cada ponto de cada esqueleto exigia clique manual; agora um modelo multimodal gera a primeira versão, que pode ser revisada antes do uso."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A Roboflow recomenda usar o modelo multimodal para montar o primeiro lote de dados, corrigir o que estiver errado na revisão e então treinar um modelo de pontos-chave dedicado, o RF-DETR Pose, com esse material corrigido. Segundo a empresa, o modelo treinado localmente iguala ou supera a precisão do modelo multimodal e roda 60 vezes mais rápido e mais barato, por não depender de token cobrado por uso.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "computer vision pose estimation keypoints annotation",
+    "alt": "Esqueleto de pontos-chave sobreposto a uma foto de pessoa para treinar IA",
+    "path": "/assets/img/roboflow-rotula-pontos-chave-poses-ia-ge-6d8a1480.jpg",
+    "credit": "julien Tromeur / Unsplash",
+    "author": "julien Tromeur",
+    "author_url": "https://unsplash.com/@julientromeur?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-person-standing-in-the-air-with-a-star-in-their-hand-EWg1-0UjeWY"
+  },
   "sources": [
-    {"name": "Roboflow", "owner": "roboflow", "url": "https://roboflow.com/blog/auto-label-keypoints-with-vlms", "title": "Auto Label Keypoints with VLMs in Roboflow"}
+    {
+      "name": "Roboflow",
+      "owner": "roboflow",
+      "url": "https://roboflow.com/blog/auto-label-keypoints-with-vlms",
+      "title": "Auto Label Keypoints with VLMs in Roboflow"
+    }
   ],
   "fonte_unica": "anuncio_oficial",
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-06T21:47:29+00:00",
+  "updated_at": "2026-12-06T21:47:29+00:00"
 }
