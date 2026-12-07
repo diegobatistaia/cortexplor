@@ -1,0 +1,102 @@
+{
+  "lang": "es",
+  "slug": "mistral-lanza-marcado-deteccion-contenido-ia",
+  "story_id": "48d8e7a5fc6cea91",
+  "title": "Mistral lanza marcado y detección de contenido generado por IA",
+  "dek": "Una marca de agua y metadatos bajo el estándar C2PA identifican ahora textos y archivos salidos de los modelos de Mistral, según la empresa.",
+  "meta_description": "Mistral lanza marcado con marca de agua y metadatos para identificar contenido generado por IA en sus productos, con una herramienta pública de detección.",
+  "keyword": "Mistral marcado contenido IA detección",
+  "category": "aplicacoes",
+  "tags": [
+    "ia",
+    "mistral",
+    "transparencia",
+    "seguridad"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Mistral anunció un sistema de marcado y detección de contenido generado por inteligencia artificial en sus productos, según el comunicado de la propia empresa. La función combina una marca de agua imperceptible con metadatos firmados digitalmente, para señalar cuándo un texto o archivo salió de uno de sus modelos.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Mistral, el marcado ya está disponible y usa dos técnicas independientes. La primera es una marca de agua: una señal estadística incrustada directamente en el contenido generado, imperceptible para quien lee pero detectable con una herramienta específica. La segunda son metadatos — una firma digital con fecha y hora, bajo el estándar C2PA (Coalition for Content Provenance and Authenticity), una especificación técnica abierta que también usan otras empresas del sector.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La empresa afirma haber construido una nueva versión de su esquema de marca de agua sobre una solución que ya había liberado como código abierto a mediados de este año, en colaboración con la comunidad de software libre. Según Mistral, el objetivo fue limitar el costo de rendimiento del marcado, para que la marca de agua no haga más lenta la generación.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Dónde se aplica el marcado",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "En Vibe, la aplicación de consumo de la empresa, el marcado está activado por defecto en todos los modelos alojados, propios y de terceros, salvo los modelos de OCR y de transcripción de voz, según la compañía. En Studio y en la API, usados por empresas para construir sus propios productos, el marcado es opcional: puede activarse o desactivarse por solicitud o, en Studio, para toda una organización.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Mistral también lanzó, en el mismo anuncio, una herramienta de detección: una API y una página de verificación pública para comprobar si un contenido lleva su marca de agua o sus metadatos. La empresa dice que el lanzamiento ayuda a cumplir normas como la Ley de IA de la Unión Europea, que exige etiquetar el contenido generado por IA.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Mistral, el marcado sigue siendo opcional en Studio y en la API porque las empresas que construyen sus propios sistemas sobre sus modelos pueden preferir aplicar su propia solución de marcado, de terceros o interna, más adelante en la cadena.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La empresa presenta el lanzamiento como parte de un movimiento del sector: según Mistral, prácticamente todos los grandes proveedores de IA generativa ya anunciaron esfuerzos similares de rastreo de origen y etiquetado de contenido. La compañía dice mantener documentación técnica propia para explicar cómo activar el marcado en Studio y en la API, mediante un parámetro definido en cada solicitud a la API.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Los límites de la detección",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La propia Mistral reconoce límites técnicos. La detección de la marca de agua es estadística y funciona mejor en fragmentos largos de texto, donde el modelo tuvo más libertad para elegir cada palabra. Eso significa que puede haber falsos negativos (texto marcado que no se detecta) y falsos positivos (texto sin marca señalado por error), según la empresa. La herramienta tampoco distingue un fragmento generado por IA dentro de un documento más grande: si parte de un documento fue generada por un modelo de Mistral, el documento entero puede quedar señalado.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La disponibilidad también depende de cómo despliega el cliente los productos de Mistral, según la empresa. Los clientes del servicio en la nube (SaaS) ya tienen acceso al marcado y a la detección sin ninguna configuración adicional. En Mistral Private Cloud, la compañía dice que el despliegue sigue en curso, y recomienda contactar al equipo de cuenta para más detalles. Los clientes que alojan los modelos en infraestructura propia (self-hosted) también pueden usar las herramientas, pero deben configurar y guardar por su cuenta las claves de marcado y el certificado usado para firmar el contenido.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién puede usarlo y dónde: los usuarios de Vibe tienen la marca de agua activada por defecto; los clientes de Studio y de la API pueden activarla por solicitud o, en Studio, para toda la organización, según Mistral.",
+        "Desde cuándo: la empresa dice que la función ya está disponible en los tres productos.",
+        "Qué cambia respecto a antes: Mistral ya había liberado como código abierto una versión anterior de la marca de agua este año; ahora se convierte en una función integrada y activada por defecto en Vibe, junto con una herramienta pública de detección.",
+        "Quién se ve afectado: empresas que necesitan probar el origen de contenido generado por IA para cumplir normas como la Ley de IA de la UE, y los usuarios finales de Vibe, cuyos contenidos ahora salen marcados."
+      ]
+    }
+  ],
+  "image": {
+    "query": "digital watermark content authenticity verification technology",
+    "alt": "Representación digital de una marca de agua en contenido verificado por inteligencia artificial"
+  },
+  "sources": [
+    {
+      "name": "Mistral AI",
+      "owner": "mistral",
+      "url": "https://mistral.ai/news/content-authenticity",
+      "title": "Content authenticity and detection tools for generative AI transparency"
+    }
+  ],
+  "status": "draft",
+  "fonte_unica": "anuncio_oficial"
+}
