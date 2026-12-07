@@ -1,0 +1,100 @@
+{
+  "slug": "eva-bench-multilingual-voice-ai-benchmark",
+  "lang": "en",
+  "date": "07 Dec 2026",
+  "no": 195,
+  "category": "Models",
+  "kicker": "Models · ServiceNow-AI",
+  "headline": "Multilingual EVA-Bench shows voice AI worse outside English",
+  "headline_hl": "worse outside English",
+  "dek": "ServiceNow-AI says six voice agents scored lower in eight languages.",
+  "image": {
+    "path": "assets/img/eva-bench-multilingual-voice-ai-benchmar-a92fc1c4.jpg",
+    "credit": "Logan Voss / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "EVA-BENCH<br>9 LANGUAGES",
+  "sources": [
+    "Hugging Face"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "The release",
+    "body": [
+      "ServiceNow-AI released a multilingual extension of EVA-Bench, a test for AI voice agents (Hugging Face).",
+      "The company runs the same 213 scenarios in eight more languages (Hugging Face)."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it works",
+    "body": "The company says the test changes only what the caller hears and says.",
+    "points": [
+      {
+        "h": "Scenarios",
+        "t": "Airline service, medical HR and IT support, the company says (Hugging Face)."
+      },
+      {
+        "h": "EVA-A",
+        "t": "Measures accuracy through task completion and speech quality (Hugging Face)."
+      },
+      {
+        "h": "EVA-X",
+        "t": "Measures conversational experience, such as concision and turn-taking (Hugging Face)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "The result",
+    "body": [
+      "The company says all six systems scored lower outside English (Hugging Face).",
+      "Accuracy came in 17 points lower and experience 11 points lower, on average (Hugging Face)."
+    ],
+    "stat": {
+      "big": "17 points",
+      "cap": "average accuracy drop (Hugging Face)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Entities",
+        "t": "Letters, digits and dates sound different in each language, the company says (Hugging Face)."
+      },
+      {
+        "h": "Gender",
+        "t": "An agent with a female persona used masculine verbs in French (Hugging Face)."
+      },
+      {
+        "h": "Crossing",
+        "t": "The app name Datadog spelled in Hindi caused a failed lookup (Hugging Face)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "ServiceNow-AI took its EVA-Bench voice AI test to nine languages, and scores dropped outside English.",
+    "body": [
+      "According to ServiceNow-AI's own post on Hugging Face, EVA-Multilingual runs the same 213 enterprise scenarios in eight languages beyond English. The company tested six voice agent systems and says all of them scored lower outside English.",
+      "On average, accuracy came in 17 points lower and conversational experience 11 points lower. The company cites errors such as confusing the letter Q with the digit 9 in Japanese. Portuguese is not among the languages tested. All figures come from ServiceNow-AI itself. Full text at the link in bio."
+    ],
+    "cta_variant": "A",
+    "cta": "Does the voice AI you use work as well in your language?",
+    "hashtags": [
+      "#cortexplor",
+      "#evabench",
+      "#voiceai",
+      "#servicenow"
+    ]
+  },
+  "alt": [
+    "Slide 1: cover on ServiceNow-AI's multilingual EVA-Bench",
+    "Slide 2: the release in nine languages",
+    "Slide 3: how the test works",
+    "Slide 4: average 17-point accuracy drop",
+    "Slide 5: errors with entities, gender and names",
+    "Slide 6: source Hugging Face"
+  ]
+}
