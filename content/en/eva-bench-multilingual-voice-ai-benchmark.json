@@ -1,0 +1,100 @@
+{
+  "lang": "en",
+  "slug": "eva-bench-multilingual-voice-ai-benchmark",
+  "story_id": "8a030e7cac234e9e",
+  "title": "ServiceNow-AI expands EVA-Bench voice AI test to 9 languages",
+  "dek": "The benchmark extension finds AI voice agents perform worse outside English, according to the company that built it.",
+  "meta_description": "ServiceNow-AI expanded its EVA-Bench benchmark to nine languages and found AI voice agents score lower outside English, the company says in a blog post.",
+  "keyword": "EVA-Bench multilingual",
+  "category": "modelos",
+  "tags": [
+    "ai",
+    "benchmark",
+    "voice-agents",
+    "servicenow",
+    "hugging-face"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "ServiceNow-AI released a multilingual extension of EVA-Bench, its benchmark for AI voice agents, according to a company post on the Hugging Face blog on December 2. The original EVA-Bench tested those agents only in English; the new release, called EVA-Multilingual, runs the same 213 enterprise scenarios in eight additional languages.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The added languages are European French, European Spanish, Italian, German, Dutch, Japanese, Korean and Hindi, the company said.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to ServiceNow-AI, an English-only test misses failures that only show up in other languages — such as confusing a letter with a similarly pronounced digit, using the wrong grammatical gender in a verb, or mangling an English product name a caller spells out in another language.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company says it grouped these problems into three categories. The first is entity recognition: letters, digits, dates and phone numbers that sound different, and sometimes ambiguous, in each language. The second is grammatical agreement and formality, since many languages mark gender in verb forms or expect a level of formality English does not express, such as the tu/vous distinction in French. The third is crossing between languages: a caller may use an English product name inside an otherwise non-English sentence, while the backend system that stores the data usually keeps it in English or in romanized form.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "How the benchmark works",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The scenarios span three enterprise domains — airline customer service, medical HR and IT service management — according to the company. Each conversation gets two scores: EVA-A, which measures accuracy through task completion, faithfulness to the facts and speech quality, and EVA-X, which measures conversational experience through dialogue progression, conciseness and correct turn-taking.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "To keep results comparable with English, ServiceNow-AI says it kept the same task and business rules in every scenario, changing only what the caller hears and says — names, phone numbers and greetings. The company says it hired native-speaker linguists for each language to write the guidance used by the models that judge the conversations.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Scores drop outside English",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company tested six voice agent systems on all 213 scenarios, in all nine languages. According to ServiceNow-AI, every one of the six scored lower in the eight non-English languages than in English: on average, the accuracy score (EVA-A) came in 17 points below the English score, and the conversational-experience score (EVA-X) came in 11 points below. Of 384 system-language comparisons against English, 153 showed a statistically significant drop, the company said.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "ServiceNow-AI describes specific errors it found. In Japanese, the letter Q and the digit 9 sound alike (kyū); in an IT-support scenario, the agent logged the digit when the caller meant the letter, updating the ticket with the wrong value. In French, an agent configured with a female persona used masculine verb forms during the call. In Hindi, a caller spelled out the app name Datadog using Hindi letter names, but the agent added an extra letter while converting it to the Latin alphabet, so the lookup failed — mixing English and Hindi words in the same sentence, common in that language, was not penalized by the test.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "What it is: a multilingual extension of EVA-Bench, ServiceNow-AI's benchmark for enterprise voice agents, now covering nine languages instead of only English.",
+        "Who ran it: ServiceNow-AI itself, testing six voice agent systems on the same 213 scenarios.",
+        "Languages covered: English, European French, European Spanish, Italian, German, Dutch, Japanese, Korean and Hindi.",
+        "Since when: published on December 2, 2026, on the Hugging Face blog.",
+        "What changed from the earlier version: the original EVA-Bench only tested English; the extension applies the same 213 scenarios to eight more languages.",
+        "Result: according to the company, all six systems tested scored lower outside English — 17 points lower on average in accuracy (EVA-A) and 11 points lower in conversational experience (EVA-X)."
+      ]
+    }
+  ],
+  "image": {
+    "query": "call center headset voice assistant technology",
+    "alt": "Customer support agent wearing a headset using a computer voice assistant"
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "owner": "huggingface",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}

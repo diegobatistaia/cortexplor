@@ -1,0 +1,100 @@
+{
+  "lang": "pt",
+  "slug": "eva-bench-ganha-versao-multilingue-ia-voz",
+  "story_id": "8a030e7cac234e9e",
+  "title": "ServiceNow-AI leva EVA-Bench, teste de IA de voz, a 9 idiomas",
+  "dek": "Extensão do banco de testes mostra que agentes de voz com IA têm desempenho pior fora do inglês, segundo a própria empresa.",
+  "meta_description": "A ServiceNow-AI ampliou o EVA-Bench para nove idiomas e encontrou queda no desempenho de agentes de voz com IA fora do inglês, segundo a própria empresa.",
+  "keyword": "EVA-Bench multilíngue",
+  "category": "modelos",
+  "tags": [
+    "ia",
+    "benchmark",
+    "agentes-de-voz",
+    "servicenow",
+    "huggingface"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A ServiceNow-AI publicou uma versão multilíngue do EVA-Bench, seu banco de testes para agentes de voz com inteligência artificial, segundo publicação da empresa no blog do Hugging Face em 2 de dezembro. O EVA-Bench original avaliava esses agentes só em inglês; a nova versão, chamada EVA-Multilingual, aplica os mesmos 213 cenários de atendimento a outros oito idiomas.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Os idiomas somados ao teste são francês europeu, espanhol europeu, italiano, alemão, holandês, japonês, coreano e hindi, de acordo com a empresa. O português não está entre eles.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a ServiceNow-AI, um teste só em inglês não revela falhas que aparecem apenas em outras línguas — como confundir uma letra com um número de som parecido, usar a forma verbal do gênero errado ou alterar o nome de um produto em inglês que o usuário soletra em outro idioma.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa diz ter organizado esses problemas em três grupos. O primeiro é o reconhecimento de entidades, como letras, números, datas e telefones, que soam diferente — e às vezes de forma ambígua — em cada idioma. O segundo é a concordância gramatical e o grau de formalidade, já que vários idiomas marcam o gênero nos verbos ou exigem um nível de formalidade que o inglês não tem, como a diferença entre tu e vous em francês. O terceiro é o cruzamento entre idiomas: um usuário pode citar um nome de produto em inglês dentro de uma frase em outro idioma, e o sistema que guarda os dados internamente costuma usar o inglês ou a forma romanizada do nome.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como funciona o teste",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Os cenários cobrem três áreas corporativas — atendimento de companhia aérea, recursos humanos da área médica e suporte de TI —, segundo a empresa. Cada conversa recebe duas notas: EVA-A, que mede precisão por meio da conclusão da tarefa, da fidelidade às informações e da qualidade da fala, e EVA-X, que mede a experiência da conversa pelo progresso do diálogo, pela concisão e pela alternância correta de turno entre as falas.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para manter os resultados comparáveis com o inglês, a ServiceNow-AI diz ter mantido a mesma tarefa e as mesmas regras de negócio em cada cenário, mudando só o que o usuário ouve e fala — nomes, números de telefone e saudações. A empresa afirma ter contratado linguistas nativos de cada idioma para escrever as instruções usadas pelos modelos que avaliam as conversas.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Desempenho cai fora do inglês",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa testou seis sistemas de agentes de voz nos 213 cenários, nos nove idiomas. Segundo a ServiceNow-AI, todos os seis tiveram desempenho pior nos oito idiomas que não o inglês: em média, a pontuação de precisão (EVA-A) ficou 17 pontos abaixo da obtida em inglês, e a de experiência da conversa (EVA-X), 11 pontos abaixo. Das 384 comparações entre um sistema, um idioma e o inglês, 153 mostraram queda estatisticamente significativa, de acordo com a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A ServiceNow-AI descreve exemplos dos erros encontrados. Em japonês, a letra Q e o número 9 têm pronúncia parecida (kyū); em um cenário de suporte de TI, o agente registrou o número quando o usuário queria dizer a letra, e o chamado foi atualizado com o dado errado. Em francês, um agente configurado com persona feminina usou verbos na forma masculina durante o atendimento. Em hindi, um usuário soletrou o nome do aplicativo Datadog usando os nomes das letras em hindi, mas o agente acrescentou uma letra a mais ao converter o nome para o alfabeto latino, e a busca falhou — já misturar palavras em inglês e hindi na mesma frase, comum nesse idioma, não foi penalizado pelo teste.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "O que é: extensão do EVA-Bench, banco de testes da ServiceNow-AI para agentes de voz corporativos, agora em nove idiomas em vez de só inglês.",
+        "Quem avaliou: a própria ServiceNow-AI, com seis sistemas de agentes de voz testados nos mesmos 213 cenários.",
+        "Idiomas cobertos: inglês, francês europeu, espanhol europeu, italiano, alemão, holandês, japonês, coreano e hindi — sem versão em português.",
+        "Desde quando: publicado em 2 de dezembro de 2026, no blog do Hugging Face.",
+        "O que muda em relação à versão anterior: o EVA-Bench original só avaliava em inglês; a extensão aplica os mesmos 213 cenários aos outros oito idiomas.",
+        "Resultado: segundo a empresa, os seis sistemas testados tiveram nota mais baixa fora do inglês — em média, 17 pontos a menos em precisão (EVA-A) e 11 pontos a menos em experiência de conversa (EVA-X)."
+      ]
+    }
+  ],
+  "image": {
+    "query": "call center headset voice assistant technology",
+    "alt": "Atendente com fone de cabeça usando um assistente de voz por computador"
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "owner": "huggingface",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
