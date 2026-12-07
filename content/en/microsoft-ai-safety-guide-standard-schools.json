@@ -7,34 +7,104 @@
   "meta_description": "Microsoft publishes a guide on AI controls in the classroom and details its new safety and privacy standard signed with the largest US teachers' union.",
   "keyword": "Microsoft AI schools",
   "category": "aplicacoes",
-  "tags": ["ai", "microsoft", "education", "copilot"],
+  "tags": [
+    "ai",
+    "microsoft",
+    "education",
+    "copilot"
+  ],
   "body": [
-    {"type": "p", "text": "Microsoft published a plain-language guide called \"Understanding AI for Schools\" on December 2, explaining how its education AI products work and what control schools have over them, according to a company statement signed by Justin Spelhaug, president of Microsoft Elevate.", "items": []},
-    {"type": "p", "text": "The guide follows a separate step the company highlights: this past fall, Microsoft says it became the first AI provider to sign an enforceable National AI Safety and Privacy Standard with the American Federation of Teachers, the largest teachers' union in the United States. Since November 1, U.S. school districts have been able to ask for the standard's commitments to be added to new or existing Microsoft licensing agreements, with no renegotiation or new purchase required, the company says.", "items": []},
-    {"type": "p", "text": "Microsoft says the guide is built around six commitments that shape how it designs education AI products and the safeguards around them. The document has two parts, according to the company: a simple overview for parents and educators, and an extended set of frequently asked questions covering what each product does, what is on by default, how schools control access, and how student data is protected. Microsoft says it will update the guide annually or whenever the products change in important ways.", "items": []},
-    {"type": "h2", "text": "What \"safe by design\" means, according to Microsoft", "items": []},
-    {"type": "p", "text": "According to the company, the approach rests on a principle it calls safe by design: giving schools clear information about how the products work, offering real choices from default settings to search, protecting students' social and emotional safety, building products that support learning rather than shortcut it, and keeping educators in control with protections schools can enforce contractually.", "items": []},
-    {"type": "p", "text": "Microsoft also says transparency means telling people what the technology cannot do: the company says AI can make mistakes, an answer can sound right and still be wrong, and safety filters cannot catch everything. For that reason, Microsoft says, AI should support educators' judgment, never replace it.", "items": []},
-    {"type": "p", "text": "The guide covers the education AI products students and teachers use with a school account, the company says: the Study and Learn Agent, Reading Coach, Learning Activities, and the Teach feature inside Microsoft Copilot.", "items": []},
-    {"type": "h2", "text": "How the controls work", "items": []},
-    {"type": "p", "text": "In Microsoft Copilot Chat, schools can restrict the student experience to Study and Learn only, according to the company. That mode is grounded in learning science: instead of handing over a direct answer, it guides students through questions designed to build their own reasoning. When the restriction is on, students cannot use standard Copilot Chat, other agents, or any other Copilot capability, and the same setting applies inside Copilot Chat in Microsoft Edge, Microsoft says.", "items": []},
-    {"type": "p", "text": "The same logic applies to search, the company says: Bing does not show AI Overviews to students by default, and Microsoft offers browser options that let students turn off AI-generated answers while keeping regular Bing search.", "items": []},
-    {"type": "p", "text": "Microsoft says the guide grew out of months of conversations with educators, school leaders, parents and the groups that represent them, who asked how they could choose which AI features students can access and who stays in control of those choices, schools or technology companies.", "items": []},
-    {"type": "h2", "text": "In practice", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Who can use it and where: U.S. school districts with a Microsoft Education account; the controls apply to the Study and Learn Agent, Reading Coach, Learning Activities and Teach in Microsoft Copilot, according to the company.",
-      "Since when: Microsoft says it signed the standard with the American Federation of Teachers this past fall, and districts could request it in licensing agreements starting November 1, 2026; the guide itself was published on December 2, 2026.",
-      "What changes: schools can now restrict Copilot Chat to the Study and Learn mode, which does not give students a direct answer, and turn off Bing's AI-generated overviews for students while keeping standard search, the company says.",
-      "Who is affected: students, teachers and families in U.S. school districts that use Microsoft's education AI products with a school account."
-    ]}
+    {
+      "type": "p",
+      "text": "Microsoft published a plain-language guide called \"Understanding AI for Schools\" on December 2, explaining how its education AI products work and what control schools have over them, according to a company statement signed by Justin Spelhaug, president of Microsoft Elevate.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The guide follows a separate step the company highlights: this past fall, Microsoft says it became the first AI provider to sign an enforceable National AI Safety and Privacy Standard with the American Federation of Teachers, the largest teachers' union in the United States. Since November 1, U.S. school districts have been able to ask for the standard's commitments to be added to new or existing Microsoft licensing agreements, with no renegotiation or new purchase required, the company says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Microsoft says the guide is built around six commitments that shape how it designs education AI products and the safeguards around them. The document has two parts, according to the company: a simple overview for parents and educators, and an extended set of frequently asked questions covering what each product does, what is on by default, how schools control access, and how student data is protected. Microsoft says it will update the guide annually or whenever the products change in important ways.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "What \"safe by design\" means, according to Microsoft",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to the company, the approach rests on a principle it calls safe by design: giving schools clear information about how the products work, offering real choices from default settings to search, protecting students' social and emotional safety, building products that support learning rather than shortcut it, and keeping educators in control with protections schools can enforce contractually.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Microsoft also says transparency means telling people what the technology cannot do: the company says AI can make mistakes, an answer can sound right and still be wrong, and safety filters cannot catch everything. For that reason, Microsoft says, AI should support educators' judgment, never replace it.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The guide covers the education AI products students and teachers use with a school account, the company says: the Study and Learn Agent, Reading Coach, Learning Activities, and the Teach feature inside Microsoft Copilot.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "How the controls work",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "In Microsoft Copilot Chat, schools can restrict the student experience to Study and Learn only, according to the company. That mode is grounded in learning science: instead of handing over a direct answer, it guides students through questions designed to build their own reasoning. When the restriction is on, students cannot use standard Copilot Chat, other agents, or any other Copilot capability, and the same setting applies inside Copilot Chat in Microsoft Edge, Microsoft says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The same logic applies to search, the company says: Bing does not show AI Overviews to students by default, and Microsoft offers browser options that let students turn off AI-generated answers while keeping regular Bing search.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Microsoft says the guide grew out of months of conversations with educators, school leaders, parents and the groups that represent them, who asked how they could choose which AI features students can access and who stays in control of those choices, schools or technology companies.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it and where: U.S. school districts with a Microsoft Education account; the controls apply to the Study and Learn Agent, Reading Coach, Learning Activities and Teach in Microsoft Copilot, according to the company.",
+        "Since when: Microsoft says it signed the standard with the American Federation of Teachers this past fall, and districts could request it in licensing agreements starting November 1, 2026; the guide itself was published on December 2, 2026.",
+        "What changes: schools can now restrict Copilot Chat to the Study and Learn mode, which does not give students a direct answer, and turn off Bing's AI-generated overviews for students while keeping standard search, the company says.",
+        "Who is affected: students, teachers and families in U.S. school districts that use Microsoft's education AI products with a school account."
+      ]
+    }
   ],
   "image": {
     "query": "student using laptop in classroom with teacher",
-    "alt": "Student using a laptop in a classroom, with a teacher in the background"
+    "alt": "Student using a laptop in a classroom, with a teacher in the background",
+    "path": "/assets/img/microsoft-ai-safety-guide-standard-schoo-4220b87e.jpg",
+    "credit": "Anthony Da Cruz / Unsplash",
+    "author": "Anthony Da Cruz",
+    "author_url": "https://unsplash.com/@akhu?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/woman-in-black-long-sleeve-shirt-using-laptop-computer-b4dNhklLF7I"
   },
   "sources": [
-    {"name": "Microsoft Source", "owner": "microsoft", "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/", "title": "Who controls AI in the classroom? What families and schools can expect from Microsoft"}
+    {
+      "name": "Microsoft Source",
+      "owner": "microsoft",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
+      "title": "Who controls AI in the classroom? What families and schools can expect from Microsoft"
+    }
   ],
   "fonte_unica": "anuncio_oficial",
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-07T21:44:59+00:00",
+  "updated_at": "2026-12-07T21:44:59+00:00"
 }
