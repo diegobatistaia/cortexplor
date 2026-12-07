@@ -1,0 +1,100 @@
+{
+  "slug": "mistral-launches-ai-content-watermarking-detection",
+  "lang": "en",
+  "date": "07 Dec 2026",
+  "no": 193,
+  "category": "Applications",
+  "kicker": "Applications · Mistral",
+  "headline": "Mistral launches watermarking and detection for AI content",
+  "headline_hl": "watermarking and detection",
+  "dek": "Mistral says a watermark and C2PA metadata now flag its AI output.",
+  "image": {
+    "path": "assets/img/mistral-launches-ai-content-watermarking-ba5e8d79.jpg",
+    "credit": "Nicolas Arnold / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "WATER<br>MARK",
+  "sources": [
+    "Mistral AI"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "The launch",
+    "body": [
+      "Mistral announced a marking and detection system for AI-generated content (Mistral AI).",
+      "The company pairs an imperceptible watermark with digitally signed metadata (Mistral AI)."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "Where it applies",
+    "body": "The company says the rule changes by product.",
+    "points": [
+      {
+        "h": "Vibe",
+        "t": "In the consumer app, marking is on by default, Mistral says (Mistral AI)."
+      },
+      {
+        "h": "API",
+        "t": "In Studio and the API it is opt-in per request, the company says (Mistral AI)."
+      },
+      {
+        "h": "Detection",
+        "t": "An API and a public page check whether content carries the mark (Mistral AI)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "The limits",
+    "body": [
+      "Mistral itself acknowledges false positives and false negatives in detection (Mistral AI).",
+      "The company says the tool works better on longer text (Mistral AI)."
+    ],
+    "stat": {
+      "big": "C2PA",
+      "cap": "open standard for the metadata (Mistral AI)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Cloud",
+        "t": "SaaS customers already have access with nothing to configure (Mistral AI)."
+      },
+      {
+        "h": "Private",
+        "t": "On Private Cloud, the company says the rollout is in progress (Mistral AI)."
+      },
+      {
+        "h": "Self-host",
+        "t": "Customers who host the models must store their own keys (Mistral AI)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Mistral launched a marking and detection system for AI-generated content across its products.",
+    "body": [
+      "According to Mistral's own announcement, the system pairs an imperceptible watermark, a statistical signal embedded in the text, with signed metadata in the C2PA standard. Marking is on by default in the Vibe app and opt-in in Studio and the API.",
+      "The company also released an API and a public page to detect marked content, and acknowledges limits: detection is statistical, works better on longer text and can err in both directions. All details come from Mistral itself. Full text at the link in bio."
+    ],
+    "cta_variant": "A",
+    "cta": "Would you trust a watermark to tell you whether a text came from AI?",
+    "hashtags": [
+      "#cortexplor",
+      "#mistral",
+      "#c2pa",
+      "#aicontent"
+    ]
+  },
+  "alt": [
+    "Slide 1: cover on Mistral's AI content watermarking",
+    "Slide 2: the launch of the system",
+    "Slide 3: where marking applies",
+    "Slide 4: the limits of detection",
+    "Slide 5: cloud, Private Cloud and self-hosting",
+    "Slide 6: source Mistral AI"
+  ]
+}

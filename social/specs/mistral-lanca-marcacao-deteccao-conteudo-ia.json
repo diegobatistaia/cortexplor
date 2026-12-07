@@ -1,0 +1,100 @@
+{
+  "slug": "mistral-lanca-marcacao-deteccao-conteudo-ia",
+  "lang": "pt",
+  "date": "07 dez 2026",
+  "no": 197,
+  "category": "Aplicações",
+  "kicker": "Aplicações · Mistral",
+  "headline": "Mistral lança marcação e detecção de conteúdo gerado por IA",
+  "headline_hl": "marcação e detecção",
+  "dek": "Segundo a Mistral, marca d'água e metadados C2PA identificam o conteúdo.",
+  "image": {
+    "path": "assets/img/mistral-lanca-marcacao-deteccao-conteudo-ba5e8d79.jpg",
+    "credit": "Nicolas Arnold / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "MARCA<br>D'ÁGUA",
+  "sources": [
+    "Mistral AI"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "O lançamento",
+    "body": [
+      "A Mistral anunciou um sistema de marcação e detecção de conteúdo gerado por IA (Mistral AI).",
+      "A empresa combina marca d'água imperceptível e metadados assinados digitalmente (Mistral AI)."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "Onde se aplica",
+    "body": "Segundo a empresa, a regra muda conforme o produto.",
+    "points": [
+      {
+        "h": "Vibe",
+        "t": "No app de consumo, a marcação vem ativada por padrão, diz a Mistral (Mistral AI)."
+      },
+      {
+        "h": "API",
+        "t": "No Studio e na API, ela é opcional a cada chamada, segundo a empresa (Mistral AI)."
+      },
+      {
+        "h": "Detecção",
+        "t": "Uma API e uma página pública checam se o conteúdo traz a marca (Mistral AI)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Os limites",
+    "body": [
+      "A própria Mistral reconhece falsos positivos e falsos negativos na detecção (Mistral AI).",
+      "A empresa diz que a ferramenta funciona melhor em textos longos (Mistral AI)."
+    ],
+    "stat": {
+      "big": "C2PA",
+      "cap": "padrão aberto dos metadados (Mistral AI)"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "O que vem agora",
+    "items": [
+      {
+        "h": "Nuvem",
+        "t": "Clientes do serviço em nuvem já têm acesso sem configurar nada (Mistral AI)."
+      },
+      {
+        "h": "Privada",
+        "t": "Na Private Cloud, a empresa diz que o lançamento está em andamento (Mistral AI)."
+      },
+      {
+        "h": "Própria",
+        "t": "Quem hospeda os modelos precisa guardar as próprias chaves (Mistral AI)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A Mistral lançou um sistema de marcação e detecção de conteúdo gerado por IA nos seus produtos.",
+    "body": [
+      "Segundo o comunicado da própria Mistral, o sistema combina uma marca d'água imperceptível, um sinal estatístico embutido no texto, e metadados assinados no padrão C2PA. A marcação vem ativada por padrão no app Vibe e é opcional no Studio e na API.",
+      "A empresa lançou também uma API e uma página pública para detectar o conteúdo marcado, e reconhece limites: a detecção é estatística, funciona melhor em textos longos e pode errar nos dois sentidos. Os dados são da própria Mistral. Texto completo no link da bio."
+    ],
+    "cta_variant": "A",
+    "cta": "Você confiaria em uma marca d'água para saber se um texto veio de IA?",
+    "hashtags": [
+      "#cortexplor",
+      "#mistral",
+      "#c2pa",
+      "#conteudoia"
+    ]
+  },
+  "alt": [
+    "Slide 1: capa sobre a marcação de conteúdo gerado por IA da Mistral",
+    "Slide 2: o lançamento do sistema",
+    "Slide 3: onde a marcação se aplica",
+    "Slide 4: os limites da detecção",
+    "Slide 5: nuvem, Private Cloud e hospedagem própria",
+    "Slide 6: fonte Mistral AI"
+  ]
+}
