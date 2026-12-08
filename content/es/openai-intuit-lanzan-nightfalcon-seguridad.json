@@ -1,0 +1,41 @@
+{
+  "lang": "es",
+  "slug": "openai-intuit-lanzan-nightfalcon-seguridad",
+  "story_id": "bb32fcba692302b8",
+  "title": "OpenAI e Intuit lanzan NightFalcon, herramienta de seguridad",
+  "dek": "El sistema usa modelos de IA de OpenAI para investigar fallos que atraviesan varios servicios de una aplicación e indicar cómo corregirlos, según la empresa.",
+  "meta_description": "OpenAI e Intuit lanzaron NightFalcon, un sistema de IA que confirmó vulnerabilidades reales en el 87% de sus hallazgos de seguridad, según su comunicado.",
+  "keyword": "NightFalcon OpenAI",
+  "category": "aplicacoes",
+  "tags": ["ia", "openai", "ciberseguridad", "intuit", "agentes de ia"],
+  "body": [
+    {"type": "p", "text": "OpenAI e Intuit construyeron NightFalcon, un sistema de revisión de seguridad basado en inteligencia artificial que combina el conocimiento de Intuit sobre sus propios sistemas con modelos de IA de OpenAI, según un comunicado publicado por OpenAI.", "items": []},
+    {"type": "p", "text": "La empresa afirma que, a medida que la IA acelera la producción de código, se vuelve más difícil para los equipos de seguridad seguirle el ritmo a las vulnerabilidades que atraviesan varios sistemas y flujos de trabajo de una compañía. Ese es el problema que Intuit y OpenAI dicen haber buscado resolver con NightFalcon.", "items": []},
+    {"type": "p", "text": "Según OpenAI, Intuit ya tenía una versión inicial de la herramienta, y las dos empresas trabajaron juntas para refinar las instrucciones que se dan a los agentes y la forma en que investigan vulnerabilidades, usando modelos de OpenAI disponibles a través de Daybreak Red y Daybreak Blue, familias de modelos de la compañía orientadas a tareas de ciberseguridad.", "items": []},
+    {"type": "h2", "text": "Qué hace el sistema", "items": []},
+    {"type": "p", "text": "Según OpenAI, NightFalcon empieza por mapear cómo se conectan los servicios, los datos y los flujos de trabajo de una aplicación, y forma un \"grafo de código\". Los equipos pueden aportar sus propias políticas y reglas de autorización para guiar la revisión. A partir de ahí, agentes de IA investigan posibles vulnerabilidades y siguen los flujos de trabajo de la aplicación en busca de fallos en la lógica de negocio: por ejemplo, un sistema de reembolsos en el que un servicio registra solicitudes, otro las aprueba y un tercero paga, sin verificar si quien modificó el monto tenía permiso para hacerlo.", "items": []},
+    {"type": "p", "text": "Los hallazgos de mayor gravedad pasan por una revisión adversarial, en la que agentes distintos cuestionan las evidencias encontradas, lo que puede rechazar el hallazgo, acotar su alcance o señalar preguntas para que un ingeniero las resuelva, según la empresa. Los informes finales incluyen el código afectado, las evidencias, los pasos para reproducir el problema y sugerencias de corrección.", "items": []},
+    {"type": "p", "text": "Intuit afirma, según el comunicado de OpenAI, que el 87% de los hallazgos de NightFalcon eran vulnerabilidades reales que se corrigieron; el resto se evaluó como inofensivo. Los tipos de fallo más comunes fueron brechas de autorización (alrededor de 3 de cada 10 hallazgos), permisos excesivos (casi 2 de cada 10) y falta de autenticación (alrededor de 1 de cada 7).", "items": []},
+    {"type": "p", "text": "Investigar esas conexiones a mano, en productos con lanzamientos frecuentes, exige bastante trabajo de ingeniería, según OpenAI. La empresa dice que el objetivo de Intuit al crear la herramienta era hacer que esa revisión fuera más rutinaria y darle a los ingenieros un camino más claro entre encontrar una falla y corregirla. Lee también afirma, según el comunicado, que revisar los patrones entre los hallazgos ayuda a su equipo a identificar debilidades recurrentes y señalar dónde los desarrolladores podrían beneficiarse de formación adicional; al conectar problemas de distintas partes de una aplicación, el equipo logra priorizar correcciones con mayor impacto.", "items": []},
+    {"type": "h2", "text": "Código abierto", "items": []},
+    {"type": "p", "text": "Intuit liberó el código de NightFalcon para que otros equipos de seguridad puedan usar el mismo enfoque, según OpenAI. Lee, identificado por la empresa como integrante del equipo de seguridad de Intuit, dice en el comunicado que la herramienta \"da a nuestros ingenieros de seguridad más margen para enfocarse en fallos de diseño y trabajar con los equipos para integrar la seguridad desde las primeras etapas de los productos\".", "items": []},
+    {"type": "h2", "text": "En la práctica", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Qué es: un sistema de revisión de seguridad que usa IA para encontrar fallos que atraviesan varios servicios de una aplicación, según OpenAI.",
+      "Quién puede usarlo: cualquier equipo de seguridad, ya que Intuit liberó el código de NightFalcon, según la empresa.",
+      "Cómo funciona: los agentes mapean el código, investigan vulnerabilidades y envían los hallazgos graves a una segunda revisión antes de generar el informe con la corrección sugerida, según OpenAI.",
+      "Resultado divulgado: el 87% de los hallazgos del sistema eran vulnerabilidades reales, corregidas por Intuit, según la propia empresa.",
+      "Fallos más comunes: brechas de autorización, permisos excesivos y falta de autenticación, según las cifras divulgadas por OpenAI."
+    ]},
+    {"type": "p", "text": "El comunicado de OpenAI no indica si NightFalcon se ofrecerá a otros clientes además de Intuit.", "items": []}
+  ],
+  "image": {
+    "query": "cybersecurity code review digital network shield",
+    "alt": "Representación de una revisión de seguridad digital con código y una red de conexiones en una pantalla"
+  },
+  "sources": [
+    {"name": "OpenAI", "owner": "openai", "url": "https://openai.com/business/customer-stories/intuit", "title": "Intuit and OpenAI build NightFalcon to secure complex workflows"}
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}

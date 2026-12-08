@@ -1,0 +1,42 @@
+{
+  "lang": "es",
+  "slug": "nvidia-microsoft-openai-crean-grupo-agentes-ia",
+  "story_id": "306f43e4b58605f7",
+  "title": "Nvidia, Microsoft y OpenAI crean estándar para agentes de IA",
+  "dek": "Notion también se une al grupo Interoperable Context, que promete adoptar y crear estándares para que agentes de distintas empresas intercambien datos, según The Verge, SiliconANGLE y Olhar Digital.",
+  "meta_description": "Nvidia, Microsoft, OpenAI y Notion lanzan Interoperable Context para estandarizar cómo los agentes de IA intercambian datos, según SiliconANGLE y Olhar Digital.",
+  "keyword": "Interoperable Context",
+  "category": "mercado",
+  "tags": ["ia", "agentes de ia", "nvidia", "microsoft", "openai"],
+  "body": [
+    {"type": "p", "text": "Nvidia, Microsoft, OpenAI y la startup Notion anunciaron el lunes la creación de Interoperable Context, un grupo de trabajo para estandarizar cómo los agentes de inteligencia artificial de distintas empresas intercambian datos entre sí, según The Verge, SiliconANGLE y Olhar Digital.", "items": []},
+    {"type": "p", "text": "En una carta pública publicada en el sitio de la iniciativa, las cuatro empresas se comprometen a adoptar y ampliar los estándares de interoperabilidad que ya existen, y a crear otros nuevos cuando sea necesario, según informaron los tres medios. El objetivo es que un agente conserve las habilidades, los complementos y las instrucciones que un usuario ya configuró al cambiar de herramienta, sin tener que volver a enseñárselas desde cero.", "items": []},
+    {"type": "h2", "text": "El problema que el grupo dice resolver", "items": []},
+    {"type": "p", "text": "SiliconANGLE describe el problema práctico: un desarrollador puede usar un agente para buscar fallos de seguridad en un código y otro para optimizar su rendimiento. Lo que un agente entiende no es necesariamente legible para el otro. Corregirlo a mano toma tiempo y exige conocimiento técnico, y delegarlo a un tercer agente de IA puede salir caro y arriesgarse a alucinaciones.", "items": []},
+    {"type": "p", "text": "El grupo señala como punto de partida estándares que ya existen: el Model Context Protocol (MCP), que define cómo los agentes acceden a datos externos y que fue creado por Anthropic; AGENTS.md, un formato para instrucciones de agentes de programación liderado por OpenAI; y Agent Skills y Agent Plugins, creados por Microsoft y OpenAI para empaquetar lo que un agente sabe hacer. Esas iniciativas \"son solo el comienzo\", escribieron las empresas en la carta, según cita The Verge.", "items": []},
+    {"type": "p", "text": "No todo se compartirá. Olhar Digital informa que, según el documento del grupo, los historiales de conversación, las memorias y los datos de personalización pueden seguir restringidos al agente o la plataforma donde se crearon.", "items": []},
+    {"type": "p", "text": "Olhar Digital describe el anuncio como parte de la disputa entre empresas tecnológicas por desarrollar agentes capaces de realizar tareas más complejas. En ese escenario, protocolos como el MCP, de Anthropic, y el Agent2Agent, de Google, ya funcionan como alternativas para conectar distintos sistemas de IA, según la publicación.", "items": []},
+    {"type": "p", "text": "SiliconANGLE detalla qué hace en la práctica cada estándar mencionado en la carta: los archivos en formato AGENTS.md definen, por ejemplo, qué bibliotecas de código abierto debe usar un agente de programación, qué pruebas de errores debe ejecutar y en qué formato debe entregar el resultado. Agent Plugins, por su parte, reúne instrucciones, fragmentos de código e integraciones con otras aplicaciones que amplían lo que un agente puede hacer por sí solo.", "items": []},
+    {"type": "h2", "text": "Quién falta", "items": []},
+    {"type": "p", "text": "SiliconANGLE señala que Anthropic, creadora de MCP y Agent Skills, no figura entre los fundadores del consorcio. La carta del grupo invita a \"socios de toda la industria\" a sumarse, y Olhar Digital agrega que, según Bloomberg, los desarrolladores también podrán integrar sus productos mediante API sin unirse formalmente al grupo.", "items": []},
+    {"type": "h2", "text": "En la práctica", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Quién está: Nvidia, Microsoft, OpenAI y Notion, con otras empresas invitadas a sumarse, según The Verge y SiliconANGLE.",
+      "Qué cambia: agentes de distintos fabricantes podrán intercambiar habilidades, complementos e instrucciones con formatos compartidos, en lugar de requerir ajustes manuales para cada herramienta, según SiliconANGLE.",
+      "Qué queda fuera: los historiales de conversación, las memorias y los datos de personalización siguen restringidos a cada plataforma, según Olhar Digital.",
+      "Quién no se sumó: Anthropic, creadora de MCP y Agent Skills, no está entre los fundadores, según SiliconANGLE.",
+      "Cómo participar sin unirse al grupo: los desarrolladores pueden integrarse vía API, según Bloomberg, citado por Olhar Digital."
+    ]},
+    {"type": "p", "text": "La ausencia de Anthropic llama la atención justo porque la empresa creó el MCP, uno de los estándares que el nuevo grupo dice querer adoptar y ampliar, según observa SiliconANGLE.", "items": []}
+  ],
+  "image": {
+    "query": "different technology company logos connected network interoperability",
+    "alt": "Iconos de distintas empresas de tecnología conectados por líneas, representando la interoperabilidad entre agentes de IA"
+  },
+  "sources": [
+    {"name": "The Verge", "owner": "vox-media", "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect", "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents"},
+    {"name": "Olhar Digital", "owner": "olhar-digital", "url": "https://olhardigital.com.br/2026/12/07/inteligencia-artificial/nvidia-openai-e-microsoft-criam-consorcio-para-conectar-agentes-de-ia/", "title": "Nvidia, OpenAI e Microsoft criam consórcio para conectar agentes de IA"},
+    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/", "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium"}
+  ],
+  "status": "draft"
+}
