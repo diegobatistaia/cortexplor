@@ -7,36 +7,117 @@
   "meta_description": "Nvidia, Microsoft, OpenAI and Notion launched Interoperable Context to standardize how AI agents share data across platforms, according to SiliconANGLE.",
   "keyword": "Interoperable Context",
   "category": "mercado",
-  "tags": ["ai", "ai agents", "nvidia", "microsoft", "openai"],
+  "tags": [
+    "ai",
+    "ai agents",
+    "nvidia",
+    "microsoft",
+    "openai"
+  ],
   "body": [
-    {"type": "p", "text": "Nvidia, Microsoft, OpenAI and Notion announced on Monday the formation of Interoperable Context, a working group meant to standardize how different AI agents exchange data with each other, according to The Verge, SiliconANGLE and Olhar Digital.", "items": []},
-    {"type": "p", "text": "In a public letter posted on the initiative's website, the four companies commit to adopting and extending existing interoperability standards, and building new ones where none exist yet, the three outlets reported. The goal is to let an agent carry over the skills, plugins and instructions a user already set up when that user switches to a different tool, instead of starting from zero every time.", "items": []},
-    {"type": "h2", "text": "The problem the group says it is solving", "items": []},
-    {"type": "p", "text": "SiliconANGLE describes the practical issue: a developer might use one agent to scan a codebase for vulnerabilities and another to optimize its performance. What one agent understands isn't necessarily readable by the other. Fixing that by hand takes time and specialized skill, and handing the conversion to a third AI tool can get expensive and risks hallucinated output.", "items": []},
-    {"type": "p", "text": "The group points to standards that already exist as a starting point: the Model Context Protocol (MCP), which defines how agents pull in outside data and which Anthropic created; AGENTS.md, a format for coding-agent instructions led by OpenAI; and Agent Skills and Agent Plugins, built by Microsoft and OpenAI to package what an agent can do. Those efforts \"are just the start,\" the companies wrote in the letter, as quoted by The Verge.", "items": []},
-    {"type": "p", "text": "Not everything will be shared. Olhar Digital reports that, per the group's own document, conversation histories, memories and personalization data can stay restricted to the agent or platform where they were created.", "items": []},
-    {"type": "p", "text": "Olhar Digital frames the announcement as part of the broader race among tech companies to build agents capable of handling more complex tasks. In that race, protocols such as Anthropic's MCP and Google's Agent2Agent already work as alternatives for connecting different AI systems, according to the outlet.", "items": []},
-    {"type": "p", "text": "SiliconANGLE spells out what each standard named in the letter actually does: AGENTS.md files, for instance, define details such as which open-source libraries a coding agent should use, which bug tests it should run, and what format it should deliver results in. Agent Plugins, meanwhile, bundles instructions, code snippets and integrations with other applications that extend what an agent can do on its own.", "items": []},
-    {"type": "h2", "text": "Who is missing", "items": []},
-    {"type": "p", "text": "SiliconANGLE points out that Anthropic, which built MCP and Agent Skills, is not among the consortium's founders. The group's letter invites \"partners across the industry\" to join, and Olhar Digital adds that, according to Bloomberg, developers will also be able to integrate through APIs without formally joining the group.", "items": []},
-    {"type": "h2", "text": "In practice", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Who is in: Nvidia, Microsoft, OpenAI and Notion, with other companies invited to join, according to The Verge and SiliconANGLE.",
-      "What changes: agents built by different vendors will be able to exchange skills, plugins and instructions through shared formats instead of requiring manual rework for every tool, per SiliconANGLE.",
-      "What stays out: conversation histories, memories and personalization data remain restricted to each platform, according to Olhar Digital.",
-      "Who hasn't joined: Anthropic, creator of MCP and Agent Skills, is not among the founders, per SiliconANGLE.",
-      "How to take part without joining: developers can integrate via API, according to Bloomberg as cited by Olhar Digital."
-    ]},
-    {"type": "p", "text": "Anthropic's absence stands out precisely because the company created MCP, one of the standards the new group says it wants to adopt and extend, as SiliconANGLE notes. The outlet adds that Microsoft and OpenAI had already worked together before on open AI standards, having previously created Agent Plugins and led the development of AGENTS.md, the same formats the new letter now cites as building blocks for the broader effort.", "items": []}
+    {
+      "type": "p",
+      "text": "Nvidia, Microsoft, OpenAI and Notion announced on Monday the formation of Interoperable Context, a working group meant to standardize how different AI agents exchange data with each other, according to The Verge, SiliconANGLE and Olhar Digital.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "In a public letter posted on the initiative's website, the four companies commit to adopting and extending existing interoperability standards, and building new ones where none exist yet, the three outlets reported. The goal is to let an agent carry over the skills, plugins and instructions a user already set up when that user switches to a different tool, instead of starting from zero every time.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "The problem the group says it is solving",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SiliconANGLE describes the practical issue: a developer might use one agent to scan a codebase for vulnerabilities and another to optimize its performance. What one agent understands isn't necessarily readable by the other. Fixing that by hand takes time and specialized skill, and handing the conversion to a third AI tool can get expensive and risks hallucinated output.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The group points to standards that already exist as a starting point: the Model Context Protocol (MCP), which defines how agents pull in outside data and which Anthropic created; AGENTS.md, a format for coding-agent instructions led by OpenAI; and Agent Skills and Agent Plugins, built by Microsoft and OpenAI to package what an agent can do. Those efforts \"are just the start,\" the companies wrote in the letter, as quoted by The Verge.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Not everything will be shared. Olhar Digital reports that, per the group's own document, conversation histories, memories and personalization data can stay restricted to the agent or platform where they were created.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Olhar Digital frames the announcement as part of the broader race among tech companies to build agents capable of handling more complex tasks. In that race, protocols such as Anthropic's MCP and Google's Agent2Agent already work as alternatives for connecting different AI systems, according to the outlet.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SiliconANGLE spells out what each standard named in the letter actually does: AGENTS.md files, for instance, define details such as which open-source libraries a coding agent should use, which bug tests it should run, and what format it should deliver results in. Agent Plugins, meanwhile, bundles instructions, code snippets and integrations with other applications that extend what an agent can do on its own.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Who is missing",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SiliconANGLE points out that Anthropic, which built MCP and Agent Skills, is not among the consortium's founders. The group's letter invites \"partners across the industry\" to join, and Olhar Digital adds that, according to Bloomberg, developers will also be able to integrate through APIs without formally joining the group.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who is in: Nvidia, Microsoft, OpenAI and Notion, with other companies invited to join, according to The Verge and SiliconANGLE.",
+        "What changes: agents built by different vendors will be able to exchange skills, plugins and instructions through shared formats instead of requiring manual rework for every tool, per SiliconANGLE.",
+        "What stays out: conversation histories, memories and personalization data remain restricted to each platform, according to Olhar Digital.",
+        "Who hasn't joined: Anthropic, creator of MCP and Agent Skills, is not among the founders, per SiliconANGLE.",
+        "How to take part without joining: developers can integrate via API, according to Bloomberg as cited by Olhar Digital."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Anthropic's absence stands out precisely because the company created MCP, one of the standards the new group says it wants to adopt and extend, as SiliconANGLE notes. The outlet adds that Microsoft and OpenAI had already worked together before on open AI standards, having previously created Agent Plugins and led the development of AGENTS.md, the same formats the new letter now cites as building blocks for the broader effort.",
+      "items": []
+    }
   ],
   "image": {
     "query": "different technology company logos connected network interoperability",
-    "alt": "Icons of different technology companies linked by lines, representing interoperability between AI agents"
+    "alt": "Icons of different technology companies linked by lines, representing interoperability between AI agents",
+    "path": "/assets/img/nvidia-microsoft-openai-form-ai-agent-gr-6558a1d7.jpg",
+    "credit": "Shubham Dhage / Unsplash",
+    "author": "Shubham Dhage",
+    "author_url": "https://unsplash.com/@theshubhamdhage?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-group-of-cubes-that-are-on-a-black-surface-T9rKvI3N0NM"
   },
   "sources": [
-    {"name": "The Verge", "owner": "vox-media", "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect", "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents"},
-    {"name": "Olhar Digital", "owner": "olhar-digital", "url": "https://olhardigital.com.br/2026/12/07/inteligencia-artificial/nvidia-openai-e-microsoft-criam-consorcio-para-conectar-agentes-de-ia/", "title": "Nvidia, OpenAI e Microsoft criam consórcio para conectar agentes de IA"},
-    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/", "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium"}
+    {
+      "name": "The Verge",
+      "owner": "vox-media",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents"
+    },
+    {
+      "name": "Olhar Digital",
+      "owner": "olhar-digital",
+      "url": "https://olhardigital.com.br/2026/12/07/inteligencia-artificial/nvidia-openai-e-microsoft-criam-consorcio-para-conectar-agentes-de-ia/",
+      "title": "Nvidia, OpenAI e Microsoft criam consórcio para conectar agentes de IA"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+      "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-08T10:46:57+00:00",
+  "updated_at": "2026-12-08T10:46:57+00:00"
 }
