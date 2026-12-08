@@ -1,0 +1,100 @@
+{
+  "slug": "openai-intuit-launch-nightfalcon-security-tool",
+  "lang": "en",
+  "date": "08 Dec 2026",
+  "no": 198,
+  "category": "Applications",
+  "kicker": "Applications · OpenAI",
+  "headline": "OpenAI and Intuit launch NightFalcon security tool",
+  "headline_hl": "NightFalcon",
+  "dek": "OpenAI says the system investigates flaws across services.",
+  "image": {
+    "path": "assets/img/openai-intuit-launch-nightfalcon-securit-b2c773f6.jpg",
+    "credit": "Zulfugar Karimov / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "NIGHT<br>FALCON",
+  "sources": [
+    "OpenAI"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "The launch",
+    "body": [
+      "OpenAI and Intuit built NightFalcon, an AI security-review system (OpenAI).",
+      "The company says it combines Intuit's knowledge with OpenAI models (OpenAI)."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it works",
+    "body": "OpenAI says the system starts by mapping how services connect.",
+    "points": [
+      {
+        "h": "Map",
+        "t": "It builds a code graph of services, data and workflows, the company says (OpenAI)."
+      },
+      {
+        "h": "Agents",
+        "t": "AI agents follow workflows looking for business-logic flaws (OpenAI)."
+      },
+      {
+        "h": "Review",
+        "t": "Serious findings get adversarial review by separate agents (OpenAI)."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "The result",
+    "body": [
+      "Intuit says 87% of findings were real vulnerabilities, since fixed (OpenAI).",
+      "The most common flaws were authorization gaps, the company says (OpenAI)."
+    ],
+    "stat": {
+      "big": "87%",
+      "cap": "of findings were real, Intuit says (OpenAI)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Open",
+        "t": "Intuit open-sourced NightFalcon for other security teams (OpenAI)."
+      },
+      {
+        "h": "Reports",
+        "t": "Each report has evidence, repro steps and suggested fixes (OpenAI)."
+      },
+      {
+        "h": "Unclear",
+        "t": "OpenAI did not say if it will offer the tool to other customers (OpenAI)."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "OpenAI and Intuit launched NightFalcon, a security tool that uses AI to investigate flaws across services.",
+    "body": [
+      "According to OpenAI's own statement, NightFalcon maps how an application's services, data and workflows connect and uses AI agents to look for business-logic flaws. The most serious findings go through an adversarial review by separate agents.",
+      "Intuit says 87% of findings were real vulnerabilities, since fixed, and open-sourced the tool. OpenAI did not say whether it will offer it to other customers. The figures come from the companies. Full text at the link in bio."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#openai",
+      "#intuit",
+      "#security"
+    ]
+  },
+  "alt": [
+    "Slide 1: cover on NightFalcon, the OpenAI and Intuit security tool",
+    "Slide 2: the launch of the system",
+    "Slide 3: how NightFalcon maps and investigates",
+    "Slide 4: 87% of findings were real",
+    "Slide 5: open source, reports and open questions",
+    "Slide 6: source OpenAI"
+  ]
+}
