@@ -1,0 +1,123 @@
+{
+  "lang": "pt",
+  "slug": "anthropic-proibe-claude-quebrar-criptografia",
+  "story_id": "0cc69dc31e6384f1",
+  "title": "Anthropic proíbe uso do Claude para quebrar criptografia",
+  "dek": "A nova política de uso bloqueia pesquisas que tentem romper algoritmos criptográficos nos modelos Opus 5.5, Fable 5.2 e Mythos 5.2, segundo a empresa.",
+  "meta_description": "A Anthropic proíbe pesquisas para quebrar criptografia no Claude Opus 5.5, Fable 5.2 e Mythos 5.2, após achar falhas na criptografia de curva elíptica.",
+  "keyword": "Anthropic Claude criptografia",
+  "category": "politica",
+  "tags": [
+    "ia",
+    "anthropic",
+    "claude",
+    "criptografia",
+    "seguranca"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A Anthropic atualizou nesta terça-feira a política de uso do Claude para proibir pesquisas voltadas a quebrar sistemas de criptografia amplamente usados na internet, segundo o Guardian, a TechCrunch, o The Verge e o Engadget.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A proibição vale para os modelos atualmente em uso Claude Opus 5.5, Fable 5.2 e Mythos 5.2, de acordo com a TechCrunch, o The Verge e o Engadget. A regra cobre tentativas de encontrar novos ataques contra os algoritmos padrão de hoje, contra os substitutos pós-quânticos desses algoritmos (criptografia pós-quântica, desenhada para resistir também a computadores quânticos) ou contra o desenho de novos protocolos de comunicação segura, segundo o texto da política citado pelos três veículos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "O que fica fora da proibição",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa afirma que a mudança não impede usar o Claude para adicionar criptografia a um aplicativo nem para encontrar falhas em código que já implementa criptografia, segundo o The Verge e o Engadget. A Anthropic também reconhece que a nova regra pode bloquear, por engano, pesquisa legítima de matemática que toca em criptografia sem intenção de quebrá-la — o que a TechCrunch e o The Verge descrevem como trabalho que não viola a política. A empresa diz que vai seguir ajustando os filtros para que isso aconteça com menos frequência.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Por que a mudança agora",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A nova regra segue uma sequência de anúncios sobre o tema nas últimas duas semanas. Em 5 de dezembro, a Anthropic e a OpenAI publicaram um comunicado conjunto dizendo que seus modelos ainda não lançados encontraram, cada uma por conta própria, falhas na criptografia de curva elíptica — um tipo comum de criptografia de chave pública que sustenta serviços de internet, mensagens criptografadas e criptomoedas —, segundo reportagem do New York Times citada pelo Guardian e pela TechCrunch. As duas empresas disseram que essas falhas sempre existiram e não representam ameaça imediata ao público, mas que restringiram o acesso interno às descobertas e não publicaram os métodos usados.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Três dias antes, em 3 de dezembro, a Anthropic assinou, ao lado de Google, OpenAI, Meta, Apple e Microsoft, um comunicado de apoio à recomendação da Agência de Segurança Nacional dos Estados Unidos (NSA) para que organizações acelerem a migração para a criptografia pós-quântica, segundo o Guardian e o The Verge.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Guardian informa que, desde que as falhas foram divulgadas, o preço do bitcoin caiu para o nível mais baixo em dois anos e não se recuperou — reflexo do temor de mercados que dependem de criptografia, como o de criptomoedas. O cofundador da Anthropic Sam McCandlish disse na rede social X, segundo o mesmo jornal, que \"as capacidades de IA em matemática e criptografia estão melhorando rapidamente, e nossas salvaguardas precisam acompanhar o ritmo\", e que o objetivo da empresa é \"tornar o Claude o mais difícil possível de ser usado de forma indevida, ao mesmo tempo em que coloca uma IA cada vez mais poderosa nas mãos de quem defende os sistemas\".",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A TechCrunch informa que a proibição vale até para integrantes do Programa de Verificação Cibernética da Anthropic, um grupo de profissionais de segurança verificados que normalmente tem acesso mais amplo aos modelos da empresa para fins de pesquisa. Segundo a reportagem, mesmo esse grupo fica sujeito ao novo bloqueio sobre pesquisa de quebra de criptografia. A TechCrunch também cita, a partir do New York Times, que a Anthropic teria identificado a falha na criptografia de curva elíptica em outubro, e que a OpenAI teria reproduzido a mesma falha em seus próprios testes no mês seguinte.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Guardian acrescenta, com base na agência Reuters, que o Google e a OpenAI também pausaram linhas de pesquisa em criptografia a pedido da Agência de Segurança Nacional dos Estados Unidos. Nenhuma das duas empresas respondeu a pedidos de comentário feitos pela Reuters sobre o assunto.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "A proibição afeta quem usa o Claude para pesquisar como quebrar criptografia, não o uso comum de criptografia dentro de aplicativos.",
+        "Vale a partir de agora para os modelos Claude Opus 5.5, Fable 5.2 e Mythos 5.2, segundo a TechCrunch, o The Verge e o Engadget.",
+        "Continua permitido adicionar criptografia a um aplicativo ou buscar falhas em código criptográfico já existente, segundo o The Verge e o Engadget.",
+        "A Anthropic diz que vai seguir ajustando a regra para reduzir bloqueios de pesquisa legítima de matemática, segundo a TechCrunch e o The Verge."
+      ]
+    }
+  ],
+  "image": {
+    "query": "encryption cybersecurity lock digital",
+    "alt": "Cadeado digital representando criptografia e segurança de dados",
+    "path": "/assets/img/anthropic-proibe-claude-quebrar-criptogr-d20bc754.jpg",
+    "credit": "FlyD / Unsplash",
+    "author": "FlyD",
+    "author_url": "https://unsplash.com/@flyd2069?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/red-padlock-on-black-computer-keyboard-mT7lXZPjk7U"
+  },
+  "sources": [
+    {
+      "name": "The Guardian Technology",
+      "owner": "guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems"
+    },
+    {
+      "name": "TechCrunch AI",
+      "owner": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"
+    },
+    {
+      "name": "The Verge AI",
+      "owner": "vox-media",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption"
+    },
+    {
+      "name": "Engadget",
+      "owner": "yahoo",
+      "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+      "title": "Anthropic bans using Claude to break widely used cryptography"
+    }
+  ],
+  "status": "published",
+  "published_at": "2026-12-09T10:47:23+00:00",
+  "updated_at": "2026-12-09T10:47:23+00:00"
+}
