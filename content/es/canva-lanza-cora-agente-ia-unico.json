@@ -7,33 +7,105 @@
   "meta_description": "Canva lanza Cora, un agente único de IA para crear y editar diseños, tras admitir que su relanzamiento de IA de abril no cumplió con la calidad esperada.",
   "keyword": "Canva Cora agente IA",
   "category": "aplicacoes",
-  "tags": ["ia", "canva", "diseno", "agentes", "aplicaciones"],
+  "tags": [
+    "ia",
+    "canva",
+    "diseno",
+    "agentes",
+    "aplicaciones"
+  ],
   "body": [
-    {"type": "p", "text": "Canva comenzó el martes a liberar Cora, un agente único de inteligencia artificial que crea y edita diseños en toda su plataforma, según Fortune y SiliconANGLE.", "items": []},
-    {"type": "p", "text": "Es el segundo intento de la empresa de relanzar su IA generativa en ocho meses. En abril, Canva había lanzado Canva AI 2.0, que dependía de más de una decena de agentes especializados, cada uno dedicado a una tarea distinta, como video, documentos o presentaciones, según ambos medios. Cora sustituye ese enfoque por un agente único que accede a todas las funciones de la plataforma como herramientas, lo que le permite trabajar en distintos tipos de diseño sin depender de agentes separados.", "items": []},
-    {"type": "h2", "text": "La empresa admite el error", "items": []},
-    {"type": "p", "text": "\"La calidad del producto simplemente no estaba ahí. Probablemente nos precipitamos un poco\", dijo a Fortune el cofundador y director de operaciones de Canva, Cliff Obrecht. La cofundadora y directora ejecutiva Melanie Perkins dijo a SiliconANGLE que la empresa pensaba haber resuelto el problema en abril, \"pero resultó que no habíamos llegado del todo\", y que decidió pausar el despliegue para reconstruirlo desde cero en lugar de seguir con una versión que consideraba por debajo de lo esperado.", "items": []},
-    {"type": "p", "text": "Según Fortune, un exceso de usuarios del plan gratuito elevó los costos de IA de la empresa sin convertirlos en clientes de pago, lo que llevó a Canva a recortar en agosto su previsión de crecimiento anual del 30% al 20%.", "items": []},
-    {"type": "h2", "text": "Un costo menor, según la empresa", "items": []},
-    {"type": "p", "text": "Canva afirma haber reducido en más del 90% el costo de ofrecer sus funciones de IA con la nueva arquitectura, según Fortune. SiliconANGLE cita evaluaciones internas de la empresa según las cuales Cora genera diseños a hasta un dieciseisavo del costo de las alternativas de punta de la competencia, entre ellas Claude Design, de Anthropic, Express, de Adobe, y Designer, de Microsoft; Canva no detalló públicamente la metodología de esa cifra.", "items": []},
-    {"type": "h2", "text": "Cambios de precio y un botón para apagar la IA", "items": []},
-    {"type": "p", "text": "Según Fortune, Canva introduce paquetes de créditos únicos desde 10 dólares y niveles de precio más altos para usuarios que consumen más recursos de IA. \"Estamos fijando precios exactamente de la misma manera en que Google, Anthropic y OpenAI fijan precios para sus productos de IA\", dijo Obrecht al medio. SiliconANGLE señala que Canva ya había introducido en noviembre un botón para apagar la IA generativa, que devuelve la plataforma a su forma original para quienes prefieren diseñar sin ese recurso.", "items": []},
-    {"type": "p", "text": "Fortune también informa que Canva recortó en agosto su previsión de crecimiento anual del 30% al 20%, y que su valor en papel ha caído desde entonces: el Australian Financial Review valoró a la empresa en 34.900 millones de dólares, por debajo de los 42.000 millones de la venta de acciones a empleados de 2025, mientras el proveedor de índices MSCI la valora en 27.500 millones. El medio también cita una reestructuración de noviembre que afectó a 1.271 puestos, alrededor del 22% de la plantilla, que el cofundador Obrecht atribuyó al exceso de áreas internas y no directamente a la IA. Canva apuesta a que Cora reacelere el crecimiento que dice necesitar para una eventual salida a bolsa, según Fortune.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Cora empezó a liberarse el martes para usuarios de los planes gratuito y de pago, y la disponibilidad se ampliará con el tiempo, según SiliconANGLE.",
-      "La herramienta usa tanto modelos propios de Canva como modelos de otros laboratorios de IA, de acuerdo con Fortune.",
-      "La empresa mantuvo un selector de nivel de inteligencia con tres niveles, llamados Standard, Premium y Ultra, para equilibrar costo y capacidad, según SiliconANGLE.",
-      "Las plantillas creadas por humanos siguen apareciendo durante el uso de Cora, y el creador recibe un pago del Fondo de Creadores de 200 millones de dólares de Canva cuando se elige su plantilla, según Fortune."
-    ]}
+    {
+      "type": "p",
+      "text": "Canva comenzó el martes a liberar Cora, un agente único de inteligencia artificial que crea y edita diseños en toda su plataforma, según Fortune y SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Es el segundo intento de la empresa de relanzar su IA generativa en ocho meses. En abril, Canva había lanzado Canva AI 2.0, que dependía de más de una decena de agentes especializados, cada uno dedicado a una tarea distinta, como video, documentos o presentaciones, según ambos medios. Cora sustituye ese enfoque por un agente único que accede a todas las funciones de la plataforma como herramientas, lo que le permite trabajar en distintos tipos de diseño sin depender de agentes separados.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "La empresa admite el error",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "\"La calidad del producto simplemente no estaba ahí. Probablemente nos precipitamos un poco\", dijo a Fortune el cofundador y director de operaciones de Canva, Cliff Obrecht. La cofundadora y directora ejecutiva Melanie Perkins dijo a SiliconANGLE que la empresa pensaba haber resuelto el problema en abril, \"pero resultó que no habíamos llegado del todo\", y que decidió pausar el despliegue para reconstruirlo desde cero en lugar de seguir con una versión que consideraba por debajo de lo esperado.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Fortune, un exceso de usuarios del plan gratuito elevó los costos de IA de la empresa sin convertirlos en clientes de pago, lo que llevó a Canva a recortar en agosto su previsión de crecimiento anual del 30% al 20%.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Un costo menor, según la empresa",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Canva afirma haber reducido en más del 90% el costo de ofrecer sus funciones de IA con la nueva arquitectura, según Fortune. SiliconANGLE cita evaluaciones internas de la empresa según las cuales Cora genera diseños a hasta un dieciseisavo del costo de las alternativas de punta de la competencia, entre ellas Claude Design, de Anthropic, Express, de Adobe, y Designer, de Microsoft; Canva no detalló públicamente la metodología de esa cifra.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Cambios de precio y un botón para apagar la IA",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Fortune, Canva introduce paquetes de créditos únicos desde 10 dólares y niveles de precio más altos para usuarios que consumen más recursos de IA. \"Estamos fijando precios exactamente de la misma manera en que Google, Anthropic y OpenAI fijan precios para sus productos de IA\", dijo Obrecht al medio. SiliconANGLE señala que Canva ya había introducido en noviembre un botón para apagar la IA generativa, que devuelve la plataforma a su forma original para quienes prefieren diseñar sin ese recurso.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Fortune también informa que Canva recortó en agosto su previsión de crecimiento anual del 30% al 20%, y que su valor en papel ha caído desde entonces: el Australian Financial Review valoró a la empresa en 34.900 millones de dólares, por debajo de los 42.000 millones de la venta de acciones a empleados de 2025, mientras el proveedor de índices MSCI la valora en 27.500 millones. El medio también cita una reestructuración de noviembre que afectó a 1.271 puestos, alrededor del 22% de la plantilla, que el cofundador Obrecht atribuyó al exceso de áreas internas y no directamente a la IA. Canva apuesta a que Cora reacelere el crecimiento que dice necesitar para una eventual salida a bolsa, según Fortune.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Cora empezó a liberarse el martes para usuarios de los planes gratuito y de pago, y la disponibilidad se ampliará con el tiempo, según SiliconANGLE.",
+        "La herramienta usa tanto modelos propios de Canva como modelos de otros laboratorios de IA, de acuerdo con Fortune.",
+        "La empresa mantuvo un selector de nivel de inteligencia con tres niveles, llamados Standard, Premium y Ultra, para equilibrar costo y capacidad, según SiliconANGLE.",
+        "Las plantillas creadas por humanos siguen apareciendo durante el uso de Cora, y el creador recibe un pago del Fondo de Creadores de 200 millones de dólares de Canva cuando se elige su plantilla, según Fortune."
+      ]
+    }
   ],
   "image": {
     "query": "AI design software interface creative tool",
-    "alt": "Interfaz de software de diseño con inteligencia artificial en uso"
+    "alt": "Interfaz de software de diseño con inteligencia artificial en uso",
+    "path": "/assets/img/canva-lanza-cora-agente-ia-unico-6e38fb25.jpg",
+    "credit": "Steve A Johnson / Unsplash",
+    "author": "Steve A Johnson",
+    "author_url": "https://unsplash.com/@steve_j?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/3d-rendered-ai-text-on-dark-digital-background-ZPOoDQc8yMw"
   },
   "sources": [
-    {"name": "Fortune", "owner": "fortune", "url": "https://fortune.com/2026/12/08/canva-jumped-the-gun-ai-cora-relaunch/", "title": "Canva admits it ‘jumped the gun’ on AI. It’s rebuilding its strategy around Cora, a single AI agent, and human-created templates"},
-    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/08/canva-unveils-cora-rebuilding-its-agentic-ai-platform-from-the-ground-up/", "title": "Canva unveils Cora, rebuilding its agentic AI platform from the ground up"}
+    {
+      "name": "Fortune",
+      "owner": "fortune",
+      "url": "https://fortune.com/2026/12/08/canva-jumped-the-gun-ai-cora-relaunch/",
+      "title": "Canva admits it ‘jumped the gun’ on AI. It’s rebuilding its strategy around Cora, a single AI agent, and human-created templates"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/08/canva-unveils-cora-rebuilding-its-agentic-ai-platform-from-the-ground-up/",
+      "title": "Canva unveils Cora, rebuilding its agentic AI platform from the ground up"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-09T10:47:25+00:00",
+  "updated_at": "2026-12-09T10:47:25+00:00"
 }
