@@ -1,0 +1,89 @@
+{
+  "lang": "es",
+  "slug": "openai-estudio-agua-electricidad-chatgpt",
+  "story_id": "fd212f53631a6a76",
+  "title": "OpenAI detalla cuánta agua y electricidad consume ChatGPT",
+  "dek": "El propio estudio de la empresa suma la electricidad y el agua usadas dentro de sus centros de datos y en las plantas que los abastecen.",
+  "meta_description": "OpenAI publicó nuevos datos sobre cuánta agua y electricidad consumen ChatGPT y Codex por consulta, con comparaciones para entender las nuevas cifras.",
+  "keyword": "consumo de agua y electricidad de ChatGPT",
+  "category": "mercado",
+  "tags": [
+    "ia",
+    "openai",
+    "chatgpt",
+    "medio-ambiente",
+    "infraestructura"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "OpenAI publicó un estudio sobre cuánta agua y electricidad consumen ChatGPT y Codex por consulta, a partir de solicitudes reales procesadas por sus centros de datos en julio de 2026, según la propia empresa. OpenAI afirma que es el primer estudio del sector que suma el agua consumida dentro de los centros de datos con el agua que gastan las plantas eléctricas para generar la electricidad que los alimenta.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según la compañía, el gasto de cada consulta depende de lo que se pida: reescribir un correo corto consume mucho menos que revisar un bloque entero de código. Por eso la empresa reporta tres cifras para cada medida: la consulta mediana, el promedio —que puede subir por una pequeña parte de solicitudes especialmente exigentes— y el percentil 90.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "En electricidad, la consulta mediana gastó 0,33 vatios-hora, lo mismo que una televisión encendida durante 15 segundos, mientras que el promedio llegó a 2,9 vatios-hora, según OpenAI. En agua consumida dentro del propio centro de datos, la mediana fue de 0,002 mililitros, del tamaño de una gota, y el promedio, 0,97 mililitros, afirma la empresa. Sumando el agua que usan las plantas eléctricas para generar esa electricidad, medida solo en instalaciones de Estados Unidos, el promedio sube a 11 mililitros por consulta.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La diferencia entre el promedio y la mediana es amplia, según OpenAI, porque una pequeña fracción de tareas largas y exigentes pesa mucho más que una consulta común; la empresa pone como ejemplo pedirle a Codex que elija un candidato a medicamento a partir de datos de laboratorio. Eso empuja el promedio hacia arriba y, en algunos casos, incluso por encima del percentil 90.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Una disputa sobre qué cifra es la correcta",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Las cifras llegan en medio de una disputa pública sobre la huella ambiental de la IA. Estimaciones anteriores situaban el costo de un correo de cien palabras en una botella entera de agua, o el de un video de cinco segundos generado por IA en más electricidad que un microondas encendido durante más de una hora, recuerda OpenAI; estimaciones más recientes de otras empresas del sector hablaban de apenas cinco gotas de agua por consulta. Según la empresa, la diferencia es metodológica: algunos estudios miden solo el consumo directo del centro de datos, otros suman también el agua de la red eléctrica, y cada uno parte de supuestos, ubicaciones y fuentes de energía distintas.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El informe llega mientras el consumo de agua y electricidad de los centros de datos de IA enfrenta mayor escrutinio de reguladores, empresas eléctricas y vecinos de los nuevos campus, con críticos que sostienen que las cifras de eficiencia reportadas por las propias compañías subestiman la huella real del sector a medida que crece. Para dar escala a sus números, OpenAI ofreció comparaciones propias: una botella de agua de medio litro equivale al consumo directo de unas 250.000 consultas medianas, o solo 500 consultas del percentil 90. Una ducha de 60 litros equivale a 30 millones de consultas medianas. Mil millones de consultas, con la misma proporción del estudio, usarían menos del 3% de la electricidad que consumen los televisores de los hogares estadounidenses en un día promedio, según la compañía.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "El estudio cubre solo ChatGPT y Codex, con datos reales de julio de 2026 y poco más de un cuarto de la capacidad de inferencia de la empresa, según OpenAI.",
+        "Las cifras de agua y de emisiones de la red eléctrica valen solo para instalaciones en Estados Unidos; la empresa dice no tener datos equivalentes de otros países.",
+        "Las emisiones reflejan la matriz eléctrica local, no la energía limpia que OpenAI compra por separado, según la compañía.",
+        "Los números no incluyen el entrenamiento de los modelos, el tráfico de la API, la construcción de centros de datos ni la fabricación de chips: miden solo el costo de responder cada consulta.",
+        "OpenAI afirma que el preentrenamiento de un modelo de referencia reciente ya suma unos 2,43 vatios-hora por consulta hasta ahora, cifra que baja conforme el modelo atiende más solicitudes."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "OpenAI describe el estudio como una fotografía de un solo mes, que cambiará conforme evolucionen los modelos, los chips y el uso. La empresa también afirma que los números no muestran el impacto de un centro de datos específico sobre el suministro de agua o la red eléctrica de una comunidad, datos que, según OpenAI, no tiene porque alquila capacidad en lugar de construir su propia infraestructura.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "data center cooling pipes water electricity",
+    "alt": "Tuberías de refrigeración en un centro de datos, usadas para ilustrar el consumo de agua y energía de la IA"
+  },
+  "sources": [
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title": "How much water and electricity does AI use?"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
