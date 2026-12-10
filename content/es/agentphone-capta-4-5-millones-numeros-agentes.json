@@ -1,0 +1,40 @@
+{
+  "lang": "es",
+  "slug": "agentphone-capta-4-5-millones-numeros-agentes",
+  "story_id": "88a6dbaa0556189c",
+  "title": "AgentPhone capta US$ 4,5 millones para dar número de teléfono a agentes de IA",
+  "dek": "La startup ofrece una única API para que agentes autónomos llamen y envíen mensajes sin depender de una persona para registrar la línea.",
+  "meta_description": "AgentPhone capta US$ 4,5 millones para dar número de teléfono propio a agentes de IA, según TechCrunch y SiliconANGLE. Así funciona el servicio y quién lo usa.",
+  "keyword": "AgentPhone",
+  "category": "aplicacoes",
+  "tags": ["ia", "agentes de ia", "startups", "telefonia", "aplicaciones"],
+  "body": [
+    {"type": "p", "text": "La startup estadounidense AgentPhone captó US$ 4,5 millones en una ronda semilla para ampliar una infraestructura que da a agentes de inteligencia artificial un número de teléfono propio, según TechCrunch y SiliconANGLE. La ronda contó con la participación de Robinhood Ventures, la aceleradora Y Combinator, Swift Ventures, Pioneer Fund y Rebel Fund, de acuerdo con ambas fuentes.", "items": []},
+    {"type": "p", "text": "La empresa, con sede en San Francisco, fue fundada por los hermanos Manav y Meet Modi y lanzó el servicio en abril de este año, según TechCrunch. Ambas fuentes coinciden en que los agentes que usan AgentPhone hacen hoy más de 1 millón de llamadas y mensajes al día, con cobertura en Estados Unidos, Canadá y el Reino Unido.", "items": []},
+    {"type": "h2", "text": "Una red telefónica pensada para personas, no para agentes", "items": []},
+    {"type": "p", "text": "Según ambas fuentes, la infraestructura de telefonía actual fue diseñada para personas, por lo que un agente de IA que necesita llamar o enviar un SMS en nombre de un usuario todavía depende de un humano para abrir la línea, cumplir el registro que exigen los operadores y pasar la verificación de identidad. SiliconANGLE cita datos de la asociación CTIA (Cellular Telecommunications Industry Association) según los cuales los estadounidenses sumaron 2,4 billones de minutos en llamadas e intercambiaron casi 2,2 billones de mensajes de texto el año pasado, cifras que muestran por qué el teléfono sigue siendo central para el comercio.", "items": []},
+    {"type": "p", "text": "La propuesta de AgentPhone, confirmada por ambas fuentes, es una única API y un webhook que permiten a un agente registrarse y obtener un número funcional para voz, SMS, RCS, WhatsApp e iMessage sin intervención humana. SiliconANGLE afirma que todo el proceso toma menos de 48 horas, según la empresa, y que cada número emitido queda registrado a una persona o empresa verificada a través de operadores como T-Mobile, Verizon y AT&T.", "items": []},
+    {"type": "h2", "text": "De un proyecto llamado Relay a una infraestructura para agentes", "items": []},
+    {"type": "p", "text": "Según TechCrunch, la idea original de los fundadores era un producto llamado Relay, que daría a cualquier persona un segundo número de teléfono controlado por IA. Al intentar construirlo sobre proveedores de telefonía ya existentes, los hermanos encontraron barreras de cumplimiento regulatorio y APIs fragmentadas entre distintos proveedores, lo que los llevó a cambiar de rumbo y construir la infraestructura directamente con los operadores, siempre de acuerdo con TechCrunch.", "items": []},
+    {"type": "p", "text": "El cofundador Manav Modi dijo a ambas fuentes que los proveedores de telefonía tradicionales están hechos para el envío de mensajes en un solo sentido, como alertas de promociones, mientras que los agentes de IA empujan el sector hacia conversaciones en dos sentidos. \"Every agent that works for someone will need to pick up and dial out\" (\"todo agente que trabaja para alguien va a necesitar atender y marcar\"), afirmó, según SiliconANGLE.", "items": []},
+    {"type": "h2", "text": "Clientes e integración con otros modelos", "items": []},
+    {"type": "p", "text": "Según TechCrunch, AgentPhone tiene 7.500 clientes en su plataforma, entre ellos una plataforma de recursos humanos y una empresa pública del sector inmobiliario, además de desarrolladores más pequeños y usuarios individuales; alrededor del 25% paga por el servicio. SiliconANGLE agrega que la plataforma ya se integra con ChatGPT, de OpenAI, y Claude, de Anthropic, y que también puede conectarse a flujos de trabajo propios mediante kits de desarrollo en Python o Node, o a través de un servidor que usa el Model Context Protocol.", "items": []},
+    {"type": "p", "text": "El dinero de la ronda se destinará a contratar a los primeros ingenieros de la empresa, según ambas fuentes. TechCrunch agrega que AgentPhone planea expandirse a más países y canales de mensajería, y que el próximo año la startup espera convertirse ella misma en un operador de telefonía.", "items": []},
+    {"type": "h2", "text": "En la práctica", "items": []},
+    {"type": "list", "text": "", "items": [
+      "AgentPhone da a los agentes de IA un número de teléfono propio para voz, SMS, RCS, WhatsApp e iMessage mediante una única API, sin necesitar un humano en el registro.",
+      "El servicio cubre hoy Estados Unidos, Canadá y el Reino Unido, según TechCrunch y SiliconANGLE.",
+      "La plataforma ya se integra con ChatGPT de OpenAI y Claude de Anthropic, según SiliconANGLE.",
+      "La ronda semilla de US$ 4,5 millones contó con Robinhood Ventures, Y Combinator, Swift Ventures, Pioneer Fund y Rebel Fund."
+    ]}
+  ],
+  "image": {
+    "query": "smartphone call AI robot communication abstract",
+    "alt": "Ilustración de un teléfono emitiendo ondas de señal, que representa a agentes de inteligencia artificial haciendo llamadas"
+  },
+  "sources": [
+    {"name": "TechCrunch AI", "owner": "techcrunch", "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/", "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers"},
+    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/", "title": "Startup AgentPhone raises $4.5M to fix up AI agents with their own phone numbers"}
+  ],
+  "status": "draft"
+}
