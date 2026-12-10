@@ -1,0 +1,89 @@
+{
+  "lang": "pt",
+  "slug": "openai-estudo-consumo-agua-eletricidade-chatgpt",
+  "story_id": "fd212f53631a6a76",
+  "title": "OpenAI detalha quanto o ChatGPT consome de água e energia",
+  "dek": "Levantamento da própria empresa soma, por consulta, a eletricidade e a água gastas dentro dos data centers e nas usinas que os abastecem.",
+  "meta_description": "A OpenAI divulgou dados sobre o consumo de água e eletricidade do ChatGPT e do Codex por consulta, com comparações para entender o que os números significam.",
+  "keyword": "consumo de água e energia do ChatGPT",
+  "category": "mercado",
+  "tags": [
+    "ia",
+    "openai",
+    "chatgpt",
+    "meio-ambiente",
+    "infraestrutura"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A OpenAI publicou um estudo detalhando quanto de água e eletricidade o ChatGPT e o Codex consomem por consulta, com base em pedidos reais processados pelos seus data centers em julho de 2026, segundo a própria OpenAI. A empresa diz ser o primeiro levantamento do setor a somar a água usada dentro dos data centers com a água gasta pelas usinas para gerar a eletricidade que os alimenta.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a OpenAI, o custo de cada consulta depende do que ela pede: reescrever um e-mail curto consome muito menos do que revisar um bloco inteiro de código. Por isso a empresa divulga três números para cada medida: a consulta mediana (a do meio da distribuição), a média — que pode subir por causa de uma pequena parcela de pedidos bem mais pesados — e o percentil 90, que já inclui boa parte das consultas mais exigentes.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Na eletricidade, a consulta mediana gastou 0,33 watt-hora, o equivalente a 15 segundos de uma TV ligada, enquanto a média chegou a 2,9 watt-horas, afirma a OpenAI. Na água consumida dentro do próprio data center, a mediana foi de 0,002 mililitro, do tamanho de uma gota, e a média, 0,97 mililitro, cerca de um quinto de uma colher de chá, segundo a empresa. Somando a água usada pelas usinas para gerar essa eletricidade, medida só nos data centers americanos, a OpenAI chega a uma média de 11 mililitros por consulta.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A diferença entre a média e a mediana é grande, segundo a OpenAI, porque uma pequena fração de tarefas longas e exigentes pesa muito mais que uma consulta comum — a empresa cita como exemplo pedir ao Codex que escolha um candidato a medicamento com base em dados de laboratório. Isso empurra a média para cima e, em alguns casos, até acima do percentil 90.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Por que os números de antes eram tão diferentes",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A OpenAI reconhece que estimativas anteriores circularam bem distantes umas das outras: de um e-mail de cem palavras equivalente a uma garrafa de água a um vídeo de cinco segundos gerado por IA consumindo tanta eletricidade quanto um micro-ondas ligado por mais de uma hora. Mais recentemente, outras empresas do setor divulgaram números bem menores, como cinco gotas de água por consulta. Segundo a OpenAI, a explicação é metodológica: alguns estudos olham só o consumo direto dentro do data center, outros somam também a água usada para gerar a energia, e cada um parte de premissas, locais e fontes de energia diferentes.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para dar escala aos números, a OpenAI fez comparações por volume: uma garrafa de meio litro de água equivale ao consumo direto de cerca de 250 mil consultas medianas, ou só 500 consultas do percentil 90. Um banho de 60 litros equivale a 30 milhões de consultas medianas. Um bilhão de consultas, na mesma proporção do estudo, usaria menos de 3% da eletricidade que as TVs ligadas nas casas americanas consomem num dia comum, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "O estudo cobre só o ChatGPT e o Codex, com dados reais de julho de 2026 e pouco mais de um quarto da capacidade de inferência da empresa, segundo a OpenAI.",
+        "Os números de água e de emissões ligadas à rede elétrica valem só para data centers nos Estados Unidos; a OpenAI diz não ter dados equivalentes de outros países.",
+        "As emissões refletem a matriz elétrica local, não a energia limpa que a OpenAI compra separadamente, segundo a empresa.",
+        "Os números não incluem o treinamento dos modelos, o tráfego da API, a construção de data centers nem a fabricação de chips — só o custo de responder a cada consulta.",
+        "A OpenAI afirma que, para um modelo de ponta recente, o pré-treinamento já soma cerca de 2,43 watt-hora por consulta até agora, número que cai conforme o modelo atende mais pedidos."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A própria OpenAI descreve o estudo como uma fotografia de um único mês, sujeita a mudar conforme modelos, chips e o perfil de uso evoluem. A empresa afirma ainda que os números não mostram o impacto de um data center específico sobre o abastecimento de água ou a rede elétrica de uma comunidade — dado que, segundo a OpenAI, ela não tem porque aluga capacidade em vez de construir sua própria infraestrutura.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "data center cooling pipes water electricity",
+    "alt": "Tubulações de refrigeração em um data center, usadas para ilustrar o consumo de água e energia da IA"
+  },
+  "sources": [
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title": "How much water and electricity does AI use?"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}

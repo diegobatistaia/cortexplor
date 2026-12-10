@@ -1,0 +1,89 @@
+{
+  "lang": "en",
+  "slug": "openai-water-electricity-chatgpt-study",
+  "story_id": "fd212f53631a6a76",
+  "title": "OpenAI details how much water and power ChatGPT uses",
+  "dek": "The company's own study adds up electricity and water used both inside its data centers and at the power plants that supply them.",
+  "meta_description": "OpenAI released new data on how much water and electricity ChatGPT and Codex use per query, with comparisons that help put the new figures in context.",
+  "keyword": "ChatGPT water and electricity use",
+  "category": "mercado",
+  "tags": [
+    "ai",
+    "openai",
+    "chatgpt",
+    "environment",
+    "infrastructure"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "OpenAI published a study measuring how much water and electricity ChatGPT and Codex use per query, based on real requests its data centers processed in July 2026, the company said. OpenAI says it is the first study in the industry to add up both the water consumed directly inside data centers and the water used by power plants to generate the electricity that runs them.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to OpenAI, resource use depends heavily on what a query asks for: rewriting a short email uses far less than overhauling a large block of code. That is why the company reports three figures for each measure: the median query, the average — which can be pulled up by a small share of unusually demanding requests — and the 90th percentile.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "For electricity, OpenAI says the median query used 0.33 watt-hours, about as much as a television running for 15 seconds, while the average reached 2.9 watt-hours. For water consumed directly at the data center, the median was 0.002 milliliters, a drop the size of a sesame seed, and the average was 0.97 milliliters, OpenAI said. Adding the water used by power plants to generate that electricity, measured only at U.S. sites, pushes the average to 11 milliliters per query, according to the company.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The gap between the average and the median is wide, OpenAI said, because a small share of long, demanding jobs uses far more power than a typical query — the company points to asking Codex to select a leading drug candidate from lab data as an example. That pulls the average up and, in some cases, even above the 90th percentile.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "A fight over which number is right",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The figures land in the middle of a public dispute over AI's environmental footprint. Earlier estimates put the cost of a 100-word email at a full bottle of water, or a five-second AI video at more electricity than a microwave running for over an hour, OpenAI noted; more recently, other companies in the industry have cited numbers as small as five drops of water per prompt. OpenAI attributes the gap to methodology: some studies count only direct data center use, others add grid water use, and each relies on different assumptions, locations and energy sources.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The report lands as water and power use at AI data centers face growing scrutiny from regulators, utilities and residents near new campuses, with critics arguing that company-reported efficiency figures understate the industry's broader footprint as it expands. To make its own figures easier to grasp, OpenAI offered comparisons: a half-liter water bottle equals the direct water use of about 250,000 median queries, or just 500 queries at the 90th percentile. A 60-liter shower equals 30 million median queries. One billion queries, at the same mix as the study, would use less than 3% of the electricity U.S. household televisions consume on an average day, the company said.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "The study covers only ChatGPT and Codex, using real July 2026 data from just over a quarter of OpenAI's inference capacity, the company said.",
+        "Water and grid-emissions figures apply only to U.S. sites; OpenAI says it lacks comparable data for other countries.",
+        "Emissions reflect the local power grid, not the clean energy OpenAI separately purchases, according to the company.",
+        "The numbers exclude model training, API traffic, data center construction and chip manufacturing — they measure only the cost of answering a query.",
+        "OpenAI says pretraining for one recent flagship model already adds about 2.43 watt-hours per query so far, a figure that falls as the model serves more requests."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "OpenAI describes the study as a snapshot from a single month that will shift as models, chips and usage patterns change. The company also says the numbers do not show how any specific data center affects a community's water supply or power grid — data OpenAI says it does not have, because it leases capacity rather than building its own facilities.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "data center cooling pipes water electricity",
+    "alt": "Cooling pipes inside a data center, illustrating AI's water and electricity use"
+  },
+  "sources": [
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title": "How much water and electricity does AI use?"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
