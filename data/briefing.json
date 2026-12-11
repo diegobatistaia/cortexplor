@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T20:42:32+00:00",
-  "posts_per_language_today": 1,
+  "generated_at": "2026-12-11T02:45:08+00:00",
+  "posts_per_language_today": 0,
   "daily_cap_per_language": 4,
-  "already_written_today": 3,
+  "already_written_today": 4,
   "min_independent_sources": 2,
   "official_announcement_alone": true,
   "languages": [
@@ -78,119 +78,5 @@
     150,
     160
   ],
-  "stories": [
-    {
-      "story_id": "4e4153fc4ed0cdc9",
-      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
-      "summary": "The Gemini AI \"minis\" agents work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside its own models.",
-      "owners": [
-        "future-plc",
-        "nbcuniversal",
-        "vox-media"
-      ],
-      "primary_owners": [],
-      "fingerprints": [
-        "64b7957f506d8fa5",
-        "05cea067717200d7",
-        "aea20b8a9d34a671"
-      ],
-      "sources": [
-        {
-          "name": "CNBC Technology",
-          "owner": "nbcuniversal",
-          "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
-          "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
-          "published_at": "2026-12-09T17:40:51+00:00",
-          "kind": "press",
-          "text": "Google is stepping up its enterprise artificial intelligence push, betting that the next big opportunity in workplace software is selling businesses AI agents that function like employees. The Alphabet -owned company on Wednesday began a global rollout of its Gemini agent, first announced in October, and introduced specialized AI co-workers called \"minis\" that can be assigned ongoing responsibilities and work alongside entire teams. Like OpenAI 's Dots, Google's agents can run in the background, completing assignments even after users close their laptops. But Google is leaning heavily on its existing workplace software business, embedding agents directly into Gmail, Docs and other applications, while extending that reach into rival platforms, including Microsoft 365, Slack and Salesforce . The launch comes as Google looks to catch up with Microsoft 's Copilot Cowork and Anthropic's Claude Cowork in the increasingly competitive market for AI that executes tasks rather than simply answers questions. Alphabet CEO Sundar Pichai told analysts on the company's most recent earnings call that Google had deliberately prioritized enterprise customers because of their more stringent security and governance requirements, before bringing similar capabilities to consumers. That makes Wednesday's launch a window into how Google could compete with consumer-facing agents such as OpenAI's Dots and Meta's Muse. Google expects the new version to contribute to Cloud revenue in the current quarter, Jamie de Guerre, senior director of product management for Google Cloud AI, told CNBC in an interview ahead of the launch. Businesses can pay for the technology through monthly subscriptions or based on usage. De Guerre said individual minis won't count as additional paid seats. Google's team agents get their own corporate email addresses, calendars and Google Drive accounts, with companies determining what information they can access. \"The team mini only has access to what we share with it as a team, just like we would share with maybe a new employee,\" de Guerre said. In a demonstration ahead of Wednesday's announcement, Google showed an agent being tagged in a group chat, compiling customer feedback into a document, assigning action items and subsequently updating that document using information from a meeting transcript. The agent is optimized for Gemini 4 Neon, one of Google's latest high-performance AI models, but businesses can also use Anthropic's Claude, with OpenAI models entering preview next week. De Guerre said most users let Google's software automatically choose which AI model to use based on quality, speed and cost. That gives Alphabet a way to monetize enterprise AI adoption even when customers prefer a competitor's underlying model. The push comes as Wall Street looks for returns on Alphabet's massive AI infrastructure investments. JPMorgan analysts said in November that Cloud represented the strongest evidence of Google's AI investments paying off, with third-quarter revenue growth of 103% and a backlog of $561 billion. Meanwhile, competition for AI users is intensifying. Bank of America said Monday that ChatGPT added 33 million daily active mobile users in November, compared with 6 million for Gemini, citing Sensor Tower data. But Google's ambitions for AI agents extend well beyond the workplace. The company has been using enterprise customers as a testing ground for capabilities it can eventually bring to its individual users. That strategy is enabled by a common technological foundation across its business software, the Gemini app and its Antigravity coding platform. Pichai has outlined plans to bring increasingly autonomous AI capabilities to Search, Chrome, Android and the company's more than 1 billion Gemini app users. \"Agents will operate as a unifying layer across our products,\" Pichai told investors in late October. WATCH: Alphabet outperforms megacap peers amid tech selloff"
-        },
-        {
-          "name": "The Verge AI",
-          "owner": "vox-media",
-          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-          "title": "Google is rolling out its Gemini AI agent for work",
-          "published_at": "2026-12-09T14:30:00+00:00",
-          "kind": "press",
-          "text": "The Gemini agent can draw from your work data to accomplish tasks, and you can also make ‘Minis’ agents for specialized functions.﻿ The Gemini agent can draw from your work data to accomplish tasks, and you can also make ‘Minis’ agents for specialized functions.﻿ If you buy something from a link, The Verge may earn a commission. See our ethics statement. Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it’s also announcing that people will be able to make specialized “Minis” AI agents for individual or team use. The Gemini agent runs in the cloud, meaning you can give it a task on one device and check on the results on another. Because it’s connected to your Google Workspace, it can pull information from things like your email, documents, and calendar to get things done and help you stay organized. With Minis, you can create AI agents with dedicated functions and boundaries; you can tag a team-focused Mini (which has a dedicated Workspace account) in Google Chat to help with drafting checklists, for example, or mention a Mini in a Google Doc comment and watch it propose new text in real time. Gemini agent is “engineered from the ground up” for Google’s new Gemini 4 Neon model , Google says, but it can also use other Gemini models and models from other companies. It supports Claude Opus 5.5 and Sonnet 5.5 now, and support for OpenAI models will roll out in preview next week. Google is rolling out Gemini agent starting today in a phased global rollout. Minis are rolling out in preview initially with the team-focused Minis; the company says personal Minis and “multi-user collaboration” for team Minis “across Chat, Docs, and email” will be available in the coming weeks."
-        },
-        {
-          "name": "TechRadar",
-          "owner": "future-plc",
-          "url": "https://www.techradar.com/ai-platforms-assistants/gemini/what-were-seeing-is-a-shift-from-wanting-gemini-to-know-things-to-wanting-gemini-to-do-things-googles-ceo-confirms-a-new-personal-ai-agent-is-coming-to-gemini-and-it-sounds-like-bad-news-for-chatgpt-dots",
-          "title": "Google’s CEO confirms a new personal AI agent is coming to Gemini",
-          "published_at": "2026-12-10T18:00:00+00:00",
-          "kind": "press",
-          "text": "Google is bringing the personal AI agent experience to Gemini users Following the release of four Gemini 4 models , as well as the new Nano Banana 3 earlier this week, Google has announced a major expansion of its Gemini Agent for business. The Gemini agent will be available globally and directly in Google Workspace, including Gmail's AI Inbox. Google Workspace users getting access to their own agent is exciting enough, but the part that caught my eye was buried much further down in the announcement, where Sundar Pichai, CEO of Google and Alphabet, revealed that Google will bring the new personal agent experience to consumers soon. That suggests we'll eventually see a personal agent integrated into the Gemini app, giving Gemini users something similar to the ChatGPT Dots experience, which recently launched in the UK and Europe for ChatGPT Plus users as well as subscribers to the more expensive Pro subscription. “We started with enterprise because it’s so important to meet the high bar for security, governance, privacy, and controls”, explained Pichai. He continues: “You'll also see us bringing a new personal agent experience to consumers soon.” The big difference between a personal AI agent and a traditional AI chatbot is that an agent can continue working for you even when you're not using the app. Imagine asking Gemini to keep an eye on your inbox for an important email, monitor the price of something you want to buy, or research your next vacation over several days. These are the sorts of things you can already do with ChatGPT Dots, and I'd love to see Google bring similar capabilities to Gemini. As part of the release of the Gemini agent, Google also announced the rollout of Minis in preview mode. These are specialized coworker agents. They’re designed to help with repeatable business tasks like onboarding, weekly pipeline reports, or launch readiness. There are two types of Mini - a personal and a team Mini. Personal Minis are private extensions of your own workflow, while team minis handle continuous coordination work across teammates and systems. Sign up for breaking news, reviews, opinion, top tech deals, and more. Minis also continue the trend started by Meta Muse and continued by ChatGPT Dots , for giving agents cute, cuddly avatars. What’s not confirmed is whether Minis will be available in the consumer version of the Gemini agent. Gemini needed to announce that its own agent was coming to consumers if it was going to keep up with OpenAI and Meta, so it is welcome news to hear that Google will be bringing an AI agent to regular Gemini users. In his blog on the announcement, Pichai acknowledged the change in the AI landscape towards agentic AI: “What we’re seeing — both across enterprises and the 1 billion people using our Gemini app — is a shift from wanting Gemini to know things to wanting Gemini to do things”. It remains unclear which of Google's subscription tiers will include the new personal agent, but I'm hoping it'll be available to Google AI Pro subscribers, since it costs roughly the same as ChatGPT Plus. One thing seems clear, though: 2027 is shaping up to be the year that personal AI agents go mainstream. Follow TechRadar on Google News and add us as a preferred source to get our expert news, reviews, and opinion in your feeds. Graham is the Senior Editor for AI at TechRadar. With over 25 years of experience in both online and print journalism, Graham has worked for various market-leading tech brands including Computeractive, PC Pro, iMore, MacFormat, Mac|Life, Maximum PC, and more. He specializes in reporting on everything to do with AI and has appeared on BBC TV shows like BBC One Breakfast and on Radio 4 commenting on the latest trends in tech. Graham has an honors degree in Computer Science and spends his spare time podcasting and blogging. You must confirm your public display name before commenting Please logout and then login again, you will then be prompted to enter your display name."
-        }
-      ]
-    },
-    {
-      "story_id": "b42d63fa57f81808",
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-      "owners": [
-        "techcrunch",
-        "yahoo"
-      ],
-      "primary_owners": [],
-      "fingerprints": [
-        "78515a54a9d5be1f",
-        "b7c6948a257d2f7a"
-      ],
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "owner": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-          "published_at": "2026-12-09T17:50:19+00:00",
-          "kind": "press",
-          "text": "After arriving in Instagram DMs last month , Meta’s AI agent Muse is now coming to Messenger chats, both directly in the stand-alone Messenger app and on Facebook, the company announced on Monday. The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant. (Messenger had 1.3 billion monthly users in 2017, but the company no longer breaks out the app’s individual users in its quarterly earnings reports.) With the addition of Messenger, Muse is now available across both of Meta’s messaging services, as it was already supported within WhatsApp. Meta says that more than 10 million users currently use Muse, with the most popular activity so far being shopping — something Meta hopes to eventually monetize. CEO Mark Zuckerberg told investors that the company believes the AI agent will become profitable after it scales, adding that Meta is building out the capacity to serve “more than a billion people” over the next few years. He also admitted the application is still very compute-intensive to run today, but noted that the company aims to improve its cost efficiency by more than 10 times in the next year. Muse is facing competition from a growing number of startups that also offer personal AI agents, with Instinct, valued at $ 1 0 billion as of its last funding round, being one of the more popular entries into this space. Google, Anthropic, and OpenAI also now offer consumer-facing agents, with Dots , Duet , and, as of today’s launch, Google minis , respectively. Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist Subscribe for the industry’s biggest tech news"
-        },
-        {
-          "name": "Engadget",
-          "owner": "yahoo",
-          "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
-          "title": "Adobe announces integration with Meta's Muse AI agent",
-          "published_at": "2026-12-10T19:45:22+00:00",
-          "kind": "press",
-          "text": "It’s the latest place you can integrate Photoshop and the like into your AI workflows. Adobe has launched Adobe integration for Muse , bringing a quartet of tools in its creative suite to the AI agent. At launch, Adobe for Muse can work with the Express, Photoshop, Lightroom and Acrobat services. The Adobe connector means a user can access those capabilities and have their agent execute tasks with images and PDFs all within Muse, taking away the need for switching into the Adobe software. Users can ask their Muse agent to connect with Adobe in the chat window or manually link their accounts in Muse's settings menu. For now, the launch is limited to US users, although more markets will be added later. In addition to the new tie-in with Meta's platform, Adobe also shared that it is launching a connector for Microsoft's Copilot Cowork. This agentic AI option from Microsoft is getting access to a more comprehensive set of Adobe's Creative Cloud software across the Microsoft 365 package. It's a business-focused deal, only available to Copilot enterprise customers, but the link-up between these two major corporate platforms could be a big time-saver for that target audience. Adobe has been casting a wide net for partnerships with AI companies, even as it develops its own tool in Firefly . It has been adding more capabilities to its connectors with ChatGPT and Claude over the course of this year. Today's news included an update to Adobe's Claude connector to offer more precise and controlled image editing in the Anthropic chatbot."
-        }
-      ]
-    },
-    {
-      "story_id": "f48a2e438adfd3ad",
-      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-      "summary": "Anthropic is also releasing a curated page of public artifacts.",
-      "owners": [
-        "techcrunch",
-        "ziff-davis"
-      ],
-      "primary_owners": [],
-      "fingerprints": [
-        "827b8056b75b1997",
-        "d45e9aa49282076f"
-      ],
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "owner": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-          "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-          "published_at": "2026-12-09T19:00:00+00:00",
-          "kind": "press",
-          "text": "Anthropic is releasing a new Claude Explore page today that lets users discover artifacts made by their colleagues and adapt them to their own work. Artifacts are the documents, dashboards, small apps, and other creations people make by describing what they want to Claude. Anthropic introduced the feature in 2024. The company is also releasing a public page anyone can browse different kinds of work created with Claude by people at Anthropic and other creators. The idea is to help people across different teams avoid duplicating work by reusing artifacts their colleagues have already made. According to Anthropic’s help pages, company pages are limited to customers on Claude’s Team and Enterprise business plans. The feature is on by default for Team plans, but owners of Enterprise accounts have to switch it on. It isn’t available in Claude’s mobile app or to HIPAA-ready organizations, those set up to handle protected health information. The concept is similar to the one OpenAI launched a few years ago with custom GPTs , which failed to take off. Those were tailored versions of ChatGPT, and by the time OpenAI opened a marketplace for them in January 2024, users had already created more than 3 million. The company is now pulling the plug on them , with most scheduled to stop working Friday (OpenAI is encouraging creators to move them to “plugins,” which combine reusable instructions with connected apps). But under Anthropic’s approach, companies have their own collections of mini-apps, so employees don’t have to sift through thousands of similar ones in a larger, public marketplace. People can take an existing shared artifact and give it their own spin based on their own or their team’s needs. For instance, they can customize a task tracker that someone in the company already built. Anthropic said company administrators can feature certain artifacts on the page, making popular ones easier to find. It noted that the Explore page shows only work that other people in the company can already access. Users can check the “Show on Explore” option while publishing an artifact to make it discoverable to others within their organization. The public page features examples people can reuse, like a group card that teammates can sign and a “kudos garden” for applauding a colleague. The new Explore page is in beta on the web and desktop and is available worldwide except in the EU and the U.K. When you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence. Ivan covers global consumer tech developments at TechCrunch. He is based out of India and has previously worked at publications including Huffington Post and The Next Web. You can contact or verify outreach from Ivan by emailing [email protected] or via encrypted message at ivan.42 on Signal. Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist Nvidia has reduced CEO Jensen Huang’s salary to $1 Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work Microsoft calls for AI laws, warning that agents are slipping out of human control The Commodore Callback is the coolest and most functional flip phone Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation"
-        },
-        {
-          "name": "ZDNet AI",
-          "owner": "ziff-davis",
-          "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
-          "title": "How Claude’s new artifacts hub lets you explore coworkers’ tools",
-          "published_at": "2026-12-09T19:00:00+00:00",
-          "kind": "press",
-          "text": "Anthropic's goal is to centralize existing tools and reduce the need to build artifacts from scratch. Claude now shows you all the artifacts your coworkers have already created on a new Explore page launched today . The new feature aims to centralize tools other employees have already designed, saving you from repeating work they may have already put in. You can already share artifacts via a link or email invite, but the Explore page skips that individual-to-individual sharing step by collecting them in one place. Also: I used Claude to build a custom business app in 2 hours Artifacts are any work deliverable you can build with Claude and likely need regularly, including decks, dashboards that use live data, webpages, or other tools. Last month, Anthropic made artifacts downloadable as local apps on your desktop , which means they don’t need to run within Claude itself (though there are some caveats). ZDNET senior contributing editor and AI tester David Gewirtz used that update to build a custom chart generator , a useful tool for small businesses. Though this is a relatively simple, intuitive update, it speaks to a growing ecosystem of AI-powered workspaces. Anthropic has been setting its sights on becoming a Google Workspace competitor through multiple iterative releases over the past few months — a central hub like this may appeal to businesses hoping to make the most of their teams’ growing AI dexterity and toolset. Organizations willing to pay for a Claude Teams or Enterprise account are using the AI system for much more than routine chats and queries. Many businesses may have multiple use cases for the same base-functionality artifact that simply need team-specific tweaks or permissions here and there. The Explore page surfaces existing artifacts as institutional knowledge so you don’t fall into the trap of reinventing the wheel — the wheel here being the same metrics dashboard your counterpart in another department already created. Admins can also pin key artifacts to the top of the Explore page for easier use. Also: You can turn Claude artifacts into Windows and Mac apps now To make sure an artifact you created shows up on the Explore page, Anthropic said, you simply need to select the “Show on Explore” option, though a promotional video for the feature showed a cursor clicking a “Share” button instead. Teams and Enterprise users will see an Explore button in their sidebar that leads to their organization’s page. Explore is turned off by default for Enterprise accounts, and “isn’t available to HIPAA-ready organizations yet,” Anthropic said. Your team’s Explore page stays private to you and isn’t searchable by outside users. Anthropic also launched a public page featuring artifacts from the AI company’s employees and other individuals. That page isn’t available in the EU or UK, and using artifacts from there could come with limitations and security risks. Also: Agents used 24x more tokens than us in 2026 “The original still belongs to the person who made it, and copies from the public page don’t include saved data,” Anthropic said in the release. “We haven’t verified everything these artifacts do, so check what an artifact can access before you connect your accounts.” If your team regularly uses artifacts, a feature like the Explore page should help centralize your collective knowledge, reduce redundancies, and save time building the apps you need most. But that ultimately depends on the efficacy of your artifacts themselves. Ideally, this feature can help you optimize what your artifacts can do if you have multiple teams’ perspectives weighing in to improve a tool. Please accept cookies to view the comments powered by Disqus."
-        }
-      ]
-    }
-  ]
+  "stories": []
 }
