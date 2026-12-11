@@ -7,32 +7,100 @@
   "meta_description": "Nvidia retendrá la posesión de servidores de IA para frenar el desvío de chips a China, según el testimonio de Jensen Huang ante el Congreso de EE.UU.",
   "keyword": "Nvidia desvío de chips",
   "category": "politica",
-  "tags": ["ia", "nvidia", "jensen huang", "chips", "control de exportaciones"],
+  "tags": [
+    "ia",
+    "nvidia",
+    "jensen huang",
+    "chips",
+    "control de exportaciones"
+  ],
   "body": [
-    {"type": "p", "text": "Nvidia pasará a retener la posesión de los servidores de inteligencia artificial que entrega a proveedores de nube regionales, en lugar de venderlos, para poder rastrear quién usa cada sistema y frenar el desvío de sus chips hacia China, según TechCrunch y The Verge. El plan lo presentó el presidente ejecutivo Jensen Huang el jueves en un testimonio ante el Comité de Inteligencia de la Cámara de Representantes de Estados Unidos.", "items": []},
-    {"type": "p", "text": "Fue la tercera vez que Huang testifica ante el Congreso estadounidense este mes, según TechCrunch. La audiencia fue a puerta cerrada, pero The Verge publicó el texto completo de las palabras preparadas por el ejecutivo.", "items": []},
-    {"type": "h2", "text": "Cómo funciona el nuevo modelo", "items": []},
-    {"type": "p", "text": "Según TechCrunch y The Verge, Nvidia adoptará lo que Huang llamó un modelo de negocio de \"cumplimiento de punta a punta\" para entregar infraestructura de IA. En la práctica, la empresa suministrará sistemas informáticos completos e integrados a los proveedores de nube, en lugar de piezas separadas, y conservará la posesión de esos sistemas durante toda su vida útil.", "items": []},
-    {"type": "p", "text": "Los proveedores de nube tendrán que informar a Nvidia quiénes son los usuarios finales de cada sistema y, cuando se requiera, obtener una licencia del Departamento de Comercio de EE.UU. antes de dar acceso. Nvidia también hará inspecciones físicas periódicas de esos equipos y usará Fleet Intelligence, un software de monitoreo de código abierto que rastrea la ubicación y la actividad de las tarjetas gráficas, según ambos medios.", "items": []},
-    {"type": "h2", "text": "El caso que motivó el cambio", "items": []},
-    {"type": "p", "text": "Huang dijo que, de haber existido antes, este modelo habría evitado el caso de Megaspeed, una neocloud de Singapur sospechosa de desviar chips avanzados de Nvidia hacia China y de eludir los controles de exportación de EE.UU., según TechCrunch y The Verge. \"Un proveedor de nube no puede revender sistemas que no posee\", afirmó el ejecutivo, en una frase que citan ambas publicaciones.", "items": []},
-    {"type": "p", "text": "La ejecutiva de Megaspeed, Alice Huang, sospechada de ser un activo de inteligencia chino, fue identificada como la pareja de una relación extramatrimonial de Jensen Huang, episodio que llevó a su renuncia y posterior reincorporación como presidente ejecutivo de Nvidia el mes pasado, según ambos medios. Huang dijo al comité, de acuerdo con The Verge, que llevó dispositivos personales a China durante el período en que mantuvo la relación con Alice Huang, pero afirmó no haber visto evidencia de que hayan sido comprometidos.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Qué cambia: Nvidia deja de vender sistemas completos a proveedores de nube regionales y pasa a conservar su posesión, con rastreo de ubicación y uso, según TechCrunch y The Verge.",
-      "A quién afecta: a los proveedores de nube regionales que reciben equipos de Nvidia, que ahora deben identificar a sus usuarios finales ante la fabricante y, cuando se exija, obtener una licencia del Departamento de Comercio de EE.UU.",
-      "Desde cuándo: Huang presentó el plan al Comité de Inteligencia de la Cámara el 10 de diciembre; ninguno de los dos medios da una fecha de entrada en vigor más allá del anuncio.",
-      "Qué lo motivó: la sospecha de que chips de Nvidia fueron desviados a China a través de la neocloud Megaspeed, un caso que ya había derivado en una acusación penal en Estados Unidos."
-    ]},
-    {"type": "p", "text": "La sospecha de que chips de Nvidia fueron desviados a China a través de Megaspeed ya había derivado en una acusación penal en Estados Unidos, como <a href=\"https://cortexplor.com/es/doj-acusa-ejecutivo-desvio-chips-nvidia-china/\">Cortexplor contó</a> la semana anterior. Será la cuarta aparición de Huang ante el Congreso, ya que el senador Mark Warner (demócrata de Virginia) dijo que quiere volver a citarlo en enero, según TechCrunch. El medio también recuerda que, en una audiencia pública anterior ante el Comité Bancario del Senado, Huang repitió varias veces que no recordaba o no sabía responder a las preguntas de los legisladores.", "items": []}
+    {
+      "type": "p",
+      "text": "Nvidia pasará a retener la posesión de los servidores de inteligencia artificial que entrega a proveedores de nube regionales, en lugar de venderlos, para poder rastrear quién usa cada sistema y frenar el desvío de sus chips hacia China, según TechCrunch y The Verge. El plan lo presentó el presidente ejecutivo Jensen Huang el jueves en un testimonio ante el Comité de Inteligencia de la Cámara de Representantes de Estados Unidos.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Fue la tercera vez que Huang testifica ante el Congreso estadounidense este mes, según TechCrunch. La audiencia fue a puerta cerrada, pero The Verge publicó el texto completo de las palabras preparadas por el ejecutivo.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Cómo funciona el nuevo modelo",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según TechCrunch y The Verge, Nvidia adoptará lo que Huang llamó un modelo de negocio de \"cumplimiento de punta a punta\" para entregar infraestructura de IA. En la práctica, la empresa suministrará sistemas informáticos completos e integrados a los proveedores de nube, en lugar de piezas separadas, y conservará la posesión de esos sistemas durante toda su vida útil.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Los proveedores de nube tendrán que informar a Nvidia quiénes son los usuarios finales de cada sistema y, cuando se requiera, obtener una licencia del Departamento de Comercio de EE.UU. antes de dar acceso. Nvidia también hará inspecciones físicas periódicas de esos equipos y usará Fleet Intelligence, un software de monitoreo de código abierto que rastrea la ubicación y la actividad de las tarjetas gráficas, según ambos medios.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "El caso que motivó el cambio",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Huang dijo que, de haber existido antes, este modelo habría evitado el caso de Megaspeed, una neocloud de Singapur sospechosa de desviar chips avanzados de Nvidia hacia China y de eludir los controles de exportación de EE.UU., según TechCrunch y The Verge. \"Un proveedor de nube no puede revender sistemas que no posee\", afirmó el ejecutivo, en una frase que citan ambas publicaciones.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La ejecutiva de Megaspeed, Alice Huang, sospechada de ser un activo de inteligencia chino, fue identificada como la pareja de una relación extramatrimonial de Jensen Huang, episodio que llevó a su renuncia y posterior reincorporación como presidente ejecutivo de Nvidia el mes pasado, según ambos medios. Huang dijo al comité, de acuerdo con The Verge, que llevó dispositivos personales a China durante el período en que mantuvo la relación con Alice Huang, pero afirmó no haber visto evidencia de que hayan sido comprometidos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Qué cambia: Nvidia deja de vender sistemas completos a proveedores de nube regionales y pasa a conservar su posesión, con rastreo de ubicación y uso, según TechCrunch y The Verge.",
+        "A quién afecta: a los proveedores de nube regionales que reciben equipos de Nvidia, que ahora deben identificar a sus usuarios finales ante la fabricante y, cuando se exija, obtener una licencia del Departamento de Comercio de EE.UU.",
+        "Desde cuándo: Huang presentó el plan al Comité de Inteligencia de la Cámara el 10 de diciembre; ninguno de los dos medios da una fecha de entrada en vigor más allá del anuncio.",
+        "Qué lo motivó: la sospecha de que chips de Nvidia fueron desviados a China a través de la neocloud Megaspeed, un caso que ya había derivado en una acusación penal en Estados Unidos."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "La sospecha de que chips de Nvidia fueron desviados a China a través de Megaspeed ya había derivado en una acusación penal en Estados Unidos, como <a href=\"https://cortexplor.com/es/doj-acusa-ejecutivo-desvio-chips-nvidia-china/\">Cortexplor contó</a> la semana anterior. Será la cuarta aparición de Huang ante el Congreso, ya que el senador Mark Warner (demócrata de Virginia) dijo que quiere volver a citarlo en enero, según TechCrunch. El medio también recuerda que, en una audiencia pública anterior ante el Comité Bancario del Senado, Huang repitió varias veces que no recordaba o no sabía responder a las preguntas de los legisladores.",
+      "items": []
+    }
   ],
   "image": {
     "query": "data center server racks with security concept",
-    "alt": "Pasillo de servidores en un centro de datos con luces azules"
+    "alt": "Pasillo de servidores en un centro de datos con luces azules",
+    "path": "/assets/img/nvidia-plan-huang-desvio-chips-878d70fa.jpg",
+    "credit": "Kevin Ache / Unsplash",
+    "author": "Kevin Ache",
+    "author_url": "https://unsplash.com/@kevinache?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0"
   },
   "sources": [
-    {"name": "TechCrunch", "owner": "techcrunch", "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/", "title": "Here is Jensen Huang's plan to stop Nvidia chip diversion"},
-    {"name": "The Verge", "owner": "vox-media", "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing", "title": "Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling"}
+    {
+      "name": "TechCrunch",
+      "owner": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "title": "Here is Jensen Huang's plan to stop Nvidia chip diversion"
+    },
+    {
+      "name": "The Verge",
+      "owner": "vox-media",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "title": "Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-11T10:44:14+00:00",
+  "updated_at": "2026-12-11T10:44:14+00:00"
 }

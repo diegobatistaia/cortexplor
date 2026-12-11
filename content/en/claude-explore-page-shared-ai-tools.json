@@ -7,35 +7,111 @@
   "meta_description": "Anthropic launched a Claude Explore page so Team and Enterprise users can find and reuse artifacts colleagues already built, TechCrunch and ZDNet report.",
   "keyword": "Claude Explore page",
   "category": "aplicacoes",
-  "tags": ["ai", "claude", "anthropic", "artifacts", "productivity"],
+  "tags": [
+    "ai",
+    "claude",
+    "anthropic",
+    "artifacts",
+    "productivity"
+  ],
   "body": [
-    {"type": "p", "text": "Anthropic has launched a new Claude page called Explore that lets employees find and reuse artifacts their colleagues have already built, according to TechCrunch and ZDNet. Artifacts are documents, dashboards, small apps and other work people create by describing what they want to Claude.", "items": []},
-    {"type": "p", "text": "The goal is to stop different teams from building the same tool from scratch without knowing a colleague already made one. Anyone who finds a useful artifact can copy it and adjust it to their own needs instead of asking Claude to build something new, both outlets report. TechCrunch gives the example of a task tracker someone in a company already built: another employee can take that tracker and customize it for their own team rather than starting over.", "items": []},
-    {"type": "p", "text": "Anthropic introduced artifacts back in 2024, according to TechCrunch, as a way for people to turn a Claude conversation into a standalone document, app or interactive tool. Explore is built on top of that existing library, rather than adding a new kind of output.", "items": []},
-    {"type": "h2", "text": "How the internal gallery works", "items": []},
-    {"type": "p", "text": "The company-side Explore page is limited to customers on Claude's Team and Enterprise business plans. It is on by default for Team plans, while Enterprise account owners have to switch it on, according to TechCrunch and ZDNet. To make an artifact show up on the page, its creator has to select the \"Show on Explore\" option when publishing it.", "items": []},
-    {"type": "p", "text": "TechCrunch notes that the Explore page only surfaces work other people in the company can already access — it does not turn a private artifact into something visible to the whole organization automatically. Administrators can also feature specific artifacts near the top of the page, both TechCrunch and ZDNet say.", "items": []},
-    {"type": "h2", "text": "A public gallery as well", "items": []},
-    {"type": "p", "text": "Beyond the workplace version, Anthropic also opened a public Explore page featuring work from its own employees and other invited creators. Anyone can browse it without logging in, but copying and personalizing a project requires a Claude account, according to TechCrunch and ZDNet.", "items": []},
-    {"type": "p", "text": "Examples TechCrunch points to include a group card teammates can sign together and a \"kudos garden\" that grows as colleagues applaud each other. The public page is not available in the European Union or the United Kingdom, TechCrunch and ZDNet both report.", "items": []},
-    {"type": "p", "text": "Anthropic says, according to ZDNet, that the original version of an artifact still belongs to whoever made it, and that copies taken from the public page do not carry over the original creator's saved data. The company also advises checking what accounts and information a tool can reach before connecting it to outside services.", "items": []},
-    {"type": "h2", "text": "In practice", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Who can use it: Team and Enterprise plan customers get the internal company page; anyone can browse the public page without logging in, except in the European Union and the United Kingdom, per TechCrunch and ZDNet.",
-      "Where: on the web and the desktop app; TechCrunch and ZDNet both say the feature is not yet available in Claude's mobile app.",
-      "Since when: launched this week, still in beta, according to both outlets.",
-      "What changes from before: sharing an artifact used to mean sending an individual link or email invite; Explore now gathers existing tools in one place, ZDNet reports.",
-      "Who is affected: the internal page is not available to HIPAA-ready organizations, which handle protected health information, according to TechCrunch and ZDNet."
-    ]},
-    {"type": "p", "text": "The launch comes as Anthropic keeps expanding artifact features aimed at corporate teams, an area where the company has shipped a string of updates in recent months, TechCrunch and ZDNet both note. For businesses already running teams on Claude, the practical effect is that a dashboard or tracker one department already built no longer has to be rebuilt, or even rediscovered through a forwarded link, by every other team that needs something similar.", "items": []}
+    {
+      "type": "p",
+      "text": "Anthropic has launched a new Claude page called Explore that lets employees find and reuse artifacts their colleagues have already built, according to TechCrunch and ZDNet. Artifacts are documents, dashboards, small apps and other work people create by describing what they want to Claude.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The goal is to stop different teams from building the same tool from scratch without knowing a colleague already made one. Anyone who finds a useful artifact can copy it and adjust it to their own needs instead of asking Claude to build something new, both outlets report. TechCrunch gives the example of a task tracker someone in a company already built: another employee can take that tracker and customize it for their own team rather than starting over.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Anthropic introduced artifacts back in 2024, according to TechCrunch, as a way for people to turn a Claude conversation into a standalone document, app or interactive tool. Explore is built on top of that existing library, rather than adding a new kind of output.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "How the internal gallery works",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company-side Explore page is limited to customers on Claude's Team and Enterprise business plans. It is on by default for Team plans, while Enterprise account owners have to switch it on, according to TechCrunch and ZDNet. To make an artifact show up on the page, its creator has to select the \"Show on Explore\" option when publishing it.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "TechCrunch notes that the Explore page only surfaces work other people in the company can already access — it does not turn a private artifact into something visible to the whole organization automatically. Administrators can also feature specific artifacts near the top of the page, both TechCrunch and ZDNet say.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "A public gallery as well",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Beyond the workplace version, Anthropic also opened a public Explore page featuring work from its own employees and other invited creators. Anyone can browse it without logging in, but copying and personalizing a project requires a Claude account, according to TechCrunch and ZDNet.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Examples TechCrunch points to include a group card teammates can sign together and a \"kudos garden\" that grows as colleagues applaud each other. The public page is not available in the European Union or the United Kingdom, TechCrunch and ZDNet both report.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Anthropic says, according to ZDNet, that the original version of an artifact still belongs to whoever made it, and that copies taken from the public page do not carry over the original creator's saved data. The company also advises checking what accounts and information a tool can reach before connecting it to outside services.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it: Team and Enterprise plan customers get the internal company page; anyone can browse the public page without logging in, except in the European Union and the United Kingdom, per TechCrunch and ZDNet.",
+        "Where: on the web and the desktop app; TechCrunch and ZDNet both say the feature is not yet available in Claude's mobile app.",
+        "Since when: launched this week, still in beta, according to both outlets.",
+        "What changes from before: sharing an artifact used to mean sending an individual link or email invite; Explore now gathers existing tools in one place, ZDNet reports.",
+        "Who is affected: the internal page is not available to HIPAA-ready organizations, which handle protected health information, according to TechCrunch and ZDNet."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The launch comes as Anthropic keeps expanding artifact features aimed at corporate teams, an area where the company has shipped a string of updates in recent months, TechCrunch and ZDNet both note. For businesses already running teams on Claude, the practical effect is that a dashboard or tracker one department already built no longer has to be rebuilt, or even rediscovered through a forwarded link, by every other team that needs something similar.",
+      "items": []
+    }
   ],
   "image": {
     "query": "team collaborating on laptop with AI chat interface office",
-    "alt": "People in an office looking at a screen with an AI assistant"
+    "alt": "People in an office looking at a screen with an AI assistant",
+    "path": "/assets/img/claude-explore-page-shared-ai-tools-2f82caf7.jpg",
+    "credit": "Creatvise / Unsplash",
+    "author": "Creatvise",
+    "author_url": "https://unsplash.com/@creatvise?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/tablet-displaying-creative-software-with-abstract-shapes-K7igmbb11NQ"
   },
   "sources": [
-    {"name": "TechCrunch", "owner": "techcrunch", "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/", "title": "Claude's new explore page will let you find artifacts created by your colleagues"},
-    {"name": "ZDNet", "owner": "ziff-davis", "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/", "title": "How Claude's new artifacts hub lets you explore coworkers' tools"}
+    {
+      "name": "TechCrunch",
+      "owner": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "title": "Claude's new explore page will let you find artifacts created by your colleagues"
+    },
+    {
+      "name": "ZDNet",
+      "owner": "ziff-davis",
+      "url": "https://www.zdnet.com/business/claude-artifacts-hub-share-coworkers/",
+      "title": "How Claude's new artifacts hub lets you explore coworkers' tools"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-11T10:44:12+00:00",
+  "updated_at": "2026-12-11T10:44:12+00:00"
 }
