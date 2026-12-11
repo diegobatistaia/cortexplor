@@ -130,6 +130,8 @@ class Ctx:
     def fs(self, big, small):
         if self.n >= 6:
             return int(small * 0.55)
+        if max(len(x) for x in self.src) > 16:
+            return small
         return big if self.n <= 2 else small
 
     def confirm(self):
