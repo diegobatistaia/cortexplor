@@ -7,34 +7,105 @@
   "meta_description": "Anthropic terminó la vista previa de Claude Duet y eliminó la lista de espera, abriendo el agente de IA a suscriptores de Claude en más de 150 países.",
   "keyword": "Claude Duet",
   "category": "aplicacoes",
-  "tags": ["ia", "anthropic", "claude", "agentes-de-ia"],
+  "tags": [
+    "ia",
+    "anthropic",
+    "claude",
+    "agentes-de-ia"
+  ],
   "body": [
-    {"type": "p", "text": "Anthropic terminó la fase de vista previa de investigación de Claude Duet, su agente de trabajo proactivo, y eliminó la lista de espera que controlaba el acceso desde el lanzamiento del agente en octubre, según SiliconANGLE y TechRadar.", "items": []},
-    {"type": "p", "text": "Duet funciona como una aplicación separada de la app principal de Claude. Revisa las herramientas conectadas del usuario, como el correo y el calendario, a lo largo del día, toma tareas sin que se le pida, envía un resumen por la mañana y recibe instrucciones en una conversación continua, según ambos medios.", "items": []},
-    {"type": "p", "text": "De acuerdo con SiliconANGLE, Duet funciona por defecto con el modelo Claude Opus 5.5, lanzado por Anthropic en septiembre, y se conecta a más de 15.000 integraciones y plugins del Claude Marketplace. Cuando no existe una integración lista, el agente puede usar su propio navegador remoto, y los usuarios de Mac también pueden activar el uso directo del computador.", "items": []},
-    {"type": "h2", "text": "Qué cambia desde la vista previa", "items": []},
-    {"type": "p", "text": "Ambos medios confirman que, durante la vista previa, Duet a veces señalaba asuntos que no necesitaban atención y pedía aprobación con demasiada frecuencia para tareas de rutina. SiliconANGLE informa que Anthropic redujo desde entonces cuántas veces el agente pide aprobación antes de iniciar tareas de correo, calendario y documentos.", "items": []},
-    {"type": "p", "text": "Las acciones de mayor riesgo, como pagos y eliminación de archivos, siguen exigiendo aprobación explícita del usuario, según ambas fuentes. Un clasificador de seguridad independiente verifica que cada acción corresponda a lo que el usuario pidió, la misma protección que Anthropic usa en Claude y Claude Code, según SiliconANGLE.", "items": []},
-    {"type": "p", "text": "Ambos medios confirman que Duet navega por sitios web directamente, usando su propio navegador, cuando no existe un conector específico para la tarea. Según SiliconANGLE, la persona puede seguir esa navegación en tiempo real, tomar el control en cualquier momento y devolvérselo al agente después; TechRadar describe el mismo mecanismo y recomienda que el usuario asuma manualmente pasos sensibles, como iniciar sesión o finalizar una compra.", "items": []},
-    {"type": "p", "text": "SiliconANGLE también describe una pestaña de tareas que reúne en un solo lugar lo que Duet está haciendo, ya hizo o tiene programado, además de la posibilidad de abrir proyectos de Claude y sesiones de Claude Code directamente desde la aplicación de Duet, sin repetir el permiso en cada mensaje enviado a ellos. Según el medio, el agente ahora usa el modo automático para revisar cada acción dentro de esos proyectos y sesiones.", "items": []},
-    {"type": "p", "text": "TechRadar informa que la recepción ha sido mixta: en la comunidad r/ClaudeAI de Reddit, usuarios preguntaron por qué Duet necesitaba su propia aplicación en lugar de integrarse a la app principal de Claude, y algunos dijeron haber gastado su cuota rápidamente en tareas simples como ordenar el correo.", "items": []},
-    {"type": "p", "text": "La expansión llega mientras otras empresas avanzan en el mismo terreno. SiliconANGLE señala que OpenAI lanzó sus agentes Dots, siempre activos dentro de ChatGPT, en septiembre, y TechRadar también menciona a Muse, de Meta, como competidor en agentes de IA proactivos.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quién puede usarlo y dónde: suscriptores de los planes Pro, Max, Ultra y Team de Claude, en más de 150 países; Duet todavía no llega al Reino Unido, la Unión Europea ni Suiza, según ambos medios.",
-      "Desde cuándo: la lista de espera cayó y la vista previa terminó el 10 de diciembre de 2026.",
-      "Cuánto cuesta: no hay cobro adicional — el uso se descuenta de la misma cuota de Claude y Claude Code, según ambos medios; TechRadar señala el plan Pro, de 20 dólares al mes, como la puerta de entrada.",
-      "Qué cambia: desaparece la lista de espera, hay menos solicitudes de aprobación en tareas rutinarias, y sigue siendo obligatoria la aprobación para pagos y eliminaciones.",
-      "Quién se ve afectado: usuarios de pago de Claude fuera del Reino Unido, la Unión Europea y Suiza; Duet ahora compite de frente con los agentes Dots de OpenAI, según SiliconANGLE."
-    ]}
+    {
+      "type": "p",
+      "text": "Anthropic terminó la fase de vista previa de investigación de Claude Duet, su agente de trabajo proactivo, y eliminó la lista de espera que controlaba el acceso desde el lanzamiento del agente en octubre, según SiliconANGLE y TechRadar.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Duet funciona como una aplicación separada de la app principal de Claude. Revisa las herramientas conectadas del usuario, como el correo y el calendario, a lo largo del día, toma tareas sin que se le pida, envía un resumen por la mañana y recibe instrucciones en una conversación continua, según ambos medios.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "De acuerdo con SiliconANGLE, Duet funciona por defecto con el modelo Claude Opus 5.5, lanzado por Anthropic en septiembre, y se conecta a más de 15.000 integraciones y plugins del Claude Marketplace. Cuando no existe una integración lista, el agente puede usar su propio navegador remoto, y los usuarios de Mac también pueden activar el uso directo del computador.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Qué cambia desde la vista previa",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Ambos medios confirman que, durante la vista previa, Duet a veces señalaba asuntos que no necesitaban atención y pedía aprobación con demasiada frecuencia para tareas de rutina. SiliconANGLE informa que Anthropic redujo desde entonces cuántas veces el agente pide aprobación antes de iniciar tareas de correo, calendario y documentos.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Las acciones de mayor riesgo, como pagos y eliminación de archivos, siguen exigiendo aprobación explícita del usuario, según ambas fuentes. Un clasificador de seguridad independiente verifica que cada acción corresponda a lo que el usuario pidió, la misma protección que Anthropic usa en Claude y Claude Code, según SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Ambos medios confirman que Duet navega por sitios web directamente, usando su propio navegador, cuando no existe un conector específico para la tarea. Según SiliconANGLE, la persona puede seguir esa navegación en tiempo real, tomar el control en cualquier momento y devolvérselo al agente después; TechRadar describe el mismo mecanismo y recomienda que el usuario asuma manualmente pasos sensibles, como iniciar sesión o finalizar una compra.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SiliconANGLE también describe una pestaña de tareas que reúne en un solo lugar lo que Duet está haciendo, ya hizo o tiene programado, además de la posibilidad de abrir proyectos de Claude y sesiones de Claude Code directamente desde la aplicación de Duet, sin repetir el permiso en cada mensaje enviado a ellos. Según el medio, el agente ahora usa el modo automático para revisar cada acción dentro de esos proyectos y sesiones.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "TechRadar informa que la recepción ha sido mixta: en la comunidad r/ClaudeAI de Reddit, usuarios preguntaron por qué Duet necesitaba su propia aplicación en lugar de integrarse a la app principal de Claude, y algunos dijeron haber gastado su cuota rápidamente en tareas simples como ordenar el correo.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La expansión llega mientras otras empresas avanzan en el mismo terreno. SiliconANGLE señala que OpenAI lanzó sus agentes Dots, siempre activos dentro de ChatGPT, en septiembre, y TechRadar también menciona a Muse, de Meta, como competidor en agentes de IA proactivos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién puede usarlo y dónde: suscriptores de los planes Pro, Max, Ultra y Team de Claude, en más de 150 países; Duet todavía no llega al Reino Unido, la Unión Europea ni Suiza, según ambos medios.",
+        "Desde cuándo: la lista de espera cayó y la vista previa terminó el 10 de diciembre de 2026.",
+        "Cuánto cuesta: no hay cobro adicional — el uso se descuenta de la misma cuota de Claude y Claude Code, según ambos medios; TechRadar señala el plan Pro, de 20 dólares al mes, como la puerta de entrada.",
+        "Qué cambia: desaparece la lista de espera, hay menos solicitudes de aprobación en tareas rutinarias, y sigue siendo obligatoria la aprobación para pagos y eliminaciones.",
+        "Quién se ve afectado: usuarios de pago de Claude fuera del Reino Unido, la Unión Europea y Suiza; Duet ahora compite de frente con los agentes Dots de OpenAI, según SiliconANGLE."
+      ]
+    }
   ],
   "image": {
     "query": "person using ai assistant app on laptop office",
-    "alt": "Persona usando un asistente de inteligencia artificial de trabajo en la computadora"
+    "alt": "Persona usando un asistente de inteligencia artificial de trabajo en la computadora",
+    "path": "/assets/img/anthropic-retira-la-espera-de-claude-due-93eed638.jpg",
+    "credit": "Luke Southern / Unsplash",
+    "author": "Luke Southern",
+    "author_url": "https://unsplash.com/@lukesouthern?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/woman-in-blue-long-sleeve-shirt-using-macbook-pro-9yCYGgPe5Kg"
   },
   "sources": [
-    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/", "title": "Anthropic's Claude Duet AI agent for work leaves research preview and drops its waitlist"},
-    {"name": "TechRadar", "owner": "future-plc", "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app", "title": "Anthropic releases Claude Duet into general availability"}
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+      "title": "Anthropic's Claude Duet AI agent for work leaves research preview and drops its waitlist"
+    },
+    {
+      "name": "TechRadar",
+      "owner": "future-plc",
+      "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app",
+      "title": "Anthropic releases Claude Duet into general availability"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-12T10:43:16+00:00",
+  "updated_at": "2026-12-12T10:43:16+00:00"
 }
