@@ -7,34 +7,110 @@
   "meta_description": "Google lanzó Gemini Transcribe Live 1 y Transcribe 1, modelos de transcripción con 1.000 términos personalizados y 30% más de velocidad, según la empresa.",
   "keyword": "transcripción de Gemini",
   "category": "modelos",
-  "tags": ["ia", "google", "gemini", "modelos", "transcripcion"],
+  "tags": [
+    "ia",
+    "google",
+    "gemini",
+    "modelos",
+    "transcripcion"
+  ],
   "body": [
-    {"type": "p", "text": "Google lanzó el jueves (10) dos nuevos modelos de inteligencia artificial para transcripción de audio, llamados Gemini Transcribe Live 1 y Gemini Transcribe 1, según la empresa, de acuerdo con lo informado por The Verge y SiliconANGLE.", "items": []},
-    {"type": "p", "text": "El Transcribe Live 1 está pensado para agentes de voz que responden en tiempo real y para llamadas telefónicas, incluido el audio comprimido en el estándar de telefonía de 8kHz (la frecuencia usada en llamadas tradicionales). Según Google, el modelo reconoce mejor las respuestas cortas y con ruido de fondo, además de códigos alfanuméricos dictados en voz alta, como números de pedido o de referencia.", "items": []},
-    {"type": "p", "text": "El Transcribe 1, en cambio, sirve para procesar por lotes archivos de audio ya grabados, de hasta ocho horas de duración. El modelo marca el tiempo exacto de cada palabra transcrita y puede distinguir hasta ocho personas hablando en una misma grabación, siempre que dure menos de 15 minutos, de acuerdo con Google.", "items": []},
-    {"type": "p", "text": "Ambos modelos aceptan hasta 1.000 términos de vocabulario personalizado, una función pensada para sectores donde siglas y nombres técnicos específicos confundirían a un modelo genérico. SiliconANGLE menciona el sector de la salud como ejemplo de uso de esta función. Google también afirma que el Transcribe 1 procesa audio grabado alrededor de un 30% más rápido que el Gemini 3.5 Transcribe, su modelo de transcripción anterior.", "items": []},
-    {"type": "p", "text": "El lanzamiento llega una semana después de que Google presentara dos modelos de audio de la familia Gemini 4, según The Verge. SiliconANGLE afirma que Agora, Pipecat y LiveKit ya habían integrado el Transcribe Live 1 en sus productos antes del anuncio público, como socios de lanzamiento, lo que apunta a una adopción empresarial temprana entre proveedores de agentes de voz y centros de contacto hispanohablantes y globales.", "items": []},
-    {"type": "p", "text": "Google llama a ambos modelos \"versión 1\" porque, según SiliconANGLE, es la primera vez que la empresa lanza modelos separados para cada tipo de transcripción (en tiempo real y por lotes) en lugar de un único modelo genérico para ambas funciones, como ocurría con las versiones anteriores de la línea Transcribe.", "items": []},
-    {"type": "h2", "text": "Rendimiento e idiomas", "items": []},
-    {"type": "p", "text": "SiliconANGLE cita cifras de rendimiento divulgadas por Google en el benchmark Voice Arena: el Transcribe Live 1 habría obtenido una tasa de error de palabra del 6,1%, por debajo del 6,8% de su rival más cercano, y una precisión de entidades del 72,7%, por encima del 71,6% del Gemini 3.5 Transcribe. El modelo también habría quedado primero en tres de las cuatro categorías de ruido de esa prueba, según la misma fuente.", "items": []},
-    {"type": "p", "text": "Según SiliconANGLE, el Transcribe Live 1 identifica automáticamente cuál de los 88 idiomas que admite está siendo hablado antes de iniciar la transcripción, una función que el medio vincula a un posible uso en centros de atención multilingües, de interés para el mercado hispanohablante.", "items": []},
-    {"type": "p", "text": "Fuera del entorno corporativo, la llegada del Transcribe Live 1 a YouTube, Chrome y Google Antigravity lleva la misma tecnología usada en agentes de voz y centros de atención a los subtítulos automáticos de video y a otros usos cotidianos, según The Verge. Esto implica que la misma base técnica pasa a sostener tanto herramientas para desarrolladores como funciones orientadas al público final.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Dónde usarlo: Google AI Studio y cuentas empresariales de Gemini desde el 10 de diciembre; el Transcribe Live 1 también llega a la app de Gemini, a YouTube (subtítulos automáticos de videos), a Chrome y a Google Antigravity, según The Verge.",
-      "Desde cuándo: a partir del 10 de diciembre de 2026, según SiliconANGLE.",
-      "Vocabulario personalizado: hasta 1.000 términos propios pueden registrarse en ambos modelos; SiliconANGLE cita el sector salud como ejemplo para reconocer términos técnicos específicos.",
-      "Qué cambia: según Google, el Transcribe 1 procesa audio grabado alrededor de un 30% más rápido que su modelo anterior, el Gemini 3.5 Transcribe."
-    ]},
-    {"type": "p", "text": "Ninguna de las dos fuentes informó precios para el uso de los nuevos modelos más allá de los planes ya existentes de Google AI Studio y Gemini.", "items": []}
+    {
+      "type": "p",
+      "text": "Google lanzó el jueves (10) dos nuevos modelos de inteligencia artificial para transcripción de audio, llamados Gemini Transcribe Live 1 y Gemini Transcribe 1, según la empresa, de acuerdo con lo informado por The Verge y SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El Transcribe Live 1 está pensado para agentes de voz que responden en tiempo real y para llamadas telefónicas, incluido el audio comprimido en el estándar de telefonía de 8kHz (la frecuencia usada en llamadas tradicionales). Según Google, el modelo reconoce mejor las respuestas cortas y con ruido de fondo, además de códigos alfanuméricos dictados en voz alta, como números de pedido o de referencia.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El Transcribe 1, en cambio, sirve para procesar por lotes archivos de audio ya grabados, de hasta ocho horas de duración. El modelo marca el tiempo exacto de cada palabra transcrita y puede distinguir hasta ocho personas hablando en una misma grabación, siempre que dure menos de 15 minutos, de acuerdo con Google.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Ambos modelos aceptan hasta 1.000 términos de vocabulario personalizado, una función pensada para sectores donde siglas y nombres técnicos específicos confundirían a un modelo genérico. SiliconANGLE menciona el sector de la salud como ejemplo de uso de esta función. Google también afirma que el Transcribe 1 procesa audio grabado alrededor de un 30% más rápido que el Gemini 3.5 Transcribe, su modelo de transcripción anterior.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El lanzamiento llega una semana después de que Google presentara dos modelos de audio de la familia Gemini 4, según The Verge. SiliconANGLE afirma que Agora, Pipecat y LiveKit ya habían integrado el Transcribe Live 1 en sus productos antes del anuncio público, como socios de lanzamiento, lo que apunta a una adopción empresarial temprana entre proveedores de agentes de voz y centros de contacto hispanohablantes y globales.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google llama a ambos modelos \"versión 1\" porque, según SiliconANGLE, es la primera vez que la empresa lanza modelos separados para cada tipo de transcripción (en tiempo real y por lotes) en lugar de un único modelo genérico para ambas funciones, como ocurría con las versiones anteriores de la línea Transcribe.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Rendimiento e idiomas",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SiliconANGLE cita cifras de rendimiento divulgadas por Google en el benchmark Voice Arena: el Transcribe Live 1 habría obtenido una tasa de error de palabra del 6,1%, por debajo del 6,8% de su rival más cercano, y una precisión de entidades del 72,7%, por encima del 71,6% del Gemini 3.5 Transcribe. El modelo también habría quedado primero en tres de las cuatro categorías de ruido de esa prueba, según la misma fuente.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según SiliconANGLE, el Transcribe Live 1 identifica automáticamente cuál de los 88 idiomas que admite está siendo hablado antes de iniciar la transcripción, una función que el medio vincula a un posible uso en centros de atención multilingües, de interés para el mercado hispanohablante.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Fuera del entorno corporativo, la llegada del Transcribe Live 1 a YouTube, Chrome y Google Antigravity lleva la misma tecnología usada en agentes de voz y centros de atención a los subtítulos automáticos de video y a otros usos cotidianos, según The Verge. Esto implica que la misma base técnica pasa a sostener tanto herramientas para desarrolladores como funciones orientadas al público final.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Dónde usarlo: Google AI Studio y cuentas empresariales de Gemini desde el 10 de diciembre; el Transcribe Live 1 también llega a la app de Gemini, a YouTube (subtítulos automáticos de videos), a Chrome y a Google Antigravity, según The Verge.",
+        "Desde cuándo: a partir del 10 de diciembre de 2026, según SiliconANGLE.",
+        "Vocabulario personalizado: hasta 1.000 términos propios pueden registrarse en ambos modelos; SiliconANGLE cita el sector salud como ejemplo para reconocer términos técnicos específicos.",
+        "Qué cambia: según Google, el Transcribe 1 procesa audio grabado alrededor de un 30% más rápido que su modelo anterior, el Gemini 3.5 Transcribe."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Ninguna de las dos fuentes informó precios para el uso de los nuevos modelos más allá de los planes ya existentes de Google AI Studio y Gemini.",
+      "items": []
+    }
   ],
   "image": {
     "query": "audio waveform microphone transcription technology",
-    "alt": "Ilustración de una forma de onda de sonido siendo transcrita por inteligencia artificial"
+    "alt": "Ilustración de una forma de onda de sonido siendo transcrita por inteligencia artificial",
+    "path": "/assets/img/google-lanza-modelos-transcripcion-gemin-4756ebdb.jpg",
+    "credit": "Jumping Jax / Unsplash",
+    "author": "Jumping Jax",
+    "author_url": "https://unsplash.com/@jumpingjax?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-colorful-sound-wave-on-a-black-background--TfwQjOWEp8"
   },
   "sources": [
-    {"name": "The Verge AI", "owner": "vox-media", "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model", "title": "Google's new Gemini transcription models are built right into the app"},
-    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes/", "title": "Google's newest speech transcription models are faster and make fewer mistakes"}
+    {
+      "name": "The Verge AI",
+      "owner": "vox-media",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "title": "Google's new Gemini transcription models are built right into the app"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes/",
+      "title": "Google's newest speech transcription models are faster and make fewer mistakes"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-12T15:40:09+00:00",
+  "updated_at": "2026-12-12T15:40:09+00:00"
 }
