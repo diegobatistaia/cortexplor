@@ -1,0 +1,102 @@
+{
+  "slug": "google-leva-nano-banana-3-para-busca",
+  "lang": "pt",
+  "date": "12 dez 2026",
+  "no": 217,
+  "category": "Modelos",
+  "kicker": "Google",
+  "headline": "Google leva o Nano Banana 3 para a Busca",
+  "headline_hl": "Nano Banana 3",
+  "dek": "O modelo de imagem edita fotos direto na Busca e no Lens.",
+  "image": {
+    "path": "assets/img/google-leva-nano-banana-3-para-busca-98af274a.jpg",
+    "credit": "Solen Feyissa / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Imagens<br>na Busca",
+  "sources": [
+    "Google AI",
+    "Roboflow"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "Edição de imagens sem outro app",
+    "body": [
+      "O Google começou a distribuir globalmente o novo modelo de imagem dentro da Busca, segundo comunicado da empresa (Google AI).",
+      "Ele funciona direto na caixa de busca e no Google Lens, para gerar e editar imagens."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "Mais preciso, diz o Google",
+    "body": "A empresa afirma que é o modelo de imagem mais preciso que já lançou.",
+    "points": [
+      {
+        "h": "Instruções",
+        "t": "Segue melhor o que a pessoa pede."
+      },
+      {
+        "h": "Consistência",
+        "t": "Mantém personagens parecidos entre edições."
+      },
+      {
+        "h": "Fundo",
+        "t": "Passa a aceitar fundo transparente."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Testado pela Roboflow",
+    "body": [
+      "A Roboflow testou o modelo por conta própria e viu que ele também estima profundidade e separa objetos numa imagem.",
+      "Em cenas com objetos finos e sobrepostos, capturou mais detalhe que os modelos comparados, segundo a empresa."
+    ],
+    "stat": {
+      "big": "Global",
+      "cap": "distribuição na Busca e no Lens (Google AI)"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "Limites apontados",
+    "items": [
+      {
+        "h": "Alucinação",
+        "t": "Por gerar uma imagem nova, o modelo pode inventar detalhes, segundo a Roboflow."
+      },
+      {
+        "h": "Custo",
+        "t": "A Roboflow o considera mais caro e lento que ferramentas tradicionais."
+      },
+      {
+        "h": "Uso",
+        "t": "Serve em cenas difíceis, onde os modelos tradicionais falham."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "O Google levou o Nano Banana 3 para a Busca, com edição de imagens.",
+    "body": [
+      "O Google começou a distribuir globalmente seu novo modelo de imagem dentro da Busca, direto na caixa de busca e no Google Lens, segundo comunicado da empresa (Google AI).",
+      "A empresa diz que é o modelo de imagem mais preciso que já lançou, com avanços em seguir instruções e manter personagens consistentes, e que passa a aceitar fundo transparente. Em testes independentes, a Roboflow viu que ele também estima profundidade e separa objetos.",
+      "A Roboflow também apontou falhas: como gera uma imagem nova, o modelo pode inventar detalhes. Por isso, a empresa não o usaria como padrão para rotular dados de treinamento."
+    ],
+    "cta_variant": "A",
+    "cta": "Você editaria suas fotos direto na Busca?",
+    "hashtags": [
+      "#cortexplor",
+      "#google",
+      "#nanobanana",
+      "#inteligenciaartificial"
+    ]
+  },
+  "alt": [
+    "Slide 1: manchete sobre o Nano Banana 3 na Busca do Google",
+    "Slide 2: edição de imagens direto na Busca e no Lens",
+    "Slide 3: o que o Google diz que melhorou",
+    "Slide 4: testes da Roboflow e distribuição global",
+    "Slide 5: limites apontados pela Roboflow",
+    "Slide 6: convite para seguir e compartilhar"
+  ]
+}

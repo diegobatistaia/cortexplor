@@ -1,0 +1,102 @@
+{
+  "slug": "google-rolls-out-nano-banana-3-in-search",
+  "lang": "en",
+  "date": "12 Dec 2026",
+  "no": 214,
+  "category": "Models",
+  "kicker": "Google",
+  "headline": "Google rolls out Nano Banana 3 inside Search",
+  "headline_hl": "Nano Banana 3",
+  "dek": "The image model edits photos right inside Search and Lens.",
+  "image": {
+    "path": "assets/img/google-rolls-out-nano-banana-3-in-search-98af274a.jpg",
+    "credit": "Solen Feyissa / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Images<br>in Search",
+  "sources": [
+    "Google AI",
+    "Roboflow"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "Image editing without another app",
+    "body": [
+      "Google began a global rollout of its new image model inside Search, according to the company (Google AI).",
+      "It works right from the search box and Google Lens to create and edit images."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "More precise, says Google",
+    "body": "The company calls it the most precise image model it has released.",
+    "points": [
+      {
+        "h": "Instructions",
+        "t": "It follows requests more closely."
+      },
+      {
+        "h": "Consistency",
+        "t": "It keeps characters consistent across edits."
+      },
+      {
+        "h": "Background",
+        "t": "It adds support for transparent backgrounds."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "Tested by Roboflow",
+    "body": [
+      "Roboflow tested the model on its own and found it also estimates depth and separates objects within an image.",
+      "In scenes with thin, overlapping objects, it captured more detail than the models compared, the company says."
+    ],
+    "stat": {
+      "big": "Global",
+      "cap": "rollout in Search and Lens (Google AI)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "Limits Roboflow found",
+    "items": [
+      {
+        "h": "Invenção",
+        "t": "Because it generates a new image, it can invent details, per Roboflow."
+      },
+      {
+        "h": "Cost",
+        "t": "Roboflow finds it costlier and slower than traditional tools."
+      },
+      {
+        "h": "Use",
+        "t": "It helps in hard scenes where traditional models struggle."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Google rolled out Nano Banana 3 inside Search, with image editing.",
+    "body": [
+      "Google began a global rollout of its new image model inside Search, right from the search box and Google Lens, according to the company (Google AI).",
+      "The company calls it its most precise image model yet, with gains in following instructions and keeping characters consistent, plus transparent backgrounds. Roboflow tested it independently and found it also estimates depth and separates objects within an image.",
+      "Roboflow also flagged failures: because the model generates a new image, it can invent details. For that reason, the company would not use it as its default for labeling training data."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#google",
+      "#nanobanana",
+      "#artificialintelligence"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about Nano Banana 3 in Google Search",
+    "Slide 2: image editing right inside Search and Lens",
+    "Slide 3: what Google says improved",
+    "Slide 4: Roboflow tests and global rollout",
+    "Slide 5: limits Roboflow found",
+    "Slide 6: invitation to save and share"
+  ]
+}
