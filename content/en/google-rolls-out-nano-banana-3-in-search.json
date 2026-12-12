@@ -1,0 +1,39 @@
+{
+  "lang": "en",
+  "slug": "google-rolls-out-nano-banana-3-in-search",
+  "story_id": "436548f80b713428",
+  "title": "Google Rolls Out Nano Banana 3 Image Model Inside Search",
+  "dek": "The company's most precise image model yet now edits photos directly inside Search and Lens.",
+  "meta_description": "Google rolled out Nano Banana 3 inside Search for more precise image editing, transparent backgrounds and segmentation, according to Google and Roboflow.",
+  "keyword": "Nano Banana 3",
+  "category": "modelos",
+  "tags": ["ai", "google", "nano-banana-3", "image-editing"],
+  "body": [
+    {"type": "p", "text": "Google began rolling out Nano Banana 3 globally inside Search on December 8, according to the company. The new image generation and editing model now works directly from the search box and Google Lens, without a separate app.", "items": []},
+    {"type": "p", "text": "Google describes Nano Banana 3 as its most precise image model yet, with gains in following instructions, keeping characters consistent across edits, and recognizing real-world details, plus new support for transparent backgrounds.", "items": []},
+    {"type": "p", "text": "To use it, people can ask Search to create an image, tap the plus-sign menu inside the search box or AI Mode to upload a photo and describe an edit, or pick the Create option inside Google Lens.", "items": []},
+    {"type": "h2", "text": "Independently tested outside Google", "items": []},
+    {"type": "p", "text": "Computer-vision company Roboflow tested Nano Banana 3 on its own and confirms the model launched on December 8. According to Roboflow, besides generating and editing images from text, the model can also estimate depth, predict surface normals, and separate objects within a single image, a task known as instance segmentation.", "items": []},
+    {"type": "p", "text": "Roboflow describes asking the model to paint each object a different color against a black background, then recovering a separate mask for each one. The company also tested more targeted prompts, drawing a box around an object or marking a single point on it, including positive and negative points to isolate just part of an image, such as separating a sweatshirt from a conference badge on someone's chest.", "items": []},
+    {"type": "p", "text": "Roboflow compared Nano Banana 3 against the segmentation models SAM 3.1 and GPT-6.2 Astra Low. The company says Nano Banana 3 stood out in crowded scenes with overlapping or long, thin objects, such as touching wire bonds or a chain with small links, capturing more detail there than the other two models.", "items": []},
+    {"type": "p", "text": "In a separate test with a shrimp crossing over itself, all three models found the visible parts, but Nano Banana 3 captured more detail around the head and tail. On a box drawn over one diagonal wire that also crossed neighboring wires, Nano Banana 3 was the only model to partially select the neighboring wires, while the other two kept the mask on just the targeted wire.", "items": []},
+    {"type": "p", "text": "In a separate experiment with several classes of objects in one photo of pipes, Roboflow sent one request per class, recovering one image with the inner pipe ends painted and another with the outer ones. The company decoded each image on its own and labeled the resulting masks with the class named in that request, a workaround for representing multiple objects in a single generated image.", "items": []},
+    {"type": "p", "text": "Roboflow also documented failures: because the model generates a new image rather than classifying pixels in the original, it can hallucinate. In one test with a cervical-spine X-ray, the model drew the expected six vertebrae but arranged them in a near-vertical line, when the X-ray shows them running diagonally. In another, with a drain grate, the opening masks shifted sideways.", "items": []},
+    {"type": "p", "text": "As a result, Roboflow says it would not use Nano Banana 3 as its default model for labeling training data, since it costs more and runs slower than traditional segmentation tools. Still, the company says the model is useful for difficult scenes where those tools struggle, and it is already available inside Auto Label, Roboflow's own tool for labeling image datasets automatically.", "items": []},
+    {"type": "h2", "text": "In practice", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Who can use it and where: anyone asking Search or using Google Lens to create an image, in any country, according to Google.",
+      "Since when: the global rollout started on December 8, 2026.",
+      "What changes: image editing in Search gains more precision and transparent-background support; in Roboflow's tests, the same model also segments objects and estimates depth within an image, something the previous version did not do."
+    ]}
+  ],
+  "image": {
+    "query": "google search image editing on smartphone",
+    "alt": "Screenshot of an image being edited inside Google Search"
+  },
+  "sources": [
+    {"name": "Google AI", "owner": "alphabet", "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/", "title": "Create and edit images in Search with Nano Banana 3, our best image model yet."},
+    {"name": "Roboflow", "owner": "roboflow", "url": "https://roboflow.com/blog/instance-segmentation-with-nano-banana-3", "title": "Instance Segmentation with Nano Banana 3"}
+  ],
+  "status": "draft"
+}
