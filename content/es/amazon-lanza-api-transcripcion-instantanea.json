@@ -1,0 +1,109 @@
+{
+  "lang": "es",
+  "slug": "amazon-lanza-api-transcripcion-instantanea",
+  "story_id": "6c76768dacc16423",
+  "title": "Amazon lanza una API de transcripción instantánea en Transcribe",
+  "dek": "El nuevo modo síncrono devuelve la transcripción completa de un audio en segundos, sin cola de espera ni conexión abierta, según la empresa.",
+  "meta_description": "La nueva API síncrona de Amazon Transcribe devuelve la transcripción completa de un audio en pocos segundos, con el precio y las regiones que detalla Amazon.",
+  "keyword": "Amazon Transcribe",
+  "category": "aplicacoes",
+  "tags": [
+    "ia",
+    "amazon",
+    "aws",
+    "transcripcion",
+    "voz"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Amazon sumó una tercera forma de convertir voz en texto dentro de Amazon Transcribe, el servicio de transcripción de la nube de AWS (Amazon Web Services). Según la propia empresa, la nueva API síncrona, llamada TranscribeAudio, se activó el 20 de noviembre y devuelve la transcripción completa de un audio en una sola respuesta, en cuestión de segundos.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Hasta ahora, Transcribe ofrecía dos opciones. La transcripción por lotes exige subir el archivo a un almacenamiento en la nube, abrir un trabajo de procesamiento y luego consultar su estado o esperar un aviso de finalización. La transcripción por streaming, en cambio, mantiene una conexión abierta todo el tiempo, pensada para audio en vivo, como una llamada en curso.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Qué resuelve la opción síncrona",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Amazon, la nueva API llena el espacio entre esas dos: sirve a aplicaciones que ya tienen un archivo de audio completo y grabado —un mensaje de voz, una llamada de soporte ya terminada, un video corto— y necesitan el texto de inmediato, sin abrir un trabajo ni mantener una conexión. La empresa afirma que usa el mismo motor de transcripción que la versión por lotes, por lo que la precisión se mantiene.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Amazon sostiene que una sola llamada a la nueva API puede combinar casi todo lo que Transcribe ya ofrece: marcas de tiempo palabra por palabra, formato automático de números y puntuación, selección o identificación automática del idioma, separación de quién habla (diarización), identificación por canal de audio, vocabulario personalizado y redacción de datos personales (PII) directamente en la respuesta.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Límites, precio y dónde ya funciona",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La API síncrona acepta audio de hasta una hora de duración; los archivos más largos, o el procesamiento masivo de muchos archivos, siguen necesitando la transcripción por lotes, según la empresa. Amazon fija el precio en 0,0070 dólares por minuto de audio, cobrado por segundo. La compañía dice que la función ya está activa en el Este de EE. UU. (Norte de Virginia y Ohio), Oeste de EE. UU. (Oregón), Asia-Pacífico (Bombay, Seúl, Singapur, Sídney y Tokio), Canadá (Central), Europa (Fráncfort, Irlanda y Londres) y Sudamérica (São Paulo).",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Esa lista cubre tres continentes desde el lanzamiento, aunque la única región sudamericana mencionada por Amazon es São Paulo, en Brasil; la empresa no detalla planes para otras regiones de América Latina.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo usar cada modo",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La propia Amazon marca la diferencia entre los dos escenarios de voz en vivo: para aplicaciones donde el agente solo necesita reaccionar después de que la persona termina de hablar, como un asistente de pulsar para hablar (push-to-talk) o por turnos, la API síncrona alcanza, porque el turno completo llega de una vez. Cuando el agente necesita interrumpir o reaccionar mientras la persona todavía habla, como en conversaciones de doble vía simultánea, la empresa recomienda mantener la transcripción por streaming.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La empresa también recomienda usar formatos de audio sin pérdida, como FLAC o WAV de 16 bits, para obtener la mayor precisión posible en la llamada síncrona, según el propio texto de Amazon.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién puede usarlo: cualquier cliente de AWS que ya use Amazon Transcribe, llamando al nuevo método TranscribeAudio, según la empresa.",
+        "Desde cuándo: la función está disponible desde el 20 de noviembre de 2026, de acuerdo con Amazon.",
+        "Dónde: entre las regiones activas figura Sudamérica (São Paulo), junto a puntos en EE. UU., Asia-Pacífico, Canadá y Europa.",
+        "Cuánto cuesta: 0,0070 dólares por minuto de audio, cobrado por segundo, según Amazon.",
+        "Qué cambia: antes solo existían la transcripción por lotes (con cola y consulta de estado) o por streaming (conexión abierta); la nueva API entrega el texto completo en una sola respuesta, sin ninguno de esos dos requisitos."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Amazon recomienda el cambio a quienes hoy procesan por lotes audios cortos, como mensajes de voz de menos de 15 minutos, si buscan un resultado más rápido. Para grabaciones más largas o procesamiento masivo, la empresa señala que la transcripción por lotes sigue siendo la opción adecuada. Añade que la mayoría de los ajustes usados hoy en una carga por lotes, incluidos vocabularios personalizados y filtros, se trasladan directamente a la nueva llamada síncrona.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "audio waveform transcription technology",
+    "alt": "Ilustración de una onda de sonido convirtiéndose en texto"
+  },
+  "sources": [
+    {
+      "name": "AWS Machine Learning",
+      "owner": "amazon",
+      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}

@@ -1,0 +1,109 @@
+{
+  "lang": "en",
+  "slug": "openai-tests-ai-agents-automotive-design",
+  "story_id": "da7635ccf4456684",
+  "title": "OpenAI tests AI agents to redesign car parts with Mazda",
+  "dek": "OpenAI's Astra agent reshaped safety and aerodynamic parts, then teams of agents worked in parallel on a whole car.",
+  "meta_description": "OpenAI used its Astra agent to redesign parts of a Mazda car, testing crash safety and aerodynamics in engineering simulations, according to the company.",
+  "keyword": "AI agents in automotive engineering",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "openai",
+    "mazda",
+    "agents",
+    "engineering"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "OpenAI used its Astra AI agent to redesign car parts alongside Mazda's engineering teams, the company says. OpenAI's own engineers worked with Mazda's crash-safety and aerodynamics teams to test the agent on two real automotive design problems.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "In the first case, Mazda's crash-safety team wanted to redesign the crash can, the part behind the bumper that crumples to absorb impact energy in a collision. Starting from a simple rectangular blank, Astra explored different shapes on its own across dozens of iterations in Siemens NX, prepared each version for simulation in HyperMesh, and ran the crash simulations itself, according to OpenAI.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "What the crash simulations showed",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "OpenAI says that after multiple rounds, Astra reached a shape that absorbed nearly twice as much energy as the original rectangular blank, while weighing less and keeping the same limit on force transmitted to the rest of the vehicle. That result comes from simulation, not a physical crash test, and the only source for it is OpenAI itself.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "From one part to a whole car",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "In the second case, Mazda's aerodynamics team tested Astra on the face upper, the panel connecting the grille to the hood. OpenAI says the agent tested dozens of shapes in about 24 hours using OpenFOAM simulations, landing on a version with a 12.8% lower local pressure deficit, a measure of energy lost as air flows over the car's nose.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "OpenAI itself reports that the gain did not hold for the whole car: when Mazda ran the design through a higher-fidelity STAR-CCM+ simulation, total vehicle drag went up, because air leaving the nose faster ended up disturbing the wake behind the car. That pushed both companies to test whole-vehicle optimization instead of a single part.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "For that test, OpenAI set up four teams of four AI agents, all running an internal OpenAI model, working in parallel on a 2017 Mazda CX-5. Each team explored a different part of the car and shared findings on a common message board; OpenAI says combining discoveries across teams led to a simulated design with 9.3% lower drag than the baseline car.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "The next bottleneck: simulation time",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "OpenAI says the biggest remaining bottleneck is simulation time, which can take days or weeks per design — long enough to become the real limit on how many ideas a team of agents can actually test. That is why the company says it is now exploring whether Astra itself can predict how a design will perform without running a full physics simulation every time.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "For that test, OpenAI used DrivAerML, an open dataset of high-fidelity simulations covering 500 geometric variations of a reference car. The company evaluated Astra in two settings: predicting pressure and surface friction on a new car shape with no training examples of that specific shape, and separately training its own predictive model from previously simulated data.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who is involved: OpenAI's own engineering teams, working alongside Mazda's crash-safety and aerodynamics teams, per the company.",
+        "Tools used: the Astra agent, built on Codex skills, combined with engineering software Mazda already used, including Siemens NX, HyperMesh, OpenFOAM and STAR-CCM+.",
+        "What was tested: a redesign of an impact-absorbing part and an aerodynamic panel, plus whole-vehicle optimization with several agent teams working at once.",
+        "Limit the company itself acknowledges: an aerodynamic gain on one isolated part made the whole car's result worse, until a broader optimization fixed it.",
+        "Who is affected: automakers evaluating whether AI agents can take on engineering work that today depends on slow physical simulations."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "OpenAI does not say whether Mazda's use of Astra goes beyond the cases described, or whether other automakers have adopted the same process. The company frames the work as part of a broader push to apply model capabilities built for physical engineering through AI agents, an area it says it has advanced over the year.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "car aerodynamics simulation engineering design",
+    "alt": "Computer simulation of airflow over a car body during design testing"
+  },
+  "sources": [
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}

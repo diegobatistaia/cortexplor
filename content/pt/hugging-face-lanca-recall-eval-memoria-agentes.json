@@ -1,0 +1,109 @@
+{
+  "lang": "pt",
+  "slug": "hugging-face-lanca-recall-eval-memoria-agentes",
+  "story_id": "f4c43cb12c3bcebb",
+  "title": "Hugging Face cria teste para medir memória de agentes de IA",
+  "dek": "Conjunto de dados recall-eval avalia se ferramentas de memória encontram a informação certa em sessões antigas de agentes de programação.",
+  "meta_description": "A Hugging Face lança o recall-eval, teste aberto para medir memória de agentes de IA, e atualiza o funes, sua ferramenta local, agora também no Windows.",
+  "keyword": "memória de agentes de IA",
+  "category": "aplicacoes",
+  "tags": [
+    "ia",
+    "huggingface",
+    "agentes",
+    "programacao",
+    "codigo-aberto"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A Hugging Face lançou o recall-eval, um conjunto de dados para medir se as ferramentas de memória de agentes de IA conseguem encontrar, entre sessões antigas, a informação certa para responder a uma pergunta nova. Segundo a empresa, o material nasceu da necessidade de avaliar o funes, a própria ferramenta de memória que a Hugging Face desenvolve para agentes de programação.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa explica por que não usou um benchmark já existente, o LongMemEval: ele foi montado a partir de históricos de conversa, enquanto uma sessão de um agente de programação é composta majoritariamente por chamadas de ferramentas e seus resultados, não por diálogo. Faltava um teste pensado para esse tipo de sessão.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "O que o conjunto de dados contém",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Hugging Face, o recall-eval reúne 676 perguntas divididas em seis conjuntos, em inglês, chinês e português. Quatro desses conjuntos vêm de sessões reais de agentes de programação publicadas na própria plataforma; os outros dois vêm de conversas de chat comuns, sem chamadas de ferramentas, usadas como grupo de controle para comparação.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Cada pergunta se refere a algo que aconteceu numa sessão anterior, e a resposta certa pode estar muitas mensagens antes, sem repetir as mesmas palavras da pergunta — a empresa diz ter seguido regras de formulação para impedir que a busca encontre a resposta só por coincidência de texto. O pacote inclui ainda um script de pontuação e uma ferramenta de memória de referência, para que qualquer desenvolvedor teste sua própria solução.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "O funes, ferramenta própria da empresa",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Hugging Face também descreve o funes, sua ferramenta de memória de código aberto para agentes de programação: um binário local único, sem necessidade de conta ou chave de API, com sincronização opcional para um repositório privado da própria Hugging Face. Segundo a empresa, a versão 1.14.0 do funes passou a rodar nativamente no Windows, além de macOS e Linux, e ganhou integração com o Google Antigravity, somando-se ao suporte já existente para Claude Code, Codex, pi e Hermes.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa reconhece uma ressalva sobre os próprios resultados do funes no novo benchmark: a ferramenta foi ajustada usando o recall-eval, o que a coloca em vantagem nessa comparação específica, segundo o próprio texto da Hugging Face.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como a nota é calculada",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Hugging Face descreve quatro métricas usadas pelo script de pontuação: found@8, que mede se a resposta aparece entre os oito primeiros resultados devolvidos pela ferramenta de memória; hit@1 e hit@5, versões mais rígidas da mesma ideia; e MRR, que pondera a posição exata do acerto. A empresa inclui também o tamanho médio da resposta devolvida, para impedir que uma ferramenta infle a nota simplesmente despejando sessões inteiras de volta no contexto do agente, em vez de apontar o trecho certo.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a empresa, os dois conjuntos de controle, feitos de chat comum, e os quatro conjuntos de sessões de agentes de programação produzem resultados bem diferentes entre si, o que confirma que avaliar memória de agente exige um teste próprio, separado dos benchmarks de conversa.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar: qualquer desenvolvedor de ferramentas de memória para agentes de IA, baixando o conjunto huggingface/recall-eval e o script de pontuação, segundo a empresa.",
+        "O funes: ferramenta própria da Hugging Face, gratuita e de código aberto, roda como binário único sem conta nem chave de API.",
+        "Desde quando: o recall-eval e a versão 1.14.0 do funes foram anunciados em 9 de dezembro, conforme a publicação da empresa.",
+        "O que muda: o funes agora roda nativamente no Windows e passa a integrar o Google Antigravity, além do suporte já existente a Claude Code, Codex, pi e Hermes.",
+        "Ressalva: a própria empresa informa que os resultados do funes no recall-eval favorecem a ferramenta, por ela ter sido ajustada nesse mesmo conjunto de dados."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "O código completo dos testes, incluindo os scripts usados para avaliar o funes e outras ferramentas de memória, está publicado pela empresa em um repositório aberto, segundo a Hugging Face. A companhia afirma ainda que trocar o modelo usado para reordenar os resultados melhora a pontuação em parte dos conjuntos, mas não é suficiente para igualar o desempenho visto nas sessões de chat simples.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "programmer coding with ai assistant on laptop",
+    "alt": "Programador trabalhando com um assistente de IA na tela do computador"
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "owner": "huggingface",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
