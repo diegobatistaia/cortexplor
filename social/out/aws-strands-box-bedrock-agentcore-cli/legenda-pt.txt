@@ -1,0 +1,13 @@
+A AWS automatizou a implantação de sandbox para agentes de IA no Bedrock.
+
+A AWS anunciou no re:Invent uma forma de implantar o Strands Box, sandbox de código aberto para agentes de IA, no Bedrock AgentCore usando a própria CLI do AgentCore (AWS Machine Learning).
+
+Segundo a empresa, cada agente roda numa microVM própria, e um gateway injeta as credenciais fora dela, de modo que o agente nunca guarda a senha. O mecanismo de políticas Dogwood decide cada arquivo, comando e chamada que o agente tenta executar.
+
+Antes, era preciso empacotar o Box e montar os recursos à mão. Agora, a CLI cria o projeto, testa localmente e implanta com a mesma política de segurança da produção.
+
+Você deixaria um agente de IA rodar sem esse isolamento?
+
+Matéria completa no link da bio.
+
+#cortexplor #aws #agentesdeia #seguranca

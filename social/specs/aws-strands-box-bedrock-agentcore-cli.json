@@ -1,0 +1,101 @@
+{
+  "slug": "aws-strands-box-bedrock-agentcore-cli",
+  "lang": "pt",
+  "date": "13 dez 2026",
+  "no": 219,
+  "category": "Aplicações",
+  "kicker": "AWS",
+  "headline": "AWS automatiza implantação de sandbox de agentes no Bedrock",
+  "headline_hl": "sandbox de agentes",
+  "dek": "A CLI do AgentCore isola cada agente de IA e tira as credenciais do alcance dele.",
+  "image": {
+    "path": "assets/img/aws-strands-box-bedrock-agentcore-cli-d04568ac.jpg",
+    "credit": "Growtika / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Agentes<br>isolados",
+  "sources": [
+    "AWS Machine Learning"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "Implantação deixa de ser manual",
+    "body": [
+      "A AWS anunciou no re:Invent uma forma de implantar o Strands Box no Bedrock AgentCore usando a linha de comando do AgentCore (AWS Machine Learning).",
+      "O Strands Box é um sandbox de código aberto para agentes de IA, em prévia desde outubro, segundo a empresa."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "Isolamento em camadas",
+    "body": "Segundo a AWS, cada agente roda numa microVM própria, e as credenciais ficam fora do alcance dele.",
+    "points": [
+      {
+        "h": "MicroVM",
+        "t": "Cada sessão de agente tem uma fronteira de hardware isolada."
+      },
+      {
+        "h": "Gateway",
+        "t": "Injeta as credenciais das ferramentas fora da microVM."
+      },
+      {
+        "h": "Políticas",
+        "t": "O Dogwood decide cada arquivo, comando e chamada do agente."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Mesma política do laptop à produção",
+    "body": [
+      "A configuração fica em um único arquivo de perfil, que a CLI usa para rodar o agente local e gerar o perfil de produção.",
+      "O código do agente não muda: ele envia um token substituto, e o gateway completa a chamada com a credencial real."
+    ],
+    "stat": {
+      "big": "Um arquivo",
+      "cap": "para testar e implantar (AWS Machine Learning)"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "O que muda para quem desenvolve",
+    "items": [
+      {
+        "h": "Antes",
+        "t": "Era preciso empacotar o Box e montar os recursos da AWS à mão."
+      },
+      {
+        "h": "Agora",
+        "t": "A CLI cria o projeto, testa local e implanta no AgentCore."
+      },
+      {
+        "h": "Custos",
+        "t": "A AWS não cobra à parte pela CLI, só pelos recursos de nuvem usados."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A AWS automatizou a implantação de sandbox para agentes de IA no Bedrock.",
+    "body": [
+      "A AWS anunciou no re:Invent uma forma de implantar o Strands Box, sandbox de código aberto para agentes de IA, no Bedrock AgentCore usando a própria CLI do AgentCore (AWS Machine Learning).",
+      "Segundo a empresa, cada agente roda numa microVM própria, e um gateway injeta as credenciais fora dela, de modo que o agente nunca guarda a senha. O mecanismo de políticas Dogwood decide cada arquivo, comando e chamada que o agente tenta executar.",
+      "Antes, era preciso empacotar o Box e montar os recursos à mão. Agora, a CLI cria o projeto, testa localmente e implanta com a mesma política de segurança da produção."
+    ],
+    "cta_variant": "A",
+    "cta": "Você deixaria um agente de IA rodar sem esse isolamento?",
+    "hashtags": [
+      "#cortexplor",
+      "#aws",
+      "#agentesdeia",
+      "#seguranca"
+    ]
+  },
+  "alt": [
+    "Slide 1: manchete sobre sandbox de agentes da AWS no Bedrock",
+    "Slide 2: implantação do Strands Box deixa de ser manual",
+    "Slide 3: isolamento em camadas com microVM e gateway",
+    "Slide 4: um arquivo de perfil do teste à produção",
+    "Slide 5: o que muda para quem desenvolve",
+    "Slide 6: convite para seguir e compartilhar"
+  ]
+}
