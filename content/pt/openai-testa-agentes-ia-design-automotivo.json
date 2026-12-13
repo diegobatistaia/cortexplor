@@ -1,0 +1,109 @@
+{
+  "lang": "pt",
+  "slug": "openai-testa-agentes-ia-design-automotivo",
+  "story_id": "da7635ccf4456684",
+  "title": "OpenAI usa agentes de IA para redesenhar peças de carro com a Mazda",
+  "dek": "Agente Astra, da OpenAI, testou formatos de peças de segurança e aerodinâmica, com equipes de agentes trabalhando em paralelo num carro inteiro.",
+  "meta_description": "A OpenAI usa seu agente Astra para redesenhar peças de um carro da Mazda, testando segurança e aerodinâmica em simulações de engenharia, segundo a empresa.",
+  "keyword": "agentes de IA na engenharia automotiva",
+  "category": "aplicacoes",
+  "tags": [
+    "ia",
+    "openai",
+    "mazda",
+    "agentes",
+    "engenharia"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A OpenAI usou seu agente de IA Astra para desenhar peças de carro ao lado da equipe de engenharia da Mazda, segundo a empresa. Engenheiros da própria OpenAI trabalharam junto com os times de segurança e aerodinâmica da montadora para testar o agente em dois problemas reais de design automotivo.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "No primeiro caso, a equipe de segurança da Mazda queria redesenhar o crash can, peça que fica atrás do para-choque e se deforma para absorver o impacto de uma colisão. Partindo de um bloco retangular simples, o Astra explorou sozinho, ao longo de dezenas de tentativas, diferentes formas no software Siemens NX, preparou cada versão para simulação no HyperMesh e rodou as simulações de colisão, segundo a OpenAI.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Resultado nas simulações de colisão",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A OpenAI afirma que, depois de várias rodadas, o Astra chegou a um formato que absorveu quase o dobro de energia do que o bloco retangular original, pesando menos e mantendo o mesmo limite de força transmitida ao restante do veículo. Esse resultado vem de simulação, não de teste físico, e a origem do dado é só a própria OpenAI.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Da peça única ao carro inteiro",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "No segundo caso, a equipe de aerodinâmica da Mazda testou o Astra numa peça chamada face upper, que liga a grade do carro ao capô. Segundo a OpenAI, o agente testou dezenas de formatos em cerca de 24 horas, usando simulações no OpenFOAM, e chegou a uma versão com 12,8% menos perda de pressão na região — métrica usada para medir energia perdida pelo ar que passa sobre o nariz do carro.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A própria OpenAI relata que o ganho não se confirmou no carro inteiro: ao rodar o desenho numa simulação mais detalhada no STAR-CCM+, a equipe da Mazda viu o arrasto total do veículo aumentar, porque o ar que saía mais rápido do nariz acabava perturbando a esteira de ar atrás do carro. Isso levou as duas empresas a testar a otimização do veículo completo, e não só de uma peça isolada.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para esse teste, a OpenAI organizou quatro equipes de quatro agentes de IA, todos rodando um modelo interno da empresa, trabalhando em paralelo num Mazda CX-5 de 2017. Cada equipe explorava uma região diferente do carro e compartilhava achados num quadro de mensagens comum; segundo a OpenAI, a combinação das descobertas de times diferentes resultou numa simulação com arrasto 9,3% menor que o desenho original do carro.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "O próximo gargalo: o tempo de simulação",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A OpenAI diz que o maior gargalo passou a ser o tempo das simulações de física, que podem levar dias ou semanas por desenho — tempo suficiente para que ele vire o fator que trava quantas ideias os agentes conseguem testar. Por isso, a empresa afirma estar testando se o próprio Astra consegue prever, sem rodar uma simulação completa toda vez, como um desenho vai se comportar.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para esse teste, a OpenAI usou o DrivAerML, um conjunto de dados aberto com simulações de alta fidelidade de 500 variações geométricas de um carro de referência. A empresa avaliou o Astra em duas situações: prever a pressão e o atrito do ar sobre a superfície de um carro novo sem nenhum exemplo de treino sobre aquele formato específico, e também treinar um modelo próprio de previsão a partir dos dados já simulados anteriormente.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem está envolvido: equipes de engenharia da própria OpenAI, atuando ao lado dos times de segurança e aerodinâmica da Mazda, segundo a empresa.",
+        "Ferramentas usadas: o agente Astra, construído sobre habilidades do Codex, combinado a softwares de engenharia já usados pela Mazda, como Siemens NX, HyperMesh, OpenFOAM e STAR-CCM+.",
+        "O que foi testado: redesenho de uma peça de absorção de impacto e de uma peça de aerodinâmica, além de uma otimização do carro inteiro com várias equipes de agentes trabalhando ao mesmo tempo.",
+        "Limite reconhecido pela própria empresa: o ganho de aerodinâmica numa peça isolada piorou o resultado do carro completo, até ser corrigido por uma otimização mais ampla.",
+        "Quem é afetado: fabricantes de automóveis que avaliam usar agentes de IA em processos de engenharia que hoje dependem de simulações físicas demoradas."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A OpenAI não informa se o uso do Astra pela Mazda vai além dos testes relatados, nem se outras montadoras já adotaram o mesmo processo. A empresa descreve o caso como parte de um esforço mais amplo para aplicar a agentes de IA capacidades de modelo voltadas à engenharia física, área em que diz ter avançado ao longo do ano.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "car aerodynamics simulation engineering design",
+    "alt": "Simulação computacional de aerodinâmica aplicada ao design de um carro"
+  },
+  "sources": [
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}

@@ -1,0 +1,114 @@
+{
+  "lang": "en",
+  "slug": "hugging-face-launches-recall-eval-benchmark",
+  "story_id": "f4c43cb12c3bcebb",
+  "title": "Hugging Face launches a benchmark for AI agent memory",
+  "dek": "The recall-eval dataset tests whether memory tools can find the right answer in a coding agent's past sessions.",
+  "meta_description": "Hugging Face releases recall-eval, an open benchmark for AI agent memory, and updates funes, its own local memory tool for coding agents, now on Windows.",
+  "keyword": "AI agent memory",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "huggingface",
+    "agents",
+    "coding",
+    "open-source"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Hugging Face released recall-eval, a dataset for testing whether an AI agent's memory tool can find the right answer buried in past sessions. The company says it built the benchmark to evaluate its own memory tool, funes, used by coding agents.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Hugging Face explains why an existing benchmark, LongMemEval, did not fit: it was built from chat histories, while a coding agent's session is mostly tool calls and their results, not back-and-forth dialogue. No existing test matched that shape of data, according to the company.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "What the dataset holds",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to Hugging Face, recall-eval packs 676 questions across six sets, in English, Chinese and Portuguese. Four of the sets come from real coding-agent transcripts published on the Hub; the other two come from plain chat conversations with no tool calls, used as a control group for comparison.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Each question points to something that happened earlier in a session, and the answer can sit many messages before the question, worded so it cannot be matched by reusing the same words, the company says. The release also ships a scoring script and a baseline memory tool, so any developer can benchmark their own solution against the same sets.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Funes, the company's own tool",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Hugging Face also details funes, its open-source memory tool for coding agents: a single local binary that needs no account or API key, with optional sync to a private dataset on Hugging Face's own hub. The company says version 1.14.0 now runs natively on Windows, alongside macOS and Linux, and adds integration with Google Antigravity, joining existing support for Claude Code, Codex, pi and Hermes.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Hugging Face flags a caveat about funes' own scores on the new benchmark: the tool was tuned using recall-eval itself, which the company says gives it a built-in advantage in this particular comparison.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "How the score is calculated",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Hugging Face describes four metrics the scoring script reports: found@8, which checks whether the answer shows up among the first eight hits a memory tool returns; hit@1 and hit@5, stricter versions of the same idea; and MRR, which weighs how close to the top the right hit lands. The company also tracks the median size of each reply, so a tool cannot inflate its score by simply dumping whole transcripts back into an agent's context instead of pointing to the right passage.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to the company, the two chat-only control sets and the four coding-agent sets produce sharply different results, which the company says confirms that evaluating agent memory needs its own benchmark, separate from chat-history tests.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it: any developer building memory tools for AI agents, by downloading the huggingface/recall-eval dataset and its scoring script, per the company.",
+        "Funes: Hugging Face's own tool, free and open-source, runs as a single binary with no account or API key.",
+        "Since when: recall-eval and funes 1.14.0 were announced on December 9, according to the company's post.",
+        "What changes: funes now runs natively on Windows and adds Google Antigravity support, on top of existing support for Claude Code, Codex, pi and Hermes.",
+        "Caveat: the company itself says funes' results on recall-eval favor the tool, since it was tuned on that same dataset."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The full test code, including the scripts used to evaluate funes and other memory tools, is published by the company in an open repository, Hugging Face says. The company adds that swapping in a different reranking model improves scores on some sets, but is not enough to match the performance seen on the plain chat sessions.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Hugging Face frames recall-eval as a tool for the wider developer community building agent memory, not only for funes. Any team can point its own memory tool at the published session lists and run the same scoring script to compare results on equal footing, according to the company.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "programmer coding with ai assistant on laptop",
+    "alt": "Developer working with an AI coding assistant on a laptop screen"
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "owner": "huggingface",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
