@@ -1,0 +1,38 @@
+{
+  "lang": "en",
+  "slug": "aws-strands-box-bedrock-agentcore-cli",
+  "story_id": "a2adafb4aa57eff2",
+  "title": "AWS automates agent sandbox deployment on Bedrock AgentCore",
+  "dek": "A new AgentCore CLI capability isolates AI agents inside their own microVM and keeps credentials out of their reach, the company says.",
+  "meta_description": "AWS announced at re:Invent 2026 a way to deploy Strands Box on Bedrock AgentCore through its CLI, isolating AI agents, according to the company itself.",
+  "keyword": "Strands Box",
+  "category": "aplicacoes",
+  "tags": ["ai", "amazon", "aws", "agents", "security"],
+  "body": [
+    {"type": "p", "text": "AWS announced at its re:Invent 2026 conference a new way to deploy Strands Box inside the Amazon Bedrock AgentCore runtime through the AgentCore command-line tool (CLI) itself, according to a company blog post.", "items": []},
+    {"type": "p", "text": "Strands Box is an open-source sandbox for AI agents that AWS previewed for developers in October. It pairs operating-system-level containment with policies written in a proprietary AWS language called Dogwood, which lets a developer control what an agent actually does, not just which systems it can reach, the company says. In November, Box came to Linux, bringing that control to agents running on AgentCore runtime, on Amazon Elastic Kubernetes Service (EKS), and on other Linux hosts.", "items": []},
+    {"type": "h2", "text": "How the layered isolation works", "items": []},
+    {"type": "p", "text": "According to AWS, each agent now runs inside its own microVM built on Firecracker technology, a hardware boundary scoped to a single session. Traffic leaving that microVM passes through an Amazon Bedrock AgentCore gateway, which injects tool credentials outside the microVM, so the agent never holds the password or access key it needs to complete a task. As an extra layer, AWS also lets developers place the agent inside a private network (VPC) with no route to the internet, further restricting where its traffic can go.", "items": []},
+    {"type": "p", "text": "Inside the microVM, the Dogwood policy engine decides every file path, command, HTTP request, and Model Context Protocol (MCP) tool call the agent tries to make. AWS says the engine also sees what the agent has already done, which allows rules such as blocking outbound email right after the agent reads customer data. Traffic leaving the microVM, meanwhile, arrives at network controls already encrypted, so those controls alone cannot tell a permitted API call from a data leak — which is why AWS combines both layers instead of relying on just one.", "items": []},
+    {"type": "h2", "text": "The same policy from laptop to production", "items": []},
+    {"type": "p", "text": "Agent code does not need to change to route through the gateway: instead of a tool's real token, the agent sends a placeholder, and Box together with the gateway complete the call with the real credential, according to AWS. That whole setup lives in a single Box profile file, which the CLI uses both to run the agent locally and to generate the matching production profile, keeping the same agent, policy, and tool grants — only the network paths change. During testing, AWS recommends watching every decision Box makes, including what it allowed and what it blocked, through Amazon CloudWatch Logs.", "items": []},
+    {"type": "p", "text": "The company also cites a recommendation from AWS engineer Marc Brooker that multi-tenant cloud deployments pair Box with a dedicated microVM for each agent session — exactly the model that deployment through AgentCore runtime follows by default, according to AWS.", "items": []},
+    {"type": "h2", "text": "Deployment used to be manual", "items": []},
+    {"type": "p", "text": "Before this update, taking Strands Box to the cloud meant packaging it yourself and wiring up the needed AWS resources by hand, according to the company. With the AgentCore CLI, a developer now creates a project that already runs inside a Box, tests it locally under the same Dogwood policy that will apply in production, and then deploys it to AgentCore runtime, with the gateway, network targets, and credentials already configured by the tool itself.", "items": []},
+    {"type": "h2", "text": "In practice", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Who can use it: AWS customers who already run Amazon Bedrock AgentCore runtime, through the AgentCore CLI, according to the company.",
+      "Where: Amazon Bedrock AgentCore runtime, with support also for agents on Amazon EKS and other Linux hosts.",
+      "Since when: announced at re:Invent 2026, in December; Strands Box itself has been in preview since October.",
+      "How much it costs: AWS does not charge separately for the CLI; the cost is whatever cloud resources get used. In the walkthrough AWS published, the example's private VPC costs about $88 a month, or $58 for a simpler, code-zip agent.",
+      "What changes: deploying used to mean packaging Box and wiring up AWS resources by hand; the AgentCore CLI now scaffolds the project, tests it locally, and deploys it with the same security policy in a handful of commands, AWS says."
+    ]},
+    {"type": "p", "text": "The update lands almost a month after AWS launched, on December 1st, the preview of Claude Managed Agents for Amazon Bedrock, a service the company describes as a way to run an agent's execution loop without each team writing that infrastructure from scratch.", "items": []}
+  ],
+  "image": {"query": "cloud server security lock isolated container technology", "alt": "Cloud servers illustrated with isolated security layers around them"},
+  "sources": [
+    {"name": "AWS Machine Learning", "owner": "amazon", "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/", "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime"}
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
