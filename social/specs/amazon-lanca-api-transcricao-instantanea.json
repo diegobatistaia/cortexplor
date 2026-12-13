@@ -1,0 +1,101 @@
+{
+  "slug": "amazon-lanca-api-transcricao-instantanea",
+  "lang": "pt",
+  "date": "13 dez 2026",
+  "no": 220,
+  "category": "Aplicações",
+  "kicker": "AWS",
+  "headline": "Amazon lança API de transcrição instantânea no Transcribe",
+  "headline_hl": "transcrição instantânea",
+  "dek": "O novo modo devolve o texto completo em segundos, sem fila.",
+  "image": {
+    "path": "assets/img/amazon-lanca-api-transcricao-instantanea-e18688a9.jpg",
+    "credit": "Jumping Jax / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Terceiro<br>modo",
+  "sources": [
+    "AWS Machine Learning"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "Um terceiro jeito de transcrever",
+    "body": [
+      "A Amazon adicionou ao Transcribe uma API síncrona, a TranscribeAudio, que devolve a transcrição completa numa única resposta (AWS Machine Learning).",
+      "Antes havia só o modo em lote, com fila de trabalhos, e o modo de streaming, que mantém uma conexão aberta."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "Para áudios já gravados",
+    "body": "Segundo a Amazon, o modo mira áudios prontos, como um recado de voz ou uma ligação encerrada.",
+    "points": [
+      {
+        "h": "Motor",
+        "t": "Usa o mesmo motor do modo em lote, e a precisão se mantém."
+      },
+      {
+        "h": "Recursos",
+        "t": "Aceita marcação de tempo, vocabulário próprio e remoção de dados pessoais."
+      },
+      {
+        "h": "Falantes",
+        "t": "Separa quem fala e identifica canais de áudio."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Limites e preço",
+    "body": [
+      "A API aceita áudio de até uma hora. Arquivos mais longos ou em grande volume seguem no modo em lote, diz a empresa.",
+      "A cobrança é por minuto de áudio, faturada por segundo, segundo a Amazon."
+    ],
+    "stat": {
+      "big": "Em segundos",
+      "cap": "sem fila de jobs (AWS Machine Learning)"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "Qual modo usar",
+    "items": [
+      {
+        "h": "Turnos",
+        "t": "Para assistentes que respondem só depois que a pessoa termina de falar."
+      },
+      {
+        "h": "Streaming",
+        "t": "Para agentes que precisam reagir enquanto a pessoa ainda fala."
+      },
+      {
+        "h": "Formato",
+        "t": "A Amazon recomenda áudio sem perdas, como FLAC."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A Amazon lançou uma API de transcrição instantânea no Transcribe.",
+    "body": [
+      "A Amazon adicionou ao Transcribe a API síncrona TranscribeAudio, que devolve a transcrição completa numa única resposta, em segundos (AWS Machine Learning).",
+      "Antes havia o modo em lote, com fila de trabalhos, e o streaming, com conexão aberta. O novo modo mira áudios já gravados, como recados de voz e ligações encerradas, e reúne recursos como marcação de tempo, vocabulário próprio e remoção de dados pessoais.",
+      "Aceita áudio de até uma hora. Para arquivos mais longos, a empresa mantém o modo em lote, e para agentes que reagem durante a fala, o streaming."
+    ],
+    "cta_variant": "B",
+    "cta": "Salve para consultar depois e envie a quem acompanha IA.",
+    "hashtags": [
+      "#cortexplor",
+      "#aws",
+      "#transcricao",
+      "#inteligenciaartificial"
+    ]
+  },
+  "alt": [
+    "Slide 1: manchete sobre a API de transcrição instantânea da Amazon",
+    "Slide 2: um terceiro jeito de transcrever no Transcribe",
+    "Slide 3: para áudios já gravados",
+    "Slide 4: transcrição em segundos, limites e preço",
+    "Slide 5: qual modo usar em cada caso",
+    "Slide 6: convite para salvar e enviar"
+  ]
+}

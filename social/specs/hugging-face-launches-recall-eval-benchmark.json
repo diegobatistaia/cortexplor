@@ -1,0 +1,101 @@
+{
+  "slug": "hugging-face-launches-recall-eval-benchmark",
+  "lang": "en",
+  "date": "13 Dec 2026",
+  "no": 217,
+  "category": "Applications",
+  "kicker": "Hugging Face",
+  "headline": "Hugging Face launches a benchmark for AI agent memory",
+  "headline_hl": "agent memory",
+  "dek": "The recall-eval dataset tests if memory finds answers in past sessions.",
+  "image": {
+    "path": "assets/img/hugging-face-launches-recall-eval-benchm-ebd62e88.jpg",
+    "credit": "Mohammad Rahmani / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "New<br>benchmark",
+  "sources": [
+    "Hugging Face"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "A test built for coding agents",
+    "body": [
+      "Hugging Face released recall-eval, a dataset that tests whether an agent's memory tool finds the answer in past sessions (Hugging Face).",
+      "Existing tests start from chat histories, but a coding agent's session is made of tool calls and their results."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "What is in the dataset",
+    "body": "According to the company, the questions come in English, Chinese and Portuguese.",
+    "points": [
+      {
+        "h": "Real",
+        "t": "Four sets come from real coding-agent transcripts."
+      },
+      {
+        "h": "Control",
+        "t": "Two sets come from plain chats, for comparison."
+      },
+      {
+        "h": "Scoring",
+        "t": "The release ships a scoring script and a baseline tool."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "The funes tool",
+    "body": [
+      "The company also details funes, an open-source memory tool in a single local binary, with no account or API key.",
+      "It warns that funes was tuned on recall-eval itself, which gives it an edge in this comparison."
+    ],
+    "stat": {
+      "big": "Six sets",
+      "cap": "of questions in three languages (Hugging Face)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "How the score works",
+    "items": [
+      {
+        "h": "Hits",
+        "t": "It checks whether the answer shows among the top results."
+      },
+      {
+        "h": "Rank",
+        "t": "It weighs how close to the top the right hit lands."
+      },
+      {
+        "h": "Size",
+        "t": "It tracks reply size, so tools cannot dump whole transcripts."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Hugging Face built a test to measure AI agent memory.",
+    "body": [
+      "Hugging Face released recall-eval, a dataset that tests whether an agent's memory tool finds the right answer in past sessions (Hugging Face).",
+      "The company says chat-based tests do not fit coding agents, whose sessions are made of tool calls and results. The dataset has questions in English, Chinese and Portuguese, with a scoring script and a baseline tool.",
+      "Hugging Face warns that funes, its own memory tool, was tuned on recall-eval itself, which gives it an edge on this test."
+    ],
+    "cta_variant": "A",
+    "cta": "How should we measure an AI agent's memory?",
+    "hashtags": [
+      "#cortexplor",
+      "#huggingface",
+      "#aiagents",
+      "#benchmark"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about Hugging Face's recall-eval",
+    "Slide 2: a test built for coding agents",
+    "Slide 3: what is in the dataset",
+    "Slide 4: the funes tool and its stated edge",
+    "Slide 5: how the score works",
+    "Slide 6: invitation to follow and share"
+  ]
+}

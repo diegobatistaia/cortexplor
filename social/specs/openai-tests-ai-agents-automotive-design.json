@@ -1,0 +1,101 @@
+{
+  "slug": "openai-tests-ai-agents-automotive-design",
+  "lang": "en",
+  "date": "13 Dec 2026",
+  "no": 218,
+  "category": "Applications",
+  "kicker": "OpenAI",
+  "headline": "OpenAI tests AI agents to redesign car parts with Mazda",
+  "headline_hl": "redesign car parts",
+  "dek": "The Astra agent tested shapes in crash and aerodynamics simulations.",
+  "image": {
+    "path": "assets/img/openai-tests-ai-agents-automotive-design-7b0eeeec.jpg",
+    "credit": "MARIOLA GROBELSKA / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "AI in<br>engineering",
+  "sources": [
+    "OpenAI"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "Two real design problems",
+    "body": [
+      "OpenAI used its Astra agent to redesign car parts alongside Mazda's engineering teams, the company says (OpenAI).",
+      "One case was the part that crumples to absorb impact in a crash. The other was an aerodynamic panel near the hood."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "The crash part case",
+    "body": "Starting from a rectangular blank, the agent tried shapes and ran the simulations itself.",
+    "points": [
+      {
+        "h": "Shape",
+        "t": "It explored many shapes in design software."
+      },
+      {
+        "h": "Simulation",
+        "t": "It prepared each version and ran the crash simulations."
+      },
+      {
+        "h": "Result",
+        "t": "OpenAI says the final part absorbed more energy and weighed less."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "A local gain, a whole-car loss",
+    "body": [
+      "One panel version cut the local pressure deficit, but in a finer simulation the whole car's drag went up.",
+      "The results come from simulation, and the only source is OpenAI itself."
+    ],
+    "stat": {
+      "big": "Nearly twice",
+      "cap": "the energy absorbed, in simulation (OpenAI)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "The next bottleneck",
+    "items": [
+      {
+        "h": "Teams",
+        "t": "Teams of agents worked in parallel on the whole car."
+      },
+      {
+        "h": "Time",
+        "t": "Simulation can take days or weeks per design."
+      },
+      {
+        "h": "Prediction",
+        "t": "OpenAI tests if Astra can predict performance without simulating."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "OpenAI used AI agents to redesign car parts with Mazda.",
+    "body": [
+      "OpenAI used its Astra agent to redesign parts alongside Mazda's crash-safety and aerodynamics teams, on two real design problems (OpenAI).",
+      "On the impact-absorbing part, the company says the agent reached a shape that absorbed nearly twice the energy in simulation. On the aerodynamic panel, the local gain did not hold for the whole car until the optimization was widened.",
+      "OpenAI names simulation time as the biggest bottleneck and is testing whether Astra can predict performance without running everything. The results come from simulation, and the source is the company itself."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#openai",
+      "#mazda",
+      "#artificialintelligence"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about OpenAI agents redesigning car parts with Mazda",
+    "Slide 2: two real design problems",
+    "Slide 3: the crash part case",
+    "Slide 4: a local gain and a whole-car loss",
+    "Slide 5: the next bottleneck, simulation time",
+    "Slide 6: invitation to save and share"
+  ]
+}

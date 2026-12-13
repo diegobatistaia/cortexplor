@@ -1,0 +1,122 @@
+{
+  "lang": "en",
+  "slug": "amazon-adds-instant-transcription-api",
+  "story_id": "6c76768dacc16423",
+  "title": "Amazon adds an instant transcription API to Transcribe",
+  "dek": "A new synchronous mode returns a full audio transcript in seconds, with no job queue and no open connection, the company says.",
+  "meta_description": "Amazon's new synchronous API for Amazon Transcribe returns a full audio transcript within seconds, at a price and in regions the company has detailed.",
+  "keyword": "Amazon Transcribe",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "amazon",
+    "aws",
+    "transcription",
+    "voice"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Amazon added a third way to turn speech into text inside Amazon Transcribe. The company says the new synchronous API, called TranscribeAudio, shipped on November 20 and returns a complete transcript in a single response, within seconds of the request.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Until now, Transcribe offered two options. Batch transcription means uploading a file to cloud storage, starting a job, and then polling for its status or waiting for a notification. Streaming transcription keeps a connection open the whole time, built for live audio such as an ongoing call.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "What the synchronous option adds",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to Amazon, the new API fills the space between those two: it targets applications that already hold a complete, already-recorded audio file — a voicemail, a finished support call, a short clip — and need the text right away, without managing a job or holding a connection open. The company says it runs on the same transcription engine used for batch jobs, so accuracy carries over.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Amazon states that a single call to the new API can combine most of what Transcribe already offers: word-level timestamps, automatic formatting of numbers and punctuation, language selection or identification, speaker diarization, channel identification, custom vocabulary, and personally identifiable information (PII) redaction returned directly in the response.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Limits, price and where it runs",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The synchronous API accepts audio up to one hour long; longer files, or bulk processing of many files, still require batch transcription, the company says. Amazon lists the price at $0.0070 per minute of audio, billed per second. It says the feature is already live in US East (N. Virginia and Ohio), US West (Oregon), Asia Pacific (Mumbai, Seoul, Singapore, Sydney and Tokyo), Canada (Central), Europe (Frankfurt, Ireland and London), and South America (São Paulo).",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "That list spans three continents at launch, giving developers outside the United States a nearby region to call rather than routing every request across an ocean, according to Amazon's own rollout.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "When to use each mode",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Amazon itself draws the line between the two live-voice scenarios: for apps where the agent only needs to react after a person finishes a turn, such as push-to-talk or turn-based assistants, the synchronous API is enough, since the full turn arrives in one piece. When an agent needs to interrupt or react while someone is still talking, as in full-duplex conversations, the company recommends sticking with streaming transcription.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company also recommends lossless audio formats, such as FLAC or 16-bit PCM WAV, to get the best possible accuracy out of the synchronous call, according to Amazon's own post.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it: any AWS customer already using Amazon Transcribe, by calling the new TranscribeAudio method, per the company.",
+        "Since when: the feature has been available since November 20, 2026, according to Amazon.",
+        "Where: live regions include South America (São Paulo) alongside sites in the US, Asia Pacific, Canada and Europe.",
+        "What it costs: $0.0070 per minute of audio, billed per second, Amazon says.",
+        "What changes: batch transcription required a job and a status check, and streaming required an open connection; the new API returns the full transcript in one response, with neither requirement."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Amazon recommends the move to developers currently running batch jobs on short clips, such as voicemails under 15 minutes, if they want results faster. For longer recordings or high-volume processing, the company says batch transcription remains the right tool. It adds that most settings from an existing batch workload, including custom vocabularies and filters, carry over directly to the new synchronous call, so teams migrating a short-audio workload do not need to rebuild their setup from scratch.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company frames the launch as closing a gap it had left open since Transcribe first shipped with only batch and streaming modes. Developers building voice features for products that already receive a finished recording, rather than a live call, now have a dedicated option instead of adapting one of the other two modes to fit.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "audio waveform transcription technology",
+    "alt": "Illustration of a sound wave turning into written text",
+    "path": "/assets/img/amazon-adds-instant-transcription-api-e18688a9.jpg",
+    "credit": "Jumping Jax / Unsplash",
+    "author": "Jumping Jax",
+    "author_url": "https://unsplash.com/@jumpingjax?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-colorful-sound-wave-on-a-black-background--TfwQjOWEp8"
+  },
+  "sources": [
+    {
+      "name": "AWS Machine Learning",
+      "owner": "amazon",
+      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-12-13T21:45:05+00:00",
+  "updated_at": "2026-12-13T21:45:05+00:00"
+}

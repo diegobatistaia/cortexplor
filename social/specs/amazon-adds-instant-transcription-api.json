@@ -1,0 +1,101 @@
+{
+  "slug": "amazon-adds-instant-transcription-api",
+  "lang": "en",
+  "date": "13 Dec 2026",
+  "no": 216,
+  "category": "Applications",
+  "kicker": "AWS",
+  "headline": "Amazon adds an instant transcription API to Transcribe",
+  "headline_hl": "instant transcription API",
+  "dek": "The new mode returns the full text in seconds, with no queue.",
+  "image": {
+    "path": "assets/img/amazon-adds-instant-transcription-api-e18688a9.jpg",
+    "credit": "Jumping Jax / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Third<br>mode",
+  "sources": [
+    "AWS Machine Learning"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "A third way to transcribe",
+    "body": [
+      "Amazon added a synchronous API to Transcribe, TranscribeAudio, that returns a full transcript in a single response (AWS Machine Learning).",
+      "Until now there was batch mode, with a job queue, and streaming, which keeps a connection open."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "For audio already recorded",
+    "body": "According to Amazon, the mode targets finished audio, such as a voicemail or a completed call.",
+    "points": [
+      {
+        "h": "Engine",
+        "t": "It uses the same engine as batch mode, so accuracy carries over."
+      },
+      {
+        "h": "Features",
+        "t": "It supports timestamps, custom vocabulary and PII redaction."
+      },
+      {
+        "h": "Speakers",
+        "t": "It separates speakers and identifies audio channels."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "Limits and price",
+    "body": [
+      "The API takes audio up to one hour. Longer files or bulk work stay in batch mode, the company says.",
+      "Billing is per minute of audio, charged per second, according to Amazon."
+    ],
+    "stat": {
+      "big": "In seconds",
+      "cap": "no job queue (AWS Machine Learning)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "Which mode to use",
+    "items": [
+      {
+        "h": "Turns",
+        "t": "For assistants that respond only after a person finishes talking."
+      },
+      {
+        "h": "Streaming",
+        "t": "For agents that must react while a person is still talking."
+      },
+      {
+        "h": "Format",
+        "t": "Amazon recommends lossless audio such as FLAC."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Amazon launched an instant transcription API in Transcribe.",
+    "body": [
+      "Amazon added the synchronous TranscribeAudio API to Transcribe, which returns a full transcript in a single response, within seconds (AWS Machine Learning).",
+      "Until now there was batch mode, with a job queue, and streaming, with an open connection. The new mode targets audio already recorded, such as voicemails and finished calls, and bundles features like timestamps, custom vocabulary and PII redaction.",
+      "It accepts audio up to one hour. For longer files the company keeps batch mode, and for agents that react mid-speech, streaming."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#aws",
+      "#transcription",
+      "#artificialintelligence"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about Amazon's instant transcription API",
+    "Slide 2: a third way to transcribe in Transcribe",
+    "Slide 3: for audio already recorded",
+    "Slide 4: transcripts in seconds, limits and price",
+    "Slide 5: which mode to use in each case",
+    "Slide 6: invitation to save and share"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "hugging-face-lanca-recall-eval-memoria-agentes",
+  "lang": "pt",
+  "date": "13 dez 2026",
+  "no": 221,
+  "category": "Aplicações",
+  "kicker": "Hugging Face",
+  "headline": "Hugging Face cria teste para medir memória de agentes",
+  "headline_hl": "memória de agentes",
+  "dek": "O recall-eval avalia se a memória acha respostas em sessões passadas.",
+  "image": {
+    "path": "assets/img/hugging-face-lanca-recall-eval-memoria-a-ebd62e88.jpg",
+    "credit": "Mohammad Rahmani / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Novo<br>benchmark",
+  "sources": [
+    "Hugging Face"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "Um teste feito para agentes de código",
+    "body": [
+      "A Hugging Face lançou o recall-eval, conjunto de dados que testa se a ferramenta de memória de um agente acha a resposta em sessões passadas (Hugging Face).",
+      "Testes existentes partem de conversas de chat, mas a sessão de um agente de código é feita de chamadas de ferramentas e seus resultados."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "O que há no conjunto",
+    "body": "Segundo a empresa, o conjunto tem perguntas em inglês, chinês e português.",
+    "points": [
+      {
+        "h": "Reais",
+        "t": "Quatro conjuntos vêm de transcrições reais de agentes de código."
+      },
+      {
+        "h": "Controle",
+        "t": "Dois conjuntos vêm de chats comuns, para comparação."
+      },
+      {
+        "h": "Pontuação",
+        "t": "O lançamento traz script de avaliação e uma ferramenta-base."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "A ferramenta funes",
+    "body": [
+      "A empresa também detalha o funes, ferramenta de memória de código aberto, num único binário local, sem conta nem chave de API.",
+      "Ela avisa que o funes foi ajustado com o próprio recall-eval, o que lhe dá vantagem nessa comparação."
+    ],
+    "stat": {
+      "big": "Seis conjuntos",
+      "cap": "de perguntas em três idiomas (Hugging Face)"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "Como a nota é calculada",
+    "items": [
+      {
+        "h": "Acerto",
+        "t": "Mede se a resposta aparece entre os primeiros resultados."
+      },
+      {
+        "h": "Posição",
+        "t": "Pesa o quanto a resposta certa fica perto do topo."
+      },
+      {
+        "h": "Tamanho",
+        "t": "Acompanha o tamanho das respostas, para evitar despejar tudo."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A Hugging Face criou um teste para medir a memória de agentes de IA.",
+    "body": [
+      "A Hugging Face lançou o recall-eval, conjunto de dados que testa se a ferramenta de memória de um agente acha a resposta certa em sessões passadas (Hugging Face).",
+      "A empresa diz que testes baseados em chat não servem para agentes de código, cujas sessões são feitas de chamadas de ferramentas e resultados. O conjunto traz perguntas em inglês, chinês e português, com script de avaliação e uma ferramenta-base.",
+      "A Hugging Face avisa que o funes, sua ferramenta de memória, foi ajustado com o próprio recall-eval, o que lhe dá vantagem nesse teste."
+    ],
+    "cta_variant": "A",
+    "cta": "Como medir a memória de um agente de IA?",
+    "hashtags": [
+      "#cortexplor",
+      "#huggingface",
+      "#agentesdeia",
+      "#benchmark"
+    ]
+  },
+  "alt": [
+    "Slide 1: manchete sobre o recall-eval da Hugging Face",
+    "Slide 2: um teste feito para agentes de código",
+    "Slide 3: o que há no conjunto de dados",
+    "Slide 4: a ferramenta funes e a vantagem declarada",
+    "Slide 5: como a nota é calculada",
+    "Slide 6: convite para seguir e compartilhar"
+  ]
+}

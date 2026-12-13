@@ -1,0 +1,13 @@
+Amazon launched an instant transcription API in Transcribe.
+
+Amazon added the synchronous TranscribeAudio API to Transcribe, which returns a full transcript in a single response, within seconds (AWS Machine Learning).
+
+Until now there was batch mode, with a job queue, and streaming, with an open connection. The new mode targets audio already recorded, such as voicemails and finished calls, and bundles features like timestamps, custom vocabulary and PII redaction.
+
+It accepts audio up to one hour. For longer files the company keeps batch mode, and for agents that react mid-speech, streaming.
+
+Save it for later and send it to someone following AI.
+
+Full story: link in bio.
+
+#cortexplor #aws #transcription #artificialintelligence
