@@ -7,34 +7,101 @@
   "meta_description": "IBM Research suma Events y Channels al CUGA, su agente de IA de código abierto, que ahora actúa solo y responde en Discord, Slack, WhatsApp o Telegram.",
   "keyword": "agentes de IA que actúan solos",
   "category": "aplicacoes",
-  "tags": ["ia", "ibm", "agentes", "codigo-abierto", "automatizacion"],
+  "tags": [
+    "ia",
+    "ibm",
+    "agentes",
+    "codigo-abierto",
+    "automatizacion"
+  ],
   "body": [
-    {"type": "p", "text": "IBM Research añadió dos funciones al CUGA, su framework de agentes de IA de código abierto, que permiten al agente empezar a trabajar sin que una persona escriba antes una instrucción. La empresa describió las funciones, llamadas Events y Channels, en una publicación del blog de Hugging Face del 9 de diciembre.", "items": []},
-    {"type": "p", "text": "El CUGA, sigla de Configurable Generalist Agent, es un framework de agentes de código abierto creado por IBM. Arma un plan, ejecuta herramientas y código, y revisa cada paso antes de continuar. Según IBM, el CUGA ocupa el primer lugar en los bancos de pruebas AppWorld y WebArena, que miden qué tan bien los agentes de IA completan tareas de varios pasos. Los desarrolladores instalan el framework con un solo comando, pip install cuga, y solo necesitan escribir la configuración de su propio agente; el CUGA ya admite herramientas a través de OpenAPI, MCP y LangChain.", "items": []},
-    {"type": "p", "text": "Hasta ahora, según IBM, la mayoría de los agentes de IA solo trabaja dentro de una ventana de chat: esperan a que alguien haga una pregunta. Events le da al CUGA cuatro formas de empezar una tarea por su cuenta: un horario fijo, una señal externa recibida por webhook, una revisión periódica a un intervalo determinado o, como antes, un mensaje de una persona. Channels, por su parte, lleva la respuesta del agente a la aplicación de chat que el equipo ya usa —Discord, Slack, WhatsApp, Telegram o el chat web propio del CUGA— en lugar de dejar el resultado encerrado en una interfaz aparte.", "items": []},
-    {"type": "h2", "text": "El ejemplo que presentó IBM", "items": []},
-    {"type": "p", "text": "IBM describe un agente de ejemplo llamado GitHub Watcher, que vigila los repositorios del propio CUGA y publica novedades en un servidor de Discord. Según la empresa, el agente publica un resumen diario a las 9 de la mañana en un canal llamado #cuga-news, avisa en pocos minutos cuando alguien marca con estrella un repositorio, revisa cada 30 minutos si hay issues nuevos o cerrados —una revisión de cerca de 1,5 segundos que no usa ningún modelo de IA— y responde en el mismo servidor cuando un mantenedor hace una pregunta en texto libre sobre el proyecto.", "items": []},
-    {"type": "h2", "text": "Dos capas, según la empresa", "items": []},
-    {"type": "p", "text": "IBM afirma haber dividido el sistema en dos capas separadas. La primera, llamada servicio de eventos, no activa ningún modelo de IA: valida cada evento, decide qué automatización debe ejecutarse, lleva el registro de lo que ya publicó y mantiene credenciales sensibles, como el token de acceso a GitHub, fuera del alcance del propio agente. La segunda capa es el CUGA en sí: un supervisor lee cada mensaje entrante y pasa la tarea a un subagente, que escribe un fragmento de código en Python para llamar a las herramientas necesarias. En este ejemplo, según IBM, los subagentes ejecutan el modelo abierto gpt-oss-120b a través de watsonx.ai, la propia plataforma de IA de IBM.", "items": []},
-    {"type": "p", "text": "La demostración usa el token personal de un solo usuario de GitHub, con acceso de solo lectura, por lo que el agente ve únicamente lo que esa persona ya podía ver. En una implementación dentro de una empresa, afirma IBM, la automatización pasa a usar una identidad de la organización y no de una persona, mientras un administrador supervisa cada ejecución desde CUGA Studio y puede cambiar la aplicación de chat de destino modificando una sola línea de la configuración.", "items": []},
-    {"type": "p", "text": "IBM relaciona el cambio con el auge de OpenClaw, un agente personal que, según la empresa, ganó popularidad a inicios de 2026 por mantenerse activo y escribirle al usuario por Telegram sin que este iniciara la conversación. IBM dice haberse preguntado cómo aplicar la misma idea dentro de equipos de una empresa, con automatizaciones compartidas, acceso de solo lectura y un administrador capaz de ver cada ejecución, y señala a Events y Channels como su primera respuesta a esa pregunta.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quién puede usarlo: cualquier desarrollador, a través del paquete de código abierto (pip install cuga), según IBM.",
-      "Dónde funciona: Discord, Slack, WhatsApp, Telegram y el chat web propio del CUGA.",
-      "Desde cuándo: anunciado en una publicación de IBM Research del 9 de diciembre.",
-      "Costo: IBM no informa un precio; el framework es gratuito y de código abierto.",
-      "Qué cambia: antes, el agente solo respondía dentro de una ventana de chat; ahora puede actuar según un horario, un evento externo o una revisión periódica, sin que una persona inicie la conversación."
-    ]},
-    {"type": "p", "text": "IBM afirma que, por ahora, cada automatización sigue uniendo un solo disparador con una sola respuesta del agente, y que planea extender la función a tareas más largas, como seguir un cambio de código paso a paso de principio a fin.", "items": []}
+    {
+      "type": "p",
+      "text": "IBM Research añadió dos funciones al CUGA, su framework de agentes de IA de código abierto, que permiten al agente empezar a trabajar sin que una persona escriba antes una instrucción. La empresa describió las funciones, llamadas Events y Channels, en una publicación del blog de Hugging Face del 9 de diciembre.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El CUGA, sigla de Configurable Generalist Agent, es un framework de agentes de código abierto creado por IBM. Arma un plan, ejecuta herramientas y código, y revisa cada paso antes de continuar. Según IBM, el CUGA ocupa el primer lugar en los bancos de pruebas AppWorld y WebArena, que miden qué tan bien los agentes de IA completan tareas de varios pasos. Los desarrolladores instalan el framework con un solo comando, pip install cuga, y solo necesitan escribir la configuración de su propio agente; el CUGA ya admite herramientas a través de OpenAPI, MCP y LangChain.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Hasta ahora, según IBM, la mayoría de los agentes de IA solo trabaja dentro de una ventana de chat: esperan a que alguien haga una pregunta. Events le da al CUGA cuatro formas de empezar una tarea por su cuenta: un horario fijo, una señal externa recibida por webhook, una revisión periódica a un intervalo determinado o, como antes, un mensaje de una persona. Channels, por su parte, lleva la respuesta del agente a la aplicación de chat que el equipo ya usa —Discord, Slack, WhatsApp, Telegram o el chat web propio del CUGA— en lugar de dejar el resultado encerrado en una interfaz aparte.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "El ejemplo que presentó IBM",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "IBM describe un agente de ejemplo llamado GitHub Watcher, que vigila los repositorios del propio CUGA y publica novedades en un servidor de Discord. Según la empresa, el agente publica un resumen diario a las 9 de la mañana en un canal llamado #cuga-news, avisa en pocos minutos cuando alguien marca con estrella un repositorio, revisa cada 30 minutos si hay issues nuevos o cerrados —una revisión de cerca de 1,5 segundos que no usa ningún modelo de IA— y responde en el mismo servidor cuando un mantenedor hace una pregunta en texto libre sobre el proyecto.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Dos capas, según la empresa",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "IBM afirma haber dividido el sistema en dos capas separadas. La primera, llamada servicio de eventos, no activa ningún modelo de IA: valida cada evento, decide qué automatización debe ejecutarse, lleva el registro de lo que ya publicó y mantiene credenciales sensibles, como el token de acceso a GitHub, fuera del alcance del propio agente. La segunda capa es el CUGA en sí: un supervisor lee cada mensaje entrante y pasa la tarea a un subagente, que escribe un fragmento de código en Python para llamar a las herramientas necesarias. En este ejemplo, según IBM, los subagentes ejecutan el modelo abierto gpt-oss-120b a través de watsonx.ai, la propia plataforma de IA de IBM.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La demostración usa el token personal de un solo usuario de GitHub, con acceso de solo lectura, por lo que el agente ve únicamente lo que esa persona ya podía ver. En una implementación dentro de una empresa, afirma IBM, la automatización pasa a usar una identidad de la organización y no de una persona, mientras un administrador supervisa cada ejecución desde CUGA Studio y puede cambiar la aplicación de chat de destino modificando una sola línea de la configuración.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "IBM relaciona el cambio con el auge de OpenClaw, un agente personal que, según la empresa, ganó popularidad a inicios de 2026 por mantenerse activo y escribirle al usuario por Telegram sin que este iniciara la conversación. IBM dice haberse preguntado cómo aplicar la misma idea dentro de equipos de una empresa, con automatizaciones compartidas, acceso de solo lectura y un administrador capaz de ver cada ejecución, y señala a Events y Channels como su primera respuesta a esa pregunta.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién puede usarlo: cualquier desarrollador, a través del paquete de código abierto (pip install cuga), según IBM.",
+        "Dónde funciona: Discord, Slack, WhatsApp, Telegram y el chat web propio del CUGA.",
+        "Desde cuándo: anunciado en una publicación de IBM Research del 9 de diciembre.",
+        "Costo: IBM no informa un precio; el framework es gratuito y de código abierto.",
+        "Qué cambia: antes, el agente solo respondía dentro de una ventana de chat; ahora puede actuar según un horario, un evento externo o una revisión periódica, sin que una persona inicie la conversación."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "IBM afirma que, por ahora, cada automatización sigue uniendo un solo disparador con una sola respuesta del agente, y que planea extender la función a tareas más largas, como seguir un cambio de código paso a paso de principio a fin.",
+      "items": []
+    }
   ],
   "image": {
     "query": "team chat notification on laptop screen office",
-    "alt": "Notificación de chat en la pantalla de un portátil en una oficina"
+    "alt": "Notificación de chat en la pantalla de un portátil en una oficina",
+    "path": "/assets/img/ibm-cuga-agentes-ia-actuan-sin-orden-36902de8.jpg",
+    "credit": "Devin Pickell / Unsplash",
+    "author": "Devin Pickell",
+    "author_url": "https://unsplash.com/@nextiva?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/macbook-pro-on-white-table-1eRS74C-alQ"
   },
   "sources": [
-    {"name": "Hugging Face", "owner": "huggingface", "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up", "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"}
+    {
+      "name": "Hugging Face",
+      "owner": "huggingface",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back"
+    }
   ],
   "fonte_unica": "anuncio_oficial",
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-14T15:39:40+00:00",
+  "updated_at": "2026-12-14T15:39:40+00:00"
 }
