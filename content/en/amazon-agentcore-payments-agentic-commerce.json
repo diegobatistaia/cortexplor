@@ -1,0 +1,44 @@
+{
+  "lang": "en",
+  "slug": "amazon-agentcore-payments-agentic-commerce",
+  "story_id": "0ddbbf91a2de5258",
+  "title": "Amazon Lets Shopping Agents Complete Payments In Chat",
+  "dek": "AgentCore payments now closes a sale inside the conversation, with Stripe, PayPal and Amazon Pay at launch and buyer approval required on every charge, Amazon says.",
+  "meta_description": "Amazon expands AgentCore payments so shopping agents can complete a purchase inside the chat, with Stripe, PayPal and Amazon Pay available at launch, it says.",
+  "keyword": "AgentCore payments Amazon",
+  "category": "aplicacoes",
+  "tags": ["ai", "amazon", "agents", "payments", "agentic-commerce"],
+  "body": [
+    {"type": "p", "text": "Amazon expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, so shopping agents can complete a purchase inside the same chat conversation, with Stripe, PayPal and Amazon Pay available at launch, according to a company announcement published December 9 at AWS re:Invent.", "items": []},
+    {"type": "p", "text": "The capability has been available since August for agents paying for APIs, Model Context Protocol (MCP) servers — a protocol that connects AI models to external tools — and content. The new piece extends it to commerce: previously, an agent could help a shopper pick a product, then had to send them to a separate payment screen outside the conversation, Amazon says.", "items": []},
+    {"type": "h2", "text": "How the checkout works", "items": []},
+    {"type": "p", "text": "In the new flow, the merchant's agent builds the cart, and the buyer reviews that exact cart before approving payment, without leaving the conversation, according to the company. Once approved, AgentCore payments creates what Amazon calls a \"payment intent\" — a single record that tracks the purchase from cart to final charge.", "items": []},
+    {"type": "p", "text": "Card details never pass through the agent or the merchant's systems — the buyer enters them directly in the payment provider's own hosted form, or signs in through a wallet such as Amazon Pay, the company says.", "items": []},
+    {"type": "p", "text": "The checkout tool the agent calls is code written by the developer, not the model: it creates the payment intent using prices from the merchant's own catalog and returns only the intent's ID and status to the agent, according to Amazon. That keeps the model from setting a price on its own.", "items": []},
+    {"type": "p", "text": "Before asking for approval, a widget hosted by AgentCore shows the buyer the merchant's name, the total and the item count; AgentCore payments signs that approval before any charge can start, the company says. Amazon says merchants keep the merchant-of-record arrangements and payment-provider relationships they already had before adding the capability.", "items": []},
+    {"type": "p", "text": "Amazon says merchants choose when to charge: immediately, at fulfillment for a pre-order, or by saving the payment method for a later charge. In every case, AgentCore payments blocks any charge above the amount the buyer approved, according to the company.", "items": []},
+    {"type": "h2", "text": "Buying without the shopper present", "items": []},
+    {"type": "p", "text": "The capability also supports pre-approval: a buyer can authorize a purchase in advance — for example, \"buy this item if the price drops below a set amount\" — and the merchant's backend completes the purchase later, without the buyer present. Amazon says that pre-approved purchase option works with Stripe at launch.", "items": []},
+    {"type": "p", "text": "As a further layer of control, merchants can use AgentCore policy to set rules checked on every call the agent makes to its payment tools through AgentCore gateway — Amazon gives blocking checkout above a set cart amount as an example.", "items": []},
+    {"type": "p", "text": "Amazon frames AgentCore payments as part of Amazon Bedrock AgentCore, which the company describes as its platform for building, connecting and running agents at scale, with security enforced at the infrastructure layer rather than left to each agent's own code. Every purchase is covered by the same identity, policy and observability controls that apply to everything else an agent built on the platform does, according to the company.", "items": []},
+    {"type": "p", "text": "Developers connect their own payment-provider credentials through the AgentCore Python SDK, CLI or console, according to the company. Those credentials are stored in AgentCore Identity, another Bedrock AgentCore capability.", "items": []},
+    {"type": "h2", "text": "In practice", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Who can use it and where: merchants, software companies and partners building shopping agents, through the AgentCore Python SDK, CLI or console, according to Amazon.",
+      "Since when: AgentCore payments existed since August for agent-to-API payments; support for closing e-commerce sales was announced December 9, 2026, at AWS re:Invent.",
+      "Cost: Amazon did not disclose pricing for the capability in this announcement.",
+      "What's new: a purchase now closes inside the conversation instead of sending the buyer to a separate payment screen, with Stripe, PayPal and Amazon Pay available at launch, according to the company.",
+      "Who's affected: merchants and developers building shopping agents, and the shoppers who use them to complete a purchase."
+    ]}
+  ],
+  "image": {
+    "query": "online shopping chat checkout mobile phone",
+    "alt": "Person completing a purchase through a chat conversation on a phone"
+  },
+  "sources": [
+    {"name": "AWS Machine Learning", "owner": "amazon", "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/", "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay"},
+    {"name": "AWS Machine Learning", "owner": "amazon", "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/", "title": "Enable safe agentic payments through your agent with AgentCore payments"}
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
