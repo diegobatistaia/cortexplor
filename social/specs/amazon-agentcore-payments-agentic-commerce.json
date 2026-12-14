@@ -1,0 +1,102 @@
+{
+  "slug": "amazon-agentcore-payments-agentic-commerce",
+  "lang": "en",
+  "date": "14 Dec 2026",
+  "no": 219,
+  "category": "Applications",
+  "kicker": "AWS",
+  "headline": "Amazon lets shopping agents complete payments in chat",
+  "headline_hl": "complete payments in chat",
+  "dek": "AgentCore payments closes the sale without leaving the conversation.",
+  "image": {
+    "path": "assets/img/amazon-agentcore-payments-agentic-commer-9bee994e.jpg",
+    "credit": "Ze Vieira / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Buy<br>in chat",
+  "sources": [
+    "AWS Machine Learning",
+    "AWS Machine Learning"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "Checkout happens in the conversation",
+    "body": [
+      "Amazon expanded AgentCore payments so shopping agents can complete a purchase inside the chat, per a company announcement at re:Invent (AWS Machine Learning).",
+      "Before, the agent helped pick a product, then sent the shopper to a separate payment screen."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How the payment works",
+    "body": "The merchant's agent builds the cart, and the buyer reviews that exact cart before approving.",
+    "points": [
+      {
+        "h": "Card",
+        "t": "Card details go straight to the payment provider, not through the agent."
+      },
+      {
+        "h": "Price",
+        "t": "The developer's code sets the price, not the model."
+      },
+      {
+        "h": "Limit",
+        "t": "No charge goes above the approved amount."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "Providers and pre-approval",
+    "body": [
+      "Stripe, PayPal and Amazon Pay are available at launch, and the buyer approves each charge, the company says.",
+      "Buyers can also pre-approve a purchase for the merchant to complete later, with Stripe at launch."
+    ],
+    "stat": {
+      "big": "Three options",
+      "cap": "to pay at launch (AWS Machine Learning)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "Controls for merchants",
+    "items": [
+      {
+        "h": "Charging",
+        "t": "Merchants choose to charge now, at fulfillment or later."
+      },
+      {
+        "h": "Rules",
+        "t": "A policy can block checkout above a set amount."
+      },
+      {
+        "h": "Price",
+        "t": "Amazon did not disclose pricing for the feature."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Amazon now lets AI shopping agents close a purchase inside the chat.",
+    "body": [
+      "Amazon expanded AgentCore payments so shopping agents can complete a sale inside the conversation, with Stripe, PayPal and Amazon Pay at launch (AWS Machine Learning).",
+      "The merchant's agent builds the cart, and the buyer reviews and approves it before any charge. Card details go straight to the payment provider, and prices come from the merchant's catalog, not the model. The company says no charge goes above the approved amount.",
+      "There is also pre-approval, for the merchant to finish the purchase later, and rules that block checkout above a set amount. Amazon did not disclose pricing."
+    ],
+    "cta_variant": "A",
+    "cta": "Would you let an agent finish your purchase?",
+    "hashtags": [
+      "#cortexplor",
+      "#aws",
+      "#aiagents",
+      "#payments"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about AI agents closing purchases in chat",
+    "Slide 2: checkout happens in the conversation",
+    "Slide 3: how the payment works",
+    "Slide 4: providers and pre-approval",
+    "Slide 5: controls for merchants",
+    "Slide 6: invitation to follow and share"
+  ]
+}

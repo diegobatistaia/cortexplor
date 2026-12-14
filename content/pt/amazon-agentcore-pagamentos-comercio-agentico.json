@@ -1,0 +1,123 @@
+{
+  "lang": "pt",
+  "slug": "amazon-agentcore-pagamentos-comercio-agentico",
+  "story_id": "0ddbbf91a2de5258",
+  "title": "Amazon permite que agentes de IA fechem compra dentro do chat",
+  "dek": "Com Stripe, PayPal e Amazon Pay, o AgentCore payments deixa o agente fechar a venda na própria conversa, com aprovação do comprador a cada cobrança, segundo a Amazon.",
+  "meta_description": "Amazon amplia o AgentCore payments para que agentes de IA fechem compras dentro do chat, com Stripe, PayPal e Amazon Pay disponíveis desde o lançamento.",
+  "keyword": "AgentCore payments Amazon",
+  "category": "aplicacoes",
+  "tags": [
+    "ia",
+    "amazon",
+    "agentes",
+    "pagamentos",
+    "comercio-eletronico"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A Amazon ampliou o AgentCore payments, recurso do Amazon Bedrock AgentCore, para que agentes de compras fechem uma venda dentro da própria conversa, com Stripe, PayPal e Amazon Pay disponíveis desde o lançamento, segundo comunicado da empresa publicado em 9 de dezembro, durante o AWS re:Invent.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O recurso já estava disponível desde agosto para agentes pagarem por APIs, servidores MCP (protocolo que conecta modelos de IA a ferramentas externas) e conteúdo. A novidade é estendê-lo ao comércio: antes, o agente ajudava a escolher o produto e depois enviava o comprador para uma tela de pagamento separada, fora da conversa, segundo a Amazon.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como funciona a cobrança",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "No novo fluxo, o agente do comerciante monta o carrinho e o comprador revisa exatamente esse carrinho antes de aprovar o pagamento, sem sair da conversa, de acordo com a empresa. Ao aprovar, o AgentCore payments cria o que a Amazon chama de \"intenção de pagamento\": um registro único que acompanha a compra da montagem do carrinho até a cobrança efetiva.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Os dados do cartão nunca passam pelo agente nem pelos sistemas do comerciante — o comprador digita as informações direto no formulário do provedor de pagamento ou entra pela própria carteira digital, como a Amazon Pay, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A ferramenta de finalização de compra acionada pelo agente é código escrito pelo próprio desenvolvedor, não o modelo de IA: ela cria a intenção de pagamento com os preços do catálogo do comerciante e devolve ao agente só o identificador e o status dessa intenção, de acordo com a Amazon. Isso impede que o modelo decida um preço por conta própria.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Antes de pedir a aprovação, um widget hospedado pelo AgentCore mostra ao comprador o nome do comerciante, o valor total e a quantidade de itens; o AgentCore payments assina essa aprovação antes que qualquer cobrança comece, segundo a empresa. A Amazon afirma que os comerciantes mantêm os acordos de \"merchant of record\" e os relacionamentos com provedores de pagamento que já tinham antes de integrar o recurso.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Amazon afirma que o comerciante escolhe quando cobrar: na hora, na entrega de uma pré-venda, ou guardando o método de pagamento para uma cobrança futura. Em qualquer um dos casos, o AgentCore payments barra qualquer cobrança acima do valor que o comprador aprovou, de acordo com a empresa.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Compra automática sem o comprador presente",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O recurso também permite pré-aprovação: o comprador autoriza, por exemplo, \"comprar este item se o preço cair abaixo de um valor\", e o sistema do comerciante completa a compra depois, sem o comprador por perto. Segundo a Amazon, essa modalidade de pré-aprovação funciona com a Stripe no lançamento.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para outra camada de controle, comerciantes podem usar o AgentCore policy para travar regras sobre cada chamada que o agente faz às suas ferramentas de pagamento pelo AgentCore gateway — a própria Amazon cita como exemplo bloquear o fechamento de carrinhos acima de um valor definido.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Desenvolvedores conectam os provedores de pagamento com suas próprias credenciais pelo SDK em Python, pela linha de comando ou pelo console do AgentCore, segundo a empresa. As credenciais ficam guardadas no AgentCore Identity, outro recurso do Bedrock AgentCore.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar e onde: comerciantes, empresas de software e parceiros que constroem agentes de compra, pelo SDK Python, CLI ou console do AgentCore, segundo a Amazon.",
+        "Desde quando: o AgentCore payments já existia desde agosto para pagamentos entre agentes e APIs; o suporte ao fechamento de compras de comércio eletrônico foi anunciado em 9 de dezembro de 2026, no AWS re:Invent.",
+        "Quanto custa: a Amazon não informou preço do recurso nesta publicação.",
+        "O que muda em relação a antes: a compra passa a fechar dentro da própria conversa, sem o comprador ser enviado a uma tela de pagamento separada, com Stripe, PayPal e Amazon Pay disponíveis no lançamento, segundo a empresa.",
+        "Quem é afetado: comerciantes e desenvolvedores que constroem agentes de compra, e os consumidores que usam esses agentes para fechar uma venda."
+      ]
+    }
+  ],
+  "image": {
+    "query": "online shopping chat checkout mobile phone",
+    "alt": "Pessoa finalizando uma compra pelo celular em uma conversa de chat",
+    "path": "/assets/img/amazon-agentcore-pagamentos-comercio-age-9bee994e.jpg",
+    "credit": "Ze Vieira / Unsplash",
+    "author": "Ze Vieira",
+    "author_url": "https://unsplash.com/@zfvl?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/online-checkout-screen-with-payment-details-and-shopping-cart-sr927_EVdqk"
+  },
+  "sources": [
+    {
+      "name": "AWS Machine Learning",
+      "owner": "amazon",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay"
+    },
+    {
+      "name": "AWS Machine Learning",
+      "owner": "amazon",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "title": "Enable safe agentic payments through your agent with AgentCore payments"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-12-14T10:43:06+00:00",
+  "updated_at": "2026-12-14T10:43:06+00:00"
+}

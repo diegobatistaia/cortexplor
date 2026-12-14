@@ -1,0 +1,102 @@
+{
+  "slug": "amazon-agentcore-pagamentos-comercio-agentico",
+  "lang": "pt",
+  "date": "14 dez 2026",
+  "no": 223,
+  "category": "Aplicações",
+  "kicker": "AWS",
+  "headline": "Amazon permite que agentes de IA fechem compra no chat",
+  "headline_hl": "fechem compra no chat",
+  "dek": "O AgentCore payments conclui a venda sem sair da conversa.",
+  "image": {
+    "path": "assets/img/amazon-agentcore-pagamentos-comercio-age-9bee994e.jpg",
+    "credit": "Ze Vieira / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Compra<br>no chat",
+  "sources": [
+    "AWS Machine Learning",
+    "AWS Machine Learning"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "O checkout acontece na conversa",
+    "body": [
+      "A Amazon ampliou o AgentCore payments para que agentes de compras concluam a venda dentro do chat, segundo anúncio da empresa no re:Invent (AWS Machine Learning).",
+      "Antes, o agente ajudava a escolher o produto e mandava a pessoa para uma tela de pagamento separada."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "Como funciona o pagamento",
+    "body": "O agente do lojista monta o carrinho, e a pessoa revisa esse carrinho antes de aprovar.",
+    "points": [
+      {
+        "h": "Cartão",
+        "t": "Os dados vão direto ao provedor de pagamento, sem passar pelo agente."
+      },
+      {
+        "h": "Preço",
+        "t": "O código do desenvolvedor define o valor, não o modelo."
+      },
+      {
+        "h": "Limite",
+        "t": "Nenhuma cobrança passa do valor aprovado."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Provedores e aprovação prévia",
+    "body": [
+      "No lançamento há Stripe, PayPal e Amazon Pay, e a pessoa aprova cada cobrança, segundo a empresa.",
+      "Também é possível pré-aprovar uma compra para o lojista concluir depois, com a Stripe no lançamento."
+    ],
+    "stat": {
+      "big": "Três opções",
+      "cap": "de pagamento no lançamento (AWS Machine Learning)"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "Controles para lojistas",
+    "items": [
+      {
+        "h": "Cobrança",
+        "t": "O lojista escolhe cobrar na hora, na entrega ou depois."
+      },
+      {
+        "h": "Regras",
+        "t": "Uma política pode bloquear checkout acima de um valor."
+      },
+      {
+        "h": "Preço",
+        "t": "A Amazon não divulgou o preço do recurso."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A Amazon agora deixa agentes de IA fecharem uma compra dentro do chat.",
+    "body": [
+      "A Amazon ampliou o AgentCore payments para que agentes de compras concluam a venda dentro da conversa, com Stripe, PayPal e Amazon Pay no lançamento (AWS Machine Learning).",
+      "O agente do lojista monta o carrinho, e a pessoa revisa e aprova antes de qualquer cobrança. Os dados do cartão vão direto ao provedor de pagamento, e o preço vem do catálogo do lojista, não do modelo. A empresa diz que nenhuma cobrança passa do valor aprovado.",
+      "Também há pré-aprovação, para o lojista concluir a compra depois, e regras que bloqueiam checkout acima de um valor. O preço do recurso não foi divulgado."
+    ],
+    "cta_variant": "A",
+    "cta": "Você deixaria um agente concluir a sua compra?",
+    "hashtags": [
+      "#cortexplor",
+      "#aws",
+      "#agentesdeia",
+      "#pagamentos"
+    ]
+  },
+  "alt": [
+    "Slide 1: manchete sobre agentes de IA fechando compra no chat",
+    "Slide 2: o checkout acontece na conversa",
+    "Slide 3: como funciona o pagamento",
+    "Slide 4: provedores e aprovação prévia",
+    "Slide 5: controles para lojistas",
+    "Slide 6: convite para seguir e compartilhar"
+  ]
+}
