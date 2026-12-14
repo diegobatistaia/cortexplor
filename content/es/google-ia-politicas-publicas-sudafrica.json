@@ -7,34 +7,101 @@
   "meta_description": "Google Research prueba Policy Compass, un asistente de IA para la Presidencia de Sudáfrica que evalúa borradores de políticas con datos públicos reales.",
   "keyword": "Policy Compass Google",
   "category": "politica",
-  "tags": ["ia", "google", "alphabet", "politica", "gobierno"],
+  "tags": [
+    "ia",
+    "google",
+    "alphabet",
+    "politica",
+    "gobierno"
+  ],
   "body": [
-    {"type": "p", "text": "Google Research firmó una asociación de investigación de dos años con la Presidencia de Sudáfrica y el Policy Innovation Lab de la Universidad de Stellenbosch para probar Policy Compass, un asistente de inteligencia artificial en etapa temprana pensado para quienes diseñan políticas públicas, según un comunicado de Google publicado el 9 de diciembre.", "items": []},
-    {"type": "p", "text": "El proyecto funciona como un \"laboratorio vivo\" instalado en Pretoria, donde equipos de Google trabajan junto a funcionarios de la Presidencia en casos reales de formulación de políticas, de acuerdo con la empresa. Ese formato de investigación prueba una tecnología dentro del entorno real donde va a operar, en lugar de simularla de forma aislada: en el caso de Policy Compass, eso significa trabajar con casos de política que la Presidencia sudafricana ya está manejando.", "items": []},
-    {"type": "p", "text": "La Universidad de Stellenbosch, una de las principales universidades de investigación de Sudáfrica, alberga el Policy Innovation Lab, que reúne a investigadores académicos con el equipo técnico de Google en esta etapa del proyecto, según la empresa.", "items": []},
-    {"type": "p", "text": "La idea, según Google, es que los funcionarios prueben un borrador de política contra datos públicos reales y calculen su impacto económico probable antes de que la medida llegue a quien toma la decisión final, en lugar de descubrir los efectos no deseados después de aprobada.", "items": []},
-    {"type": "h2", "text": "Datos que las estadísticas oficiales no ven", "items": []},
-    {"type": "p", "text": "La asociación también evalúa si los modelos geoespaciales de Google Earth AI —sistemas de IA entrenados para leer imágenes satelitales y otros datos de ubicación en busca de patrones como movimiento de vehículos o uso del suelo— pueden detectar actividad económica que las estadísticas oficiales no registran, como la economía informal, según la empresa.", "items": []},
-    {"type": "p", "text": "Google afirma que esa capa de datos podría darle a los funcionarios un panorama más completo de las condiciones económicas del que ofrecen por sí solas las fuentes estadísticas tradicionales del país. Un asistente de investigación de inteligencia artificial de este tipo suele procesar documentos y bases de datos para detectar patrones y vacíos que un analista tardaría más en encontrar a mano, aunque Google dice que la decisión final sobre cualquier política sigue en manos de personas.", "items": []},
-    {"type": "h2", "text": "Controles y una sola fuente por ahora", "items": []},
-    {"type": "p", "text": "Google dice que el proyecto incorporó controles desde el inicio: Policy Compass usa solo datos públicos, mantiene un origen rastreable para cada hallazgo y deja toda decisión en manos de personas. La empresa describe la herramienta como una \"brújula\", no como quien decide. Mantener un origen rastreable para cada hallazgo significa que, según Google, todo lo que el asistente le presenta a un funcionario puede verificarse contra la base de datos pública de la que salió.", "items": []},
-    {"type": "p", "text": "Hasta ahora no hay un relato independiente de la asociación ni de cómo funciona Policy Compass en la práctica: la única descripción pública del proyecto es la publicación de la propia Google Research. La empresa dice que hay más detalle sobre Policy Compass y sobre sus otras iniciativas de IA en Sudáfrica en el blog Google Africa.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quién puede usarlo y dónde: por ahora, solo la Presidencia de Sudáfrica, dentro de la asociación con Google Research y el Policy Innovation Lab de la Universidad de Stellenbosch.",
-      "Desde cuándo: una asociación de investigación de dos años anunciada el 9 de diciembre de 2026, sin fecha pública de lanzamiento para el asistente.",
-      "Cuánto cuesta: no informado; Google lo describe como una asociación de investigación, no un producto comercial.",
-      "Qué cambia respecto de antes: el uso de los modelos geoespaciales de Google Earth AI para captar actividad como la economía informal, algo que las estadísticas tradicionales no cubren, según la empresa.",
-      "A quién afecta: a quienes formulan políticas públicas en Sudáfrica, en esta etapa del proyecto."
-    ]}
+    {
+      "type": "p",
+      "text": "Google Research firmó una asociación de investigación de dos años con la Presidencia de Sudáfrica y el Policy Innovation Lab de la Universidad de Stellenbosch para probar Policy Compass, un asistente de inteligencia artificial en etapa temprana pensado para quienes diseñan políticas públicas, según un comunicado de Google publicado el 9 de diciembre.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El proyecto funciona como un \"laboratorio vivo\" instalado en Pretoria, donde equipos de Google trabajan junto a funcionarios de la Presidencia en casos reales de formulación de políticas, de acuerdo con la empresa. Ese formato de investigación prueba una tecnología dentro del entorno real donde va a operar, en lugar de simularla de forma aislada: en el caso de Policy Compass, eso significa trabajar con casos de política que la Presidencia sudafricana ya está manejando.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La Universidad de Stellenbosch, una de las principales universidades de investigación de Sudáfrica, alberga el Policy Innovation Lab, que reúne a investigadores académicos con el equipo técnico de Google en esta etapa del proyecto, según la empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La idea, según Google, es que los funcionarios prueben un borrador de política contra datos públicos reales y calculen su impacto económico probable antes de que la medida llegue a quien toma la decisión final, en lugar de descubrir los efectos no deseados después de aprobada.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Datos que las estadísticas oficiales no ven",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La asociación también evalúa si los modelos geoespaciales de Google Earth AI —sistemas de IA entrenados para leer imágenes satelitales y otros datos de ubicación en busca de patrones como movimiento de vehículos o uso del suelo— pueden detectar actividad económica que las estadísticas oficiales no registran, como la economía informal, según la empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google afirma que esa capa de datos podría darle a los funcionarios un panorama más completo de las condiciones económicas del que ofrecen por sí solas las fuentes estadísticas tradicionales del país. Un asistente de investigación de inteligencia artificial de este tipo suele procesar documentos y bases de datos para detectar patrones y vacíos que un analista tardaría más en encontrar a mano, aunque Google dice que la decisión final sobre cualquier política sigue en manos de personas.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Controles y una sola fuente por ahora",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google dice que el proyecto incorporó controles desde el inicio: Policy Compass usa solo datos públicos, mantiene un origen rastreable para cada hallazgo y deja toda decisión en manos de personas. La empresa describe la herramienta como una \"brújula\", no como quien decide. Mantener un origen rastreable para cada hallazgo significa que, según Google, todo lo que el asistente le presenta a un funcionario puede verificarse contra la base de datos pública de la que salió.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Hasta ahora no hay un relato independiente de la asociación ni de cómo funciona Policy Compass en la práctica: la única descripción pública del proyecto es la publicación de la propia Google Research. La empresa dice que hay más detalle sobre Policy Compass y sobre sus otras iniciativas de IA en Sudáfrica en el blog Google Africa.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién puede usarlo y dónde: por ahora, solo la Presidencia de Sudáfrica, dentro de la asociación con Google Research y el Policy Innovation Lab de la Universidad de Stellenbosch.",
+        "Desde cuándo: una asociación de investigación de dos años anunciada el 9 de diciembre de 2026, sin fecha pública de lanzamiento para el asistente.",
+        "Cuánto cuesta: no informado; Google lo describe como una asociación de investigación, no un producto comercial.",
+        "Qué cambia respecto de antes: el uso de los modelos geoespaciales de Google Earth AI para captar actividad como la economía informal, algo que las estadísticas tradicionales no cubren, según la empresa.",
+        "A quién afecta: a quienes formulan políticas públicas en Sudáfrica, en esta etapa del proyecto."
+      ]
+    }
   ],
   "image": {
     "query": "government office digital data screen africa",
-    "alt": "Funcionario revisa datos públicos en una pantalla de computadora"
+    "alt": "Funcionario revisa datos públicos en una pantalla de computadora",
+    "path": "/assets/img/google-ia-politicas-publicas-sudafrica-947c78d9.jpg",
+    "credit": "X / Unsplash",
+    "author": "X",
+    "author_url": "https://unsplash.com/@disruptxn?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/man-using-black-laptop-computer-kwzWjTnDPLk"
   },
   "sources": [
-    {"name": "Google AI", "owner": "alphabet", "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/", "title": "We're co-designing an AI research assistant for policymakers."}
+    {
+      "name": "Google AI",
+      "owner": "alphabet",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "title": "We're co-designing an AI research assistant for policymakers."
+    }
   ],
   "fonte_unica": "anuncio_oficial",
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-14T10:43:08+00:00",
+  "updated_at": "2026-12-14T10:43:08+00:00"
 }
