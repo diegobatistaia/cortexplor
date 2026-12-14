@@ -1,0 +1,101 @@
+{
+  "slug": "ibm-cuga-agentes-ia-agem-sem-comando",
+  "lang": "pt",
+  "date": "14 dez 2026",
+  "no": 225,
+  "category": "Aplicações",
+  "kicker": "IBM",
+  "headline": "IBM ensina agentes de IA a agir sem receber comando",
+  "headline_hl": "agir sem receber comando",
+  "dek": "Novos recursos do CUGA iniciam tarefas por agenda ou sinal externo.",
+  "image": {
+    "path": "assets/img/ibm-cuga-agentes-ia-agem-sem-comando-36902de8.jpg",
+    "credit": "Devin Pickell / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Agentes<br>proativos",
+  "sources": [
+    "Hugging Face"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "Agentes que começam sozinhos",
+    "body": [
+      "A IBM Research adicionou ao CUGA, seu framework de agentes de código aberto, dois recursos que fazem o agente começar a trabalhar sem que alguém digite um comando, segundo post no blog da Hugging Face (Hugging Face).",
+      "Os recursos se chamam Events e Channels."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "Como o agente é acionado",
+    "body": "Segundo a IBM, a maioria dos agentes só funciona numa janela de chat, esperando uma pergunta.",
+    "points": [
+      {
+        "h": "Agenda",
+        "t": "Uma tarefa pode começar num horário fixo."
+      },
+      {
+        "h": "Sinal",
+        "t": "Um aviso externo, via webhook, também aciona o agente."
+      },
+      {
+        "h": "Checagem",
+        "t": "Uma verificação periódica pode disparar a tarefa."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "A resposta chega ao app da equipe",
+    "body": [
+      "O Channels leva a resposta ao aplicativo que a equipe já usa, como Discord, Slack, WhatsApp ou Telegram.",
+      "Em vez de ficar presa a uma interface separada, o resultado aparece onde as pessoas conversam."
+    ],
+    "stat": {
+      "big": "Quatro",
+      "cap": "gatilhos para iniciar uma tarefa (Hugging Face)"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "Duas camadas e o exemplo",
+    "items": [
+      {
+        "h": "Serviço",
+        "t": "Uma camada sem modelo de IA valida eventos e guarda credenciais."
+      },
+      {
+        "h": "Agente",
+        "t": "Um supervisor entrega a tarefa a um subagente que usa as ferramentas."
+      },
+      {
+        "h": "Exemplo",
+        "t": "A IBM mostrou um agente que acompanha repositórios e avisa no Discord."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A IBM ensinou seus agentes de IA a agir sem receber nenhum comando.",
+    "body": [
+      "A IBM Research adicionou ao CUGA, seu framework de agentes de código aberto, os recursos Events e Channels, que deixam o agente começar a trabalhar sem que alguém digite um comando (Hugging Face).",
+      "O agente pode ser acionado por uma agenda, por um sinal externo ou por uma checagem periódica, e a resposta chega ao app que a equipe já usa, como Discord, Slack, WhatsApp ou Telegram.",
+      "A IBM separa o sistema em duas camadas: um serviço sem modelo de IA, que valida eventos e guarda credenciais, e o agente em si. A empresa diz que pretende estender o recurso para tarefas mais longas."
+    ],
+    "cta_variant": "A",
+    "cta": "Um agente que age sozinho ajuda ou assusta a sua equipe?",
+    "hashtags": [
+      "#cortexplor",
+      "#ibm",
+      "#agentesdeia",
+      "#codigoaberto"
+    ]
+  },
+  "alt": [
+    "Slide 1: manchete sobre agentes da IBM que agem sem comando",
+    "Slide 2: agentes que começam sozinhos",
+    "Slide 3: como o agente é acionado",
+    "Slide 4: quatro gatilhos e resposta no app da equipe",
+    "Slide 5: duas camadas e o exemplo da IBM",
+    "Slide 6: convite para seguir e compartilhar"
+  ]
+}
