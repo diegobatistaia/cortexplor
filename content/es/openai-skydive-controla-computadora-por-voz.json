@@ -7,31 +7,90 @@
   "meta_description": "OpenAI lanzó Skydive, un modo de ChatGPT para macOS que controla la computadora por voz y texto hasta 26 veces más rápido, según TechCrunch y Xataka México.",
   "keyword": "OpenAI Skydive ChatGPT computadora",
   "category": "modelos",
-  "tags": ["ia", "openai", "chatgpt", "agentes"],
+  "tags": [
+    "ia",
+    "openai",
+    "chatgpt",
+    "agentes"
+  ],
   "body": [
-    {"type": "p", "text": "OpenAI lanzó el lunes 14 Skydive, un modo de la aplicación de escritorio de ChatGPT para macOS que controla la computadora mediante comandos de voz o texto, según TechCrunch y Xataka México. La función funciona sobre el nuevo modelo GPT-6.1 Terra y sustituye el método anterior, basado en capturas de pantalla aisladas, por una transmisión continua de video de la pantalla combinada con el audio del micrófono.", "items": []},
-    {"type": "p", "text": "OpenAI afirma que Skydive completa tareas 17 veces más rápido que su función anterior de uso de la computadora en el modo predeterminado, y hasta 26 veces más rápido en el modo \"más rápido\", con hasta 300 clics por minuto. En el benchmark OSWorld 2.1, que mide el desempeño de modelos de IA en tareas de escritorio, una tarea compleja que tomaba 11 minutos pasó a tomar cerca de 2 minutos, según Xataka México y TechCrunch.", "items": []},
-    {"type": "p", "text": "La herramienta también dibuja flechas, texto y círculos sobre la pantalla para indicar dónde hacer clic, por ejemplo al mostrar cómo crear una máscara de capa en un editor de fotos. El usuario observa cada acción mientras ocurre y puede intervenir en cualquier momento: mover el mouse físico retoma el control de inmediato, y un botón de detener o presionar \"Escape\" dos veces apaga Skydive al instante.", "items": []},
-    {"type": "p", "text": "Antes de enviar un mensaje o borrar un archivo de forma permanente, Skydive se detiene y pide confirmación al usuario, según OpenAI. La empresa dice que no almacena las imágenes, el video de pantalla ni el audio captados durante el uso, aunque puede conservar transcripciones de los comandos, resúmenes en texto de lo que apareció en pantalla y un registro de las acciones si su sistema de seguridad detecta algo riesgoso.", "items": []},
-    {"type": "p", "text": "Esa capa de seguridad tuvo que rediseñarse porque la revisión tradicional, comando por comando, no podía seguir el ritmo de acciones en tiempo real, según TechCrunch. El nuevo mecanismo funciona en dos etapas: una sonda examina las activaciones internas del modelo token por token en busca de señales de mal comportamiento, y los casos marcados pasan a un segundo sistema de razonamiento para su revisión antes de ejecutar la acción.", "items": []},
-    {"type": "p", "text": "Skydive llega primero a los suscriptores del plan Pro de ChatGPT fuera del Espacio Económico Europeo, el Reino Unido y Suiza, además de los clientes del plan Business Premium en cualquier país, lo que incluye a España y a toda América Latina, ya que ninguno está en la lista de restricción. OpenAI dice que planea ampliar el acceso a las regiones hoy excluidas y llevar Skydive a Windows, según Xataka México, aunque sin fecha definida.", "items": []},
-    {"type": "p", "text": "Anthropic, Perplexity, Google y Microsoft ya habían lanzado sus propias funciones de control de computadora por IA en los últimos años, según TechCrunch. Xataka México destaca además el potencial de accesibilidad de Skydive para personas con discapacidades motrices, que pueden usar programas complejos guiando todo por voz.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Qué cambió: OpenAI lanzó Skydive, un modo de ChatGPT para macOS que controla la computadora por voz o texto hasta 26 veces más rápido que la función anterior, según OpenAI, TechCrunch y Xataka México.",
-      "Quién puede usarlo y dónde: suscriptores del plan Pro fuera del Espacio Económico Europeo, el Reino Unido y Suiza, y clientes de Business Premium en cualquier país, incluidos España y América Latina.",
-      "Desde cuándo: el 14 de diciembre de 2026, por ahora solo en la aplicación de escritorio de ChatGPT para macOS.",
-      "Qué cambia respecto a antes: sustituye el uso de la computadora basado en capturas de pantalla de ChatGPT por una transmisión continua de video y audio, lo que redujo una tarea compleja de 11 a cerca de 2 minutos en el benchmark OSWorld 2.1, según Xataka México.",
-      "Qué falta: OpenAI no dio una fecha para llevar Skydive a Windows ni para levantar las restricciones regionales, según TechCrunch."
-    ]}
+    {
+      "type": "p",
+      "text": "OpenAI lanzó el lunes 14 Skydive, un modo de la aplicación de escritorio de ChatGPT para macOS que controla la computadora mediante comandos de voz o texto, según TechCrunch y Xataka México. La función funciona sobre el nuevo modelo GPT-6.1 Terra y sustituye el método anterior, basado en capturas de pantalla aisladas, por una transmisión continua de video de la pantalla combinada con el audio del micrófono.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "OpenAI afirma que Skydive completa tareas 17 veces más rápido que su función anterior de uso de la computadora en el modo predeterminado, y hasta 26 veces más rápido en el modo \"más rápido\", con hasta 300 clics por minuto. En el benchmark OSWorld 2.1, que mide el desempeño de modelos de IA en tareas de escritorio, una tarea compleja que tomaba 11 minutos pasó a tomar cerca de 2 minutos, según Xataka México y TechCrunch.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La herramienta también dibuja flechas, texto y círculos sobre la pantalla para indicar dónde hacer clic, por ejemplo al mostrar cómo crear una máscara de capa en un editor de fotos. El usuario observa cada acción mientras ocurre y puede intervenir en cualquier momento: mover el mouse físico retoma el control de inmediato, y un botón de detener o presionar \"Escape\" dos veces apaga Skydive al instante.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Antes de enviar un mensaje o borrar un archivo de forma permanente, Skydive se detiene y pide confirmación al usuario, según OpenAI. La empresa dice que no almacena las imágenes, el video de pantalla ni el audio captados durante el uso, aunque puede conservar transcripciones de los comandos, resúmenes en texto de lo que apareció en pantalla y un registro de las acciones si su sistema de seguridad detecta algo riesgoso.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Esa capa de seguridad tuvo que rediseñarse porque la revisión tradicional, comando por comando, no podía seguir el ritmo de acciones en tiempo real, según TechCrunch. El nuevo mecanismo funciona en dos etapas: una sonda examina las activaciones internas del modelo token por token en busca de señales de mal comportamiento, y los casos marcados pasan a un segundo sistema de razonamiento para su revisión antes de ejecutar la acción.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Skydive llega primero a los suscriptores del plan Pro de ChatGPT fuera del Espacio Económico Europeo, el Reino Unido y Suiza, además de los clientes del plan Business Premium en cualquier país, lo que incluye a España y a toda América Latina, ya que ninguno está en la lista de restricción. OpenAI dice que planea ampliar el acceso a las regiones hoy excluidas y llevar Skydive a Windows, según Xataka México, aunque sin fecha definida.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Anthropic, Perplexity, Google y Microsoft ya habían lanzado sus propias funciones de control de computadora por IA en los últimos años, según TechCrunch. Xataka México destaca además el potencial de accesibilidad de Skydive para personas con discapacidades motrices, que pueden usar programas complejos guiando todo por voz.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Qué cambió: OpenAI lanzó Skydive, un modo de ChatGPT para macOS que controla la computadora por voz o texto hasta 26 veces más rápido que la función anterior, según OpenAI, TechCrunch y Xataka México.",
+        "Quién puede usarlo y dónde: suscriptores del plan Pro fuera del Espacio Económico Europeo, el Reino Unido y Suiza, y clientes de Business Premium en cualquier país, incluidos España y América Latina.",
+        "Desde cuándo: el 14 de diciembre de 2026, por ahora solo en la aplicación de escritorio de ChatGPT para macOS.",
+        "Qué cambia respecto a antes: sustituye el uso de la computadora basado en capturas de pantalla de ChatGPT por una transmisión continua de video y audio, lo que redujo una tarea compleja de 11 a cerca de 2 minutos en el benchmark OSWorld 2.1, según Xataka México.",
+        "Qué falta: OpenAI no dio una fecha para llevar Skydive a Windows ni para levantar las restricciones regionales, según TechCrunch."
+      ]
+    }
   ],
   "image": {
     "query": "person giving voice command to laptop computer screen",
-    "alt": "Una persona habla cerca de una laptop abierta, con la pantalla desenfocada al fondo"
+    "alt": "Una persona habla cerca de una laptop abierta, con la pantalla desenfocada al fondo",
+    "path": "/assets/img/openai-skydive-controla-computadora-por--74624796.jpg",
+    "credit": "Flipsnack / Unsplash",
+    "author": "Flipsnack",
+    "author_url": "https://unsplash.com/@flipsnack?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-person-using-a-laptop-pILpmiNzCnU"
   },
   "sources": [
-    {"name": "TechCrunch AI", "owner": "techcrunch", "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/", "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use"},
-    {"name": "Xataka Mexico", "owner": "webedia", "url": "https://www.xataka.com.mx/robotica-e-ia/openai-presenta-skydive-ia-que-controla-tu-computadora-instrucciones-voz-lenguaje-natural", "title": "OpenAI presenta Skydive: una IA que controla tu computadora con instrucciones de voz y lenguaje natural"}
+    {
+      "name": "TechCrunch AI",
+      "owner": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
+    },
+    {
+      "name": "Xataka Mexico",
+      "owner": "webedia",
+      "url": "https://www.xataka.com.mx/robotica-e-ia/openai-presenta-skydive-ia-que-controla-tu-computadora-instrucciones-voz-lenguaje-natural",
+      "title": "OpenAI presenta Skydive: una IA que controla tu computadora con instrucciones de voz y lenguaje natural"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-15T10:42:31+00:00",
+  "updated_at": "2026-12-15T10:42:31+00:00"
 }

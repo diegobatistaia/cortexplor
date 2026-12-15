@@ -7,32 +7,95 @@
   "meta_description": "Perplexity closed a funding round that lifts its valuation to $35 billion, with backing from Nvidia, according to CEO Aravind Srinivas and TechCrunch.",
   "keyword": "Perplexity valuation Nvidia funding",
   "category": "mercado",
-  "tags": ["ai", "perplexity", "nvidia", "funding"],
+  "tags": [
+    "ai",
+    "perplexity",
+    "nvidia",
+    "funding"
+  ],
   "body": [
-    {"type": "p", "text": "Perplexity closed a new funding round that lifts the company's valuation to $35 billion, with what CEO Aravind Srinivas called \"substantial backing\" from Nvidia, according to a post he shared on LinkedIn and X on Monday, cited by TechCrunch and SiliconANGLE. Srinivas did not disclose the size of the round or how large a stake Nvidia took.", "items": []},
-    {"type": "p", "text": "Perplexity's previous round was $200 million, closed in September 2025 at a $20 billion valuation, according to TechCrunch and SiliconANGLE. The jump in just over a year tracks the company's shift away from consumer-facing AI search and toward enterprise agents.", "items": []},
-    {"type": "p", "text": "According to Srinivas, 48% of Perplexity's revenue now comes from enterprise customers, including 52 of the Fortune 100. The company says it has processed more than 1 quadrillion tokens this year, 74% of them through agent tasks inside its Computer and Teammates products, built to automate work without constant supervision.", "items": []},
-    {"type": "p", "text": "SiliconANGLE cites additional figures from Srinivas's own post: revenue up 4.5 times year over year, cash burn down 47%, gross margins up 19 percentage points, and more than half of revenue now usage-based. None of these numbers come with independent audit confirmation — they are the company's own disclosures.", "items": []},
-    {"type": "p", "text": "Perplexity does not build its own foundation models; it fine-tunes third-party ones, such as Sonar, based on Meta's Llama, and its own versions of DeepSeek's models stripped of the original censorship controls, according to SiliconANGLE. Several of its agents run on Nvidia's open-weight Nemotron models, and earlier this month Nvidia named Perplexity a launch partner for Nemotron 4, alongside Mistral AI, BaseTenLabs and Naver. According to Nvidia, cited by SiliconANGLE, these partners contribute tools, datasets and training environments for AI agents.", "items": []},
-    {"type": "p", "text": "Nvidia's bet on open-weight models goes further: in September, the chipmaker announced it would buy Hugging Face, the open model hosting platform, for $12.9 billion, promising to keep it open to any kind of model or chip, according to SiliconANGLE. The outlet also points to Portable Computer, another of Perplexity's agent products, which runs locally on a user's own desktop rather than in the cloud.", "items": []},
-    {"type": "p", "text": "The round lands after a period of market skepticism toward Perplexity, following fading interest in its AI browser and doubts about the economics of consumer AI products, according to SiliconANGLE. The enterprise agent numbers suggest the money in the sector is shifting away from end consumers and toward tools that automate tasks inside companies.", "items": []},
-    {"type": "p", "text": "Srinivas shared the funding news alongside year-end figures in the same post, TechCrunch reports, framing it as part of a broader update on where Perplexity stands heading into 2027. The company had already built a close relationship with Nvidia before this round: several of its agents were fine-tuned on Nemotron models well before Nvidia listed Perplexity among the launch partners for Nemotron 4 this month, according to SiliconANGLE. Neither outlet reported any comment from Nvidia itself on the size of its new stake in the company.", "items": []},
-    {"type": "h2", "text": "In practice", "items": []},
-    {"type": "list", "text": "", "items": [
-      "What's new: Perplexity closed a round that lifts its valuation to $35 billion, with backing from Nvidia, according to CEO Aravind Srinivas, TechCrunch and SiliconANGLE.",
-      "Who's affected: Perplexity's investors, Nvidia, which is expanding its bet on open-weight models, and enterprise customers of its Computer and Teammates agent products.",
-      "Since when: the announcement was made on December 14, 2026; neither the round size nor Nvidia's stake was disclosed.",
-      "What changes from before: valuation rose from $20 billion in September 2025 to $35 billion now, with enterprise customers already accounting for 48% of revenue, according to Srinivas.",
-      "What's missing: the growth and margin figures come only from the company itself, with no independent audit confirmation, according to SiliconANGLE."
-    ]}
+    {
+      "type": "p",
+      "text": "Perplexity closed a new funding round that lifts the company's valuation to $35 billion, with what CEO Aravind Srinivas called \"substantial backing\" from Nvidia, according to a post he shared on LinkedIn and X on Monday, cited by TechCrunch and SiliconANGLE. Srinivas did not disclose the size of the round or how large a stake Nvidia took.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Perplexity's previous round was $200 million, closed in September 2025 at a $20 billion valuation, according to TechCrunch and SiliconANGLE. The jump in just over a year tracks the company's shift away from consumer-facing AI search and toward enterprise agents.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to Srinivas, 48% of Perplexity's revenue now comes from enterprise customers, including 52 of the Fortune 100. The company says it has processed more than 1 quadrillion tokens this year, 74% of them through agent tasks inside its Computer and Teammates products, built to automate work without constant supervision.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SiliconANGLE cites additional figures from Srinivas's own post: revenue up 4.5 times year over year, cash burn down 47%, gross margins up 19 percentage points, and more than half of revenue now usage-based. None of these numbers come with independent audit confirmation — they are the company's own disclosures.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Perplexity does not build its own foundation models; it fine-tunes third-party ones, such as Sonar, based on Meta's Llama, and its own versions of DeepSeek's models stripped of the original censorship controls, according to SiliconANGLE. Several of its agents run on Nvidia's open-weight Nemotron models, and earlier this month Nvidia named Perplexity a launch partner for Nemotron 4, alongside Mistral AI, BaseTenLabs and Naver. According to Nvidia, cited by SiliconANGLE, these partners contribute tools, datasets and training environments for AI agents.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Nvidia's bet on open-weight models goes further: in September, the chipmaker announced it would buy Hugging Face, the open model hosting platform, for $12.9 billion, promising to keep it open to any kind of model or chip, according to SiliconANGLE. The outlet also points to Portable Computer, another of Perplexity's agent products, which runs locally on a user's own desktop rather than in the cloud.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The round lands after a period of market skepticism toward Perplexity, following fading interest in its AI browser and doubts about the economics of consumer AI products, according to SiliconANGLE. The enterprise agent numbers suggest the money in the sector is shifting away from end consumers and toward tools that automate tasks inside companies.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Srinivas shared the funding news alongside year-end figures in the same post, TechCrunch reports, framing it as part of a broader update on where Perplexity stands heading into 2027. The company had already built a close relationship with Nvidia before this round: several of its agents were fine-tuned on Nemotron models well before Nvidia listed Perplexity among the launch partners for Nemotron 4 this month, according to SiliconANGLE. Neither outlet reported any comment from Nvidia itself on the size of its new stake in the company.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "What's new: Perplexity closed a round that lifts its valuation to $35 billion, with backing from Nvidia, according to CEO Aravind Srinivas, TechCrunch and SiliconANGLE.",
+        "Who's affected: Perplexity's investors, Nvidia, which is expanding its bet on open-weight models, and enterprise customers of its Computer and Teammates agent products.",
+        "Since when: the announcement was made on December 14, 2026; neither the round size nor Nvidia's stake was disclosed.",
+        "What changes from before: valuation rose from $20 billion in September 2025 to $35 billion now, with enterprise customers already accounting for 48% of revenue, according to Srinivas.",
+        "What's missing: the growth and margin figures come only from the company itself, with no independent audit confirmation, according to SiliconANGLE."
+      ]
+    }
   ],
   "image": {
     "query": "stock market growth chart on computer screen office",
-    "alt": "A financial growth chart displayed on a computer screen in an office"
+    "alt": "A financial growth chart displayed on a computer screen in an office",
+    "path": "/assets/img/perplexity-35-billion-valuation-nvidia-e6dedb49.jpg",
+    "credit": "Anne Nygård / Unsplash",
+    "author": "Anne Nygård",
+    "author_url": "https://unsplash.com/@polarmermaid?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/graphical-user-interface-application-x07ELaNFt34"
   },
   "sources": [
-    {"name": "TechCrunch AI", "owner": "techcrunch", "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/", "title": "Perplexity raises at $35B valuation with participation from Nvidia"},
-    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/", "title": "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation"}
+    {
+      "name": "TechCrunch AI",
+      "owner": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/",
+      "title": "Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-15T10:42:31+00:00",
+  "updated_at": "2026-12-15T10:42:31+00:00"
 }
