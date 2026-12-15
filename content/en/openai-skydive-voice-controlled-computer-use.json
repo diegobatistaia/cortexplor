@@ -1,0 +1,39 @@
+{
+  "lang": "en",
+  "slug": "openai-skydive-voice-controlled-computer-use",
+  "story_id": "8edc55e6ac4b62fc",
+  "title": "OpenAI launches Skydive, a voice-controlled computer agent",
+  "dek": "The new ChatGPT mode for macOS claims to finish tasks up to 26 times faster than OpenAI's previous computer-use feature, according to TechCrunch and The Verge.",
+  "meta_description": "OpenAI launched Skydive, a ChatGPT mode that controls your computer by voice up to 26 times faster than before, according to TechCrunch and The Verge.",
+  "keyword": "OpenAI Skydive computer use",
+  "category": "modelos",
+  "tags": ["ai", "openai", "chatgpt", "agents"],
+  "body": [
+    {"type": "p", "text": "OpenAI launched Skydive on Monday, a mode in the ChatGPT desktop app for macOS that controls a computer through voice or text commands, according to TechCrunch and The Verge. The feature runs on the new GPT-6.1 Terra model and replaces the previous method, based on isolated screenshots, with a continuous video feed of the screen combined with live audio from the microphone.", "items": []},
+    {"type": "p", "text": "OpenAI says Skydive completes tasks 17 times faster than its previous computer-use feature in default mode, and up to 26 times faster in \"fastest\" mode, clicking as often as 300 times per minute. On OSWorld 2.1, a benchmark that measures how AI models perform in desktop tasks, a complex task that used to take 11 minutes now takes about 2 minutes, according to The Verge.", "items": []},
+    {"type": "p", "text": "The tool also draws arrows, text and circles over the screen to show where to click — for instance, to demonstrate how to create a layer mask in a photo editor. Users can watch each action as it happens and step in at any point: moving the physical mouse hands control back immediately, and a stop button or pressing Escape twice shuts Skydive down on the spot.", "items": []},
+    {"type": "p", "text": "Before sending a message or permanently deleting a file, Skydive pauses and asks the user to confirm, according to OpenAI. The company says it does not store the images, screen video or audio captured during use, but it may keep transcripts of commands, text summaries of what appeared on screen and a record of actions taken if its safety system flags something risky.", "items": []},
+    {"type": "p", "text": "That safety layer had to be rebuilt because prompt-by-prompt review could not keep pace with real-time actions, according to TechCrunch. The new system works in two stages: a probe inspects the model's internal activations token by token for signs of misbehavior, and flagged cases go to a second, slower reasoning system for review before the action is carried out. OpenAI engineer Ryan Hileman told TechCrunch the model, network and client all have to run at high speed, \"if any one of them is slow, the entire system slows down.\"", "items": []},
+    {"type": "p", "text": "Skydive is rolling out first to ChatGPT Pro subscribers outside the European Economic Area, the UK and Switzerland, plus Business Premium customers everywhere. OpenAI says it plans to widen access to the regions currently excluded and bring Skydive to Windows, according to The Verge, which cites Bloomberg, though no date has been set.", "items": []},
+    {"type": "p", "text": "Anthropic, Perplexity, Google and Microsoft had already rolled out their own AI computer-control features in recent years, according to The Verge. OpenAI credits Skydive's speed jump to advances across the GPT-6 model family, which it says made the new pace possible.", "items": []},
+    {"type": "p", "text": "Skydive is not cheap to run. TechCrunch reports that on the $100-a-month plan, users get about 5 hours of Skydive per week before exhausting their allowance, while the $500-a-month plan raises that to 25 hours a week, which suggests the feature is meant for short, targeted bursts rather than all-day use. OpenAI engineer Ari Weinstein called it \"compute-intensive to run,\" according to the outlet.", "items": []},
+    {"type": "p", "text": "TechCrunch also highlights an accessibility angle behind the feature: Hileman, who has a condition that causes severe hand pain, said the project grew out of his own focus on accessible computing. OpenAI shared a video of actors Danny Kurtzman and Steve Way, who live with muscular dystrophy, using Skydive to edit video entirely by voice in Adobe Premiere — an ability Kurtzman described to the outlet as \"a gift.\"", "items": []},
+    {"type": "h2", "text": "In practice", "items": []},
+    {"type": "list", "text": "", "items": [
+      "What's new: OpenAI launched Skydive, a ChatGPT mode for macOS that controls a computer by voice or text up to 26 times faster than its previous feature, according to OpenAI, TechCrunch and The Verge.",
+      "Who can use it and where: Pro subscribers outside the European Economic Area, the UK and Switzerland, and Business Premium customers everywhere.",
+      "Since when: December 14, 2026, so far only in the ChatGPT desktop app for macOS.",
+      "What changes from before: it replaces ChatGPT's screenshot-based computer use with a continuous video and audio feed, cutting a complex task from 11 minutes to about 2 minutes on the OSWorld 2.1 benchmark, according to The Verge.",
+      "What's missing: OpenAI has not given a timeline for bringing Skydive to Windows or for lifting the regional restrictions, according to The Verge."
+    ]}
+  ],
+  "image": {
+    "query": "person giving voice command to laptop computer screen",
+    "alt": "A person speaks near an open laptop, with the screen blurred in the background"
+  },
+  "sources": [
+    {"name": "TechCrunch AI", "owner": "techcrunch", "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/", "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use"},
+    {"name": "The Verge AI", "owner": "vox-media", "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use", "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive"}
+  ],
+  "status": "draft"
+}
