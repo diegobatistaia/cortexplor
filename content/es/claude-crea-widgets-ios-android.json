@@ -1,0 +1,41 @@
+{
+  "lang": "es",
+  "slug": "claude-crea-widgets-ios-android",
+  "story_id": "129c9b64c33cf819",
+  "title": "Anthropic lleva la creación de widgets de Claude a iOS y Android",
+  "dek": "La función, en fase beta, está limitada a los planes de pago Pro, Max y Ultra y exige versiones recientes de iOS o Android.",
+  "meta_description": "Anthropic lanza en beta la creación de widgets con Claude para iOS y Android, limitada a los planes de pago Pro, Max y Ultra, según TechCrunch y Engadget.",
+  "keyword": "widgets de Claude",
+  "category": "aplicacoes",
+  "tags": ["ia", "anthropic", "claude", "aplicaciones"],
+  "body": [
+    {"type": "p", "text": "Anthropic empezó a desplegar este martes (15) una función que permite a Claude crear widgets personalizados para la pantalla de inicio de iPhone, iPad y dispositivos Android, según TechCrunch. Un widget es un módulo que queda fijado fuera de la aplicación y muestra información actualizada sin que el usuario tenga que abrir Claude.", "items": []},
+    {"type": "p", "text": "La función está en fase de pruebas y solo está disponible para suscriptores de los planes de pago Pro, Max y Ultra, de acuerdo con TechCrunch y Engadget. Se necesita la versión más reciente de la aplicación de Claude y, en dispositivos Apple, iOS 26.4 o iPadOS 26.4 o versiones posteriores; en Android, el requisito es la versión 12 o superior.", "items": []},
+    {"type": "h2", "text": "Cómo funciona", "items": []},
+    {"type": "p", "text": "Para crear un widget, el usuario describe en lenguaje natural lo que quiere seguir y Claude arma el módulo. Una vez creado, aparece como opción al añadir un nuevo widget a la pantalla de inicio, o puede agregarse directamente desde la conversación con el asistente, según TechCrunch. El medio señala que el widget puede usar como base de conocimiento una aplicación o un sitio web ya conectado a Claude, además del propio asistente.", "items": []},
+    {"type": "p", "text": "TechCrunch describe estos widgets como una especie de miniaplicación que funciona en el dispositivo sin pasar por la revisión de las tiendas de aplicaciones de Apple o Google. Varias startups ya intentaron construir interfaces que permiten montar aplicaciones al instante, apunta el medio, pero ninguna de las dos tiendas adoptó ese formato, lo que deja la creación de widgets como una vía alternativa para ese tipo de personalización.", "items": []},
+    {"type": "p", "text": "Según la entrada del blog de Anthropic citada por Engadget, el propósito de los widgets es que el usuario pueda consultar con rapidez información que quiere seguir con frecuencia, sin necesidad de abrir una conversación completa con el asistente.", "items": []},
+    {"type": "p", "text": "Entre los ejemplos citados por Anthropic y recogidos por Engadget figuran un widget con los detalles y el enlace de acceso a una reunión, una cuenta regresiva con una lista de tareas ligada a un plazo de trabajo y un marcador con los resultados de un equipo amateur.", "items": []},
+    {"type": "h2", "text": "La actualización automática consume el límite de uso", "items": []},
+    {"type": "p", "text": "Según Engadget, el widget se actualiza solo cada 15 a 60 minutos, incluso con la aplicación de Claude cerrada, pero la actualización se detiene si Claude pasa una semana entera sin abrirse. El medio precisa que tanto la creación del widget como cada actualización automática cuentan dentro del límite de uso de la cuenta, de modo que mantener un widget activo tiene un costo dentro de la cuota del plan, y ese equilibrio varía según el plan contratado y lo costoso que resulte ejecutar ese módulo en concreto.", "items": []},
+    {"type": "h2", "text": "La competencia ya se había movido", "items": []},
+    {"type": "p", "text": "La función llega después de pasos similares de la competencia. Según TechCrunch, Nothing lanzó una función de creación de widgets el año pasado, Google llevó la creación de widgets con IA a Android a través de Gemini este mismo año, y Samsung prepararía una actualización parecida, de acuerdo con información citada por el medio. Engadget añade que Google mantiene además una herramienta propia de widgets personalizados para Android 17.", "items": []},
+    {"type": "h2", "text": "En la práctica", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Quién puede usarlo: suscriptores de los planes de pago Pro, Max y Ultra, con la aplicación de Claude actualizada.",
+      "En qué dispositivos: iPhone o iPad con iOS 26.4/iPadOS 26.4 o versiones posteriores; móviles con Android 12 o superior.",
+      "Desde cuándo: a partir de este martes (15), todavía en fase de pruebas, según TechCrunch.",
+      "Cómo se actualiza: el widget se renueva cada 15 a 60 minutos aunque Claude esté cerrado, y se pausa tras una semana sin abrir la aplicación, según Engadget.",
+      "Qué cuenta en el plan: la creación y cada actualización del widget consumen el límite de uso de la cuenta, según Engadget."
+    ]}
+  ],
+  "image": {
+    "query": "smartphone home screen widget app interface",
+    "alt": "Pantalla de inicio de un smartphone con varios módulos de widgets de aplicaciones"
+  },
+  "sources": [
+    {"name": "TechCrunch AI", "owner": "techcrunch", "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/", "title": "Claude now lets you create widgets on iOS and Android"},
+    {"name": "Engadget", "owner": "yahoo", "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/", "title": "Claude can build widgets for iOS and Android devices"}
+  ],
+  "status": "draft"
+}
