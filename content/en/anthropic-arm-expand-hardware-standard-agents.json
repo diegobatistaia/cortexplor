@@ -1,0 +1,114 @@
+{
+  "lang": "en",
+  "slug": "anthropic-arm-expand-hardware-standard-agents",
+  "story_id": "6ca068841793e04e",
+  "title": "Anthropic Brings In Arm to Expand Its Hardware Standard",
+  "dek": "Arm joins as a co-developer of the Model Hardware Standard, adding networking features that let AI agents run fleets of sensors and robots, according to Anthropic and SiliconANGLE.",
+  "meta_description": "Anthropic partners with Arm to expand the Model Hardware Standard to fleets of sensors and robots, with AWS, Oracle, Infineon and NXP as new partners.",
+  "keyword": "Anthropic Model Hardware Standard",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "anthropic",
+    "arm",
+    "hardware",
+    "agents"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Anthropic said on Wednesday that British chip design company Arm has joined as a co-developer of the Model Hardware Standard (MHS), the specification that lets AI agents operate physical equipment. The expanded partnership, which also includes research institute HHMI Janelia, now targets sensors and robots, according to Anthropic and SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SiliconANGLE frames the problem MHS is trying to solve: factories, data centers and labs are packed with equipment from different manufacturers that typically don't speak the same language. Until now, according to the outlet, that meant development teams spent weeks building a custom integration for every robotic arm or sensor they wanted to connect to an AI agent.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Arm helped build the standard's networking features, which now let an authorized agent find and operate several devices at once instead of a single piece of equipment. On a factory floor, for example, an agent can coordinate robots and cameras from different manufacturers within the same line, according to both sources.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Arm's work also extended MHS to devices with limited memory and power. Anthropic points to a temperature sensor as an example: the standard can run directly on the chip inside the sensor, letting an agent read a measurement without a separate computer relaying the data.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to SiliconANGLE, the goal is to let agents discover and control machines they have never encountered before, always under safety rules specific to each device — the same per-device limit Anthropic had already described since the standard's original launch.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Named partners and a surge in interest",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to SiliconANGLE, chipmaker Infineon is working to make its components compatible with MHS, while NXP Semiconductors is exploring embedding the standard into the AI software running on automotive devices. The outlet also names Amazon Web Services, which has added MHS support to Strands Agents, its open-source agent-building toolkit, and Oracle, which is looking at how the standard could let cloud-based agents coordinate robots inside its data centers.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SiliconANGLE also reports that, according to Anthropic, MHS received 46 times more requests from organizations wanting to get involved than the company had anticipated when it launched the research preview.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "From the lab to the factory floor",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Anthropic says companies in life sciences, advanced manufacturing, robotics and aerospace already use MHS to connect their own equipment to AI agents. The company cites case studies in drug discovery, neuroscience and quantum computing — the presence of neuroscience on that list traces directly back to HHMI Janelia, the partner institute that specializes in the field and has been involved in the project since it started.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SiliconANGLE details two of those cases: unifying microscopy rigs from different manufacturers into a single drug-discovery workflow, and automating laser stabilization in quantum computers, where small manual adjustments currently eat into researchers' time.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "MHS first launched in August, restricted to a select group of science and manufacturing organizations, as <a href=\"https://cortexplor.com/en/anthropic-model-hardware-standard-ai-agents/\">Cortexplor reported at the time</a>. With Arm on board, Anthropic says the standard now moves from controlling single devices to coordinating entire fleets of equipment — though the company still has no fixed date for open-sourcing the code, beyond saying it plans to do so in the coming months.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it: for now, partner organizations in the research preview; SiliconANGLE names AWS, Oracle, Infineon and NXP among them.",
+        "Since when: MHS has existed since August; the Arm partnership and the fleet-networking features were announced this Wednesday.",
+        "Cost: the sources give no price — MHS is a technical standard, not a product sold on its own.",
+        "What changed: before, the standard controlled one device at a time and each integration took weeks to build; now it coordinates multiple networked devices and runs on low-power chips such as sensors.",
+        "Who is affected: companies in life sciences, manufacturing, robotics and aerospace, plus the chipmakers and cloud providers that have already integrated MHS into their products, according to Anthropic and SiliconANGLE."
+      ]
+    }
+  ],
+  "image": {
+    "query": "industrial robot arm factory sensor network",
+    "alt": "Industrial robotic arm connected to a network of sensors on a factory floor"
+  },
+  "sources": [
+    {
+      "name": "Anthropic",
+      "owner": "anthropic",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "title": "Advancing the Model Hardware Standard with Arm"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+      "title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices"
+    }
+  ],
+  "status": "draft"
+}
