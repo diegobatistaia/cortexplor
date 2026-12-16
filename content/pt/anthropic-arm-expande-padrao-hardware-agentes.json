@@ -1,0 +1,122 @@
+{
+  "lang": "pt",
+  "slug": "anthropic-arm-expande-padrao-hardware-agentes",
+  "story_id": "6ca068841793e04e",
+  "title": "Anthropic traz a Arm para expandir padrão de hardware para IA",
+  "dek": "Arm entra como co-desenvolvedora do Model Hardware Standard para levar o controle de agentes de IA a redes inteiras de sensores e robôs, segundo a Anthropic e a SiliconANGLE.",
+  "meta_description": "A Anthropic firma parceria com a Arm para ampliar o Model Hardware Standard a sensores e robôs em rede, com AWS, Oracle, Infineon e NXP como parceiros.",
+  "keyword": "Model Hardware Standard da Anthropic",
+  "category": "mercado",
+  "tags": [
+    "ia",
+    "anthropic",
+    "arm",
+    "hardware",
+    "agentes"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A Anthropic anunciou nesta quarta-feira (16) que a fabricante de chips britânica Arm se tornou co-desenvolvedora do Model Hardware Standard (MHS), o padrão que permite a agentes de inteligência artificial operar equipamentos físicos. A parceria também envolve o instituto de pesquisa HHMI Janelia e passa a mirar sensores e robôs, segundo a Anthropic e a SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A SiliconANGLE descreve o problema que o MHS tenta resolver: fábricas, data centers e laboratórios reúnem equipamentos de fabricantes diferentes, que normalmente não se comunicam entre si. Até agora, segundo a reportagem, isso obrigava times de desenvolvimento a passar semanas construindo uma integração sob medida para cada braço robótico ou sensor que quisessem conectar a um agente de IA.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Arm ajudou a construir os recursos de rede do padrão, que agora deixam um agente autorizado localizar e operar vários dispositivos ao mesmo tempo, e não mais um equipamento isolado por vez. Em uma fábrica, por exemplo, um agente passa a coordenar robôs e câmeras de fabricantes diferentes dentro da mesma linha, segundo as duas fontes.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O trabalho da Arm também levou o MHS a dispositivos com pouca memória e pouca energia disponível. A Anthropic cita o exemplo de um sensor de temperatura: o padrão roda direto no chip do próprio sensor, e um agente consegue ler a medição sem precisar de um computador separado para repassar o dado.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a SiliconANGLE, a ideia é deixar que agentes descubram e controlem máquinas que nunca tinham visto antes, sempre dentro de regras de segurança específicas para cada dispositivo — o mesmo limite por equipamento que a própria Anthropic já descrevia desde o lançamento do padrão.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Parceiros nomeados e salto na procura",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a SiliconANGLE, a fabricante de chips Infineon está adaptando seus componentes para funcionar com o MHS, enquanto a NXP Semiconductors avalia incorporar o padrão ao software de IA que roda em dispositivos automotivos. A reportagem cita ainda a Amazon Web Services, que já adicionou suporte ao MHS no Strands Agents, seu kit de ferramentas de código aberto para construir agentes, e a Oracle, que estuda usar o padrão para que agentes na nuvem coordenem robôs dentro de seus data centers.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A SiliconANGLE afirma ainda que, segundo a Anthropic, o MHS recebeu 46 vezes mais pedidos de organizações interessadas em participar do que a empresa esperava quando lançou a prévia de pesquisa do padrão.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Da ciência à fábrica",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Anthropic diz que empresas de ciências da vida, manufatura avançada, robótica e aeroespacial já usam o MHS para conectar seus próprios equipamentos a agentes de IA. A empresa cita estudos de caso em pesquisa de medicamentos, neurociência e computação quântica — a presença da neurociência na lista tem relação direta com a HHMI Janelia, o instituto parceiro especializado nessa área desde o início do projeto.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A SiliconANGLE detalha dois desses casos: a unificação de microscópios de fabricantes diferentes em um mesmo fluxo de trabalho para pesquisa de novos medicamentos, e a automação da estabilização a laser em computadores quânticos, onde pequenos ajustes manuais hoje consomem tempo de pesquisadores.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O MHS havia sido lançado em agosto, restrito a um grupo seleto de organizações de ciência e manufatura, como <a href=\"https://cortexplor.com/pt/anthropic-cria-padrao-para-agentes-operarem-maquinas/\">o Cortexplor mostrou na ocasião</a>. Com a Arm, a Anthropic afirma que o padrão passa agora da fase de dispositivo único para a coordenação de frotas inteiras de equipamentos — e segue sem data definida para abrir o código a qualquer fabricante, embora a empresa diga que pretende fazer isso nos próximos meses.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar: por enquanto, organizações parceiras em prévia de pesquisa; entre os nomes citados pela SiliconANGLE estão AWS, Oracle, Infineon e NXP.",
+        "Desde quando: o MHS existe desde agosto; a parceria com a Arm e os recursos de rede para frotas de dispositivos foram anunciados nesta quarta-feira (16).",
+        "Quanto custa: as fontes não informam preço — o MHS é um padrão técnico, não um produto vendido separadamente.",
+        "O que muda em relação a antes: antes, o padrão operava um equipamento por vez e cada integração levava semanas para ser construída; agora passa a coordenar vários dispositivos em rede e a rodar em chips de baixo consumo, como sensores.",
+        "Quem é afetado: empresas de ciências da vida, manufatura, robótica e aeroespacial, além de fabricantes de chip e provedores de nuvem que já integraram o MHS a seus produtos, segundo a Anthropic e a SiliconANGLE."
+      ]
+    }
+  ],
+  "image": {
+    "query": "industrial robot arm factory sensor network",
+    "alt": "Braço robótico industrial conectado a uma rede de sensores em uma fábrica",
+    "path": "/assets/img/anthropic-arm-expande-padrao-hardware-ag-b51fe871.jpg",
+    "credit": "Simon Kadula / Unsplash",
+    "author": "Simon Kadula",
+    "author_url": "https://unsplash.com/@simonkadula?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-factory-filled-with-lots-of-orange-machines-8gr6bObQLOI"
+  },
+  "sources": [
+    {
+      "name": "Anthropic",
+      "owner": "anthropic",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "title": "Advancing the Model Hardware Standard with Arm"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+      "title": "Anthropic brings Arm onboard to advance the Model Hardware Standard for physical AI devices"
+    }
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T21:42:25+00:00",
+  "updated_at": "2026-12-16T21:42:25+00:00"
+}
