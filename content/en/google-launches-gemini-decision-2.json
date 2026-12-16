@@ -1,0 +1,111 @@
+{
+  "lang": "en",
+  "slug": "google-launches-gemini-decision-2",
+  "story_id": "c24fd4aea0c08b46",
+  "title": "Google Launches Gemini Decision 2, a Faster Decision Model",
+  "dek": "The new model tops a decision-model benchmark and keeps the same per-token price as its predecessor, according to Google.",
+  "meta_description": "Google launched Gemini Decision 2, an AI model that scores fixed questions in milliseconds and keeps its predecessor's pricing, according to the company.",
+  "keyword": "Gemini Decision 2",
+  "category": "modelos",
+  "tags": [
+    "ai",
+    "google",
+    "gemini",
+    "models"
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {
+      "type": "p",
+      "text": "Google launched Gemini Decision 2, a \"decision model\" built to answer fixed questions about a piece of content in milliseconds instead of generating text. The announcement came from Google DeepMind on Tuesday.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Decision models work differently from generative models, which write out an answer word by word. They take an input — text, image, audio, video or a PDF — together with preset yes/no, multiple-choice or rubric-scoring questions, and return the probability of each answer directly, in a single call. That design lets a model answer hundreds of questions about the same input without rewriting the content each time, according to Google.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Performance and price",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google says Gemini Decision 2 ties for the top spot on the Artificial Analysis Decision Index, a benchmark for decision models, with a score of 79 — 13 points above Gemini Decision 1. The company also says it cut end-to-end API latency to between 120 and 170 milliseconds per call.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Pricing stays the same as the previous version: $0.10 per 1 million input tokens, with no charge for output tokens, according to Google. Billing applies once per request, regardless of how many questions are evaluated against the same input.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company says the biggest performance gains show up in five areas: multi-step reasoning, long-context evaluation up to 256,000 tokens, rubric scoring, multilingual understanding and native multimodal tasks.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Examples cited by the company",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "As an example, Google says Gemini Decision 2 scanned 100 PDF contracts in under one second, flagging 97 signed documents and 3 unsigned ones, and highlighting the missing vendor signature in each flagged file. In another test the company cites, the model evaluated a video with ten parallel yes/no checks looking for red cars, scoring 2,330 decisions in 9.7 seconds and getting all ten checks right. In a separate scenario the company describes, the model ran four multimodal checks in parallel — combining yes/no, four-option multiple-choice and rubric-scoring questions — to trigger downstream tool calls, according to Google.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google also points to a call-routing system, called Call Router, that uses Gemini Decision 2 to classify incoming customer support audio into billing, IT, shipping and sales categories in a single pass, without a separate speech-to-text transcription step, according to the company.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google says internal teams are already using Gemini Decision 2 to replace custom classifiers and slower generative checks in large-scale production systems. Since the Gemini Decisions API launched in November, teams across Google and external developers have processed more than 30 billion decisions through it, according to the company.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to Google, the model was already running in production workflows before the public announcement, through an early access program via the Gemini API in Google AI Studio and in Gemini for business. The company did not say how long Gemini for business will stay in public preview before moving to a general release.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it and where: the Gemini Decisions API is available in Google AI Studio, with a free tier for prototyping, and in public preview inside Gemini for business, according to Google.",
+        "Since when: the model launched on December 15, a month after the Gemini Decisions API itself debuted in November.",
+        "Price: $0.10 per 1 million input tokens and $0 for output tokens — the same as Gemini Decision 1, according to the company.",
+        "What changed from the previous version: a 13-point gain on the Artificial Analysis Decision Index and lower latency, 120 to 170 milliseconds per call, Google says.",
+        "What it's for: the company cites examples like flagging unsigned PDF contracts, routing customer-support calls by category, and scoring multiple questions against a video at once."
+      ]
+    }
+  ],
+  "image": {
+    "query": "artificial intelligence decision model technology",
+    "alt": "Illustration representing Google's Gemini Decision AI model",
+    "path": "/assets/img/google-launches-gemini-decision-2-5d1f790d.jpg",
+    "credit": "Growtika / Unsplash",
+    "author": "Growtika",
+    "author_url": "https://unsplash.com/@growtika?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/an-abstract-image-of-a-sphere-with-dots-and-lines-nGoCBxiaRO0"
+  },
+  "sources": [
+    {
+      "name": "Google DeepMind",
+      "owner": "alphabet",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "title": "Gemini Decision 2: A frontier decision model"
+    }
+  ],
+  "status": "published",
+  "published_at": "2026-12-16T15:40:03+00:00",
+  "updated_at": "2026-12-16T15:40:03+00:00"
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "google-launches-gemini-decision-2",
+  "lang": "en",
+  "date": "16 Dec 2026",
+  "no": 229,
+  "category": "Models",
+  "kicker": "Google",
+  "headline": "Google launches Gemini Decision 2, a faster decision model",
+  "headline_hl": "Gemini Decision 2",
+  "dek": "The model answers fixed questions without writing text.",
+  "image": {
+    "path": "assets/img/google-launches-gemini-decision-2-5d1f790d.jpg",
+    "credit": "Growtika / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "New<br>model",
+  "sources": [
+    "Google DeepMind"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "A model that decides",
+    "body": [
+      "Google launched Gemini Decision 2, a model built to answer fixed questions about content without generating text, according to Google DeepMind.",
+      "It takes text, image, audio, video or a PDF with preset questions and returns the probability of each answer."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it works",
+    "body": "Unlike generative models, it does not write the answer word by word.",
+    "points": [
+      {
+        "h": "Format",
+        "t": "Yes or no, multiple-choice or rubric questions."
+      },
+      {
+        "h": "One call",
+        "t": "Many questions about the same content at once."
+      },
+      {
+        "h": "No text",
+        "t": "The output is the probability of each answer."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "Performance and price",
+    "body": [
+      "According to Google, the model ties for the top of a decision-model index, and pricing stays the same as the previous version (Google DeepMind).",
+      "The company says the API answers in a fraction of a second per call."
+    ],
+    "stat": {
+      "big": "Same price",
+      "cap": "unchanged from Gemini Decision 1, Google says"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "Cited uses",
+    "items": [
+      {
+        "h": "Contracts",
+        "t": "Scanning PDFs to find missing signatures."
+      },
+      {
+        "h": "Video",
+        "t": "Yes or no checks run in parallel."
+      },
+      {
+        "h": "Audio",
+        "t": "Sorting support calls without transcribing."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Google launched Gemini Decision 2, which decides without writing text.",
+    "body": [
+      "Gemini Decision 2 is a decision model: it takes content and preset questions, yes or no, multiple-choice or rubric, and returns the probability of each answer in a single call (Google DeepMind).",
+      "According to Google, it ties for the top of a decision-model index, answers in milliseconds and keeps the previous version's price. The performance figures are the company's own.",
+      "Cited examples include scanning PDF contracts, running checks on video and sorting support calls without transcribing the audio."
+    ],
+    "cta_variant": "A",
+    "cta": "Would you use a model that only decides and never writes?",
+    "hashtags": [
+      "#cortexplor",
+      "#gemini",
+      "#google",
+      "#artificialintelligence"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about Gemini Decision 2",
+    "Slide 2: a model that decides without writing text",
+    "Slide 3: how the model works",
+    "Slide 4: performance and price according to Google",
+    "Slide 5: uses cited by the company",
+    "Slide 6: invitation to follow and share"
+  ]
+}
