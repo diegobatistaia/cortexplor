@@ -1,0 +1,41 @@
+{
+  "lang": "es",
+  "slug": "google-lanza-gemini-decision-2",
+  "story_id": "c24fd4aea0c08b46",
+  "title": "Google lanza Gemini Decision 2, su modelo de decisión más rápido",
+  "dek": "El nuevo modelo encabeza un índice de referencia para modelos de decisión y mantiene el precio de su antecesor, según Google.",
+  "meta_description": "Google lanzó Gemini Decision 2, modelo de IA que evalúa preguntas fijas en milisegundos y mantiene el precio de su antecesor, según la propia empresa.",
+  "keyword": "Gemini Decision 2",
+  "category": "modelos",
+  "tags": ["ia", "google", "gemini", "modelos"],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {"type": "p", "text": "Google lanzó Gemini Decision 2, un \"modelo de decisión\" diseñado para responder preguntas fijas sobre un contenido en milisegundos, en lugar de generar texto. El anuncio lo hizo Google DeepMind este martes.", "items": []},
+    {"type": "p", "text": "Los modelos de decisión funcionan distinto a los modelos generativos, que escriben una respuesta palabra por palabra. Reciben un contenido —texto, imagen, audio, video o un PDF— junto con preguntas ya definidas, en formato sí/no, opción múltiple o puntuación por criterio, y devuelven directamente la probabilidad de cada respuesta, en una sola llamada. Ese diseño permite evaluar cientos de preguntas sobre la misma entrada sin reescribir el contenido cada vez, según Google.", "items": []},
+    {"type": "h2", "text": "Rendimiento y precio", "items": []},
+    {"type": "p", "text": "Según la empresa, Gemini Decision 2 empata en el primer lugar del Artificial Analysis Decision Index, el índice que mide este tipo de modelos, con una puntuación de 79 puntos, 13 más que la de su antecesor, Gemini Decision 1. La compañía también afirma haber reducido la latencia de extremo a extremo de la API a entre 120 y 170 milisegundos por llamada.", "items": []},
+    {"type": "p", "text": "El precio no cambió respecto a la versión anterior: US$0,10 por cada millón de tokens de entrada, sin cobro por los tokens de salida, según Google. El cobro se hace una sola vez por solicitud, sin importar cuántas preguntas se evalúen sobre el mismo contenido.", "items": []},
+    {"type": "p", "text": "La empresa afirma que las mayores ganancias de rendimiento aparecen en cinco áreas: razonamiento en varios pasos, evaluación de contexto largo de hasta 256.000 tokens, puntuación por criterio, comprensión multilingüe y tareas multimodales nativas.", "items": []},
+    {"type": "h2", "text": "Ejemplos citados por la empresa", "items": []},
+    {"type": "p", "text": "Como ejemplo, Google dice que Gemini Decision 2 revisó 100 contratos en PDF en menos de un segundo, señalando 97 documentos firmados y 3 sin firmar, y destacando en cada archivo señalado qué firma del proveedor faltaba. En otra prueba citada por la empresa, el modelo evaluó un video con diez verificaciones simultáneas de sí/no para identificar autos rojos, procesando 2.330 decisiones en 9,7 segundos y acertando las diez verificaciones.", "items": []},
+    {"type": "p", "text": "Google menciona además un sistema de enrutamiento de llamadas, llamado Call Router, que usa Gemini Decision 2 para clasificar el audio de atención al cliente entre las categorías facturación, soporte técnico, envíos y ventas en una sola pasada, sin un paso separado de transcripción de voz a texto, según la empresa.", "items": []},
+    {"type": "p", "text": "Google dice que equipos internos ya usan Gemini Decision 2 para reemplazar clasificadores propios y verificaciones más lentas hechas con modelos generativos en sistemas de producción a gran escala. Desde que la API Gemini Decisions debutó, en noviembre, equipos de Google y desarrolladores externos ya procesaron más de 30.000 millones de decisiones a través de ella, según la empresa.", "items": []},
+    {"type": "p", "text": "Según Google, el modelo ya funcionaba en flujos de producción antes del anuncio público, dentro de un programa de acceso anticipado a través de la API Gemini en Google AI Studio y en Gemini for business. La empresa no informó hasta cuándo Gemini for business permanecerá en vista previa pública antes de un lanzamiento general.", "items": []},
+    {"type": "h2", "text": "En la práctica", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Quién puede usarlo y dónde: la API Gemini Decisions está disponible en Google AI Studio, con un nivel gratuito para pruebas, y en vista previa pública dentro de Gemini for business, según Google.",
+      "Desde cuándo: el modelo se lanzó el 15 de diciembre, un mes después del debut de la propia API Gemini Decisions, en noviembre.",
+      "Cuánto cuesta: US$0,10 por cada millón de tokens de entrada y US$0 por los tokens de salida, el mismo precio de Gemini Decision 1, según la empresa.",
+      "Qué cambia respecto a la versión anterior: una ganancia de 13 puntos en el Artificial Analysis Decision Index y menor latencia, de 120 a 170 milisegundos por llamada, según Google.",
+      "Para qué sirve: la empresa cita ejemplos como detectar contratos en PDF sin firmar, enrutar llamadas de soporte por categoría y evaluar varias preguntas sobre un video a la vez."
+    ]}
+  ],
+  "image": {
+    "query": "artificial intelligence decision model technology",
+    "alt": "Ilustración que representa el modelo de IA de decisión de Google"
+  },
+  "sources": [
+    {"name": "Google DeepMind", "owner": "alphabet", "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/", "title": "Gemini Decision 2: A frontier decision model"}
+  ],
+  "status": "draft"
+}
