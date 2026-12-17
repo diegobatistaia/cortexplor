@@ -1,0 +1,101 @@
+{
+  "slug": "hugging-face-launches-diffusers-js",
+  "lang": "en",
+  "date": "17 Dec 2026",
+  "no": 234,
+  "category": "Applications",
+  "kicker": "Hugging Face",
+  "headline": "Hugging Face launches Diffusers.js to run AI in the browser",
+  "headline_hl": "Diffusers.js",
+  "dek": "The library makes images, video and music with no server.",
+  "image": {
+    "path": "assets/img/hugging-face-launches-diffusers-js-1f8f117e.jpg",
+    "credit": "Florian Olivo / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "New<br>code",
+  "sources": [
+    "Hugging Face"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "AI right in the browser",
+    "body": [
+      "Hugging Face released Diffusers.js, a JavaScript library that runs diffusion models directly in the browser, with no server, according to the company (Hugging Face).",
+      "No API key is needed: prompts and generated files never leave the device."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it works",
+    "body": "The library uses its own WebGPU kernels to run the math on the user's graphics card.",
+    "points": [
+      {
+        "h": "Weights",
+        "t": "It reads the same files as the Python version."
+      },
+      {
+        "h": "Cache",
+        "t": "Models download once and stay cached in the browser."
+      },
+      {
+        "h": "Preview",
+        "t": "The interface can still change between releases."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "Lower server cost",
+    "body": [
+      "According to Hugging Face, the change is running images, video and music without renting a GPU or paying per API call.",
+      "The company recommends Chrome or another Chromium browser with WebGPU on."
+    ],
+    "stat": {
+      "big": "No key",
+      "cap": "no server and no API key"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What already runs",
+    "items": [
+      {
+        "h": "Image",
+        "t": "Qwen-Image, FLUX Klein, Ideogram and more."
+      },
+      {
+        "h": "Video",
+        "t": "Wan makes short clips right in the browser."
+      },
+      {
+        "h": "Music",
+        "t": "ACE-Step writes a song from a text description and lyrics."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Hugging Face launched Diffusers.js to run AI in the browser.",
+    "body": [
+      "Hugging Face released Diffusers.js, a JavaScript library that runs image, video and music diffusion models directly in the browser, with no server and no API key. Generated files never leave the device (Hugging Face).",
+      "The library uses its own WebGPU kernels, reads the same weights as the Python version and caches models in the browser. The company calls it a preview, and the interface can still change.",
+      "Models already tested include Qwen-Image, FLUX Klein, Ideogram, Wan for video and ACE-Step for music. The speed tests are the company's own."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#huggingface",
+      "#webgpu",
+      "#artificialintelligence"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about Hugging Face's Diffusers.js",
+    "Slide 2: generative AI right in the browser",
+    "Slide 3: how the library works",
+    "Slide 4: lower server cost",
+    "Slide 5: models that already run",
+    "Slide 6: invitation to follow and share"
+  ]
+}

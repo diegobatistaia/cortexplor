@@ -1,0 +1,101 @@
+{
+  "slug": "hugging-face-lanca-diffusers-js",
+  "lang": "pt",
+  "date": "17 dez 2026",
+  "no": 238,
+  "category": "Aplicações",
+  "kicker": "Hugging Face",
+  "headline": "Hugging Face lança Diffusers.js para IA generativa no navegador",
+  "headline_hl": "Diffusers.js",
+  "dek": "Biblioteca gera imagem, vídeo e música sem servidor.",
+  "image": {
+    "path": "assets/img/hugging-face-lanca-diffusers-js-1f8f117e.jpg",
+    "credit": "Florian Olivo / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Novo<br>código",
+  "sources": [
+    "Hugging Face"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "IA direto no navegador",
+    "body": [
+      "A Hugging Face lançou o Diffusers.js, biblioteca em JavaScript que roda modelos de difusão direto no navegador, sem servidor, segundo a empresa (Hugging Face).",
+      "Não é preciso chave de API: comandos e arquivos gerados não saem do computador."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "Como funciona",
+    "body": "A biblioteca usa kernels WebGPU próprios para rodar o cálculo na placa de vídeo do usuário.",
+    "points": [
+      {
+        "h": "Pesos",
+        "t": "Lê os mesmos arquivos que a versão em Python."
+      },
+      {
+        "h": "Cache",
+        "t": "Os modelos baixam uma vez e ficam guardados no navegador."
+      },
+      {
+        "h": "Prévia",
+        "t": "A interface ainda pode mudar entre versões."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Menos custo de servidor",
+    "body": [
+      "Segundo a Hugging Face, a mudança é rodar imagem, vídeo e música sem alugar GPU nem pagar por chamada de API.",
+      "A empresa recomenda Chrome ou outro navegador Chromium com WebGPU ativado."
+    ],
+    "stat": {
+      "big": "Sem chave",
+      "cap": "sem servidor e sem chave de API"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "O que já roda",
+    "items": [
+      {
+        "h": "Imagem",
+        "t": "Qwen-Image, FLUX Klein, Ideogram e outros modelos."
+      },
+      {
+        "h": "Vídeo",
+        "t": "O Wan gera clipes curtos direto no navegador."
+      },
+      {
+        "h": "Música",
+        "t": "O ACE-Step compõe uma canção a partir de letra."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A Hugging Face lançou o Diffusers.js para rodar IA no navegador.",
+    "body": [
+      "A Hugging Face lançou o Diffusers.js, biblioteca em JavaScript que roda modelos de difusão de imagem, vídeo e música direto no navegador, sem servidor e sem chave de API. Os arquivos gerados não saem do computador (Hugging Face).",
+      "A biblioteca usa kernels WebGPU próprios, lê os mesmos pesos da versão em Python e guarda os modelos em cache no navegador. A empresa a descreve como prévia, e a interface ainda pode mudar.",
+      "Entre os modelos já testados estão Qwen-Image, FLUX Klein, Ideogram, Wan para vídeo e ACE-Step para música. Os testes de velocidade são da própria empresa."
+    ],
+    "cta_variant": "B",
+    "cta": "Salve para consultar depois e envie a quem acompanha IA.",
+    "hashtags": [
+      "#cortexplor",
+      "#huggingface",
+      "#webgpu",
+      "#inteligenciaartificial"
+    ]
+  },
+  "alt": [
+    "Slide 1: manchete sobre o Diffusers.js da Hugging Face",
+    "Slide 2: IA generativa direto no navegador",
+    "Slide 3: como a biblioteca funciona",
+    "Slide 4: menos custo de servidor",
+    "Slide 5: modelos que já rodam",
+    "Slide 6: convite para seguir e compartilhar"
+  ]
+}

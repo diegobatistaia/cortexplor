@@ -1,0 +1,101 @@
+{
+  "lang": "en",
+  "slug": "hugging-face-launches-diffusers-js",
+  "story_id": "8a91a96c98d0aae8",
+  "title": "Hugging Face Launches Diffusers.js to Run AI in the Browser",
+  "dek": "The library generates images, video and music locally with no server or API key involved, according to Hugging Face itself.",
+  "meta_description": "Hugging Face released Diffusers.js, a library that generates images, video and music with AI inside the browser, with no server, according to the company.",
+  "keyword": "Diffusers.js Hugging Face",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "huggingface",
+    "diffusers",
+    "webgpu",
+    "browser"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Hugging Face released Diffusers.js, a JavaScript library that runs diffusion models — the technique behind most AI image, video and audio generators — directly inside the browser, with no server involved, according to a blog post the company published on December 15, 2026. There is no API key: prompts and generated files never leave the device running them.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to Hugging Face, the library relies on its own WebGPU kernels, a set of instructions optimized to run heavy calculations straight on the graphics card, bundled in a package called @huggingface/kernels. This first release ships with 257 of them. Each supported model was rewritten in JavaScript and reads the same checkpoint files the Python version of the Diffusers library already uses, so there is no separate conversion step.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "A cheaper way to ship generative features",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "For companies building AI products, the practical change is that image, video and music generation can run on a user's own graphics card instead of a rented GPU server billed per call. Hugging Face recommends Chrome or other Chromium-based browsers for now, with WebGPU turned on, for the best performance. Model weights, which the company says typically run to several gigabytes, download once and are then cached in the browser for later visits.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company frames Diffusers.js as the natural follow-up to Transformers.js, which brought language models to the browser in February 2023 and was downloaded more than 24.5 million times on npm in October 2026 alone, according to Hugging Face. The new library is explicitly a preview: its programming interface can still change between releases, which is why the company itself recommends pinning the exact version a project depends on.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "What already runs in the browser",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The first release ships with a curated set of models, each checked by Hugging Face against a seeded run of the same generation in the Python version of Diffusers. They include Qwen-Image 2.1, which generates images from text and can also edit or combine pictures a user supplies, and FLUX.3 Klein, a distilled text-to-image model from Black Forest Labs.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Also included are Ideogram 4.6, described by Hugging Face as the largest model in the release, which runs from a compressed 4-bit checkpoint and requires a Hugging Face account to accept its license before use; the lighter DreamLite, which produces a 1024x1024 image in four steps; and Kandinsky ImageSR 2.0, which upscales an image two or four times. For video, the library supports Wan 2.1, which generates clips of up to five seconds at 16 frames per second, and for audio, ACE-Step 1.5 XL Turbo writes a full song from a text description and lyrics, using tags that mark verses and choruses.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Hugging Face says it timed the new library against the Python version on the same GPU, a MacBook Pro with an Apple M4 Max chip. For the Wan 2.1 video model, the company recorded roughly 6.6 seconds per denoising step in both the JavaScript and the Python versions — matching performance between the two, according to the figures Hugging Face published.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it and where: any web developer, by importing the library from npm or a CDN such as jsDelivr, in a browser that supports WebGPU — Hugging Face currently recommends Chrome or Edge.",
+        "Since when: Hugging Face announced the release on December 15, 2026.",
+        "What it costs: the library is open source and free to use, with no server or API key; some models, such as Ideogram 4.6, only require a free Hugging Face account to accept their license.",
+        "What changes from before: Hugging Face already brought language models to the browser with Transformers.js in 2023; it is now extending the same approach to image, video and music generation, without a server in between."
+      ]
+    }
+  ],
+  "image": {
+    "query": "web browser code programming graphics card local AI generation",
+    "alt": "Illustration of a web browser running local AI image generation",
+    "path": "/assets/img/hugging-face-launches-diffusers-js-1f8f117e.jpg",
+    "credit": "Florian Olivo / Unsplash",
+    "author": "Florian Olivo",
+    "author_url": "https://unsplash.com/@florianolv?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/lines-of-html-codes-4hbJ-eymZ1o"
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "owner": "huggingface",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser"
+    }
+  ],
+  "status": "published",
+  "fonte_unica": "anuncio_oficial",
+  "published_at": "2026-12-17T21:40:41+00:00",
+  "updated_at": "2026-12-17T21:40:41+00:00"
+}
