@@ -1,0 +1,93 @@
+{
+  "lang": "pt",
+  "slug": "hugging-face-lanca-diffusers-js",
+  "story_id": "8a91a96c98d0aae8",
+  "title": "Hugging Face lança Diffusers.js para IA generativa no navegador",
+  "dek": "A biblioteca roda modelos de imagem, vídeo e música direto no navegador, sem servidor nem chave de API, segundo a própria Hugging Face.",
+  "meta_description": "A Hugging Face lança o Diffusers.js, biblioteca JavaScript que gera imagem, vídeo e música com IA direto no navegador, sem servidor, segundo a empresa.",
+  "keyword": "Diffusers.js Hugging Face",
+  "category": "aplicacoes",
+  "tags": [
+    "ia",
+    "huggingface",
+    "diffusers",
+    "webgpu",
+    "navegador"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A Hugging Face lançou o Diffusers.js, uma biblioteca em JavaScript que roda modelos de difusão (a técnica usada para gerar imagens, vídeos e áudio com inteligência artificial) direto no navegador, sem passar por um servidor, segundo comunicado da própria empresa publicado em 15 de dezembro de 2026. Não é preciso chave de API: os comandos e os arquivos gerados nunca saem do computador de quem usa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Hugging Face, a biblioteca usa kernels WebGPU (um conjunto de instruções otimizadas para rodar cálculos pesados direto na placa de vídeo) próprios, reunidos no pacote @huggingface/kernels. Nesta primeira versão, são 257 kernels. Cada modelo foi reescrito em JavaScript e lê os mesmos arquivos de checkpoint (os pesos treinados do modelo) que a versão em Python da biblioteca Diffusers já usa, o que elimina a necessidade de converter ou hospedar o modelo em outro formato.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Para quem programa no Brasil",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para quem desenvolve aplicações de IA generativa no Brasil, a mudança prática é rodar geração de imagem, vídeo e música sem contratar um servidor com GPU nem pagar por chamadas de API, já que o processamento usa a placa de vídeo do próprio usuário. A Hugging Face recomenda, por ora, Chrome ou outros navegadores baseados em Chromium para obter o melhor desempenho, com o WebGPU ativado.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa afirma que o projeto é a continuação natural do Transformers.js, lançado em fevereiro de 2023 para rodar modelos de linguagem no navegador e baixado mais de 24,5 milhões de vezes só no npm em outubro de 2026, segundo a própria Hugging Face. O Diffusers.js é descrito pela empresa como estando em versão de testes (preview), o que significa que a interface de programação ainda pode mudar entre uma atualização e outra — por isso a recomendação da própria Hugging Face é fixar a versão exata usada em cada projeto.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Os modelos que já funcionam",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A primeira versão chega com um conjunto de modelos testados pela própria empresa, que comparou uma geração com semente fixa no navegador contra o resultado da mesma geração feita pela versão em Python da Diffusers. Entre eles estão o Qwen-Image 2.1, que gera imagens a partir de texto e também edita ou combina fotos enviadas pelo usuário, e o FLUX.3 Klein, modelo de texto para imagem da Black Forest Labs.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Também entram o Ideogram 4.6, descrito pela Hugging Face como o maior modelo da leva, que roda a partir de uma versão comprimida de 4 bits e exige login na plataforma para aceitar a licença antes do uso; o DreamLite, mais leve, que gera uma imagem em quatro etapas; e o Kandinsky ImageSR 2.0, que amplia uma imagem em duas ou quatro vezes. Para vídeo, a aposta é o Wan 2.1, que cria clipes de até cinco segundos a 16 quadros por segundo, e para áudio, o ACE-Step 1.5 XL Turbo compõe uma música inteira a partir de uma descrição e uma letra, com tags que marcam verso e refrão.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Hugging Face diz ter comparado a velocidade do Diffusers.js com a da versão em Python rodando na mesma GPU, um MacBook Pro com chip Apple M4 Max. No caso do modelo de vídeo Wan 2.1, a empresa registrou cerca de 6,6 segundos por etapa de geração tanto na versão em JavaScript quanto na em Python — um desempenho equivalente entre as duas, segundo os números divulgados pela própria empresa.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar e onde: qualquer pessoa que programe para a web, importando a biblioteca pelo npm ou por um CDN como o jsDelivr, em um navegador com suporte a WebGPU — a Hugging Face recomenda Chrome ou Edge por enquanto.",
+        "Desde quando: a Hugging Face anunciou o lançamento em 15 de dezembro de 2026.",
+        "Quanto custa: a biblioteca é aberta e gratuita, sem servidor nem chave de API; alguns modelos, como o Ideogram 4.6, exigem apenas uma conta gratuita na Hugging Face para aceitar a licença.",
+        "O que muda em relação a antes: a empresa já tinha levado modelos de linguagem ao navegador com o Transformers.js em 2023; agora estende o mesmo princípio para geração de imagem, vídeo e música, sem depender de um servidor."
+      ]
+    }
+  ],
+  "image": {
+    "query": "web browser code programming graphics card local AI generation",
+    "alt": "Ilustração de navegador processando geração de imagem por inteligência artificial"
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "owner": "huggingface",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser"
+    }
+  ],
+  "status": "draft",
+  "fonte_unica": "anuncio_oficial"
+}
