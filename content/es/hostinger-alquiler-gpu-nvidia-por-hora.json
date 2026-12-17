@@ -7,34 +7,106 @@
   "meta_description": "Hostinger lanzó el alquiler global de GPU Nvidia por hora, desde US$0,42, sin contratos, con DeepSeek, Qwen y Gemma listos para usar en minutos sin instalación.",
   "keyword": "alquiler de GPU por hora",
   "category": "aplicacoes",
-  "tags": ["ia", "gpu", "hostinger", "nvidia", "computacion en la nube"],
+  "tags": [
+    "ia",
+    "gpu",
+    "hostinger",
+    "nvidia",
+    "computacion en la nube"
+  ],
   "body": [
-    {"type": "p", "text": "Hostinger lanzó esta semana un servicio global de alquiler de GPU Nvidia por hora, sin cuota de suscripción ni contrato a largo plazo, con un precio inicial de US$0,42 por hora, según TechRadar y SiliconANGLE.", "items": []},
-    {"type": "p", "text": "El servicio, llamado GPU Hosting, funciona dentro del mismo panel que la empresa ya usa para el alojamiento de sitios web y servidores virtuales. El usuario elige la tarjeta gráfica, define por cuántas horas la necesita y recibe un entorno listo para interfaces de chat, notebooks, herramientas de ajuste fino de modelos o generación de imágenes, según SiliconANGLE.", "items": []},
-    {"type": "h2", "text": "Cómo funciona el cobro", "items": []},
-    {"type": "p", "text": "El catálogo de hardware va de la RTX 4090 y la RTX 5090 hasta la B200, de arquitectura Blackwell, según ambas fuentes. Es posible alquilar una GPU dedicada o compartir el costo en un host compartido. No hay cargos por almacenamiento ni por transferencia de datos, y el cobro es por hora desde que la instancia se enciende hasta que se apaga, afirma SiliconANGLE.", "items": []},
-    {"type": "p", "text": "Desde noviembre, un catálogo de modelos permite activar DeepSeek, Qwen y Gemma en entornos preconfigurados, sin instalación manual, según TechRadar. El lanzamiento complementa el AI Router, servicio anterior de Hostinger que da acceso a unos 150 modelos comerciales y abiertos con una sola clave de integración —la diferencia, explica SiliconANGLE, es que AI Router conecta aplicaciones con modelos alojados externamente, mientras que GPU Hosting entrega hardware alquilado para que el usuario corra modelos abiertos por su cuenta.", "items": []},
-    {"type": "h2", "text": "Quién ya lo probó", "items": []},
-    {"type": "p", "text": "El servicio estuvo en acceso anticipado desde agosto, con unas 3.400 locaciones de GPU registradas hasta el 30 de noviembre. La mitad de esos clientes usó seis horas o menos en total, y la locación típica duró unas tres horas, según ambas fuentes. SiliconANGLE cita una encuesta de la propia Hostinger a 858 desarrolladores, en la que el 46% dijo no saber qué GPU es la más adecuada para entrenar sus modelos.", "items": []},
-    {"type": "p", "text": "\"Hace veinte años, tener un sitio web significaba ser dueño de un servidor. Después, se podía alquilar un pedacito de uno por unos dólares, y millones de personas empezaron a construir\", dijo Saulius Lazaravičius, director de producto de Hostinger, a SiliconANGLE y TechRadar. \"La IA está en el mismo punto de inflexión ahora. Los modelos abiertos ya son lo bastante buenos para productos reales. Lo que todavía frena a la gente es el hardware y la configuración que lo rodea.\"", "items": []},
-    {"type": "p", "text": "SiliconANGLE describe un ejemplo que dio el propio Lazaravičius: un freelancer que construye una herramienta de generación de anuncios para un cliente de comercio electrónico podría alojar la tienda virtual, las cuentas de usuario y la base de datos en un servidor virtual privado estándar de Hostinger, y activar una instancia de GPU solo cuando la necesite —por ejemplo, cuando el cliente sube un nuevo lote de fotos de productos para procesar—. Una vez terminado el trabajo, la GPU se apaga y el desarrollador paga solo por el tiempo en que estuvo activa.", "items": []},
-    {"type": "p", "text": "La misma encuesta a 858 desarrolladores encontró que muchos se sienten abrumados por los cientos de opciones de configuración disponibles en una GPU y por la variedad de hardware del mercado, según SiliconANGLE. Por eso, Hostinger pasó a sugerir automáticamente el hardware más adecuado y a configurarlo según la carga de trabajo del cliente. El lanzamiento se suma a otras herramientas de IA de la empresa, como AI Builder, para crear aplicaciones y sitios web con comandos en lenguaje natural, y Hostinger Agent, un asistente para las tareas diarias de los desarrolladores, según SiliconANGLE.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quién puede usarlo: cualquier desarrollador con cuenta en Hostinger, desde el mismo panel que se usa para alojar sitios web, según SiliconANGLE.",
-      "Desde cuándo: el lanzamiento global ocurrió esta semana, tras un programa de acceso anticipado iniciado en agosto, según TechRadar y SiliconANGLE.",
-      "Cuánto cuesta: desde US$0,42 por hora, cobrado en Créditos de la propia Hostinger, sin cargos de almacenamiento ni transferencia de datos, según ambas fuentes.",
-      "Qué incluye: GPUs desde la RTX 4090 hasta la B200, modelos preconfigurados como DeepSeek, Qwen y Gemma, y entornos listos para chat, notebooks, ajuste fino y generación de imágenes.",
-      "Dónde funciona: centros de datos asociados en Estados Unidos y Europa, según SiliconANGLE."
-    ]}
+    {
+      "type": "p",
+      "text": "Hostinger lanzó esta semana un servicio global de alquiler de GPU Nvidia por hora, sin cuota de suscripción ni contrato a largo plazo, con un precio inicial de US$0,42 por hora, según TechRadar y SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El servicio, llamado GPU Hosting, funciona dentro del mismo panel que la empresa ya usa para el alojamiento de sitios web y servidores virtuales. El usuario elige la tarjeta gráfica, define por cuántas horas la necesita y recibe un entorno listo para interfaces de chat, notebooks, herramientas de ajuste fino de modelos o generación de imágenes, según SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Cómo funciona el cobro",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El catálogo de hardware va de la RTX 4090 y la RTX 5090 hasta la B200, de arquitectura Blackwell, según ambas fuentes. Es posible alquilar una GPU dedicada o compartir el costo en un host compartido. No hay cargos por almacenamiento ni por transferencia de datos, y el cobro es por hora desde que la instancia se enciende hasta que se apaga, afirma SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Desde noviembre, un catálogo de modelos permite activar DeepSeek, Qwen y Gemma en entornos preconfigurados, sin instalación manual, según TechRadar. El lanzamiento complementa el AI Router, servicio anterior de Hostinger que da acceso a unos 150 modelos comerciales y abiertos con una sola clave de integración —la diferencia, explica SiliconANGLE, es que AI Router conecta aplicaciones con modelos alojados externamente, mientras que GPU Hosting entrega hardware alquilado para que el usuario corra modelos abiertos por su cuenta.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Quién ya lo probó",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El servicio estuvo en acceso anticipado desde agosto, con unas 3.400 locaciones de GPU registradas hasta el 30 de noviembre. La mitad de esos clientes usó seis horas o menos en total, y la locación típica duró unas tres horas, según ambas fuentes. SiliconANGLE cita una encuesta de la propia Hostinger a 858 desarrolladores, en la que el 46% dijo no saber qué GPU es la más adecuada para entrenar sus modelos.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "\"Hace veinte años, tener un sitio web significaba ser dueño de un servidor. Después, se podía alquilar un pedacito de uno por unos dólares, y millones de personas empezaron a construir\", dijo Saulius Lazaravičius, director de producto de Hostinger, a SiliconANGLE y TechRadar. \"La IA está en el mismo punto de inflexión ahora. Los modelos abiertos ya son lo bastante buenos para productos reales. Lo que todavía frena a la gente es el hardware y la configuración que lo rodea.\"",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SiliconANGLE describe un ejemplo que dio el propio Lazaravičius: un freelancer que construye una herramienta de generación de anuncios para un cliente de comercio electrónico podría alojar la tienda virtual, las cuentas de usuario y la base de datos en un servidor virtual privado estándar de Hostinger, y activar una instancia de GPU solo cuando la necesite —por ejemplo, cuando el cliente sube un nuevo lote de fotos de productos para procesar—. Una vez terminado el trabajo, la GPU se apaga y el desarrollador paga solo por el tiempo en que estuvo activa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La misma encuesta a 858 desarrolladores encontró que muchos se sienten abrumados por los cientos de opciones de configuración disponibles en una GPU y por la variedad de hardware del mercado, según SiliconANGLE. Por eso, Hostinger pasó a sugerir automáticamente el hardware más adecuado y a configurarlo según la carga de trabajo del cliente. El lanzamiento se suma a otras herramientas de IA de la empresa, como AI Builder, para crear aplicaciones y sitios web con comandos en lenguaje natural, y Hostinger Agent, un asistente para las tareas diarias de los desarrolladores, según SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién puede usarlo: cualquier desarrollador con cuenta en Hostinger, desde el mismo panel que se usa para alojar sitios web, según SiliconANGLE.",
+        "Desde cuándo: el lanzamiento global ocurrió esta semana, tras un programa de acceso anticipado iniciado en agosto, según TechRadar y SiliconANGLE.",
+        "Cuánto cuesta: desde US$0,42 por hora, cobrado en Créditos de la propia Hostinger, sin cargos de almacenamiento ni transferencia de datos, según ambas fuentes.",
+        "Qué incluye: GPUs desde la RTX 4090 hasta la B200, modelos preconfigurados como DeepSeek, Qwen y Gemma, y entornos listos para chat, notebooks, ajuste fino y generación de imágenes.",
+        "Dónde funciona: centros de datos asociados en Estados Unidos y Europa, según SiliconANGLE."
+      ]
+    }
   ],
   "image": {
     "query": "graphics card data center server rack",
-    "alt": "Tarjetas gráficas Nvidia instaladas en un servidor de centro de datos"
+    "alt": "Tarjetas gráficas Nvidia instaladas en un servidor de centro de datos",
+    "path": "/assets/img/hostinger-alquiler-gpu-nvidia-por-hora-3e501356.jpg",
+    "credit": "Taylor Vick / Unsplash",
+    "author": "Taylor Vick",
+    "author_url": "https://unsplash.com/@tvick?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/cable-network-M5tzZtFCOfs"
   },
   "sources": [
-    {"name": "TechRadar", "owner": "future-plc", "url": "https://www.techradar.com/pro/hostinger-just-launched-hourly-nvidia-gpu-rentals-starting-at-usd0-42-with-no-contracts-letting-solo-developers-run-ai-models-like-deepseek-and-qwen-in-one-click", "title": "Hostinger just launched hourly Nvidia GPU rentals starting at $0.42 with no contracts"},
-    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/16/hostinger-unveils-hourly-pay-as-you-go-access-to-nvidias-gpus-for-solo-developers/", "title": "Hostinger unveils hourly, pay-as-you-go access to Nvidia\u2019s GPUs for solo developers"}
+    {
+      "name": "TechRadar",
+      "owner": "future-plc",
+      "url": "https://www.techradar.com/pro/hostinger-just-launched-hourly-nvidia-gpu-rentals-starting-at-usd0-42-with-no-contracts-letting-solo-developers-run-ai-models-like-deepseek-and-qwen-in-one-click",
+      "title": "Hostinger just launched hourly Nvidia GPU rentals starting at $0.42 with no contracts"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/16/hostinger-unveils-hourly-pay-as-you-go-access-to-nvidias-gpus-for-solo-developers/",
+      "title": "Hostinger unveils hourly, pay-as-you-go access to Nvidia’s GPUs for solo developers"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-17T10:42:29+00:00",
+  "updated_at": "2026-12-17T10:42:29+00:00"
 }
