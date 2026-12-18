@@ -1,0 +1,41 @@
+{
+  "lang": "es",
+  "slug": "claude-dictado-voz-quick-write",
+  "story_id": "0bd011910fd94f9e",
+  "title": "Claude estrena Quick Write, dictado por voz en cualquier app",
+  "dek": "La función en beta de la app de escritorio escribe por voz directo en otros programas, sin copiar y pegar, según ZDNet y SiliconANGLE.",
+  "meta_description": "Anthropic lanza Quick Write, función en beta que dicta texto por voz directo en otras apps a través de Claude, sin grabar audio, según ZDNet y SiliconANGLE.",
+  "keyword": "Claude Quick Write dictado por voz",
+  "category": "aplicacoes",
+  "tags": ["ia", "anthropic", "claude", "dictado-por-voz"],
+  "body": [
+    {"type": "p", "text": "Anthropic lanzó Quick Write, una función en beta de la app de escritorio de Claude que permite dictar texto por voz directo en otros programas, como el correo y Slack, sin copiar y pegar, según ZDNet y SiliconANGLE.", "items": []},
+    {"type": "p", "text": "La función no viene activada por defecto: hay que encenderla en la configuración de la app de Claude para escritorio, según SiliconANGLE. Una vez activada, el usuario hace clic en el campo de texto donde quiere escribir —una casilla de respuesta de correo, un chat— y mantiene presionado un atajo de teclado mientras habla.", "items": []},
+    {"type": "h2", "text": "Cómo funciona el dictado", "items": []},
+    {"type": "p", "text": "Claude no transcribe el habla de forma literal: organiza el texto y corrige los cambios de idea a mitad de frase. Un portavoz de Anthropic dijo a ZDNET que el sistema \"ordena\" los cortes y titubeos del habla antes de colocar el texto en el campo, y que la función nunca envía el mensaje por sí sola: quien decide enviarlo es el usuario.", "items": []},
+    {"type": "p", "text": "Por razones de seguridad, Quick Write no escribe en terminales ni en campos de contraseña o gestores de contraseñas, según ZDNET. El usuario también puede elegir apps en las que Claude nunca debe escribir, dijo el portavoz de la empresa.", "items": []},
+    {"type": "p", "text": "El audio no queda grabado. \"Tu audio no se almacena, pero tus solicitudes y los dictados ya depurados se guardan como texto\", dijo el portavoz de Anthropic a ZDNET. Según la empresa, el contenido dictado solo se usa para entrenar los modelos si queda marcado durante una revisión de seguridad prevista en la política de uso de Anthropic.", "items": []},
+    {"type": "p", "text": "SiliconANGLE describe otro uso de la función: seleccionar un fragmento de texto ya escrito y pedirle a Claude, por voz, que lo reescriba —acortar un párrafo o hacerlo sonar más informal, por ejemplo. Según el medio, Quick Write también entiende correcciones a mitad de frase: si el usuario dice \"reunámonos a las 3, en realidad, mejor a las 4\", Claude entrega directamente la versión corregida, sin mostrar la frase completa con el error.", "items": []},
+    {"type": "p", "text": "La función es distinta del dictado que ya viene integrado en la mayoría de las laptops, que también funciona en casi cualquier aplicación, señala ZDNET. La diferencia está pensada para quienes prefieren confiar en la limpieza de texto de Claude antes que en la herramienta propia del equipo, y quieren evitar el paso de dictar en otro lugar y pegar el resultado después, por ejemplo dentro de Gmail o Slack.", "items": []},
+    {"type": "p", "text": "SiliconANGLE afirma que Quick Write funciona en más de 60 idiomas. En otro lanzamiento paralelo, según el mismo medio, Anthropic también puso en beta una traducción simultánea para las apps de Claude en iPhone y Android, que permite a dos personas que hablan idiomas distintos mantener una conversación traducida en voz alta y en tiempo real.", "items": []},
+    {"type": "p", "text": "El lanzamiento llega la misma semana en que Anthropic sumó conversaciones por voz a Claude Code y OpenAI presentó Skydive, un agente que controla la computadora dirigido enteramente por voz para suscriptores de planes pagos, según ZDNET. Ese mismo día, Meta abrió a desarrolladores el acceso por API a su modelo de voz Muse Realtime Voice, según el medio.", "items": []},
+    {"type": "p", "text": "El propio editor sénior de ZDNET, David Gewirtz, probó Skydive y relató que quedó sorprendido de que el agente tomara acciones —incluida la publicación de una edición directamente en el sitio— sin pedir permiso antes. Ina Fried, de Axios, citada por ZDNET, describió una experiencia similar al dictarle a Skydive un artículo sobre el propio Skydive sin tocar el teclado, lo que la llevó a reflexionar sobre cuánto depende la escritura de teclear y si un buen texto puede existir a la velocidad del pensamiento. Casey Newton, de Platformer, también citado por ZDNET, dijo que hablarle a una computadora le resulta más agotador que escribir, aunque reconoce que la mayoría de la gente podría preferirlo en el futuro.", "items": []},
+    {"type": "h2", "text": "En la práctica", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Quién puede usarlo y dónde: suscriptores de los planes Pro, Max y Ultra de Claude, en la app de escritorio, con soporte para más de 60 idiomas, según SiliconANGLE.",
+      "Desde cuándo: en beta; hay que activar la función manualmente en la configuración antes de usarla.",
+      "Límites de seguridad: no escribe en terminales ni en campos y gestores de contraseñas, según ZDNET.",
+      "Privacidad: el audio nunca se graba; solo se guarda el texto de la solicitud y del dictado resultante, según Anthropic.",
+      "Función relacionada: traducción simultánea en beta para iPhone y Android, que traduce en voz alta una conversación entre personas que hablan idiomas distintos, según SiliconANGLE."
+    ]}
+  ],
+  "image": {
+    "query": "voice dictation microphone computer typing technology",
+    "alt": "Persona hablando cerca de un micrófono mientras aparece texto en la pantalla de una computadora"
+  },
+  "sources": [
+    {"name": "ZDNet", "owner": "ziff-davis", "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/", "title": "Claude's new 'quick write' feature lets you dictate text in almost any app – how to try it"},
+    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/", "title": "Anthropic's Claude gets dictation support with Quick Write"}
+  ],
+  "status": "draft"
+}
