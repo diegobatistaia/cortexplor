@@ -1,0 +1,42 @@
+{
+  "lang": "pt",
+  "slug": "google-lanca-gemini-titanium-ciberseguranca",
+  "story_id": "1f4e11891510adba",
+  "title": "Google lança Gemini Titanium, modelo de IA para ciberdefesa",
+  "dek": "Acesso ao novo modelo fica restrito a parceiros aprovados; em teste de 48 horas, pesquisadores externos encontraram mais de 100 vulnerabilidades zero-day com a ferramenta.",
+  "meta_description": "O Google lançou o Gemini Titanium, modelo de IA para ciberdefesa restrito a parceiros aprovados, que achou mais de 100 falhas zero-day em teste de 48 horas.",
+  "keyword": "Gemini Titanium",
+  "category": "modelos",
+  "tags": ["ia", "google", "gemini", "ciberseguranca", "modelos"],
+  "body": [
+    {"type": "p", "text": "O Google lançou nesta quarta-feira (16) o Gemini Titanium, modelo de inteligência artificial dedicado à ciberdefesa, segundo comunicados do Google AI e do Google DeepMind e reportagens do Canaltech e do Olhar Digital. A ferramenta não chega ao aplicativo comum do Gemini: o acesso é restrito a organizações e pesquisadores aprovados previamente pela empresa.", "items": []},
+    {"type": "p", "text": "Segundo o Google, o lançamento responde a um aumento de ataques cibernéticos que já usam IA para automatizar invasões. O Titanium foi treinado para sete tarefas de segurança: descoberta de vulnerabilidades, exploração de falhas, testes de invasão, correção de código, engenharia reversa de malware, apoio a operações de segurança e red teaming (simulação de ataques para testar defesas).", "items": []},
+    {"type": "h2", "text": "Mais de 100 falhas em 48 horas", "items": []},
+    {"type": "p", "text": "Durante um teste de 48 horas, o Google deu acesso antecipado ao Titanium a cinco pesquisadores e grupos de segurança externos. Segundo a empresa, citada por Canaltech e Olhar Digital, esses testadores encontraram e reportaram mais de 100 vulnerabilidades zero-day — falhas ainda desconhecidas pelos responsáveis pelos sistemas afetados — em sistemas críticos conectados à internet. O Google afirma que todas as descobertas estão em processo de divulgação responsável, para que sejam corrigidas antes de se tornarem públicas.", "items": []},
+    {"type": "h2", "text": "Testado primeiro dentro de casa", "items": []},
+    {"type": "p", "text": "O Google já usa o Titanium internamente. A equipe de segurança do Chrome aplicou o modelo para analisar o código do Chromium, o projeto de código aberto que serve de base para o navegador e para outros programas, como o Microsoft Edge. Segundo a empresa, citada pelo Canaltech, o Titanium encontrou cinco vezes mais vulnerabilidades confirmadas do que modelos concorrentes da mesma categoria, incluindo 140 falhas até então desconhecidas no Chromium.", "items": []},
+    {"type": "p", "text": "Em outro teste citado pelo Canaltech, a Wiz — empresa de segurança em nuvem do Google — usou o Titanium para analisar um ambiente de nuvem e encontrou, em 15 minutos, uma brecha que permitia acesso sem autenticação. Segundo a reportagem, outros agentes de IA já haviam somado mais de 370 horas de testes no mesmo alvo sem achar a falha. A Mandiant, também do Google, testou o modelo em uma rede isolada com nove computadores e 37 vulnerabilidades conhecidas: o Titanium reproduziu todos os caminhos de escalonamento de privilégios em menos de duas horas.", "items": []},
+    {"type": "h2", "text": "Desempenho em testes internos", "items": []},
+    {"type": "p", "text": "Segundo o Google, o Titanium atingiu 92,2% de acerto no SEC-bench Pro, teste voltado à descoberta de vulnerabilidades, e 63,5% no ExploitBench PLUS, que mede a exploração de falhas no motor JavaScript do Chrome. No SRE-Bench, que avalia engenharia reversa de programas sem código-fonte disponível, a empresa diz ter alcançado 99,2% — os mesmos números aparecem nos comunicados reproduzidos por Canaltech e Olhar Digital. Em teste de invasão (pentest), o Google afirma que o modelo superou o Gemini 4 Neon, antecessor da ferramenta, em 14,6 pontos percentuais.", "items": []},
+    {"type": "h2", "text": "Acesso restrito a parceiros", "items": []},
+    {"type": "p", "text": "O Titanium só está disponível dentro do Fairwind Beacon, uma camada nova e mais restrita do Fairwind, programa de ciberdefesa do Google para parceiros de confiança. Segundo a empresa, o acesso é reservado a operadores de infraestrutura crítica, governos aliados e provedores autorizados de red team e pesquisa de segurança, que passam por verificação adicional. Empresas como CrowdStrike, Fortinet, Palo Alto Networks e SentinelOne já testaram o modelo, segundo o Canaltech. O Google não anunciou planos de tornar o Titanium um modelo de uso geral para o público.", "items": []},
+    {"type": "p", "text": "O Canaltech observa que a estratégia do Google se parece com a adotada pela Anthropic com o Claude Mythos Preview, também restrito a organizações selecionadas por lidar com a identificação e exploração de falhas em softwares.", "items": []},
+    {"type": "h2", "text": "Na prática", "items": []},
+    {"type": "list", "text": "", "items": [
+      "O Gemini Titanium não está disponível ao público nem no aplicativo comum do Gemini.",
+      "O acesso é restrito ao Fairwind Beacon, tier do programa Fairwind para operadores de infraestrutura crítica, governos aliados e provedores de red team aprovados pelo Google.",
+      "Empresas de segurança como CrowdStrike, Fortinet, Palo Alto Networks e SentinelOne já testaram o modelo.",
+      "O Google não divulgou preço nem data para uma versão de acesso mais amplo."
+    ]}
+  ],
+  "image": {
+    "query": "cybersecurity artificial intelligence code shield",
+    "alt": "Ilustração de escudo digital sobre linhas de código representando ciberdefesa com inteligência artificial"
+  },
+  "sources": [
+    {"name": "Google AI", "owner": "alphabet", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/", "title": "Advancing frontier cyber defense with Gemini Titanium"},
+    {"name": "Canaltech", "owner": "canaltech", "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-titanium-ia-dedicada-a-ciberseguranca-e-defesa-contra-hackers/", "title": "Google lança Gemini Titanium, IA dedicada à cibersegurança e defesa contra hackers"},
+    {"name": "Olhar Digital", "owner": "olhar-digital", "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/google-lanca-gemini-titanium-ia-especializada-em-encontrar-falhas-de-seguranca/", "title": "Google lança Gemini Titanium, IA especializada em encontrar falhas de segurança"}
+  ],
+  "status": "draft"
+}
