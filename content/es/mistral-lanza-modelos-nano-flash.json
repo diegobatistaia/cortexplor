@@ -7,34 +7,104 @@
   "meta_description": "Mistral lanzó los modelos abiertos Nano y Flash en vista previa, con precios desde US$ 0,105 por millón de tokens, según la propia empresa y SiliconANGLE.",
   "keyword": "Mistral Nano y Flash",
   "category": "modelos",
-  "tags": ["ia", "mistral", "modelos-abiertos"],
+  "tags": [
+    "ia",
+    "mistral",
+    "modelos-abiertos"
+  ],
   "body": [
-    {"type": "p", "text": "Mistral AI lanzó el jueves (17) los modelos Mistral 5 Nano y Mistral 5 Flash, dos sistemas de inteligencia artificial de pesos abiertos —que cualquier empresa puede descargar y ejecutar en su propia infraestructura— disponibles en vista previa desde el anuncio, según la propia Mistral y SiliconANGLE.", "items": []},
-    {"type": "p", "text": "Ambos modelos fueron desarrollados junto a Nvidia, dentro de la Nemotron Coalition, un grupo de cooperación en entrenamiento de IA, y funcionan sobre la plataforma DSX AI Factory de la fabricante de chips, según las dos fuentes.", "items": []},
-    {"type": "p", "text": "Nano tiene 95.000 millones de parámetros en total, de los cuales 7.000 millones quedan activos en cada tarea; Flash tiene 422.000 millones de parámetros, con 24.000 millones activos. Las cifras aparecen tanto en el anuncio de Mistral como en la cobertura de SiliconANGLE.", "items": []},
-    {"type": "h2", "text": "Precio por token", "items": []},
-    {"type": "p", "text": "Mistral cobra US$ 0,21 por millón de tokens de entrada en Flash, US$ 0,025 por millón en caché y US$ 0,60 por millón de salida. Nano cuesta US$ 0,105 en la entrada, US$ 0,0125 en caché y US$ 0,30 en la salida. SiliconANGLE confirma las mismas cifras, convertidas en centavos de dólar.", "items": []},
-    {"type": "p", "text": "Según Mistral, Flash obtuvo 40,4 puntos en el Artificial Analysis Intelligence Index, un conjunto de pruebas independiente usado para comparar modelos de IA. SiliconANGLE cita la puntuación de Nano en el mismo índice: 35,6 puntos, uno por encima del Claude Haiku 5.5, de Anthropic.", "items": []},
-    {"type": "p", "text": "La empresa afirma que Nano funciona más de 15 veces más rápido que Mistral Large 4, lanzado en octubre, y que Flash resuelve el 77% de un conjunto de 200 tareas reales de programación tomadas del propio código interno de Mistral, frente al 60% de Large 4 en la misma prueba. Esas cifras provienen de pruebas internas de la empresa, sin confirmación independiente.", "items": []},
-    {"type": "p", "text": "SiliconANGLE señala que Flash compite con modelos abiertos chinos como DeepSeek, GLM y Qwen en las mismas pruebas, pese a tener un tamaño menor. Mistral también cita evaluaciones de terceros: según la empresa, Flash ganó el 68% de los enfrentamientos contra Kimi K3.1 y el 64% contra DeepSeek-Flash-4.1-1214, en pruebas realizadas por Surge AI.", "items": []},
-    {"type": "p", "text": "Mistral afirma además haber creado un banco de pruebas interno con 301 tareas de varias etapas, inspiradas en situaciones comunes de programación y trabajo de conocimiento. En esa prueba, según la empresa, Flash obtiene 45 puntos porcentuales más que Large 4 y supera a los modelos más recientes de DeepSeek y Kimi, acercándose a modelos cerrados de punta; Nano queda cerca de Flash y supera a DeepSeek con una fracción de su tamaño.", "items": []},
-    {"type": "p", "text": "Según Mistral, Nano puede funcionar en una sola GPU Hopper de Nvidia, y ambos modelos llegaron unas diez semanas después de Large 4, lanzado en octubre. SiliconANGLE, un medio con sede en Estados Unidos, describe a Mistral como una empresa francesa con sede en París y sitúa el lanzamiento dentro de la disputa entre fabricantes estadounidenses, europeos y chinos por modelos abiertos más eficientes.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Acceso: los pesos de ambos modelos están en Hugging Face; también pueden usarse a través de OpenRouter, de la API propia de Mistral y, para suscriptores de pago, de Mistral Vibe, según la empresa.",
-      "Desde cuándo: en vista previa desde el anuncio del jueves (17).",
-      "Precio: Flash a US$ 0,21 (entrada) y US$ 0,60 (salida) por millón de tokens; Nano a US$ 0,105 (entrada) y US$ 0,30 (salida) por millón, según Mistral.",
-      "Licencia: Mistral Ecosystem Open-Weight 5, una versión modificada de la licencia MIT, de uso libre salvo para quien revenda o lucre de forma significativa con los modelos, como proveedores de hospedaje y grandes empresas, según la compañía.",
-      "Qué cambia: Nano y Flash sustituyen a Mistral Large 4 como las opciones más recientes de la empresa, con la promesa de un rendimiento igual o superior a un costo menor, según Mistral."
-    ]}
+    {
+      "type": "p",
+      "text": "Mistral AI lanzó el jueves (17) los modelos Mistral 5 Nano y Mistral 5 Flash, dos sistemas de inteligencia artificial de pesos abiertos —que cualquier empresa puede descargar y ejecutar en su propia infraestructura— disponibles en vista previa desde el anuncio, según la propia Mistral y SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Ambos modelos fueron desarrollados junto a Nvidia, dentro de la Nemotron Coalition, un grupo de cooperación en entrenamiento de IA, y funcionan sobre la plataforma DSX AI Factory de la fabricante de chips, según las dos fuentes.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Nano tiene 95.000 millones de parámetros en total, de los cuales 7.000 millones quedan activos en cada tarea; Flash tiene 422.000 millones de parámetros, con 24.000 millones activos. Las cifras aparecen tanto en el anuncio de Mistral como en la cobertura de SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Precio por token",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Mistral cobra US$ 0,21 por millón de tokens de entrada en Flash, US$ 0,025 por millón en caché y US$ 0,60 por millón de salida. Nano cuesta US$ 0,105 en la entrada, US$ 0,0125 en caché y US$ 0,30 en la salida. SiliconANGLE confirma las mismas cifras, convertidas en centavos de dólar.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Mistral, Flash obtuvo 40,4 puntos en el Artificial Analysis Intelligence Index, un conjunto de pruebas independiente usado para comparar modelos de IA. SiliconANGLE cita la puntuación de Nano en el mismo índice: 35,6 puntos, uno por encima del Claude Haiku 5.5, de Anthropic.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La empresa afirma que Nano funciona más de 15 veces más rápido que Mistral Large 4, lanzado en octubre, y que Flash resuelve el 77% de un conjunto de 200 tareas reales de programación tomadas del propio código interno de Mistral, frente al 60% de Large 4 en la misma prueba. Esas cifras provienen de pruebas internas de la empresa, sin confirmación independiente.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SiliconANGLE señala que Flash compite con modelos abiertos chinos como DeepSeek, GLM y Qwen en las mismas pruebas, pese a tener un tamaño menor. Mistral también cita evaluaciones de terceros: según la empresa, Flash ganó el 68% de los enfrentamientos contra Kimi K3.1 y el 64% contra DeepSeek-Flash-4.1-1214, en pruebas realizadas por Surge AI.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Mistral afirma además haber creado un banco de pruebas interno con 301 tareas de varias etapas, inspiradas en situaciones comunes de programación y trabajo de conocimiento. En esa prueba, según la empresa, Flash obtiene 45 puntos porcentuales más que Large 4 y supera a los modelos más recientes de DeepSeek y Kimi, acercándose a modelos cerrados de punta; Nano queda cerca de Flash y supera a DeepSeek con una fracción de su tamaño.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Mistral, Nano puede funcionar en una sola GPU Hopper de Nvidia, y ambos modelos llegaron unas diez semanas después de Large 4, lanzado en octubre. SiliconANGLE, un medio con sede en Estados Unidos, describe a Mistral como una empresa francesa con sede en París y sitúa el lanzamiento dentro de la disputa entre fabricantes estadounidenses, europeos y chinos por modelos abiertos más eficientes.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Acceso: los pesos de ambos modelos están en Hugging Face; también pueden usarse a través de OpenRouter, de la API propia de Mistral y, para suscriptores de pago, de Mistral Vibe, según la empresa.",
+        "Desde cuándo: en vista previa desde el anuncio del jueves (17).",
+        "Precio: Flash a US$ 0,21 (entrada) y US$ 0,60 (salida) por millón de tokens; Nano a US$ 0,105 (entrada) y US$ 0,30 (salida) por millón, según Mistral.",
+        "Licencia: Mistral Ecosystem Open-Weight 5, una versión modificada de la licencia MIT, de uso libre salvo para quien revenda o lucre de forma significativa con los modelos, como proveedores de hospedaje y grandes empresas, según la compañía.",
+        "Qué cambia: Nano y Flash sustituyen a Mistral Large 4 como las opciones más recientes de la empresa, con la promesa de un rendimiento igual o superior a un costo menor, según Mistral."
+      ]
+    }
   ],
   "image": {
     "query": "open source artificial intelligence computer chip technology",
-    "alt": "Placa de circuitos con un chip que representa un modelo de inteligencia artificial de pesos abiertos"
+    "alt": "Placa de circuitos con un chip que representa un modelo de inteligencia artificial de pesos abiertos",
+    "path": "/assets/img/mistral-lanza-modelos-nano-flash-6580a829.jpg",
+    "credit": "Igor Omilaev / Unsplash",
+    "author": "Igor Omilaev",
+    "author_url": "https://unsplash.com/@omilaev?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-computer-chip-with-the-letter-a-on-top-of-it-eGGFZ5X2LnA"
   },
   "sources": [
-    {"name": "Mistral AI", "owner": "mistral", "url": "https://mistral.ai/news/mistral-5", "title": "Mistral 5. Nano and Flash"},
-    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/", "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models"}
+    {
+      "name": "Mistral AI",
+      "owner": "mistral",
+      "url": "https://mistral.ai/news/mistral-5",
+      "title": "Mistral 5. Nano and Flash"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models/",
+      "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-18T15:38:58+00:00",
+  "updated_at": "2026-12-18T15:38:58+00:00"
 }
