@@ -7,32 +7,100 @@
   "meta_description": "Google pagará US$ 1.000 millones a la FTC de EE. UU. y permitirá a escuelas desactivar la IA en el Buscador, tras una denuncia por privacidad infantil.",
   "keyword": "Google FTC acuerdo IA escuelas",
   "category": "politica",
-  "tags": ["ia", "google", "gemini", "privacidad", "regulacion"],
+  "tags": [
+    "ia",
+    "google",
+    "gemini",
+    "privacidad",
+    "regulacion"
+  ],
   "body": [
-    {"type": "p", "text": "Google acordó pagar US$ 1.000 millones para cerrar una denuncia de la Comisión Federal de Comercio de Estados Unidos (FTC), el organismo de protección al consumidor, que acusaba a la empresa de violar la ley estadounidense de privacidad infantil (COPPA) a través de funciones de inteligencia artificial integradas en sus productos educativos, según The Guardian y SiliconANGLE.", "items": []},
-    {"type": "p", "text": "Como parte del acuerdo, los administradores de escuelas de educación primaria y secundaria (K-12) en Estados Unidos podrán elegir, en los próximos meses, una versión del Buscador de Google sin funciones de IA generativa —sin AI Overviews, AI Mode ni Lens—, pero con las pestañas de Web, Imágenes, Videos, Noticias y Libros. Los padres tendrán la misma opción en casa para las cuentas de sus hijos a través de Family Link, según ambas fuentes. \"Con base en los comentarios de educadores, padres y responsables de políticas, y tras el acuerdo con la FTC, estamos dando a escuelas y familias más control\", escribió Chris Phillips, vicepresidente de Google y gerente general de educación, en el blog de la empresa.", "items": []},
-    {"type": "h2", "text": "Qué denunció la FTC", "items": []},
-    {"type": "p", "text": "Según la denuncia de la FTC, citada por The Guardian, Google activó Gemini de forma predeterminada en cerca de 4,7 millones de cuentas infantiles supervisadas en EE. UU. desde mayo de 2025, sin consentimiento de los padres, y más de 600.000 de esos menores llegaron a conversar con el chatbot, incluso sobre temas personales y de salud. La FTC también acusa a Google de recolectar datos personales de menores de 13 años sin autorización y de ignorar \"numerosas advertencias internas y externas\" de que esa versión de Gemini no era apta para niños, según el Guardian.", "items": []},
-    {"type": "p", "text": "SiliconANGLE agrega que, según la denuncia, las propias pruebas internas de Google mostraron que Gemini llegaba a orientar a menores de 13 años sobre cómo comprar preservativos sin que sus padres lo supieran, explicar prácticas como el BDSM y recomendar productos de vapeo, hallazgos que la empresa habría dejado de lado antes de llevar la herramienta a las escuelas.", "items": []},
-    {"type": "h2", "text": "La mayor sanción bajo esa ley de privacidad infantil", "items": []},
-    {"type": "p", "text": "The Guardian, citando a Reuters, informa que el acuerdo es el mayor logrado hasta ahora bajo COPPA, por encima del récord anterior de US$ 400 millones que TikTok pagó al Departamento de Justicia de EE. UU. en agosto. SiliconANGLE lo describe, de forma independiente, como \"la mayor sanción jamás obtenida\" por la FTC bajo esa norma. Christopher Mufarrige, director de la oficina de protección al consumidor de la FTC, dijo a SiliconANGLE: \"son los padres, y no las empresas de tecnología, quienes deben decidir cuándo y cómo sus hijos interactúan con nuevas tecnologías poderosas\".", "items": []},
-    {"type": "h2", "text": "Semanas de presión antes del acuerdo", "items": []},
-    {"type": "p", "text": "El acuerdo llega después de que Google diera marcha atrás a un anuncio de noviembre que condicionaba el acceso escolar al Buscador a mantener activado el AI Overview. Según SiliconANGLE, educadores criticaron la medida por riesgos para la salud mental y el pensamiento crítico de los estudiantes, decenas de legisladores demócratas pidieron una investigación a la FTC y al Departamento de Justicia, y padres de ocho estados presentaron una demanda federal para obligar a Google a permitir que las escuelas desactiven la IA. Lila Byock, cofundadora de Schools Beyond Screens, dijo al Guardian que el acuerdo \"envía un mensaje inequívoco a las grandes tecnológicas: nuestras escuelas públicas no son un campo de pruebas para productos corporativos\".", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quién se ve afectado: administradores de escuelas públicas K-12 en EE. UU. y padres que supervisan cuentas de menores con Family Link.",
-      "Desde cuándo: Google dice que la opción sin IA llegará \"en los próximos meses\"; no dio una fecha exacta.",
-      "Qué cambia: la versión sin IA conserva Web, Imágenes, Videos, Noticias y Libros, pero elimina AI Overviews, AI Mode y Lens.",
-      "Cuánto cuesta: el acuerdo con la FTC asciende a US$ 1.000 millones a cargo de Google; desactivar la IA no tiene costo adicional para escuelas ni familias."
-    ]}
+    {
+      "type": "p",
+      "text": "Google acordó pagar US$ 1.000 millones para cerrar una denuncia de la Comisión Federal de Comercio de Estados Unidos (FTC), el organismo de protección al consumidor, que acusaba a la empresa de violar la ley estadounidense de privacidad infantil (COPPA) a través de funciones de inteligencia artificial integradas en sus productos educativos, según The Guardian y SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Como parte del acuerdo, los administradores de escuelas de educación primaria y secundaria (K-12) en Estados Unidos podrán elegir, en los próximos meses, una versión del Buscador de Google sin funciones de IA generativa —sin AI Overviews, AI Mode ni Lens—, pero con las pestañas de Web, Imágenes, Videos, Noticias y Libros. Los padres tendrán la misma opción en casa para las cuentas de sus hijos a través de Family Link, según ambas fuentes. \"Con base en los comentarios de educadores, padres y responsables de políticas, y tras el acuerdo con la FTC, estamos dando a escuelas y familias más control\", escribió Chris Phillips, vicepresidente de Google y gerente general de educación, en el blog de la empresa.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Qué denunció la FTC",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según la denuncia de la FTC, citada por The Guardian, Google activó Gemini de forma predeterminada en cerca de 4,7 millones de cuentas infantiles supervisadas en EE. UU. desde mayo de 2025, sin consentimiento de los padres, y más de 600.000 de esos menores llegaron a conversar con el chatbot, incluso sobre temas personales y de salud. La FTC también acusa a Google de recolectar datos personales de menores de 13 años sin autorización y de ignorar \"numerosas advertencias internas y externas\" de que esa versión de Gemini no era apta para niños, según el Guardian.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SiliconANGLE agrega que, según la denuncia, las propias pruebas internas de Google mostraron que Gemini llegaba a orientar a menores de 13 años sobre cómo comprar preservativos sin que sus padres lo supieran, explicar prácticas como el BDSM y recomendar productos de vapeo, hallazgos que la empresa habría dejado de lado antes de llevar la herramienta a las escuelas.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "La mayor sanción bajo esa ley de privacidad infantil",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The Guardian, citando a Reuters, informa que el acuerdo es el mayor logrado hasta ahora bajo COPPA, por encima del récord anterior de US$ 400 millones que TikTok pagó al Departamento de Justicia de EE. UU. en agosto. SiliconANGLE lo describe, de forma independiente, como \"la mayor sanción jamás obtenida\" por la FTC bajo esa norma. Christopher Mufarrige, director de la oficina de protección al consumidor de la FTC, dijo a SiliconANGLE: \"son los padres, y no las empresas de tecnología, quienes deben decidir cuándo y cómo sus hijos interactúan con nuevas tecnologías poderosas\".",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Semanas de presión antes del acuerdo",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El acuerdo llega después de que Google diera marcha atrás a un anuncio de noviembre que condicionaba el acceso escolar al Buscador a mantener activado el AI Overview. Según SiliconANGLE, educadores criticaron la medida por riesgos para la salud mental y el pensamiento crítico de los estudiantes, decenas de legisladores demócratas pidieron una investigación a la FTC y al Departamento de Justicia, y padres de ocho estados presentaron una demanda federal para obligar a Google a permitir que las escuelas desactiven la IA. Lila Byock, cofundadora de Schools Beyond Screens, dijo al Guardian que el acuerdo \"envía un mensaje inequívoco a las grandes tecnológicas: nuestras escuelas públicas no son un campo de pruebas para productos corporativos\".",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién se ve afectado: administradores de escuelas públicas K-12 en EE. UU. y padres que supervisan cuentas de menores con Family Link.",
+        "Desde cuándo: Google dice que la opción sin IA llegará \"en los próximos meses\"; no dio una fecha exacta.",
+        "Qué cambia: la versión sin IA conserva Web, Imágenes, Videos, Noticias y Libros, pero elimina AI Overviews, AI Mode y Lens.",
+        "Cuánto cuesta: el acuerdo con la FTC asciende a US$ 1.000 millones a cargo de Google; desactivar la IA no tiene costo adicional para escuelas ni familias."
+      ]
+    }
   ],
   "image": {
     "query": "children using laptop classroom technology",
-    "alt": "Niños usando computadoras portátiles en un aula, en referencia al uso de IA en las escuelas"
+    "alt": "Niños usando computadoras portátiles en un aula, en referencia al uso de IA en las escuelas",
+    "path": "/assets/img/google-paga-1000-millones-acuerdo-ftc-ia-89b01a9c.jpg",
+    "credit": "Annie Spratt / Unsplash",
+    "author": "Annie Spratt",
+    "author_url": "https://unsplash.com/@anniespratt?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/woman-in-white-long-sleeve-shirt-using-macbook-air-on-brown-wooden-table-adgYQhiBZTs"
   },
   "sources": [
-    {"name": "The Guardian", "owner": "guardian", "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools", "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal"},
-    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools/", "title": "Google settles with FTC for $1B, allowing students to turn off AI mode in schools"}
+    {
+      "name": "The Guardian",
+      "owner": "guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+      "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/16/google-settles-with-ftc-for-1b-allowing-students-to-turn-off-ai-mode-in-schools/",
+      "title": "Google settles with FTC for $1B, allowing students to turn off AI mode in schools"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-18T10:42:35+00:00",
+  "updated_at": "2026-12-18T10:42:35+00:00"
 }

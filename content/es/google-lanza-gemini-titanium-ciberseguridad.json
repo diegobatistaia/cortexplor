@@ -7,34 +7,110 @@
   "meta_description": "Google lanzó Gemini Titanium, modelo de IA para ciberseguridad con acceso restringido, tras hallar más de 100 fallas de día cero en una prueba de 48 horas.",
   "keyword": "Gemini Titanium",
   "category": "modelos",
-  "tags": ["ia", "google", "gemini", "ciberseguridad", "modelos"],
+  "tags": [
+    "ia",
+    "google",
+    "gemini",
+    "ciberseguridad",
+    "modelos"
+  ],
   "body": [
-    {"type": "p", "text": "Google presentó el miércoles Gemini Titanium, un modelo de inteligencia artificial diseñado específicamente para la ciberdefensa, según comunicados de Google AI y Google DeepMind y una nota de ZDNet. El modelo no llegará a la aplicación habitual de Gemini: el acceso está limitado a socios que la empresa ya aprobó.", "items": []},
-    {"type": "p", "text": "Según Google, el lanzamiento responde al aumento de ciberataques asistidos por IA, en un momento en que los atacantes empiezan a usar agentes para automatizar la explotación de fallas. La empresa diseñó Titanium para siete tareas de ciberdefensa: descubrimiento de vulnerabilidades, explotación, pruebas de penetración, corrección de código, ingeniería inversa de malware, apoyo a operaciones de seguridad y red teaming (simulación de ataques para poner a prueba las defensas).", "items": []},
-    {"type": "h2", "text": "Más de 100 fallas en 48 horas", "items": []},
-    {"type": "p", "text": "Google realizó un programa de acceso anticipado de 48 horas con cinco investigadores y grupos de seguridad externos. Según la empresa, citada por ZDNet, lo que iba a ser una sesión de prueba de rutina terminó con esos investigadores descubriendo y reportando más de 100 vulnerabilidades de día cero en sistemas críticos conectados a internet. Google afirma que todos los hallazgos están en proceso de divulgación responsable, para que los sistemas afectados puedan corregirse antes de que los detalles se hagan públicos.", "items": []},
-    {"type": "h2", "text": "Ya en uso dentro de Google", "items": []},
-    {"type": "p", "text": "Google ya utiliza Titanium de forma interna antes de cualquier lanzamiento más amplio. Su equipo de seguridad de Chrome aplicó el modelo a Chromium, el proyecto de código abierto que sirve de base al navegador, y ZDNet informa que el equipo encontró cinco veces más vulnerabilidades verificadas con Titanium que con modelos de la competencia en su categoría.", "items": []},
-    {"type": "h2", "text": "Comparación con su antecesor", "items": []},
-    {"type": "p", "text": "Según Google, Titanium obtuvo 92,2% en SEC-bench Pro, una prueba de descubrimiento de vulnerabilidades, y 63,5% en ExploitBench PLUS, que mide la explotación de fallas en el motor JavaScript de Chrome. En el Vals Index SRE Bench, que evalúa la ingeniería inversa de software sin acceso a su código fuente, ZDNet reporta un puntaje de 99,2% para Titanium, por delante del GPT-6.3 Astra de OpenAI, que lideraba ese ranking con 82,06%. En una presentación citada por ZDNet, Raluca Ada Popa, responsable de seguridad de Gemini en DeepMind, afirmó que Titanium \"resuelve un 40% más de los desafíos\" que su antecesor, Gemini 4 Neon, con un 40% menos de llamadas a herramientas y un 16% menos de tokens utilizados.", "items": []},
-    {"type": "h2", "text": "Un lanzamiento más acotado que el habitual", "items": []},
-    {"type": "p", "text": "Titanium solo está disponible a través de Fairwind Beacon, un nuevo nivel, con controles más estrictos, del programa Fairwind de Google para socios de confianza en ciberdefensa. Según Google, el acceso queda reservado a operadores de infraestructura crítica aprobados, gobiernos aliados y proveedores autorizados de red team e investigación de seguridad que pasan verificaciones adicionales. Entre los socios que ya probaron el modelo están CrowdStrike, Palo Alto Networks, Snowflake y Chainguard, cuyo director ejecutivo, Dan Lorenc, dijo a ZDNet que Titanium \"es el mejor modelo que hemos probado con Chainguard Harness en todas las dimensiones, desde costo hasta velocidad y profundidad de resultados\". Google no anunció planes de convertir a Titanium en un modelo de uso general disponible para el público.", "items": []},
-    {"type": "p", "text": "ZDNet señala que este acceso restringido sigue un patrón más amplio: desde que Anthropic lanzó su modelo Mythos a través de Project Glasswing a comienzos de año, OpenAI, Mistral y Microsoft también entregaron nuevos modelos primero a grupos reducidos de testers antes de un lanzamiento público.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Gemini Titanium no está disponible para el público ni en la aplicación estándar de Gemini.",
-      "El acceso pasa por Fairwind Beacon, un nivel para socios aprobados que incluye operadores de infraestructura crítica, gobiernos aliados y proveedores de red team.",
-      "Entre las empresas de seguridad que ya lo prueban están CrowdStrike, Palo Alto Networks, Snowflake y Chainguard.",
-      "Google no reveló precio ni fecha para un acceso más amplio."
-    ]}
+    {
+      "type": "p",
+      "text": "Google presentó el miércoles Gemini Titanium, un modelo de inteligencia artificial diseñado específicamente para la ciberdefensa, según comunicados de Google AI y Google DeepMind y una nota de ZDNet. El modelo no llegará a la aplicación habitual de Gemini: el acceso está limitado a socios que la empresa ya aprobó.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Google, el lanzamiento responde al aumento de ciberataques asistidos por IA, en un momento en que los atacantes empiezan a usar agentes para automatizar la explotación de fallas. La empresa diseñó Titanium para siete tareas de ciberdefensa: descubrimiento de vulnerabilidades, explotación, pruebas de penetración, corrección de código, ingeniería inversa de malware, apoyo a operaciones de seguridad y red teaming (simulación de ataques para poner a prueba las defensas).",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Más de 100 fallas en 48 horas",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google realizó un programa de acceso anticipado de 48 horas con cinco investigadores y grupos de seguridad externos. Según la empresa, citada por ZDNet, lo que iba a ser una sesión de prueba de rutina terminó con esos investigadores descubriendo y reportando más de 100 vulnerabilidades de día cero en sistemas críticos conectados a internet. Google afirma que todos los hallazgos están en proceso de divulgación responsable, para que los sistemas afectados puedan corregirse antes de que los detalles se hagan públicos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Ya en uso dentro de Google",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google ya utiliza Titanium de forma interna antes de cualquier lanzamiento más amplio. Su equipo de seguridad de Chrome aplicó el modelo a Chromium, el proyecto de código abierto que sirve de base al navegador, y ZDNet informa que el equipo encontró cinco veces más vulnerabilidades verificadas con Titanium que con modelos de la competencia en su categoría.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Comparación con su antecesor",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Google, Titanium obtuvo 92,2% en SEC-bench Pro, una prueba de descubrimiento de vulnerabilidades, y 63,5% en ExploitBench PLUS, que mide la explotación de fallas en el motor JavaScript de Chrome. En el Vals Index SRE Bench, que evalúa la ingeniería inversa de software sin acceso a su código fuente, ZDNet reporta un puntaje de 99,2% para Titanium, por delante del GPT-6.3 Astra de OpenAI, que lideraba ese ranking con 82,06%. En una presentación citada por ZDNet, Raluca Ada Popa, responsable de seguridad de Gemini en DeepMind, afirmó que Titanium \"resuelve un 40% más de los desafíos\" que su antecesor, Gemini 4 Neon, con un 40% menos de llamadas a herramientas y un 16% menos de tokens utilizados.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Un lanzamiento más acotado que el habitual",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Titanium solo está disponible a través de Fairwind Beacon, un nuevo nivel, con controles más estrictos, del programa Fairwind de Google para socios de confianza en ciberdefensa. Según Google, el acceso queda reservado a operadores de infraestructura crítica aprobados, gobiernos aliados y proveedores autorizados de red team e investigación de seguridad que pasan verificaciones adicionales. Entre los socios que ya probaron el modelo están CrowdStrike, Palo Alto Networks, Snowflake y Chainguard, cuyo director ejecutivo, Dan Lorenc, dijo a ZDNet que Titanium \"es el mejor modelo que hemos probado con Chainguard Harness en todas las dimensiones, desde costo hasta velocidad y profundidad de resultados\". Google no anunció planes de convertir a Titanium en un modelo de uso general disponible para el público.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "ZDNet señala que este acceso restringido sigue un patrón más amplio: desde que Anthropic lanzó su modelo Mythos a través de Project Glasswing a comienzos de año, OpenAI, Mistral y Microsoft también entregaron nuevos modelos primero a grupos reducidos de testers antes de un lanzamiento público.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Gemini Titanium no está disponible para el público ni en la aplicación estándar de Gemini.",
+        "El acceso pasa por Fairwind Beacon, un nivel para socios aprobados que incluye operadores de infraestructura crítica, gobiernos aliados y proveedores de red team.",
+        "Entre las empresas de seguridad que ya lo prueban están CrowdStrike, Palo Alto Networks, Snowflake y Chainguard.",
+        "Google no reveló precio ni fecha para un acceso más amplio."
+      ]
+    }
   ],
   "image": {
     "query": "cybersecurity artificial intelligence code shield",
-    "alt": "Ilustración de un escudo digital sobre líneas de código que representa la ciberdefensa con IA"
+    "alt": "Ilustración de un escudo digital sobre líneas de código que representa la ciberdefensa con IA",
+    "path": "/assets/img/google-lanza-gemini-titanium-ciberseguri-5046d659.jpg",
+    "credit": "Markus Spiske / Unsplash",
+    "author": "Markus Spiske",
+    "author_url": "https://unsplash.com/@markusspiske?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/glowing-green-digital-code-gcgves5H_Ac"
   },
   "sources": [
-    {"name": "Google AI", "owner": "alphabet", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/", "title": "Advancing frontier cyber defense with Gemini Titanium"},
-    {"name": "ZDNet", "owner": "ziff-davis", "url": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/", "title": "Google launches new Gemini Titanium cyber model – and a 'stricter' tier for access"}
+    {
+      "name": "Google AI",
+      "owner": "alphabet",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "Advancing frontier cyber defense with Gemini Titanium"
+    },
+    {
+      "name": "ZDNet",
+      "owner": "ziff-davis",
+      "url": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
+      "title": "Google launches new Gemini Titanium cyber model – and a 'stricter' tier for access"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-18T10:42:35+00:00",
+  "updated_at": "2026-12-18T10:42:35+00:00"
 }
