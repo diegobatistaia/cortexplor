@@ -1,0 +1,41 @@
+{
+  "lang": "en",
+  "slug": "claude-quick-write-voice-dictation-feature",
+  "story_id": "0bd011910fd94f9e",
+  "title": "Claude's new Quick Write lets you dictate text into any app",
+  "dek": "The beta feature in Claude's desktop app types voice dictation straight into other programs, no copy-paste needed, ZDNet and SiliconANGLE report.",
+  "meta_description": "Anthropic launches Quick Write, a beta feature that dictates text by voice directly into other apps through Claude, with no audio stored, ZDNet reports.",
+  "keyword": "Claude Quick Write voice dictation",
+  "category": "aplicacoes",
+  "tags": ["ai", "anthropic", "claude", "voice-dictation"],
+  "body": [
+    {"type": "p", "text": "Anthropic has launched Quick Write, a beta feature in the Claude desktop app that lets users dictate text by voice directly into other programs, such as email and Slack, without copying and pasting, according to ZDNet and SiliconANGLE.", "items": []},
+    {"type": "p", "text": "The feature is not on by default. Users have to turn it on in the Claude desktop app's settings first, SiliconANGLE reports. Once enabled, a user clicks into the text field they want to fill — an email reply box, a chat window — then holds a keyboard shortcut and talks.", "items": []},
+    {"type": "h2", "text": "How the dictation works", "items": []},
+    {"type": "p", "text": "Claude does not transcribe speech word for word. It cleans up the dictation and handles mid-sentence corrections. An Anthropic spokesperson told ZDNET that the system will \"tidy up\" sentence cutoffs before placing the text in the field, and that the feature never sends the message on its own — the user still has to hit send.", "items": []},
+    {"type": "p", "text": "For security reasons, Quick Write does not type into terminals, password managers or password fields, according to ZDNET. Users can also choose specific apps where Claude should never type, the spokesperson said.", "items": []},
+    {"type": "p", "text": "Audio is not recorded. \"Your audio isn't stored, but your requests and cleaned-up dictations are saved as text,\" the Anthropic spokesperson told ZDNET. The company said dictated content is only used for model training if it gets flagged during a safety review under Anthropic's usage policy.", "items": []},
+    {"type": "p", "text": "SiliconANGLE describes a second use case: highlighting text already written and asking Claude, by voice, to edit it — shortening a paragraph or making it sound friendlier, for instance. The outlet reports that Quick Write also understands mid-sentence corrections: if a user says \"let's meet at 3, actually, make it 4,\" Claude renders the corrected version directly, rather than a transcript showing the mistake.", "items": []},
+    {"type": "p", "text": "The feature differs from the dictation software that already ships with most laptops and also works across apps, ZDNET notes. The appeal is for people who trust Claude's speech cleanup over their device's built-in tool, and who want to skip the step of dictating elsewhere and pasting the result into, say, Gmail or Slack.", "items": []},
+    {"type": "p", "text": "SiliconANGLE reports that Quick Write supports more than 60 languages. In a separate rollout, the outlet says, Anthropic also put live translation into beta for the Claude apps on iPhone and Android, letting two people speaking different languages hold a conversation translated aloud in real time.", "items": []},
+    {"type": "p", "text": "The launch lands in the same week Anthropic added voice conversations to Claude Code and OpenAI rolled out Skydive, a computer-use agent directed entirely by voice for paying subscribers, according to ZDNET. On the same day, Meta opened its Muse Realtime Voice model to developers via API, the outlet reported.", "items": []},
+    {"type": "p", "text": "ZDNET's own senior contributing editor David Gewirtz tested Skydive and reported he was stunned that it took actions, including publishing an edit directly to the site, without asking for permission first. Axios's Ina Fried, quoted by ZDNET, described a similar experience dictating an article about Skydive to Skydive itself without touching a keyboard, which led her to reflect on how much writing depends on typing and whether good writing can exist at the speed of thought. Platformer's Casey Newton, also cited by ZDNET, said talking to a computer feels more draining to him than typing, but acknowledged most people may come to prefer it.", "items": []},
+    {"type": "h2", "text": "In practice", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Who can use it and where: Claude Pro, Max and Ultra subscribers, in the desktop app, supporting more than 60 languages, per SiliconANGLE.",
+      "Since when: in beta now; the feature must be turned on manually in settings before use.",
+      "Security limits: it won't type into terminals or into password fields and managers, per ZDNET.",
+      "Privacy: audio is never recorded; only the text of the request and the resulting dictation is saved, according to Anthropic.",
+      "Related feature: live translation in beta for iPhone and Android, which translates a conversation between speakers of different languages aloud in real time, per SiliconANGLE."
+    ]}
+  ],
+  "image": {
+    "query": "voice dictation microphone computer typing technology",
+    "alt": "Person speaking near a microphone while text appears on a computer screen"
+  },
+  "sources": [
+    {"name": "ZDNet", "owner": "ziff-davis", "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/", "title": "Claude's new 'quick write' feature lets you dictate text in almost any app – how to try it"},
+    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/", "title": "Anthropic's Claude gets dictation support with Quick Write"}
+  ],
+  "status": "draft"
+}
