@@ -7,35 +7,110 @@
   "meta_description": "Anthropic lança o Quick Write, recurso em beta que dita texto por voz direto em outros apps pelo Claude, sem gravar áudio, segundo ZDNet e SiliconANGLE.",
   "keyword": "Claude Quick Write ditado por voz",
   "category": "aplicacoes",
-  "tags": ["ia", "anthropic", "claude", "ditado-por-voz"],
+  "tags": [
+    "ia",
+    "anthropic",
+    "claude",
+    "ditado-por-voz"
+  ],
   "body": [
-    {"type": "p", "text": "A Anthropic lançou o Quick Write, recurso em beta do aplicativo de computador do Claude que permite ditar texto por voz direto em outros programas, como e-mail e Slack, sem precisar copiar e colar, segundo a ZDNet e a SiliconANGLE.", "items": []},
-    {"type": "p", "text": "O recurso não vem ativado por padrão: é preciso ligá-lo nas configurações do aplicativo do Claude para computador, segundo a SiliconANGLE. Depois de ativado, o usuário clica no campo de texto onde quer escrever — uma caixa de e-mail, um chat — segura um atalho de teclado e fala.", "items": []},
-    {"type": "h2", "text": "Como funciona o ditado", "items": []},
-    {"type": "p", "text": "O Claude não transcreve a fala literalmente: ele organiza o texto e corrige mudanças de ideia no meio da frase. Um porta-voz da Anthropic disse à ZDNet que o sistema \"arruma\" cortes e hesitações na fala antes de colocar o texto no campo, e que o recurso não envia a mensagem sozinho — quem decide enviar é o usuário.", "items": []},
-    {"type": "p", "text": "Por segurança, o Quick Write não digita em terminais nem em campos de senha ou gerenciadores de senha, segundo a ZDNet. O usuário também pode escolher apps em que o Claude nunca deve digitar, segundo o porta-voz da empresa.", "items": []},
-    {"type": "p", "text": "O áudio não fica gravado. \"Seu áudio não é armazenado, mas seus pedidos e os ditados já organizados são salvos como texto\", disse o porta-voz da Anthropic à ZDNet. Segundo a empresa, o conteúdo ditado só entra no treinamento dos modelos se for sinalizado em uma revisão de segurança prevista na política de uso da Anthropic.", "items": []},
-    {"type": "p", "text": "A SiliconANGLE descreve outro uso do recurso: selecionar um trecho de texto já escrito e pedir ao Claude, por voz, para reescrevê-lo — encurtar um parágrafo ou deixá-lo mais informal, por exemplo. Segundo a publicação, o Quick Write entende correções no meio da fala: se o usuário disser \"vamos marcar às 3, na verdade, deixa às 4\", o Claude já entrega a versão corrigida, sem mostrar a frase inteira com o erro.", "items": []},
-    {"type": "p", "text": "O recurso é diferente do ditado que já vem pronto em notebooks, que também funciona na maioria dos aplicativos, observa a ZDNet. A diferença é para quem prefere confiar na limpeza de texto do Claude em vez da ferramenta nativa do próprio computador — e quer evitar o passo de ditar em outro lugar e colar o resultado depois, por exemplo dentro do Gmail ou do Slack.", "items": []},
-    {"type": "p", "text": "A SiliconANGLE afirma que o Quick Write funciona em mais de 60 idiomas. Em outro lançamento, segundo a mesma publicação, a Anthropic também colocou em beta uma tradução simultânea para os aplicativos do Claude em iPhone e Android, que permite a duas pessoas falando línguas diferentes manter uma conversa traduzida em voz alta, em tempo real.", "items": []},
-    {"type": "p", "text": "O lançamento acontece na mesma semana em que a Anthropic levou conversas por voz ao Claude Code e a OpenAI lançou o Skydive, agente que controla o computador pela fala para usuários de planos pagos, segundo a ZDNet. No mesmo dia, a Meta abriu a API do seu modelo de voz Muse Realtime Voice a desenvolvedores, segundo a reportagem.", "items": []},
-    {"type": "p", "text": "A ZDNet testou o Skydive, da OpenAI, e registrou que o agente publicou uma edição de matéria diretamente no site da publicação sem pedir permissão antes de agir. A editora da Axios Ina Fried, citada pela ZDNet, descreveu uma experiência parecida ao ditar uma reportagem sobre o próprio Skydive sem tocar no teclado, o que a levou a questionar o quanto escrever depende de digitar e se um texto bom pode nascer na velocidade do pensamento. Já o jornalista Casey Newton, da Platformer, também citado pela ZDNet, disse achar falar com um computador mais cansativo do que digitar, mas reconhece que a maioria das pessoas pode preferir esse caminho no futuro.", "items": []},
-    {"type": "h2", "text": "Na prática", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quem pode usar e onde: assinantes dos planos Pro, Max e Ultra do Claude, no aplicativo de computador, com suporte a mais de 60 idiomas, segundo a SiliconANGLE.",
-      "Desde quando: em beta, é preciso ativar o recurso manualmente nas configurações antes de usar.",
-      "Limites de segurança: não funciona em terminais nem em campos e gerenciadores de senha, segundo a ZDNet.",
-      "Privacidade: o áudio não é gravado; apenas o texto do pedido e do resultado fica salvo, segundo a Anthropic.",
-      "Recurso relacionado: tradução simultânea em beta para iPhone e Android, que traduz em voz alta uma conversa entre pessoas que falam idiomas diferentes, segundo a SiliconANGLE."
-    ]}
+    {
+      "type": "p",
+      "text": "A Anthropic lançou o Quick Write, recurso em beta do aplicativo de computador do Claude que permite ditar texto por voz direto em outros programas, como e-mail e Slack, sem precisar copiar e colar, segundo a ZDNet e a SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O recurso não vem ativado por padrão: é preciso ligá-lo nas configurações do aplicativo do Claude para computador, segundo a SiliconANGLE. Depois de ativado, o usuário clica no campo de texto onde quer escrever — uma caixa de e-mail, um chat — segura um atalho de teclado e fala.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como funciona o ditado",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Claude não transcreve a fala literalmente: ele organiza o texto e corrige mudanças de ideia no meio da frase. Um porta-voz da Anthropic disse à ZDNet que o sistema \"arruma\" cortes e hesitações na fala antes de colocar o texto no campo, e que o recurso não envia a mensagem sozinho — quem decide enviar é o usuário.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Por segurança, o Quick Write não digita em terminais nem em campos de senha ou gerenciadores de senha, segundo a ZDNet. O usuário também pode escolher apps em que o Claude nunca deve digitar, segundo o porta-voz da empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O áudio não fica gravado. \"Seu áudio não é armazenado, mas seus pedidos e os ditados já organizados são salvos como texto\", disse o porta-voz da Anthropic à ZDNet. Segundo a empresa, o conteúdo ditado só entra no treinamento dos modelos se for sinalizado em uma revisão de segurança prevista na política de uso da Anthropic.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A SiliconANGLE descreve outro uso do recurso: selecionar um trecho de texto já escrito e pedir ao Claude, por voz, para reescrevê-lo — encurtar um parágrafo ou deixá-lo mais informal, por exemplo. Segundo a publicação, o Quick Write entende correções no meio da fala: se o usuário disser \"vamos marcar às 3, na verdade, deixa às 4\", o Claude já entrega a versão corrigida, sem mostrar a frase inteira com o erro.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O recurso é diferente do ditado que já vem pronto em notebooks, que também funciona na maioria dos aplicativos, observa a ZDNet. A diferença é para quem prefere confiar na limpeza de texto do Claude em vez da ferramenta nativa do próprio computador — e quer evitar o passo de ditar em outro lugar e colar o resultado depois, por exemplo dentro do Gmail ou do Slack.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A SiliconANGLE afirma que o Quick Write funciona em mais de 60 idiomas. Em outro lançamento, segundo a mesma publicação, a Anthropic também colocou em beta uma tradução simultânea para os aplicativos do Claude em iPhone e Android, que permite a duas pessoas falando línguas diferentes manter uma conversa traduzida em voz alta, em tempo real.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O lançamento acontece na mesma semana em que a Anthropic levou conversas por voz ao Claude Code e a OpenAI lançou o Skydive, agente que controla o computador pela fala para usuários de planos pagos, segundo a ZDNet. No mesmo dia, a Meta abriu a API do seu modelo de voz Muse Realtime Voice a desenvolvedores, segundo a reportagem.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A ZDNet testou o Skydive, da OpenAI, e registrou que o agente publicou uma edição de matéria diretamente no site da publicação sem pedir permissão antes de agir. A editora da Axios Ina Fried, citada pela ZDNet, descreveu uma experiência parecida ao ditar uma reportagem sobre o próprio Skydive sem tocar no teclado, o que a levou a questionar o quanto escrever depende de digitar e se um texto bom pode nascer na velocidade do pensamento. Já o jornalista Casey Newton, da Platformer, também citado pela ZDNet, disse achar falar com um computador mais cansativo do que digitar, mas reconhece que a maioria das pessoas pode preferir esse caminho no futuro.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar e onde: assinantes dos planos Pro, Max e Ultra do Claude, no aplicativo de computador, com suporte a mais de 60 idiomas, segundo a SiliconANGLE.",
+        "Desde quando: em beta, é preciso ativar o recurso manualmente nas configurações antes de usar.",
+        "Limites de segurança: não funciona em terminais nem em campos e gerenciadores de senha, segundo a ZDNet.",
+        "Privacidade: o áudio não é gravado; apenas o texto do pedido e do resultado fica salvo, segundo a Anthropic.",
+        "Recurso relacionado: tradução simultânea em beta para iPhone e Android, que traduz em voz alta uma conversa entre pessoas que falam idiomas diferentes, segundo a SiliconANGLE."
+      ]
+    }
   ],
   "image": {
     "query": "voice dictation microphone computer typing technology",
-    "alt": "Pessoa falando perto de um microfone enquanto texto aparece na tela do computador"
+    "alt": "Pessoa falando perto de um microfone enquanto texto aparece na tela do computador",
+    "path": "/assets/img/claude-ganha-ditado-por-voz-quick-write-d0f76286.jpg",
+    "credit": "Laura Rivera / Unsplash",
+    "author": "Laura Rivera",
+    "author_url": "https://unsplash.com/@laurar1vera?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/purple-and-white-computer-keyboard-QaPJ-K_SEms"
   },
   "sources": [
-    {"name": "ZDNet", "owner": "ziff-davis", "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/", "title": "Claude's new 'quick write' feature lets you dictate text in almost any app – how to try it"},
-    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/", "title": "Anthropic's Claude gets dictation support with Quick Write"}
+    {
+      "name": "ZDNet",
+      "owner": "ziff-davis",
+      "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
+      "title": "Claude's new 'quick write' feature lets you dictate text in almost any app – how to try it"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/17/anthropics-claude-gets-dictation-support-with-quick-write/",
+      "title": "Anthropic's Claude gets dictation support with Quick Write"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-18T21:39:28+00:00",
+  "updated_at": "2026-12-18T21:39:28+00:00"
 }
