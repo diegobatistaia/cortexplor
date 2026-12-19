@@ -1,0 +1,109 @@
+{
+  "lang": "es",
+  "slug": "gradium-lanza-modelos-voz-mas-pequenos",
+  "story_id": "77824a2a49e46c6b",
+  "title": "Gradium lanza modelos de voz de 11,5 MB y con menos errores",
+  "dek": "Los tres nuevos modelos Phonon caben en microcontroladores y autos, y cometen menos errores que la versión anterior, más grande, según la empresa.",
+  "meta_description": "Gradium lanza tres modelos de voz más pequeños, con descargas desde 11,5 MB, menos errores que la versión anterior y licencia abierta, según Hugging Face Hub.",
+  "keyword": "modelos de voz Gradium Phonon",
+  "category": "modelos",
+  "tags": [
+    "ia",
+    "gradium",
+    "huggingface",
+    "modelos-abiertos",
+    "voz"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "La empresa de síntesis de voz Gradium publicó los pesos de tres nuevos modelos más pequeños de conversión de texto a voz de su familia Phonon, con descargas desde 11,5 MB, más de cinco veces menor que su versión anterior, según un comunicado en el blog de Hugging Face del 15 de diciembre de 2026.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "En octubre, Gradium ya había lanzado el Phonon original, de 31 millones de parámetros, que funciona sin servidor ni conexión a internet. La empresa afirma que recibió pedidos de una versión aún más pequeña, capaz de caber en microcontroladores, dispositivos vestibles, juguetes, autos, navegadores y teléfonos más antiguos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Un decodificador cuatro veces más pequeño",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Los tres modelos nuevos —bautizados Phonon 4,5M, 6,8M y 13M, según la cantidad de parámetros de su red principal— comparten un decodificador de audio, el componente que convierte la salida del modelo en sonido, de 2,7 millones de parámetros. Según Gradium, eso es casi cuatro veces menor que el decodificador de 10,3 millones de parámetros usado en octubre, y la razón principal detrás del menor tamaño de las nuevas descargas.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La empresa también dice haber reducido y estrechado las capas de la red principal, destilando el conocimiento del modelo más grande de octubre en los tres modelos nuevos, una técnica en la que un modelo más pequeño aprende a imitar a un modelo mayor ya entrenado, en lugar de aprender desde cero. Gradium describe la arquitectura de todos los modelos Phonon como un transformador causal que lee el texto mediante un tokenizador SentencePiece, genera un vector por cada tramo de 80 milisegundos de audio y lo convierte en sonido con una capa de generación conocida como flow matching.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Más pequeño, pero con menos errores, según la empresa",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Pese al menor tamaño, Gradium afirma que el Phonon 13M cometió menos errores que el modelo de octubre en frases con números, fechas, monedas y nombres propios: una tasa de error de palabras del 1,83%, frente al 2,08% de la versión anterior, en una prueba interna de la empresa evaluada por un modelo de IA.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "En una prueba ciega de audición con 152 comparaciones directas entre ambas versiones, los oyentes prefirieron el Phonon 13M frente al modelo de octubre en 89 de ellas, según Gradium. La prueba completa, realizada en diciembre de 2026, comparó los tres modelos nuevos, el Phonon 31M de octubre y otros dos modelos abiertos de voz, con 2.851 votos en total. La empresa también ubicó a los modelos nuevos entre los diez primeros del Open TTS Leaderboard, una clasificación que mantiene Hugging Face, y destacó su desempeño en clonación de voz pese al tamaño reducido.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Voces personalizadas y alianza con FORVIA",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Gradium también ofrece Gradium Studio, una herramienta que permite diseñar una voz a partir de una descripción de texto o clonar una a partir de una grabación corta, para luego descargarla y usarla con Phonon. Según la empresa, ningún otro modelo de este tamaño ofrece ese nivel de personalización de voz.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La fabricante francesa de autopartes FORVIA es socia de Gradium en el ajuste de Phonon para uso automotriz, incluidos asistentes de cabina, indicaciones de navegación y voces de marca, según la empresa. Gradium afirma que la voz funciona enteramente dentro del vehículo, lo que la mantiene operativa en túneles, estacionamientos subterráneos o carreteras sin señal, sin enviar el audio de las conversaciones de la cabina fuera del auto.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Además de la alianza automotriz, Gradium dice construir modelos a medida para otras empresas, con voces propias diseñadas a partir de una descripción o clonadas con el consentimiento de quien habla, ajustadas al vocabulario de cada cliente, en los idiomas que la empresa necesite y con un tamaño acorde al hardware de destino, desde un microcontrolador hasta la computadora de a bordo de un auto.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Licencia: los tres modelos se publican bajo la licencia CC BY-NC 4.0, de uso libre para investigación y fines no comerciales, según Gradium.",
+        "Dónde descargarlo: pesos publicados en el Hugging Face Hub, instalables en una sola línea de comando con la herramienta uv.",
+        "Integración: repositorio en GitHub (gradium-ai/xn-ptts), con soporte para Python, navegador, Swift, Android y C, según la empresa.",
+        "Tamaño: descargas desde 11,5 MB, más de cinco veces menor que el modelo de 31 millones de parámetros lanzado en octubre.",
+        "Desde cuándo: comunicado publicado el 15 de diciembre de 2026 en el blog de Hugging Face."
+      ]
+    }
+  ],
+  "image": {
+    "query": "sound wave audio microchip technology abstract",
+    "alt": "Ilustración de una onda sonora digital que representa la síntesis de voz por inteligencia artificial"
+  },
+  "sources": [
+    {
+      "name": "Hugging Face",
+      "owner": "huggingface",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
