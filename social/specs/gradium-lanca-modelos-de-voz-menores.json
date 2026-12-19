@@ -1,0 +1,101 @@
+{
+  "slug": "gradium-lanca-modelos-de-voz-menores",
+  "lang": "pt",
+  "date": "19 dez 2026",
+  "no": 246,
+  "category": "Modelos",
+  "kicker": "Gradium",
+  "headline": "Gradium lança modelos de voz que cabem em microcontroladores",
+  "headline_hl": "cabem em microcontroladores",
+  "dek": "Três modelos Phonon menores e com menos erros.",
+  "image": {
+    "path": "assets/img/gradium-lanca-modelos-de-voz-menores-a30d4fcf.jpg",
+    "credit": "jonakoh _ / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Voz em<br>miniatura",
+  "sources": [
+    "Hugging Face"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "Três modelos Phonon menores",
+    "body": [
+      "A Gradium publicou os pesos de três modelos menores de texto em fala, da família Phonon (Hugging Face).",
+      "A empresa diz que o menor é mais de cinco vezes menor que a versão anterior."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "Como ficou tão pequeno",
+    "body": "Segundo a empresa, a redução vem de dois ajustes na arquitetura.",
+    "points": [
+      {
+        "h": "Decodificador",
+        "t": "O componente que gera o som ficou quase quatro vezes menor."
+      },
+      {
+        "h": "Destilação",
+        "t": "Modelos enxutos aprendem a imitar o maior, lançado em outubro."
+      },
+      {
+        "h": "Rede",
+        "t": "As camadas da rede principal foram reduzidas e estreitadas."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Menor e com menos erros",
+    "body": [
+      "Segundo a Gradium, o modelo maior da nova leva errou menos que o de outubro em números, datas e nomes (Hugging Face).",
+      "Em teste cego de audição, ouvintes preferiram a versão nova."
+    ],
+    "stat": {
+      "big": "11,5 MB",
+      "cap": "o menor modelo, diz a empresa (Hugging Face)"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "Para onde vai",
+    "items": [
+      {
+        "h": "Carros",
+        "t": "A FORVIA ajusta o modelo para assistentes dentro do veículo."
+      },
+      {
+        "h": "Offline",
+        "t": "A empresa diz que a voz roda sem enviar áudio para fora."
+      },
+      {
+        "h": "Sob medida",
+        "t": "A Gradium também cria vozes próprias para outras empresas."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A Gradium lançou modelos de voz que cabem em microcontroladores.",
+    "body": [
+      "A Gradium, empresa de síntese de voz, publicou três novos modelos da família Phonon, com download a partir de pouco mais de dez megabytes. A empresa diz que o menor é mais de cinco vezes menor que a versão de outubro (Hugging Face).",
+      "Pelo comunicado, a economia vem de um decodificador de áudio quase quatro vezes menor e da destilação, técnica em que um modelo pequeno aprende com um maior. Em testes internos, o maior da leva errou menos que o antecessor.",
+      "A fabricante FORVIA é parceira para usar o Phonon em carros, onde a voz roda sem conexão e sem mandar áudio da cabine para fora. Os dados citados são todos da própria empresa."
+    ],
+    "cta_variant": "B",
+    "cta": "Salve para consultar depois e envie a quem acompanha IA.",
+    "hashtags": [
+      "#cortexplor",
+      "#gradium",
+      "#vozcomia",
+      "#inteligenciaartificial"
+    ]
+  },
+  "alt": [
+    "Slide 1: manchete sobre modelos de voz da Gradium",
+    "Slide 2: três modelos Phonon menores publicados",
+    "Slide 3: decodificador menor e destilação",
+    "Slide 4: tamanho do menor modelo e menos erros",
+    "Slide 5: carros, uso offline e vozes sob medida",
+    "Slide 6: convite para salvar e compartilhar"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "gradium-releases-smaller-voice-models",
+  "lang": "en",
+  "date": "19 Dec 2026",
+  "no": 242,
+  "category": "Models",
+  "kicker": "Gradium",
+  "headline": "Gradium releases voice models that fit microcontrollers",
+  "headline_hl": "fit microcontrollers",
+  "dek": "Three smaller Phonon models with fewer errors.",
+  "image": {
+    "path": "assets/img/gradium-releases-smaller-voice-models-a30d4fcf.jpg",
+    "credit": "jonakoh _ / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Voice in<br>miniature",
+  "sources": [
+    "Hugging Face"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "Three smaller Phonon models",
+    "body": [
+      "Gradium released the weights of three smaller text-to-speech models in its Phonon family (Hugging Face).",
+      "The company says the smallest is over five times smaller than the previous release."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it got so small",
+    "body": "According to the company, the cut comes from two changes to the architecture.",
+    "points": [
+      {
+        "h": "Codec",
+        "t": "The component that produces sound became almost four times smaller."
+      },
+      {
+        "h": "Distillation",
+        "t": "Lean models learn to imitate the larger October release."
+      },
+      {
+        "h": "Network",
+        "t": "The main network's layers were reduced and narrowed."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "Smaller, with fewer errors",
+    "body": [
+      "Gradium says the largest of the new models erred less than the October one on numbers, dates and names (Hugging Face).",
+      "In a blind listening test, listeners preferred the new version."
+    ],
+    "stat": {
+      "big": "11.5 MB",
+      "cap": "smallest model, the company says (Hugging Face)"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "Where it goes next",
+    "items": [
+      {
+        "h": "Cars",
+        "t": "FORVIA is tuning the model for in-vehicle assistants."
+      },
+      {
+        "h": "Offline",
+        "t": "The company says the voice runs without sending audio out."
+      },
+      {
+        "h": "Custom",
+        "t": "Gradium also builds tailored voices for other companies."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Gradium released voice models that fit microcontrollers.",
+    "body": [
+      "Gradium, a voice-synthesis company, published three new models in its Phonon family, with downloads starting just above ten megabytes. The company says the smallest is over five times smaller than the October version (Hugging Face).",
+      "Per the announcement, the saving comes from an audio codec almost four times smaller and from distillation, a technique where a small model learns from a larger one. In internal tests, the largest of the batch erred less than its predecessor.",
+      "Auto-parts maker FORVIA is a partner for bringing Phonon to cars, where the voice runs offline and sends no cabin audio outside. All figures cited come from the company itself."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#gradium",
+      "#voiceai",
+      "#artificialintelligence"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about Gradium voice models",
+    "Slide 2: three smaller Phonon models released",
+    "Slide 3: smaller codec and distillation",
+    "Slide 4: size of the smallest model and fewer errors",
+    "Slide 5: cars, offline use and custom voices",
+    "Slide 6: invitation to save and share"
+  ]
+}
