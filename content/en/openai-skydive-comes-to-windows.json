@@ -7,33 +7,101 @@
   "meta_description": "OpenAI brings Skydive, its voice-controlled computer tool, to Windows and opens a free trial for cheaper plans until January 2, per The Verge and Computer Hoy.",
   "keyword": "OpenAI Skydive Windows",
   "category": "aplicacoes",
-  "tags": ["ai", "openai", "skydive", "chatgpt", "windows"],
+  "tags": [
+    "ai",
+    "openai",
+    "skydive",
+    "chatgpt",
+    "windows"
+  ],
   "body": [
-    {"type": "p", "text": "OpenAI brought Skydive, its voice-controlled computer tool, to Windows, according to The Verge and Computer Hoy. The rollout comes just days after the feature's debut on macOS, expanding the tool to a second desktop operating system.", "items": []},
-    {"type": "p", "text": "Until January 2, subscribers on the ChatGPT Plus plan, at $20 a month, and on Business Standard can try Skydive for free, one hour a week, according to The Verge. Before this temporary opening, the tool was limited to the $100-a-month Pro plan and to Business Premium. Cortexplor <a href=\"https://cortexplor.com/en/openai-skydive-voice-controlled-computer-use/\">covered</a> Skydive's macOS launch on December 14.", "items": []},
-    {"type": "p", "text": "In Spain and the rest of the European Economic Area, as well as the UK and Switzerland, Plus and Pro subscribers still cannot use the tool, according to Computer Hoy. In those countries, only Business Premium customers have access, anywhere in the world, the outlet reports. Cortexplor had already <a href=\"https://cortexplor.com/en/openai-skydive-excludes-europe-launch/\">reported</a> that Spain was left out of Skydive's initial rollout, with no announced date for its arrival.", "items": []},
-    {"type": "p", "text": "Skydive lets users control a computer through natural-language voice commands, without relying on a mouse or keyboard. Its edge over earlier computer-use tools lies in how the AI reads the screen, according to Computer Hoy: instead of relying on repeated screenshots, Skydive uses a continuous video stream, which lets the model track changes in real time, even while it is carrying out its own actions. OpenAI says this system makes execution faster — more than ten times faster than previous systems, per the same outlet.", "items": []},
-    {"type": "p", "text": "When a user needs help inside an unfamiliar app, Skydive can overlay visual cues directly on the screen to guide the next steps, according to Computer Hoy. That makes the tool useful both for automating tasks and for getting visual guidance while a person operates the computer on their own, the outlet reports. To work, Skydive asks for permission to record audio and capture what is on screen; OpenAI says it does not store those images or the captured audio, per The Verge.", "items": []},
-    {"type": "p", "text": "To try the feature on Windows, users need to update the ChatGPT desktop app to its latest version and select the Skydive icon, which appears at the bottom of the sidebar, according to Computer Hoy.", "items": []},
-    {"type": "p", "text": "The Verge's Allison Johnson tested Skydive this week and described it as \"quick and almost eerie how good it is,\" according to the outlet.", "items": []},
-    {"type": "p", "text": "The expansion lands as rival labs push into the same space. Google made its own computer-use feature, inside Gemini, free for Mac users this month, Cortexplor <a href=\"https://cortexplor.com/en/gemini-computer-use-free-mac/\">reported</a>. Both companies are racing to turn voice and natural-language commands into an everyday way of operating a computer, instead of clicking through menus by hand.", "items": []},
-    {"type": "h2", "text": "In practice", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Who can use it and where: Business Premium subscribers, in any country; Plus and Business Standard subscribers can try it for free, one hour a week, until January 2, according to The Verge; in Spain, the rest of the EU, the UK and Switzerland, Plus and Pro plans still lack access, per Computer Hoy.",
-      "Since when: Skydive reached Windows this week, after launching on macOS on December 14, as Cortexplor reported.",
-      "How much it costs: the Plus plan costs $20 a month and Pro costs $100 a month, according to The Verge.",
-      "What changes: previously limited to macOS, Skydive now also runs in the ChatGPT desktop app for Windows.",
-      "Who is affected: Windows users gain access to the tool; European Plus and Pro subscribers remain excluded regardless of platform."
-    ]},
-    {"type": "p", "text": "OpenAI has not given a timeline for lifting the restriction in Spain, the rest of the EU, the UK or Switzerland, even as it expands Skydive to a new platform and to cheaper US plans this same week.", "items": []}
+    {
+      "type": "p",
+      "text": "OpenAI brought Skydive, its voice-controlled computer tool, to Windows, according to The Verge and Computer Hoy. The rollout comes just days after the feature's debut on macOS, expanding the tool to a second desktop operating system.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Until January 2, subscribers on the ChatGPT Plus plan, at $20 a month, and on Business Standard can try Skydive for free, one hour a week, according to The Verge. Before this temporary opening, the tool was limited to the $100-a-month Pro plan and to Business Premium. Cortexplor <a href=\"https://cortexplor.com/en/openai-skydive-voice-controlled-computer-use/\">covered</a> Skydive's macOS launch on December 14.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "In Spain and the rest of the European Economic Area, as well as the UK and Switzerland, Plus and Pro subscribers still cannot use the tool, according to Computer Hoy. In those countries, only Business Premium customers have access, anywhere in the world, the outlet reports. Cortexplor had already <a href=\"https://cortexplor.com/en/openai-skydive-excludes-europe-launch/\">reported</a> that Spain was left out of Skydive's initial rollout, with no announced date for its arrival.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Skydive lets users control a computer through natural-language voice commands, without relying on a mouse or keyboard. Its edge over earlier computer-use tools lies in how the AI reads the screen, according to Computer Hoy: instead of relying on repeated screenshots, Skydive uses a continuous video stream, which lets the model track changes in real time, even while it is carrying out its own actions. OpenAI says this system makes execution faster — more than ten times faster than previous systems, per the same outlet.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "When a user needs help inside an unfamiliar app, Skydive can overlay visual cues directly on the screen to guide the next steps, according to Computer Hoy. That makes the tool useful both for automating tasks and for getting visual guidance while a person operates the computer on their own, the outlet reports. To work, Skydive asks for permission to record audio and capture what is on screen; OpenAI says it does not store those images or the captured audio, per The Verge.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "To try the feature on Windows, users need to update the ChatGPT desktop app to its latest version and select the Skydive icon, which appears at the bottom of the sidebar, according to Computer Hoy.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The Verge's Allison Johnson tested Skydive this week and described it as \"quick and almost eerie how good it is,\" according to the outlet.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The expansion lands as rival labs push into the same space. Google made its own computer-use feature, inside Gemini, free for Mac users this month, Cortexplor <a href=\"https://cortexplor.com/en/gemini-computer-use-free-mac/\">reported</a>. Both companies are racing to turn voice and natural-language commands into an everyday way of operating a computer, instead of clicking through menus by hand.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it and where: Business Premium subscribers, in any country; Plus and Business Standard subscribers can try it for free, one hour a week, until January 2, according to The Verge; in Spain, the rest of the EU, the UK and Switzerland, Plus and Pro plans still lack access, per Computer Hoy.",
+        "Since when: Skydive reached Windows this week, after launching on macOS on December 14, as Cortexplor reported.",
+        "How much it costs: the Plus plan costs $20 a month and Pro costs $100 a month, according to The Verge.",
+        "What changes: previously limited to macOS, Skydive now also runs in the ChatGPT desktop app for Windows.",
+        "Who is affected: Windows users gain access to the tool; European Plus and Pro subscribers remain excluded regardless of platform."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "OpenAI has not given a timeline for lifting the restriction in Spain, the rest of the EU, the UK or Switzerland, even as it expands Skydive to a new platform and to cheaper US plans this same week.",
+      "items": []
+    }
   ],
   "image": {
     "query": "hand using laptop keyboard voice command windows",
-    "alt": "Person using a voice command on a Windows laptop"
+    "alt": "Person using a voice command on a Windows laptop",
+    "path": "/assets/img/openai-skydive-comes-to-windows-9fef7f90.jpg",
+    "credit": "Luke Lung / Unsplash",
+    "author": "Luke Lung",
+    "author_url": "https://unsplash.com/@lukelung1991?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/person-using-black-and-gray-laptop-computer-bRRAbp7SoD8"
   },
   "sources": [
-    {"name": "The Verge AI", "owner": "vox-media", "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control", "title": "ChatGPT's Skydive voice control is now on Windows"},
-    {"name": "Computer Hoy", "owner": "henneo", "url": "https://computerhoy.20minutos.es/tecnologia/openai-lleva-skydive-chatgpt-windows-tras-su-estreno-mac_7075674_0.html", "title": "OpenAI lleva Skydive a ChatGPT en Windows tras su estreno en Mac"}
+    {
+      "name": "The Verge AI",
+      "owner": "vox-media",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "title": "ChatGPT's Skydive voice control is now on Windows"
+    },
+    {
+      "name": "Computer Hoy",
+      "owner": "henneo",
+      "url": "https://computerhoy.20minutos.es/tecnologia/openai-lleva-skydive-chatgpt-windows-tras-su-estreno-mac_7075674_0.html",
+      "title": "OpenAI lleva Skydive a ChatGPT en Windows tras su estreno en Mac"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-19T15:40:23+00:00",
+  "updated_at": "2026-12-19T15:40:23+00:00"
 }
