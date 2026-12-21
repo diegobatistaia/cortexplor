@@ -7,29 +7,100 @@
   "meta_description": "A Amazon liberou o agente de IA Instinct para recomendar produtos do seu catálogo nos Estados Unidos, após bloquear concorrentes como o Muse, da Meta.",
   "keyword": "Instinct Amazon",
   "category": "aplicacoes",
-  "tags": ["ia", "amazon", "instinct", "compras", "agentes"],
+  "tags": [
+    "ia",
+    "amazon",
+    "instinct",
+    "compras",
+    "agentes"
+  ],
   "body": [
-    {"type": "p", "text": "A Amazon fechou uma parceria com o Instinct que permite ao agente de inteligência artificial incluir produtos do catálogo da varejista em suas recomendações de compra, segundo o The Verge e o SiliconANGLE. É o primeiro acordo do tipo que a Amazon aprova com um assistente de IA de terceiros.", "items": []},
-    {"type": "p", "text": "A liberação chega depois que a Amazon bloqueou outros agentes de compra de acessar seu site, caso do Muse, da Meta, segundo as duas fontes. A empresa já havia justificado a restrição alegando que agentes externos agiam como raspadores de dados sem garantias de segurança, de acordo com o SiliconANGLE.", "items": []},
-    {"type": "p", "text": "O Instinct não finaliza a compra sozinho. Ao pedir uma recomendação, o usuário recebe sugestões que podem incluir itens da Amazon, mas precisa concluir o pagamento no aplicativo ou site da varejista, segundo o The Verge. É essa divisão de tarefas que, segundo a reportagem, ajudou o Instinct a contornar as objeções de privacidade e segurança que haviam travado outros agentes.", "items": []},
-    {"type": "p", "text": "\"Pessoas confiam no Instinct com alguns dos aspectos mais pessoais de suas vidas porque sabem que ele trabalha para elas. O mesmo princípio vale para compras. Nosso trabalho não é vender mais coisas para as pessoas — é ajudá-las a encontrar as coisas certas\", disse o fundador do Instinct, Noah Shinn, em comunicado citado pelas duas fontes.", "items": []},
-    {"type": "p", "text": "O Instinct lançou seu próprio aplicativo neste mês e é descrito pelo The Verge como um nome relativamente pequeno no mercado crescente de assistentes de IA personalizados. É nesse mercado disputado que a aprovação da Amazon se torna relevante: segundo o SiliconANGLE, outros agentes do tipo, como o Dots, da OpenAI, e o Duet, da Anthropic, também competem por espaço nas compras do dia a dia, ao lado do Muse, da Meta, que segue bloqueado pela varejista.", "items": []},
-    {"type": "h2", "text": "Como funciona", "items": []},
-    {"type": "p", "text": "Segundo o SiliconANGLE, o Instinct funciona por mensagens de iMessage e RCS: o usuário descreve em linguagem natural o que procura, por texto ou voz, e o agente pode incluir produtos da Amazon entre as sugestões, sem exigir login ou vínculo prévio de conta. Quando o usuário decide comprar, a conversa é direcionada para o aplicativo ou site da Amazon, onde o pagamento é processado pela própria varejista, via Alexa for Shopping.", "items": []},
-    {"type": "p", "text": "A reportagem cita como exemplo alguém que está se preparando para uma viagem ou procurando ideias de presente: a pessoa descreve o que precisa ao Instinct, falando ou digitando, e o agente usa o que já sabe sobre ela para sugerir produtos, sem revelar dados adicionais a terceiros, segundo o SiliconANGLE. A varejista, por sua vez, combina o próprio protocolo de contexto para compras, o Shopping Model Context Protocol, usado também pela Alexa for Shopping, para decidir quais itens mostrar.", "items": []},
-    {"type": "p", "text": "A reportagem do SiliconANGLE também lembra que a disputa da Amazon com agentes de compra não é nova: a varejista notificou a Perplexity extrajudicialmente em novembro de 2025 por permitir que o navegador com IA da empresa, o Comet, comprasse em seu site, e o caso virou processo judicial ainda em andamento. Um tribunal de apelação dos Estados Unidos decidiu em março que os agentes da Perplexity podiam continuar operando no site, mesmo com o litígio seguindo aberto.", "items": []},
-    {"type": "h2", "text": "Na prática", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quem pode usar: usuários do Instinct nos Estados Unidos, via iMessage ou RCS, segundo o SiliconANGLE.",
-      "Desde quando: a parceria foi anunciada nesta semana e já está em vigor, sem data de expansão para outros países.",
-      "Quanto custa: não há cobrança adicional informada pelas fontes; o Instinct não exige vínculo de conta nem configuração prévia.",
-      "O que muda: a Amazon passa a aprovar um agente de terceiros depois de ter bloqueado concorrentes como o Muse, da Meta, mantendo o controle sobre o checkout, que continua no app ou site da própria Amazon."
-    ]}
+    {
+      "type": "p",
+      "text": "A Amazon fechou uma parceria com o Instinct que permite ao agente de inteligência artificial incluir produtos do catálogo da varejista em suas recomendações de compra, segundo o The Verge e o SiliconANGLE. É o primeiro acordo do tipo que a Amazon aprova com um assistente de IA de terceiros.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A liberação chega depois que a Amazon bloqueou outros agentes de compra de acessar seu site, caso do Muse, da Meta, segundo as duas fontes. A empresa já havia justificado a restrição alegando que agentes externos agiam como raspadores de dados sem garantias de segurança, de acordo com o SiliconANGLE.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Instinct não finaliza a compra sozinho. Ao pedir uma recomendação, o usuário recebe sugestões que podem incluir itens da Amazon, mas precisa concluir o pagamento no aplicativo ou site da varejista, segundo o The Verge. É essa divisão de tarefas que, segundo a reportagem, ajudou o Instinct a contornar as objeções de privacidade e segurança que haviam travado outros agentes.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "\"Pessoas confiam no Instinct com alguns dos aspectos mais pessoais de suas vidas porque sabem que ele trabalha para elas. O mesmo princípio vale para compras. Nosso trabalho não é vender mais coisas para as pessoas — é ajudá-las a encontrar as coisas certas\", disse o fundador do Instinct, Noah Shinn, em comunicado citado pelas duas fontes.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Instinct lançou seu próprio aplicativo neste mês e é descrito pelo The Verge como um nome relativamente pequeno no mercado crescente de assistentes de IA personalizados. É nesse mercado disputado que a aprovação da Amazon se torna relevante: segundo o SiliconANGLE, outros agentes do tipo, como o Dots, da OpenAI, e o Duet, da Anthropic, também competem por espaço nas compras do dia a dia, ao lado do Muse, da Meta, que segue bloqueado pela varejista.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como funciona",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo o SiliconANGLE, o Instinct funciona por mensagens de iMessage e RCS: o usuário descreve em linguagem natural o que procura, por texto ou voz, e o agente pode incluir produtos da Amazon entre as sugestões, sem exigir login ou vínculo prévio de conta. Quando o usuário decide comprar, a conversa é direcionada para o aplicativo ou site da Amazon, onde o pagamento é processado pela própria varejista, via Alexa for Shopping.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A reportagem cita como exemplo alguém que está se preparando para uma viagem ou procurando ideias de presente: a pessoa descreve o que precisa ao Instinct, falando ou digitando, e o agente usa o que já sabe sobre ela para sugerir produtos, sem revelar dados adicionais a terceiros, segundo o SiliconANGLE. A varejista, por sua vez, combina o próprio protocolo de contexto para compras, o Shopping Model Context Protocol, usado também pela Alexa for Shopping, para decidir quais itens mostrar.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A reportagem do SiliconANGLE também lembra que a disputa da Amazon com agentes de compra não é nova: a varejista notificou a Perplexity extrajudicialmente em novembro de 2025 por permitir que o navegador com IA da empresa, o Comet, comprasse em seu site, e o caso virou processo judicial ainda em andamento. Um tribunal de apelação dos Estados Unidos decidiu em março que os agentes da Perplexity podiam continuar operando no site, mesmo com o litígio seguindo aberto.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar: usuários do Instinct nos Estados Unidos, via iMessage ou RCS, segundo o SiliconANGLE.",
+        "Desde quando: a parceria foi anunciada nesta semana e já está em vigor, sem data de expansão para outros países.",
+        "Quanto custa: não há cobrança adicional informada pelas fontes; o Instinct não exige vínculo de conta nem configuração prévia.",
+        "O que muda: a Amazon passa a aprovar um agente de terceiros depois de ter bloqueado concorrentes como o Muse, da Meta, mantendo o controle sobre o checkout, que continua no app ou site da própria Amazon."
+      ]
+    }
   ],
-  "image": {"query": "AI shopping assistant smartphone online retail", "alt": "Pessoa usando assistente de compras por inteligência artificial no celular"},
+  "image": {
+    "query": "AI shopping assistant smartphone online retail",
+    "alt": "Pessoa usando assistente de compras por inteligência artificial no celular",
+    "path": "/assets/img/instinct-se-une-a-amazon-recomendar-prod-07cec4fd.jpg",
+    "credit": "Creatvise / Unsplash",
+    "author": "Creatvise",
+    "author_url": "https://unsplash.com/@creatvise?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-whimsical-purple-and-pink-cleaning-set-with-cartoonish-objects-xBFgt5IuHyE"
+  },
   "sources": [
-    {"name": "The Verge AI", "owner": "vox-media", "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration", "title": "Instinct is the first AI agent given access to Amazon listings"},
-    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/21/amazon-and-ai-agent-provider-instinct-partner-to-simplify-online-shopping/", "title": "Amazon and AI agent provider Instinct partner to simplify online shopping"}
+    {
+      "name": "The Verge AI",
+      "owner": "vox-media",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "title": "Instinct is the first AI agent given access to Amazon listings"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/21/amazon-and-ai-agent-provider-instinct-partner-to-simplify-online-shopping/",
+      "title": "Amazon and AI agent provider Instinct partner to simplify online shopping"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-21T21:41:56+00:00",
+  "updated_at": "2026-12-21T21:41:56+00:00"
 }
