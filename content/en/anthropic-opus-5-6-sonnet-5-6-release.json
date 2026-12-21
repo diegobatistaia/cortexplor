@@ -1,0 +1,37 @@
+{
+  "lang": "en",
+  "slug": "anthropic-opus-5-6-sonnet-5-6-release",
+  "story_id": "3dbbcca251feed1a",
+  "title": "Anthropic releases Opus 5.6 and Sonnet 5.6 with tighter safeguards",
+  "dek": "The new Claude models post higher scores on coding and legal work, keep the same price as their predecessors, and will flag cybersecurity, biology and cryptography requests, according to TechCrunch and ZDNet.",
+  "meta_description": "Anthropic launched Opus 5.6 and Sonnet 5.6 with stricter flags on cybersecurity and biology requests, keeping the same price as the prior models, per ZDNet.",
+  "keyword": "Opus 5.6 Sonnet 5.6",
+  "category": "modelos",
+  "tags": ["ai", "anthropic", "claude", "opus", "sonnet"],
+  "body": [
+    {"type": "p", "text": "Anthropic updated Sonnet and Opus to version 5.6 on Monday, roughly three months after releasing the 5.5 generation in September, according to TechCrunch and ZDNet. Both outlets confirm the new models scored significantly higher on coding and legal-work benchmarks than their predecessors.", "items": []},
+    {"type": "p", "text": "Pricing stays the same as the previous generation, both reports confirm. ZDNet puts the numbers at $4 per million input tokens for Opus 5.6 and $2 for Sonnet 5.6 — the same rates charged for Opus 5.5 and Sonnet 5.5.", "items": []},
+    {"type": "h2", "text": "More requests will get flagged", "items": []},
+    {"type": "p", "text": "Both outlets confirm the update comes with tightened safeguards for requests tied to cybersecurity, biology, cryptography research and LLM pretraining. According to ZDNet, Anthropic told the outlet the models will flag \"most cybersecurity work, like malware analysis, red teaming, reverse engineering, and penetration testing,\" and that some legitimate requests may get blocked by mistake at first. \"We're starting out cautious, so some harmless requests may be blocked,\" the company told ZDNet, adding it will narrow the safeguards as false positives drop, the same way it previously did with its Fable 5 model.", "items": []},
+    {"type": "p", "text": "ZDNet ties the timing of the tighter cybersecurity flags partly to growing concern about what more capable models could do to cryptography, pointing to recent warnings from the US National Security Agency about the field. Both models may also respond to a flagged request by quietly downgrading the user to an earlier, less capable model instead of refusing outright, according to the outlet.", "items": []},
+    {"type": "p", "text": "ZDNet also reports that Opus 5.6 specifically flags LLM pretraining requests, and that security teams and life-science researchers can apply for exceptions through the company's verification programs. The pretraining restriction has drawn criticism from some academics, who argue it could let Anthropic monopolize that line of research and limit independent safety work, per the outlet.", "items": []},
+    {"type": "p", "text": "ZDNet draws a distinction between these new safeguards and a separate announcement Anthropic made on November 30: a delay of at least six weeks to the pretraining of the company's next major model, pushed from November to January, which CEO Dario Amodei tied to the need to improve security around the model's weights and the quality of its alignment work. According to the outlet, that delay is a separate decision and does not apply to Opus 5.6 or Sonnet 5.6, which both shipped on schedule.", "items": []},
+    {"type": "h2", "text": "A feature only TechCrunch reports", "items": []},
+    {"type": "p", "text": "Only TechCrunch describes a new feature called \"3D Build,\" an artifact type similar to the existing ones for spreadsheets or slide decks, that lets Claude generate an editable 3D model that can be shared or exported to standalone CAD software. The outlet reports that game engine developer Unity Technologies tested a pre-release version of Opus 5.6 to build a real-time model of its Montreal office.", "items": []},
+    {"type": "p", "text": "TechCrunch cites a sample prompt Anthropic shared to illustrate the feature: \"Use 3D Builds to make a winged unicorn that walks and flaps its wings when I push it. Show off the gears, skip the motors, and make sure I can print it on a home 3D printer.\" The outlet calls the feature a potentially alarming development for CAD software companies like Autodesk, though it notes it remains to be seen how Claude's new tool will stack up against specialized software in practice.", "items": []},
+    {"type": "h2", "text": "In practice", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Who can use it: subscribers on Pro, Max, Ultra, Team and seat-based Enterprise plans, per ZDNet, plus API access at the listed price.",
+      "Since when: both models went live on Monday, December 21, according to both outlets.",
+      "What it costs: Opus 5.6 at $4 and Sonnet 5.6 at $2 per million input tokens, the same price as their predecessors, per ZDNet.",
+      "What changes: better scores on coding and legal work, per TechCrunch and ZDNet, and more cybersecurity, biology and cryptography requests now get flagged or blocked, per ZDNet.",
+      "Holiday bonus: ZDNet reports Anthropic is giving paid plans up to double the usage limit until January 3, plus one free limit reset available to every user through December 24."
+    ]}
+  ],
+  "image": {"query": "AI language model chip code interface", "alt": "Screen showing an AI language model interface with code"},
+  "sources": [
+    {"name": "TechCrunch AI", "owner": "techcrunch", "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/", "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills"},
+    {"name": "ZDNet AI", "owner": "ziff-davis", "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/", "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions"}
+  ],
+  "status": "draft"
+}
