@@ -7,35 +7,115 @@
   "meta_description": "A Meta lança o Muse Network, recurso que conecta o assistente de IA de um usuário aos de pessoas de confiança para organizar tarefas e compromissos juntos.",
   "keyword": "muse network meta",
   "category": "aplicacoes",
-  "tags": ["ia", "meta", "muse", "agentes", "whatsapp"],
+  "tags": [
+    "ia",
+    "meta",
+    "muse",
+    "agentes",
+    "whatsapp"
+  ],
   "body": [
-    {"type": "p", "text": "A Meta anunciou na segunda-feira (21) o Muse Network, recurso que permite conectar o Muse, seu agente pessoal de IA, aos Muses de outras pessoas de confiança do usuário, como parceiro, familiares, amigos e colegas de trabalho, segundo comunicado da própria empresa e a TechCrunch.", "items": []},
-    {"type": "p", "text": "Cada pessoa mantém seu próprio Muse, com preferências e contexto próprios. Conectados, os assistentes passam a trabalhar em conjunto em segundo plano para comparar agendas, repassar informações e responder perguntas, mantendo todos atualizados sobre um mesmo plano, de acordo com a Meta.", "items": []},
-    {"type": "p", "text": "A empresa cita como exemplo de uso a combinação de horários para buscar alguém ou ajustar planos de viagem entre os Muses das pessoas envolvidas, liberando os usuários dessa parte da coordenação.", "items": []},
-    {"type": "h2", "text": "Espaços compartilhados", "items": []},
-    {"type": "p", "text": "A atualização também torna compartilháveis os chamados \"spaces\", ferramentas e painéis personalizados que o usuário cria dentro do Muse descrevendo o que precisa em linguagem natural. A Meta já havia lançado o recurso antes; agora dá para convidar outras pessoas a colaborar neles.", "items": []},
-    {"type": "p", "text": "Entre os exemplos citados pela empresa estão listas de compras, planejadores de viagem e painéis de acompanhamento de casamentos ou shows. A TechCrunch acrescenta que também entram listas de desejos e quadros de inspiração visual. Os spaces podem ser privados ou públicos, e o usuário decide com quem compartilhar cada um.", "items": []},
-    {"type": "p", "text": "Segundo a Meta, verificações internas do sistema ajudam a confirmar que a conexão entre dois Muses é segura antes de liberar a troca de informações entre eles, etapa que a empresa descreve como parte do mesmo conjunto de proteções usado no restante do Muse.", "items": []},
-    {"type": "h2", "text": "Como funciona a conversa entre os Muses", "items": []},
-    {"type": "p", "text": "Segundo a Meta, a comunicação entre os Muses acontece por um canal criptografado, e o usuário pode acompanhar a conversa em tempo real em uma página de conexão, orientando ou revisando as trocas feitas em seu nome.", "items": []},
-    {"type": "p", "text": "A empresa afirma que o usuário escolhe com quem se conectar e o que cada Muse pode compartilhar; dentro desses limites, o assistente decide quais detalhes repassar em cada conversa, já que um planejamento com o parceiro pede informações diferentes de um projeto com um colega. Por padrão, o Muse confirma com o usuário antes de compartilhar qualquer detalhe além do que foi liberado para aquela conexão, e o usuário pode pedir para o assistente contar mais ou menos a cada pessoa, sempre que quiser, segundo a empresa.", "items": []},
-    {"type": "p", "text": "A TechCrunch descreve o lançamento como um passo da Meta rumo a uma rede voltada à coordenação entre agentes de IA, e não ao entretenimento ou à socialização como em Facebook e Instagram: a ideia é que os Muses conversem entre si para resolver tarefas, não para gerar interação social. A publicação nota que o recurso aponta para um modelo de rede em que boa parte do contato entre pessoas passa a ser mediado por assistentes de IA, em vez de ocorrer diretamente entre usuários.", "items": []},
-    {"type": "h2", "text": "Na prática", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quem pode usar e onde: usuários que já têm o Muse acessam o recurso pela aba \"Network\", no menu lateral do aplicativo, ou pedindo ao próprio Muse para enviar um convite, segundo a Meta.",
-      "Desde quando: a partir do anúncio desta segunda-feira (21), de acordo com a empresa.",
-      "Onde mais vai funcionar: a Meta afirma que o Muse Network também vai ficar disponível direto no WhatsApp.",
-      "O que muda em relação a antes: o Muse passa a trocar informações com os Muses de outras pessoas; antes, cada assistente operava isolado, só a serviço do próprio usuário."
-    ]},
-    {"type": "p", "text": "O Brasil segue de fora da lista de países com acesso ao Muse: a Meta lançou o assistente nos Estados Unidos em setembro, como o <a href=\"https://cortexplor.com/pt/meta-lanca-muse-agente-pessoal-de-ia/\">Cortexplor mostrou</a>, e desde então levou o recurso a Singapura, à Austrália e ao Reino Unido, sem incluir o mercado brasileiro até o momento.", "items": []}
+    {
+      "type": "p",
+      "text": "A Meta anunciou na segunda-feira (21) o Muse Network, recurso que permite conectar o Muse, seu agente pessoal de IA, aos Muses de outras pessoas de confiança do usuário, como parceiro, familiares, amigos e colegas de trabalho, segundo comunicado da própria empresa e a TechCrunch.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Cada pessoa mantém seu próprio Muse, com preferências e contexto próprios. Conectados, os assistentes passam a trabalhar em conjunto em segundo plano para comparar agendas, repassar informações e responder perguntas, mantendo todos atualizados sobre um mesmo plano, de acordo com a Meta.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa cita como exemplo de uso a combinação de horários para buscar alguém ou ajustar planos de viagem entre os Muses das pessoas envolvidas, liberando os usuários dessa parte da coordenação.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Espaços compartilhados",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A atualização também torna compartilháveis os chamados \"spaces\", ferramentas e painéis personalizados que o usuário cria dentro do Muse descrevendo o que precisa em linguagem natural. A Meta já havia lançado o recurso antes; agora dá para convidar outras pessoas a colaborar neles.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Entre os exemplos citados pela empresa estão listas de compras, planejadores de viagem e painéis de acompanhamento de casamentos ou shows. A TechCrunch acrescenta que também entram listas de desejos e quadros de inspiração visual. Os spaces podem ser privados ou públicos, e o usuário decide com quem compartilhar cada um.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Meta, verificações internas do sistema ajudam a confirmar que a conexão entre dois Muses é segura antes de liberar a troca de informações entre eles, etapa que a empresa descreve como parte do mesmo conjunto de proteções usado no restante do Muse.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como funciona a conversa entre os Muses",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Meta, a comunicação entre os Muses acontece por um canal criptografado, e o usuário pode acompanhar a conversa em tempo real em uma página de conexão, orientando ou revisando as trocas feitas em seu nome.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa afirma que o usuário escolhe com quem se conectar e o que cada Muse pode compartilhar; dentro desses limites, o assistente decide quais detalhes repassar em cada conversa, já que um planejamento com o parceiro pede informações diferentes de um projeto com um colega. Por padrão, o Muse confirma com o usuário antes de compartilhar qualquer detalhe além do que foi liberado para aquela conexão, e o usuário pode pedir para o assistente contar mais ou menos a cada pessoa, sempre que quiser, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A TechCrunch descreve o lançamento como um passo da Meta rumo a uma rede voltada à coordenação entre agentes de IA, e não ao entretenimento ou à socialização como em Facebook e Instagram: a ideia é que os Muses conversem entre si para resolver tarefas, não para gerar interação social. A publicação nota que o recurso aponta para um modelo de rede em que boa parte do contato entre pessoas passa a ser mediado por assistentes de IA, em vez de ocorrer diretamente entre usuários.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar e onde: usuários que já têm o Muse acessam o recurso pela aba \"Network\", no menu lateral do aplicativo, ou pedindo ao próprio Muse para enviar um convite, segundo a Meta.",
+        "Desde quando: a partir do anúncio desta segunda-feira (21), de acordo com a empresa.",
+        "Onde mais vai funcionar: a Meta afirma que o Muse Network também vai ficar disponível direto no WhatsApp.",
+        "O que muda em relação a antes: o Muse passa a trocar informações com os Muses de outras pessoas; antes, cada assistente operava isolado, só a serviço do próprio usuário."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "O Brasil segue de fora da lista de países com acesso ao Muse: a Meta lançou o assistente nos Estados Unidos em setembro, como o <a href=\"https://cortexplor.com/pt/meta-lanca-muse-agente-pessoal-de-ia/\">Cortexplor mostrou</a>, e desde então levou o recurso a Singapura, à Austrália e ao Reino Unido, sem incluir o mercado brasileiro até o momento.",
+      "items": []
+    }
   ],
   "image": {
     "query": "two smartphones with ai assistant chat connected",
-    "alt": "Duas pessoas usando celulares conectados por um aplicativo de assistente de inteligência artificial"
+    "alt": "Duas pessoas usando celulares conectados por um aplicativo de assistente de inteligência artificial",
+    "path": "/assets/img/meta-lanca-muse-network-conecta-agentes--c5054d7b.jpg",
+    "credit": "The Average Tech Guy / Unsplash",
+    "author": "The Average Tech Guy",
+    "author_url": "https://unsplash.com/@the_average_tech_guy?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/black-android-smartphone-displaying-home-screen-DsmDqiYduaU"
   },
   "sources": [
-    {"name": "Meta Newsroom", "owner": "meta", "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/", "title": "Muse Network: Connect Your Muses and Get More Done Together"},
-    {"name": "TechCrunch", "owner": "techcrunch", "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/", "title": "Have your Muse talk to my Muse, and we'll get something on the calendar"}
+    {
+      "name": "Meta Newsroom",
+      "owner": "meta",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "title": "Muse Network: Connect Your Muses and Get More Done Together"
+    },
+    {
+      "name": "TechCrunch",
+      "owner": "techcrunch",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "title": "Have your Muse talk to my Muse, and we'll get something on the calendar"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-22T21:43:47+00:00",
+  "updated_at": "2026-12-22T21:43:47+00:00"
 }
