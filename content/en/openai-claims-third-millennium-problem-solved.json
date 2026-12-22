@@ -1,0 +1,120 @@
+{
+  "lang": "en",
+  "slug": "openai-claims-third-millennium-problem-solved",
+  "story_id": "c43271ebd68a4259",
+  "title": "OpenAI Says It Solved a Third Millennium Math Problem in 2026",
+  "dek": "The Birch and Swinnerton-Dyer claim is still under review by outside mathematicians, according to El País and Xataka México.",
+  "meta_description": "OpenAI says it solved the Birch and Swinnerton-Dyer conjecture, a third Millennium Prize claim by an AI firm in three months, per El País and Xataka México.",
+  "keyword": "millennium prize problem AI",
+  "category": "modelos",
+  "tags": [
+    "ai",
+    "openai",
+    "mathematics",
+    "cryptography"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "OpenAI says it has solved the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Prize Problems listed by the US-based Clay Mathematics Institute, each carrying a $1 million prize. The company announced the result on December 20, a claim confirmed by Spanish outlet El País and Mexico's Xataka.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "It is the third such problem an AI company has claimed to solve in roughly three months. On September 8, OpenAI announced it had resolved the Navier-Stokes problem, which concerns the behavior of moving fluids. On November 20, rival Anthropic said it had proven the Riemann hypothesis, about the distribution of prime numbers, according to both outlets.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Before this run of announcements, only one mathematician had solved any of the seven Millennium Prize Problems since the Clay Institute selected them in 2000: Russian mathematician Grigori Perelman, who proved the Poincaré conjecture in 2003, per El País and Xataka México.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "OpenAI chief executive Sam Altman posted the announcement on social media, according to El País. The company's statement did not say whether independent mathematicians beyond the one reviewer named so far have had access to the full proof.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "The claim is not fully verified yet",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "MIT mathematician Andrew Sutherland reviewed OpenAI's material using Lean, a programming language that automatically checks mathematical proofs step by step. His review found the resolution appears correct, but the reasoning behind it has not been fully checked by humans yet, both outlets reported.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The sticking point is the sheer volume of code an AI-generated proof produces. A computer can confirm that the steps are internally consistent, but understanding why the chosen approach works requires specialists to study the material for a much longer stretch, according to Xataka México.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Mathematicians have used proof assistants like Lean for years to catch errors humans miss, but an AI system producing a full proof draft on its own, rather than just checking one written by people, is new. The size of the resulting file is part of what makes the review slow: formal verification confirms the logic holds step by step, yet it does not by itself explain the strategy a human reader would need to follow the argument.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Why it matters beyond pure mathematics",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The Birch and Swinnerton-Dyer conjecture, proposed by British mathematicians Bryan Birch and Peter Swinnerton-Dyer in 1965, concerns the number of rational points on an elliptic curve. That type of curve underpins encryption systems in wide use today: WhatsApp, for instance, relies on an elliptic curve to generate the key it uses to encrypt and decrypt messages, per El País.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The conjecture itself has no known direct application for breaking that encryption. But the new mathematical tools built to attempt a proof could expose weaknesses not previously known in those systems, according to a Scientific American warning cited by both El País and Xataka México.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "For companies that rely on elliptic-curve cryptography, from banks to messaging providers, the episode adds to a longer-running concern about what fast-advancing AI could mean for cryptographic security over time, even though no practical attack has been demonstrated so far.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "What OpenAI claims: it solved the Birch and Swinnerton-Dyer conjecture, one of the Clay Institute's seven Millennium Prize Problems, in a statement dated December 20, 2026.",
+        "Verification status: a preliminary review by MIT mathematician Andrew Sutherland, using the Lean proof-checking tool, found the result appears correct, but a full human check of the reasoning is still underway, per El País and Xataka México.",
+        "Why it concerns digital security: the conjecture does not attack encryption directly, but the mathematical tools built to solve it could expose flaws in elliptic-curve systems like the one WhatsApp uses, according to Scientific American.",
+        "Track record: before these three claims in three months (OpenAI on Navier-Stokes, Anthropic on Riemann, and now OpenAI on Birch and Swinnerton-Dyer), only one human, Grigori Perelman in 2003, had ever solved a Millennium Prize Problem."
+      ]
+    }
+  ],
+  "image": {
+    "query": "mathematics equations chalkboard abstract",
+    "alt": "Abstract illustration of mathematical equations on a chalkboard, evoking complex math problems",
+    "path": "/assets/img/openai-claims-third-millennium-problem-s-78f12f38.jpg",
+    "credit": "Erwan Hesry / Unsplash",
+    "author": "Erwan Hesry",
+    "author_url": "https://unsplash.com/@erwanhesry?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/blackboard-with-complex-mathematical-formulas-and-symbols-aTpgq-1PdrU"
+  },
+  "sources": [
+    {
+      "name": "El País Tecnología",
+      "owner": "prisa",
+      "url": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
+      "title": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses"
+    },
+    {
+      "name": "Xataka Mexico",
+      "owner": "webedia",
+      "url": "https://www.xataka.com.mx/robotica-e-ia/openai-asegura-haber-resuelto-tercer-problema-milenio-tres-meses-hito-colosal-que-despierta-dudas-seguridad-nuestros-mensajes",
+      "title": "OpenAI asegura haber resuelto el tercer problema del milenio en tres meses"
+    }
+  ],
+  "status": "published",
+  "published_at": "2026-12-22T15:40:26+00:00",
+  "updated_at": "2026-12-22T15:40:26+00:00"
+}
