@@ -1,0 +1,89 @@
+{
+  "lang": "es",
+  "slug": "google-estudio-datos-busqueda-privacidad-ue",
+  "story_id": "cc749ac33af05516",
+  "title": "Google dice que la UE arriesga la privacidad en los datos de búsqueda",
+  "dek": "Un estudio de Google Research afirma que las medidas de anonimización de la Comisión Europea para la Ley de Mercados Digitales no protegen a los usuarios.",
+  "meta_description": "Google asegura, en un estudio propio, que la norma de la UE para compartir datos de búsqueda con rivales expone la privacidad de los usuarios europeos.",
+  "keyword": "privacidad datos de busqueda UE",
+  "category": "politica",
+  "tags": [
+    "ia",
+    "google",
+    "privacidad",
+    "union-europea",
+    "regulacion"
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {
+      "type": "p",
+      "text": "Google afirmó, en un estudio publicado por Google Research, que las normas de la Unión Europea que lo obligan a compartir datos de búsqueda con otros buscadores ponen en riesgo la privacidad de los usuarios europeos. Según la empresa, la exigencia proviene de la Ley de Mercados Digitales (DMA) de la UE y entró en vigor con medidas técnicas de anonimización que la Comisión Europea fijó en julio de 2026.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "De acuerdo con Google, la DMA obliga a la empresa a compartir con competidores el texto de las búsquedas, los resultados, los clics y las vistas de usuarios de todo el Espacio Económico Europeo: los 27 países de la Unión Europea, más Islandia, Liechtenstein y Noruega. España, como Estado miembro de la UE, también está dentro de ese alcance, según la propia definición que usa Google. El estudio, firmado por los investigadores de la empresa Alessandro Epasto y Kareem Amin, sostiene que la Comisión adoptó un enfoque nuevo y sin probar, en lugar de métodos de anonimización ya consolidados, como el k-anonimato o la privacidad diferencial.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Cómo se podría romper la privacidad",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google dice haber identificado cuatro formas de revertir la anonimización de los datos liberados: búsquedas que revelan información identificable de forma directa, inferencias a partir del texto y los metadatos, el cruce de varias búsquedas de la misma persona (lo que la empresa llama sesionización) y el cruce con bases de datos externas. Según Google, las herramientas de inteligencia artificial abaratan y simplifican estas cuatro formas de ataque.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "El estudio afirma que las reglas de la Comisión filtran solo el 8,2% de los eventos de búsqueda y liberan el 91,8% restante con el texto de la consulta tal cual se escribió, el equivalente a más de 700.000 millones de búsquedas, 10 billones de resultados y 1 billón de clics al año, según Google. En un lapso de 30 días, la empresa dice que se compartirían más de 2.800 millones de búsquedas distintas con algún dato personal detectado, que suman 54,2 millones de valores diferentes.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para probar el riesgo, Google comparó parte de los datos con registros públicos de defunciones de Francia y afirma que casi el 6% de las personas —unos 4,1 millones, en el cálculo proporcional a la población francesa— pasarían los filtros de la Comisión aun con el nombre completo expuesto en una búsqueda. La empresa también dice que unos 370 millones de búsquedas distintas al mes incluyen dos o más datos personales a la vez, y que más de 116 millones al mes combinan un nombre con una dirección, un teléfono, un correo electrónico, una cuenta financiera o un documento de identidad.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Google, la norma intenta proteger a los usuarios exigiendo que cada búsqueda liberada provenga de al menos 1.000 personas con la misma ubicación, idioma y tipo de dispositivo. La empresa sostiene que esa exigencia no resuelve el problema, porque los datos se publican sin otro tratamiento, lo que permite reducir rápidamente ese grupo de 1.000 personas a una sola.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google dice que no puede cambiar por su cuenta las medidas de anonimización exigidas, porque cualquier modificación depende de que la Comisión Europea las revise. La empresa afirma que seguirá llevando las fallas que encuentre a la comunidad de investigación en privacidad y a la Comisión, pero no dio un plazo para una posible revisión de las reglas.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién está afectado: los usuarios de búsqueda de Google en los 27 países de la Unión Europea, más Islandia, Liechtenstein y Noruega —entre ellos España—, según el estudio de Google Research.",
+        "Qué exige la norma: la Ley de Mercados Digitales de la UE obliga a Google a compartir con otros buscadores el texto, los resultados, los clics y las vistas de las búsquedas hechas en la región, según la empresa.",
+        "Desde cuándo: la Comisión Europea publicó en julio de 2026 la decisión con las medidas técnicas de anonimización que Google debe seguir antes de compartir los datos, de acuerdo con la empresa.",
+        "Qué dice haber encontrado Google: el 91,8% de los eventos de búsqueda se compartirían con el texto original de la consulta, según el estudio.",
+        "Qué falta: Google dice que no puede modificar por su cuenta las medidas de anonimización; el cambio depende de una revisión de la Comisión Europea."
+      ]
+    }
+  ],
+  "image": {
+    "query": "data privacy search engine European Union digital policy",
+    "alt": "Pantalla de resultados de búsqueda con un candado que representa la privacidad de los datos"
+  },
+  "sources": [
+    {
+      "name": "Google Research",
+      "owner": "alphabet",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "title": "Why Europe's search data sharing mandate puts users' privacy at risk"
+    }
+  ],
+  "status": "draft"
+}
