@@ -1,0 +1,102 @@
+{
+  "lang": "en",
+  "slug": "google-research-eu-search-data-privacy-risk",
+  "story_id": "cc749ac33af05516",
+  "title": "Google Says EU's Search Data Sharing Rule Risks Privacy",
+  "dek": "A Google Research study says the European Commission's anonymization rules for the Digital Markets Act fail to protect users.",
+  "meta_description": "Google says its own research found the EU's mandate forcing it to share search data with rival engines exposes users' privacy, under rules set in July 2026.",
+  "keyword": "EU search data sharing privacy",
+  "category": "politica",
+  "tags": [
+    "ai",
+    "google",
+    "privacy",
+    "european-union",
+    "regulation"
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {
+      "type": "p",
+      "text": "Google said in a study published by Google Research that European Union rules forcing it to share search data with rival search engines expose users to privacy risks. The company says the requirement comes from the EU's Digital Markets Act (DMA) and took effect under technical anonymization measures the European Commission set out in July 2026.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to Google, the DMA requires the company to share query text, ranked results, clicks and page views with competing search engines, covering users across the European Economic Area — the 27 EU member states plus Iceland, Liechtenstein and Norway. The study, by Google researchers Alessandro Epasto and Kareem Amin, says the Commission adopted a new, untested approach instead of established anonymization methods such as k-anonymity or differential privacy.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who is affected: Google search users across the 27 EU countries, plus Iceland, Liechtenstein and Norway, according to the Google Research study.",
+        "What the rule requires: the EU's Digital Markets Act makes Google share query text, results, clicks and page views from the region with rival search engines, the company says.",
+        "Since when: the European Commission published the anonymization measures Google must follow in July 2026, according to Google.",
+        "What Google says it found: 91.8% of search events would be shared with verbatim query text, the study says.",
+        "What's missing: Google says it cannot change the anonymization measures on its own; that depends on the European Commission revising them."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Four ways anonymization can fail",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google says it identified four ways the released data can be used to re-identify users: queries that directly reveal identifying information, inferences drawn from query text and metadata, linking multiple queries from the same person (known as sessionization), and matching the data against external datasets. According to the company, AI tools make all four attack methods cheaper and easier to carry out.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The study says the Commission's rules filter out only 8.2% of search events, releasing the remaining 91.8% with the query text written out in full — equivalent to more than 700 billion searches, 10 trillion search results and 1 trillion clicks a year, according to Google. Over a 30-day span, the company says more than 2.8 billion distinct queries containing detected personal information, spanning 54.2 million distinct values, would be shared this way.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "To test the risk, Google compared part of the data against public French death records and says nearly 6% of people — about 4.1 million, scaled to France's population — pass the Commission's filters even with a full name exposed in a query. The company also says about 370 million distinct queries a month carry two or more pieces of personal information at once, and more than 116 million a month pair a name with a location, phone number, email address, financial account or ID number.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google says the rule tries to protect users by requiring at least 1,000 people with the same location, language and device type behind each released query. But the company argues that requirement does not solve the problem, because the data is published in raw form, which lets that pool of 1,000 people be narrowed down to a single individual.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google says it cannot change the required anonymization measures on its own, since any change depends on the European Commission revising them. The company says it will keep raising the flaws it finds with privacy researchers and the Commission, but did not give a timeline for a possible revision of the rules.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google's study also points to outside work on the same data: the company says a separate 2026 study by researchers Sánchez and colleagues was able to re-identify users from search logs released under the mandate, including people searching about workplace mistreatment or a specific health condition. Google did not say whether the Commission has responded to either study.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "data privacy search engine European Union digital policy",
+    "alt": "Search results screen with a lock icon symbolizing data privacy",
+    "path": "/assets/img/google-research-eu-search-data-privacy-r-0831c3c5.jpg",
+    "credit": "Christian Lue / Unsplash",
+    "author": "Christian Lue",
+    "author_url": "https://unsplash.com/@christianlue?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/blue-and-white-star-print-textile-kWeQAvVeboA"
+  },
+  "sources": [
+    {
+      "name": "Google Research",
+      "owner": "alphabet",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+      "title": "Why Europe's search data sharing mandate puts users' privacy at risk"
+    }
+  ],
+  "status": "published",
+  "published_at": "2026-12-23T21:41:11+00:00",
+  "updated_at": "2026-12-23T21:41:11+00:00"
+}
