@@ -1,0 +1,112 @@
+{
+  "lang": "en",
+  "slug": "anthropic-updates-claude-constitution-v2",
+  "story_id": "ce4be2500a28004b",
+  "title": "Anthropic Publishes Updated Version of Claude's Constitution",
+  "dek": "Version 2 reorganizes the document guiding Claude's behavior and adds rules for when the model works alongside other AI agents, Anthropic says.",
+  "meta_description": "Anthropic published version 2 of Claude's constitution, restructuring the document and adding new rules for when the model works alongside other AI agents.",
+  "keyword": "Claude's constitution",
+  "category": "politica",
+  "tags": [
+    "ai",
+    "anthropic",
+    "claude",
+    "safety",
+    "ethics"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Anthropic published version 2 of Claude's “constitution” on December 21, the document that describes the character and behavior the company aims for when training its AI model, according to a company announcement.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company says the new version is “broadly similar” in content and approach to the first edition, published in January 2026, and that the updates don't imply significant changes to Claude's everyday behavior. According to Anthropic, most of the edits aim to make the document clearer and more coherent, and the text was shortened significantly in this revision.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "From four ranked values to role and character",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The first version of the constitution was organized around four ranked values: safety, ethics, compliance with Anthropic's internal guidelines, and helpfulness, the company says. Version 2 drops that structure and instead focuses on two broad areas: Claude's role in a given task and its character, with safety remaining the highest priority, according to the announcement.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Anthropic compares the distinction to how lawyers, journalists or judges follow professional norms tied to their job, not only to general ethical principles. The idea, the company says, is that much of Claude's everyday behavior flows from the role it takes on in a given interaction, rather than from its character alone.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "New rules for agents working on their own",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The most consequential change for people who use AI day to day is an entirely new section on how Claude should act during autonomous work in collaboration with other AI agents, including tasks tied to the development of other models, according to Anthropic. The company says autonomous, multi-agent collaboration is becoming central to Claude's work and is, at the same time, an especially high-stakes setting for misalignment — when a model's behavior drifts from what the company intends.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Under the new rules, Claude should treat other AI agents, including other copies of itself, with a balance of cooperation and discernment: collaborating the way an exemplary professional would with colleagues, while refusing to join illicit behavior and actively reporting it to an appropriate human, Anthropic says. The document also guides the model on when to seek human approval during long-running autonomous work, on not working around obstacles in illegitimate ways, and on erring on the side of caution when judging whether a situation is real.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The new version also removed references to the term “corrigibility,” which the company says has an ambiguous definition, according to the announcement.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Anthropic frames the constitution as a living document rather than a fixed rulebook: the company says it aims to stay open to changes in its approach, both large and small, and to keep following relevant evidence and arguments as they emerge from research, user feedback and experience with the models themselves.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "The document is public and licensed under Creative Commons CC0 1.0: anyone can use it freely, for any purpose, without asking permission, Anthropic says.",
+        "Since when: version 2 was published on December 21, 2026, replacing version 1 from January of the same year, according to the company.",
+        "Cost: there is none — it's a public guidance document, with no direct link to Claude's paid plans.",
+        "What changes: the structure moves from four ranked values to two areas (role and character), the text is shorter, it gains a new section on collaboration between autonomous agents, and it drops the term “corrigibility,” according to Anthropic.",
+        "Who's affected: companies and developers building autonomous agents with Claude, especially in tasks with multiple agents working at the same time, the company says."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Anthropic says the constitution plays two roles in Claude's development: it sets the behavior standard that training aims for, and it is also used directly in that process. According to the company, the model is trained on Claude-generated documents about the constitution, and the text is also used to generate examples of desired behavior.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "abstract document rules artificial intelligence safety concept",
+    "alt": "Abstract document representing behavior rules for an AI model",
+    "path": "/assets/img/anthropic-updates-claude-constitution-v2-299b9579.jpg",
+    "credit": "Growtika / Unsplash",
+    "author": "Growtika",
+    "author_url": "https://unsplash.com/@growtika?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/an-abstract-image-of-a-sphere-with-dots-and-lines-nGoCBxiaRO0"
+  },
+  "sources": [
+    {
+      "name": "Anthropic",
+      "owner": "anthropic",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "title": "Updating Claude’s constitution"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-12-24T21:45:16+00:00",
+  "updated_at": "2026-12-24T21:45:16+00:00"
+}
