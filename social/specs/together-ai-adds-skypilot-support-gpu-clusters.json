@@ -1,0 +1,101 @@
+{
+  "slug": "together-ai-adds-skypilot-support-gpu-clusters",
+  "lang": "en",
+  "date": "24 Dec 2026",
+  "no": 257,
+  "category": "Market",
+  "kicker": "Together AI",
+  "headline": "Together AI links GPU clusters to SkyPilot with one command",
+  "headline_hl": "with one command",
+  "dek": "The company says it cuts the work of setting up each cluster.",
+  "image": {
+    "path": "assets/img/together-ai-adds-skypilot-support-gpu-cl-cae13de5.jpg",
+    "credit": "Zoshua Colah / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Native<br>support",
+  "sources": [
+    "Together AI"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "What the company announced",
+    "body": [
+      "Together AI says it added native SkyPilot support to its GPU clusters, with a single command (Together AI).",
+      "SkyPilot pools GPUs from several clouds into one resource pool."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it works",
+    "body": "According to the company, the link uses an access file written by Together's own tool.",
+    "points": [
+      {
+        "h": "Link",
+        "t": "The command writes access to the cluster."
+      },
+      {
+        "h": "Jobs",
+        "t": "SkyPilot schedules work from that access."
+      },
+      {
+        "h": "Move",
+        "t": "The same task file runs on other providers."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "The problem it targets",
+    "body": [
+      "The company says teams rent GPUs from several providers, each with its own setup (Together AI).",
+      "Per the company, researchers lose time and GPUs sit idle between jobs."
+    ],
+    "stat": {
+      "big": "One step",
+      "cap": "to link a cluster, it says"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Access",
+        "t": "The company says the integration is self-service."
+      },
+      {
+        "h": "Test",
+        "t": "The first performance test was Together's own."
+      },
+      {
+        "h": "Open",
+        "t": "Whether teams move outside workloads is unclear."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Together AI says its GPU clusters now connect to SkyPilot with a single command.",
+    "body": [
+      "Together AI announced native SkyPilot support, a tool that pools GPUs spread across several clouds. The company claims this shortens setup for training and inference work (Together AI).",
+      "Per the company, teams often rent capacity from many providers, each needing its own configuration. With the integration, a job already described in SkyPilot can move to Together without a rewrite.",
+      "The performance test it cites was run by Together AI itself, so there is no outside check yet. The company says use is self-service for cluster customers."
+    ],
+    "cta_variant": "A",
+    "cta": "Would your team use one tool to manage GPUs across several clouds?",
+    "hashtags": [
+      "#cortexplor",
+      "#togetherai",
+      "#gpu",
+      "#artificialintelligence"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about Together AI's SkyPilot integration",
+    "Slide 2: what the company announced",
+    "Slide 3: how the integration works",
+    "Slide 4: the problem it targets",
+    "Slide 5: what comes next",
+    "Slide 6: invitation to follow and share"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "lang": "pt",
+  "slug": "openai-lanca-modelo-gpt-6-2-cyber",
+  "story_id": "a3bc8bcfbe3afbb3",
+  "title": "OpenAI lança GPT-6.2 Cyber, modelo para achar e corrigir falhas",
+  "dek": "Modelo encontra, corrige e tenta burlar as próprias correções de segurança, segundo a OpenAI, mas o acesso segue restrito a clientes do programa Daybreak.",
+  "meta_description": "A OpenAI lança o GPT-6.2 Cyber, modelo para achar e corrigir falhas de segurança, com acesso restrito a clientes do programa Daybreak, segundo a empresa.",
+  "keyword": "GPT-6.2 Cyber OpenAI",
+  "category": "modelos",
+  "tags": [
+    "ia",
+    "openai",
+    "ciberseguranca",
+    "modelos"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A OpenAI anunciou em 21 de dezembro o GPT-6.2 Cyber, modelo de inteligência artificial voltado para encontrar falhas de segurança, corrigir o código afetado e testar as próprias correções contra novos ataques, segundo comunicado da empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O modelo parte da base de código e alinhamento do GPT-6.2 Astra, lançado antes, mas foi ajustado para tarefas ofensivas de segurança que o Astra normalmente recusa fazer, segundo a OpenAI. Na prática, isso significa menos bloqueios para pedidos de busca por vulnerabilidades, desde que o cliente esteja autorizado para esse tipo de teste.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O acesso começa restrito. A OpenAI libera o GPT-6.2 Cyber para clientes selecionados do programa Daybreak Red, incluindo via Amazon Bedrock. Todo cliente do Daybreak Red também passa a ter o GPT-6.3 Astra com menos recusas para tarefas como correção de vulnerabilidades de dia zero, embora esse modelo mantenha restrições para testes ofensivos mais sensíveis. Já os clientes do Daybreak Blue, um grupo maior de empresas e pessoas, estão sendo convidados a testar o GPT-6 Astra e o GPT-6.1 Sol com menos recusas, como preparação para uma futura expansão de acesso aos modelos voltados a cibersegurança, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Resultados e exemplos, segundo a OpenAI",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Em testes internos descritos pela OpenAI, o GPT-6.2 Cyber conseguiu executar código arbitrário em 82,7% das tentativas no benchmark ExploitBench Plus, criado pela própria empresa, contra 63,5% do Gemini Titanium, do Google, e 36,5% do Mythos 5.2, usando menos de um quinto dos tokens de saída gastos pelo modelo do Google. No RemoteExploitBench, que testa a exploração de falhas conhecidas em alvos remotos, o GPT-6.2 Cyber completou 100% das tarefas no nível máximo de raciocínio, contra 0% do GPT-6.3 Astra, segundo a empresa. Como os números vêm só da OpenAI, e não foram reproduzidos por outra fonte independente, eles entram aqui como o que a empresa afirma sobre o próprio modelo, não como fato comprovado.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A OpenAI também cita casos de uso interno. O presidente e cofundador da empresa, Greg Brockman, usou o GPT-6.2 Cyber para encontrar cadeias de vulnerabilidades exploráveis em um sistema operacional popular e em um dispositivo de segurança de hardware, além de falhas em um roteador e em um celular que rodava a versão mais recente do software — nesse caso, o próprio modelo corrigiu o firmware do roteador, segundo a empresa. Em outro teste, o GPT-6.2 Cyber combinou seis vulnerabilidades diferentes no kernel e no espaço de usuário de um equipamento de segurança de rede de uma fabricante não identificada, chegando a acesso remoto de administrador sem precisar de credenciais. A OpenAI diz ter avisado o fabricante de forma privada, pelo processo coordenado de divulgação de vulnerabilidades, antes de publicar o caso.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa afirma ter reforçado a segurança das contas que acessam o modelo, ampliado o monitoramento contra uso indevido e adicionado controles que bloqueiam atividade de alto risco mesmo para clientes já aprovados no programa Daybreak.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar e onde: clientes selecionados do Daybreak Red (incluindo via Amazon Bedrock) têm acesso ao GPT-6.2 Cyber; todo cliente do Daybreak Red ganha o GPT-6.3 Astra com menos recusas; clientes do Daybreak Blue estão sendo convidados a testar o GPT-6 Astra e o GPT-6.1 Sol.",
+        "Desde quando: o anúncio é de 21 de dezembro de 2026, segundo a OpenAI.",
+        "O que muda em relação a antes: o GPT-6.3 Astra recusava tarefas ofensivas de segurança; o novo GPT-6.2 Cyber foi feito para executá-las, com menos bloqueios, dentro do programa Daybreak.",
+        "Quem é afetado: equipes de defesa cibernética que precisam lidar com um volume grande de relatos de vulnerabilidade, e fabricantes de software e hardware cujos produtos passam a ser testados por modelos de IA.",
+        "Como pedir acesso: é preciso se inscrever no programa Daybreak da OpenAI."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A empresa diz seguir notificando fabricantes afetados antes de tornar público qualquer caso de vulnerabilidade real encontrada pelo modelo.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "cybersecurity code shield abstract technology",
+    "alt": "Ilustração abstrata representando segurança cibernética e código de computador",
+    "path": "/assets/img/openai-lanca-modelo-gpt-6-2-cyber-92b600b9.jpg",
+    "credit": "Markus Spiske / Unsplash",
+    "author": "Markus Spiske",
+    "author_url": "https://unsplash.com/@markusspiske?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/glowing-green-digital-code-gcgves5H_Ac"
+  },
+  "sources": [
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-12-24T10:42:16+00:00",
+  "updated_at": "2026-12-24T10:42:16+00:00"
+}
