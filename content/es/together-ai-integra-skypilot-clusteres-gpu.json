@@ -7,31 +7,86 @@
   "meta_description": "Together AI añade soporte nativo de SkyPilot a clústeres de GPU, lo que permite ejecutar entrenamiento e inferencia de IA con un solo comando, dice la empresa.",
   "keyword": "Together AI SkyPilot clusteres GPU",
   "category": "mercado",
-  "tags": ["ia", "together-ai", "gpu", "infraestructura", "mercado"],
+  "tags": [
+    "ia",
+    "together-ai",
+    "gpu",
+    "infraestructura",
+    "mercado"
+  ],
   "body": [
-    {"type": "p", "text": "Together AI anunció el 21 de diciembre soporte nativo de SkyPilot dentro de su producto Together GPU Clusters, lo que permite conectar un clúster de la empresa a esa herramienta de orquestación con un solo comando y ejecutar entrenamiento, aprendizaje por refuerzo, inferencia por lotes y servicio de modelos en pocos minutos, según la empresa.", "items": []},
-    {"type": "p", "text": "SkyPilot funciona como una capa que reúne GPUs repartidas en distintas nubes en un único conjunto de recursos, con programación, supervisión y control centralizados, y ya es usado por equipos que gestionan despliegues de más de 10.000 GPUs, según Together AI. El problema que resuelve la integración, de acuerdo con la empresa, es que los equipos de IA suelen alquilar capacidad de varios proveedores a la vez, cada uno con su propia configuración: los investigadores pierden tiempo preparando cada clúster, mientras las GPUs reservadas quedan ociosas entre tareas.", "items": []},
-    {"type": "p", "text": "La conexión pasa por el llamado kubeconfig: la interfaz de línea de comandos de Together escribe automáticamente el contexto de acceso al clúster, y SkyPilot programa las tareas a partir de ahí, según la empresa. Un equipo que ya use SkyPilot en otro proveedor puede mover una carga de trabajo a Together sin cambiar el archivo que describe esa tarea: el mismo archivo funciona en cualquier proveedor compatible.", "items": []},
-    {"type": "h2", "text": "Capacidad y una primera prueba de rendimiento", "items": []},
-    {"type": "p", "text": "Los clústeres de Together ofrecen GPUs de Nvidia, desde la H100 hasta la más reciente B300, con red InfiniBand (una conexión de alta velocidad entre servidores) ya configurada: el adaptador de red de Nvidia y el controlador RDMA vienen preinstalados y validados antes de entregar el clúster, según la empresa. En una prueba realizada por la propia Together AI el 17 de diciembre de 2026, un entrenamiento distribuido entre dos nodos de ocho GPUs H100 cada uno alcanzó un ancho de banda medio de 451 GB/s en la etapa de sincronización entre GPUs conocida como all-reduce, usando esa red InfiniBand.", "items": []},
-    {"type": "p", "text": "La empresa menciona como ejemplo un ajuste fino del modelo abierto gpt-oss-20b con la técnica LoRA, ejecutado en solo dos GPUs H100, y un ajuste fino completo del gpt-oss-120b distribuido en cuatro nodos de ocho GPUs H200 cada uno. Para tareas por lotes, como inferencia offline y evaluación de modelos, Together AI destaca la función SkyPilot Pool, que mantiene un grupo de máquinas ya preparadas —con las bibliotecas instaladas y el modelo descargado— para evitar repetir esa preparación en cada nueva tarea. Un servicio propio de la empresa, el Together Storage Accelerator, guarda copias de los modelos ya descargados dentro del clúster, para que futuras descargas no tengan que buscar de nuevo los archivos en Hugging Face.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quién puede usarlo y dónde: clientes de Together GPU Clusters, mediante la consola, la CLI, la API o Terraform; la integración es autoservicio, sin necesidad de un contrato aparte, según la empresa.",
-      "Desde cuándo: el soporte nativo de SkyPilot se anunció el 21 de diciembre de 2026.",
-      "Qué cambia respecto a antes: configurar cada clúster de GPU requería ajustes propios por proveedor; con la integración, el mismo archivo de tarea de SkyPilot funciona en cualquier clúster compatible, incluidos los de Together.",
-      "A quién afecta: a equipos de investigación y empresas que entrenan o ejecutan modelos de IA usando GPUs de más de un proveedor de nube a la vez.",
-      "Capacidad disponible: de 8 a más de 4.000 GPUs Nvidia H100 a B300, bajo demanda, reservadas o en modalidad preemptible, según Together AI."
-    ]},
-    {"type": "p", "text": "Together AI afirma que los equipos que administran flotas grandes de GPU también pueden usar SkyPilot Platform, un plano de control con gestión de equipos y cuotas, inicio de sesión único y alta disponibilidad, una función ofrecida por el propio SkyPilot, no por Together AI.", "items": []}
+    {
+      "type": "p",
+      "text": "Together AI anunció el 21 de diciembre soporte nativo de SkyPilot dentro de su producto Together GPU Clusters, lo que permite conectar un clúster de la empresa a esa herramienta de orquestación con un solo comando y ejecutar entrenamiento, aprendizaje por refuerzo, inferencia por lotes y servicio de modelos en pocos minutos, según la empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "SkyPilot funciona como una capa que reúne GPUs repartidas en distintas nubes en un único conjunto de recursos, con programación, supervisión y control centralizados, y ya es usado por equipos que gestionan despliegues de más de 10.000 GPUs, según Together AI. El problema que resuelve la integración, de acuerdo con la empresa, es que los equipos de IA suelen alquilar capacidad de varios proveedores a la vez, cada uno con su propia configuración: los investigadores pierden tiempo preparando cada clúster, mientras las GPUs reservadas quedan ociosas entre tareas.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La conexión pasa por el llamado kubeconfig: la interfaz de línea de comandos de Together escribe automáticamente el contexto de acceso al clúster, y SkyPilot programa las tareas a partir de ahí, según la empresa. Un equipo que ya use SkyPilot en otro proveedor puede mover una carga de trabajo a Together sin cambiar el archivo que describe esa tarea: el mismo archivo funciona en cualquier proveedor compatible.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Capacidad y una primera prueba de rendimiento",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Los clústeres de Together ofrecen GPUs de Nvidia, desde la H100 hasta la más reciente B300, con red InfiniBand (una conexión de alta velocidad entre servidores) ya configurada: el adaptador de red de Nvidia y el controlador RDMA vienen preinstalados y validados antes de entregar el clúster, según la empresa. En una prueba realizada por la propia Together AI el 17 de diciembre de 2026, un entrenamiento distribuido entre dos nodos de ocho GPUs H100 cada uno alcanzó un ancho de banda medio de 451 GB/s en la etapa de sincronización entre GPUs conocida como all-reduce, usando esa red InfiniBand.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La empresa menciona como ejemplo un ajuste fino del modelo abierto gpt-oss-20b con la técnica LoRA, ejecutado en solo dos GPUs H100, y un ajuste fino completo del gpt-oss-120b distribuido en cuatro nodos de ocho GPUs H200 cada uno. Para tareas por lotes, como inferencia offline y evaluación de modelos, Together AI destaca la función SkyPilot Pool, que mantiene un grupo de máquinas ya preparadas —con las bibliotecas instaladas y el modelo descargado— para evitar repetir esa preparación en cada nueva tarea. Un servicio propio de la empresa, el Together Storage Accelerator, guarda copias de los modelos ya descargados dentro del clúster, para que futuras descargas no tengan que buscar de nuevo los archivos en Hugging Face.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién puede usarlo y dónde: clientes de Together GPU Clusters, mediante la consola, la CLI, la API o Terraform; la integración es autoservicio, sin necesidad de un contrato aparte, según la empresa.",
+        "Desde cuándo: el soporte nativo de SkyPilot se anunció el 21 de diciembre de 2026.",
+        "Qué cambia respecto a antes: configurar cada clúster de GPU requería ajustes propios por proveedor; con la integración, el mismo archivo de tarea de SkyPilot funciona en cualquier clúster compatible, incluidos los de Together.",
+        "A quién afecta: a equipos de investigación y empresas que entrenan o ejecutan modelos de IA usando GPUs de más de un proveedor de nube a la vez.",
+        "Capacidad disponible: de 8 a más de 4.000 GPUs Nvidia H100 a B300, bajo demanda, reservadas o en modalidad preemptible, según Together AI."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Together AI afirma que los equipos que administran flotas grandes de GPU también pueden usar SkyPilot Platform, un plano de control con gestión de equipos y cuotas, inicio de sesión único y alta disponibilidad, una función ofrecida por el propio SkyPilot, no por Together AI.",
+      "items": []
+    }
   ],
   "image": {
     "query": "data center gpu servers computing abstract",
-    "alt": "Ilustración de un centro de datos con servidores y GPUs para computación en la nube"
+    "alt": "Ilustración de un centro de datos con servidores y GPUs para computación en la nube",
+    "path": "/assets/img/together-ai-integra-skypilot-clusteres-g-cae13de5.jpg",
+    "credit": "Zoshua Colah / Unsplash",
+    "author": "Zoshua Colah",
+    "author_url": "https://unsplash.com/@zoshuacolah?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/rows-of-metal-bars-illuminated-with-blue-light-sTv38REYWg8"
   },
   "sources": [
-    {"name": "Together AI", "owner": "togetherai", "url": "https://www.together.ai/blog/skypilot-gpu-clusters", "title": "Together AI adds native SkyPilot support for GPU Clusters"}
+    {
+      "name": "Together AI",
+      "owner": "togetherai",
+      "url": "https://www.together.ai/blog/skypilot-gpu-clusters",
+      "title": "Together AI adds native SkyPilot support for GPU Clusters"
+    }
   ],
   "fonte_unica": "anuncio_oficial",
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-24T10:42:18+00:00",
+  "updated_at": "2026-12-24T10:42:18+00:00"
 }
