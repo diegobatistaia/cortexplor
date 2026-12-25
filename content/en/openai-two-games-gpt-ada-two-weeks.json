@@ -1,0 +1,102 @@
+{
+  "lang": "en",
+  "slug": "openai-two-games-gpt-ada-two-weeks",
+  "story_id": "e50bcfa9290a89a1",
+  "title": "OpenAI says GPT-Ada helped it build two games in just two weeks",
+  "dek": "The company recreated a character from the film CRITTERZ and built a prototype from scratch with help from Epic Games, according to OpenAI itself.",
+  "meta_description": "OpenAI says it used GPT-Ada to build two games in two weeks, including a playable version of the upcoming film CRITTERZ, according to the company itself.",
+  "keyword": "GPT-Ada games",
+  "category": "modelos",
+  "tags": [
+    "ai",
+    "openai",
+    "gpt-ada",
+    "games"
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {
+      "type": "p",
+      "text": "OpenAI says it used its GPT-Ada model to build two games in two weeks: a playable version of the world of the upcoming animated film CRITTERZ, made with studios Native Foreign and Amersia, and an original prototype built from scratch with help from Epic Games specialists, according to the company's own announcement.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "GPT-Ada is the same model OpenAI distributes with restricted access through its Voyager program, launched in December for select companies and research organizations, as <a href=\"https://cortexplor.com/en/openai-voyager-program-gpt-ada-access\">Cortexplor reported</a> at the time. OpenAI says the model creates increasingly realistic, fully editable 3D worlds, handling much of the technical work of building a scene while leaving artists fine control over details such as how a character moves or how light falls across a room.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Turning CRITTERZ into a game",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Native Foreign, the studio behind the animated short CRITTERZ, is now developing a feature-length version with Amersia. For the game, a small OpenAI team used footage and concept art from the production to recreate the film's island in Unreal Engine with GPT-Ada, the company says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Given clips from the film and 2D concept art, GPT-Ada identified the timing of movements and gestures of Skye, the film's main character, and used that to create a playable 3D character, generating the geometry, textures, materials and animations, according to OpenAI. The company says the model also animated Skye in situations that never appeared in the original film — when she climbs out of a pond, for instance, she shakes herself dry in a way consistent with how she moves on screen.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "To give artists finer control over Skye's expressions, the team used Codex, OpenAI's coding tool, to build an internal application called Character Studio, which lets artists adjust the character's eyebrows, eyelids and mouth independently, the company says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "GPT-Ada also built the island's landscape and the systems governing how players interact with it: it sculpted mountain ridges, shaped tree roots and scattered ferns along trails, and created textures, shaders that make grass bend as the character passes and reflections across the lake, according to OpenAI. The company says the model also implemented the physics of Skye's glider, accounting for how wind and gravity affect flight at different speeds.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "With another tool built through Codex, the team plotted Skye's adventure on a 3D map, placed characters, wrote dialogue and traced a route between challenges — GPT-Ada turned those instructions into a playable mission, and the team was playing through it an hour after providing the map and details, OpenAI says. The company describes the result as a research preview of about 1.8 GB, whose performance may vary and which may not run on all devices.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "A prototype built from scratch",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "For the second project, an OpenAI team built an original game from scratch in Unreal Engine 5.9, Epic Games' real-time engine. To understand the technical and creative challenges of building an AAA-style game, OpenAI consulted specialists at Epic across art, technical design, gameplay, lighting, physics and rendering, the company says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The team had no story, character or genre in mind when it started, according to OpenAI. The first week was treated as a game jam: the team sketched ideas and created early concept art with ChatGPT Images 2.6. With GPT-Ada, it tested dozens of prototypes and built a world in which players can break apart hundreds of individually modeled objects, the company says.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it and where: GPT-Ada remains restricted to companies and research organizations selected through OpenAI's Voyager program; there is no public access to the model, according to the company.",
+        "Since when: OpenAI says it built both games in two weeks, in an announcement published on December 21, the same month Voyager launched.",
+        "What's new compared with the earlier announcement: Cortexplor had already reported on Voyager's launch and on GPT-Ada being applied to chip design and robotics; this is the first demonstration of the model applied to game development and animation, according to OpenAI.",
+        "Who is affected: game and animation studios, which OpenAI says could gain more freedom to test prototypes and, for films, develop a game alongside a movie's production."
+      ]
+    }
+  ],
+  "image": {
+    "query": "video game 3d character animation technology",
+    "alt": "Animated character from a video game built with artificial intelligence"
+  },
+  "sources": [
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "title": "The next generation of game development"
+    }
+  ],
+  "status": "draft"
+}
