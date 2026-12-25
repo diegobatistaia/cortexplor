@@ -1,0 +1,116 @@
+{
+  "lang": "pt",
+  "slug": "anthropic-testa-pausa-autoaperfeicoamento-ia",
+  "story_id": "51db183f7871d924",
+  "title": "Anthropic testa pausa de 14 dias no autoaperfeiçoamento de IA",
+  "dek": "No primeiro ciclo do piloto, a parcela de uso do novo modelo dedicada a pesquisa de capacidades caiu de 12% para 0,3%, segundo a empresa.",
+  "meta_description": "Anthropic conclui piloto que restringe um novo modelo à pesquisa de segurança por 14 dias, com queda de 98% no uso dedicado a pesquisa de capacidades.",
+  "keyword": "Anthropic limite autoaperfeiçoamento IA",
+  "category": "politica",
+  "tags": [
+    "ia",
+    "anthropic",
+    "seguranca-de-ia",
+    "modelos",
+    "politica"
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {
+      "type": "p",
+      "text": "A Anthropic concluiu o primeiro ciclo de um piloto que impõe um \"limite de velocidade\" ao autoaperfeiçoamento de IA: durante 14 dias, um novo modelo de fronteira só pode ser usado para trabalho de segurança, não para pesquisa de capacidades, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O piloto, anunciado em 30 de novembro, mira o que a Anthropic chama de autoaperfeiçoamento recursivo (RSI, na sigla em inglês): o ciclo em que um modelo de IA ajuda a construir a próxima versão, cada vez mais capaz, mais rápido do que humanos conseguem verificar se o resultado é seguro. Segundo a empresa, uma pausa deliberada dá tempo para estudar um modelo novo antes de usá-lo para melhorar o seguinte.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como funcionou o teste",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Anthropic terminou de treinar um novo modelo, chamado de \"Model 8\", em 3 de dezembro. A princípio, a empresa não tinha certeza se ele cruzava o limiar que ativa a pausa — o de \"avançar a fronteira de capacidades\". Em avaliações iniciais, o Model 8 não era mais capaz, no geral, do que o Model 7, mas era um pouco melhor em pesquisa de aprendizado de máquina e substancialmente melhor para escrever kernels — o código de baixo nível que faz os modelos rodarem com eficiência em chips de IA, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Diante da incerteza, e como as duas habilidades são centrais para construir novos modelos, a Anthropic optou pela cautela e iniciou o período de espera de 14 dias. Testes posteriores reforçaram a avaliação de que o Model 8 realmente avança a fronteira em algumas áreas de pesquisa de IA, o que, segundo a empresa, confirma que a decisão foi acertada.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Os números do piloto",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo estimativa preliminar da própria Anthropic, apenas 0,3% do uso do Model 8, medido em poder computacional, foi destinado a pesquisa de capacidades durante o período de espera — contra cerca de 12% registrados pelo Model 7 nos primeiros 14 dias de uso, uma queda de cerca de 98%.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como a política foi aplicada",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para separar os dois tipos de trabalho, a Anthropic avaliava o objetivo principal de cada tarefa: se visava tornar modelos futuros melhores, mais rápidos ou mais fáceis de treinar, contava como pesquisa de capacidades; se o objetivo era evitar danos ou fazer o modelo se comportar como pretendido, contava como trabalho de segurança. Depois de uma revisão de segurança e alinhamento, o Model 8 ficou disponível à equipe para trabalho de segurança; para pesquisa de capacidades, os funcionários tiveram que esperar ou usar outro modelo, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A política chegou a atrasar explicitamente quatro tipos principais de pesquisa de capacidades, segundo a Anthropic, embora outras atividades continuassem liberadas por padrão — caso da pesquisa em matemática e ciência, da correção de falhas de segurança, da construção de produtos e da avaliação do próprio Model 8.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A fiscalização dependeu principalmente da equipe seguir a política, com agentes de IA e monitoramento automatizado como segunda camada de checagem — os agentes comparavam as tarefas recebidas com as regras e orientavam pesquisadores a trocar de modelo quando necessário. A Anthropic reconhece que a abordagem não foi desenhada para impedir alguém determinado a burlar as regras, mas afirma que ela impediu, em grande parte, o uso do Model 8 para pesquisa de capacidades, sem travar o trabalho de segurança.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O maior custo, segundo a empresa, foi o próprio atraso: a pausa interrompeu operações normais e deixou pesquisadores até duas semanas sem acesso a um modelo que poderia ter acelerado seu trabalho. A Anthropic diz acreditar que a abordagem pode ser replicada, por ela mesma e por outras empresas, e afirma esperar que a experiência ajude outros desenvolvedores de IA e formuladores de políticas que considerem períodos de espera semelhantes — inclusive em regulação futura, que precisaria de regras claras sobre quais modelos acionam a pausa.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar e onde: é uma política interna da Anthropic sobre seus próprios modelos de fronteira — não é um recurso ou produto disponível a clientes do Claude.",
+        "Desde quando: o piloto foi anunciado em 30 de novembro, e o primeiro período de 14 dias correu logo depois que a empresa terminou de treinar o Model 8, em 3 de dezembro.",
+        "O que muda em relação a antes: a parcela do uso do novo modelo dedicada a pesquisa de capacidades caiu de cerca de 12%, no caso do Model 7, para 0,3% no Model 8, segundo a Anthropic.",
+        "Quem é afetado: pesquisadores internos da Anthropic, que ficaram até duas semanas sem acesso ao Model 8 para pesquisa de capacidades, de acordo com a empresa."
+      ]
+    }
+  ],
+  "image": {
+    "query": "abstract clock speed limit sign technology concept",
+    "alt": "Ilustração abstrata de um sinal de limite de velocidade sobre um fundo tecnológico, representando uma pausa imposta ao desenvolvimento de IA",
+    "path": "/assets/img/anthropic-testa-pausa-autoaperfeicoament-6ca46ac3.jpg",
+    "credit": "Ondrej Polak / Unsplash",
+    "author": "Ondrej Polak",
+    "author_url": "https://unsplash.com/@flojcek?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-clock-that-is-lit-up-in-the-dark-gZOJ8NS5y7M"
+  },
+  "sources": [
+    {
+      "name": "Anthropic",
+      "owner": "anthropic",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "title": "Piloting a speed limit on AI self-improvement"
+    }
+  ],
+  "status": "published",
+  "published_at": "2026-12-25T10:44:04+00:00",
+  "updated_at": "2026-12-25T10:44:04+00:00"
+}
