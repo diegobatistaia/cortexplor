@@ -7,38 +7,125 @@
   "meta_description": "AWS launches a Harvey Legal AI connector inside AWS Quick for in-house legal teams at companies, according to a joint announcement from both companies.",
   "keyword": "aws quick harvey legal ai",
   "category": "aplicacoes",
-  "tags": ["ai", "aws", "amazon", "harvey", "legal applications"],
+  "tags": [
+    "ai",
+    "aws",
+    "amazon",
+    "harvey",
+    "legal applications"
+  ],
   "fonte_unica": "anuncio_oficial",
   "body": [
-    {"type": "p", "text": "AWS has launched a connector linking the Harvey legal AI platform to its AWS Quick agent tool, aimed at in-house legal teams, according to a post co-written by AWS and Harvey staff.", "items": []},
-    {"type": "p", "text": "The Harvey Legal AI connector is available in the AWS Quick connector catalog, which the company says remains in preview.", "items": []},
-    {"type": "h2", "text": "How it works", "items": []},
-    {"type": "p", "text": "AWS describes AWS Quick as an agentic workspace for research, task automation and no-code app building. With the connector, it can call Harvey's tools to combine the platform's legal analysis with a company's own business data, AWS says.", "items": []},
-    {"type": "p", "text": "The link between the two platforms uses the Model Context Protocol (MCP), an open standard that connects AI applications to external tools and data. Harvey runs its own MCP server, currently in early access, and a company must ask Harvey to turn on MCP access for its workspace before using the connector, according to the post.", "items": []},
-    {"type": "p", "text": "Harvey is described as a legal AI platform used by law firms and in-house legal departments for research, drafting and document analysis. Its Harvey Vault tool stores a project's documents, such as a set of vendor contracts, and answers questions about them with citations, according to AWS.", "items": []},
-    {"type": "p", "text": "The post illustrates the kind of question that motivated the project: a sales lead might ask whether a customer's contract allows early termination, a finance manager might want to know which agreements are governed by English law, and a product manager might request a short confidentiality clause — questions that today mean opening several different systems, AWS says.", "items": []},
-    {"type": "p", "text": "AWS says lawyers still use Harvey's own web application for work that goes beyond what the connector offers inside AWS Quick.", "items": []},
-    {"type": "p", "text": "The post walks through two possible workflows with the connector: answering a cross-border tax question with a cited memo, and reviewing clauses across a set of agreements. Each process can be saved as a reusable \"Skill\" inside AWS Quick, AWS says.", "items": []},
-    {"type": "p", "text": "Every answer from Harvey reaches Quick with a citation to the source document, including the file name, page, a short excerpt and a link back to the source in Harvey, according to the post. Each question is also logged in Harvey's history, under the workspace's own data retention settings.", "items": []},
-    {"type": "p", "text": "AWS warns that documents created in Quick from Harvey's answers follow Quick's own sharing settings, not Harvey's access permissions — so a user needs to check who can open a document before sharing it.", "items": []},
-    {"type": "p", "text": "The connector acts as the signed-in user: it can only see the Vaults and legal knowledge sources that user already has access to inside their Harvey account, according to AWS.", "items": []},
-    {"type": "p", "text": "On the technical side, AWS Quick's MCP client connects to Harvey's hosted server over HTTPS, with OAuth user sign-in, and each call is routed to legal questions, document Vaults or knowledge sources depending on the request, according to the post.", "items": []},
-    {"type": "p", "text": "Each question asked through the connector is logged as a separate thread in the user's Harvey History, and that log follows the retention period the workspace has already configured in Harvey, rather than any setting inside AWS Quick, according to the post.", "items": []},
-    {"type": "h2", "text": "In practice", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Who can use it: companies that are already customers of both AWS Quick and Harvey, with an active account on each platform.",
-      "Since when: the connector is available now, but both the AWS Quick catalog and Harvey's MCP server remain in preview or early access, according to AWS.",
-      "What to do first: ask Harvey to turn on MCP access for the company's workspace.",
-      "What changes: in-house legal teams can combine Harvey's research with their own company data inside a single agent workspace, instead of switching between separate tools."
-    ]},
-    {"type": "p", "text": "AWS did not disclose specific pricing for the connector or a timeline for when either tool will leave preview or early access.", "items": []}
+    {
+      "type": "p",
+      "text": "AWS has launched a connector linking the Harvey legal AI platform to its AWS Quick agent tool, aimed at in-house legal teams, according to a post co-written by AWS and Harvey staff.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The Harvey Legal AI connector is available in the AWS Quick connector catalog, which the company says remains in preview.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "How it works",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "AWS describes AWS Quick as an agentic workspace for research, task automation and no-code app building. With the connector, it can call Harvey's tools to combine the platform's legal analysis with a company's own business data, AWS says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The link between the two platforms uses the Model Context Protocol (MCP), an open standard that connects AI applications to external tools and data. Harvey runs its own MCP server, currently in early access, and a company must ask Harvey to turn on MCP access for its workspace before using the connector, according to the post.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Harvey is described as a legal AI platform used by law firms and in-house legal departments for research, drafting and document analysis. Its Harvey Vault tool stores a project's documents, such as a set of vendor contracts, and answers questions about them with citations, according to AWS.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The post illustrates the kind of question that motivated the project: a sales lead might ask whether a customer's contract allows early termination, a finance manager might want to know which agreements are governed by English law, and a product manager might request a short confidentiality clause — questions that today mean opening several different systems, AWS says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "AWS says lawyers still use Harvey's own web application for work that goes beyond what the connector offers inside AWS Quick.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The post walks through two possible workflows with the connector: answering a cross-border tax question with a cited memo, and reviewing clauses across a set of agreements. Each process can be saved as a reusable \"Skill\" inside AWS Quick, AWS says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Every answer from Harvey reaches Quick with a citation to the source document, including the file name, page, a short excerpt and a link back to the source in Harvey, according to the post. Each question is also logged in Harvey's history, under the workspace's own data retention settings.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "AWS warns that documents created in Quick from Harvey's answers follow Quick's own sharing settings, not Harvey's access permissions — so a user needs to check who can open a document before sharing it.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The connector acts as the signed-in user: it can only see the Vaults and legal knowledge sources that user already has access to inside their Harvey account, according to AWS.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "On the technical side, AWS Quick's MCP client connects to Harvey's hosted server over HTTPS, with OAuth user sign-in, and each call is routed to legal questions, document Vaults or knowledge sources depending on the request, according to the post.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Each question asked through the connector is logged as a separate thread in the user's Harvey History, and that log follows the retention period the workspace has already configured in Harvey, rather than any setting inside AWS Quick, according to the post.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it: companies that are already customers of both AWS Quick and Harvey, with an active account on each platform.",
+        "Since when: the connector is available now, but both the AWS Quick catalog and Harvey's MCP server remain in preview or early access, according to AWS.",
+        "What to do first: ask Harvey to turn on MCP access for the company's workspace.",
+        "What changes: in-house legal teams can combine Harvey's research with their own company data inside a single agent workspace, instead of switching between separate tools."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "AWS did not disclose specific pricing for the connector or a timeline for when either tool will leave preview or early access.",
+      "items": []
+    }
   ],
   "image": {
     "query": "lawyer office contract documents laptop legal technology",
-    "alt": "Lawyer reviewing digital contracts on a laptop in an office"
+    "alt": "Lawyer reviewing digital contracts on a laptop in an office",
+    "path": "/assets/img/aws-launches-legal-ai-connector-with-har-e48d099c.jpg",
+    "credit": "2H Media / Unsplash",
+    "author": "2H Media",
+    "author_url": "https://unsplash.com/@2hmedia?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-cctfaG6ZUHQ"
   },
   "sources": [
-    {"name": "AWS Machine Learning Blog", "owner": "amazon", "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/", "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey"}
+    {
+      "name": "AWS Machine Learning Blog",
+      "owner": "amazon",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-26T21:44:42+00:00",
+  "updated_at": "2026-12-26T21:44:42+00:00"
 }

@@ -7,40 +7,135 @@
   "meta_description": "OpenAI atualiza o ChatGPT for Financial Services com o modelo GPT-6.3 Astra, nova busca financeira e dados da LSEG, segundo comunicado da própria empresa.",
   "keyword": "chatgpt financial services gpt-6.3 astra",
   "category": "aplicacoes",
-  "tags": ["ia", "openai", "chatgpt", "mercado financeiro", "aplicações"],
+  "tags": [
+    "ia",
+    "openai",
+    "chatgpt",
+    "mercado financeiro",
+    "aplicações"
+  ],
   "fonte_unica": "anuncio_oficial",
   "body": [
-    {"type": "p", "text": "A OpenAI atualizou o ChatGPT for Financial Services, produto voltado a bancos e gestoras, incorporando o modelo GPT-6.3 Astra, lançado neste mês, segundo comunicado da própria empresa.", "items": []},
-    {"type": "p", "text": "A empresa diz que o GPT-6.3 Astra foi treinado especificamente para raciocínio e julgamento financeiro, além de usar ferramentas de busca com mais eficiência para encontrar e cruzar informações em documentos financeiros longos.", "items": []},
-    {"type": "p", "text": "Como exemplo do tipo de análise que o modelo deve favorecer, a OpenAI cita o caso de uma empresa que reporta crescimento de receita de dois dígitos, mas com boa parte desse avanço vindo de uma aquisição recente — entender quanto do crescimento veio do negócio original muda a avaliação de um analista sobre a empresa, segundo a empresa.", "items": []},
-    {"type": "p", "text": "A OpenAI dá ainda um exemplo de como a nova busca financeira pode revelar informação enterrada em notas de rodapé: um relatório anual pode mostrar US$ 800 milhões em dívida vencendo no ano seguinte, enquanto um balanço trimestral posterior revela que US$ 500 milhões dessa dívida já foram refinanciados, com vencimento adiado em cinco anos, segundo a empresa.", "items": []},
-    {"type": "h2", "text": "O que muda na ferramenta", "items": []},
-    {"type": "p", "text": "A atualização adiciona os chamados Company Screeners, recurso que permite a um investidor montar uma lista de empresas que atendem a critérios específicos — por exemplo, companhias de software de capital aberto com crescimento de receita acima de 10% e margem operacional positiva — e depois perguntar ao ChatGPT o que está impulsionando esse desempenho, com citação das fontes usadas, segundo a OpenAI.", "items": []},
-    {"type": "p", "text": "A empresa também criou um novo índice de busca para documentos financeiros, construído sobre a mesma infraestrutura da busca na web do ChatGPT. Segundo a OpenAI, o modelo passa mais tempo processando e resumindo relatórios antes de o usuário pesquisar, o que facilita encontrar detalhes enterrados em notas de rodapé de balanços e prospectos.", "items": []},
-    {"type": "p", "text": "Em testes internos com 56 tarefas de banco de investimento, a OpenAI diz que o GPT-6.3 Astra atingiu 50,9% de acerto em média, contra 46,8% do Claude Fable 5.2, da Anthropic, com custo por tarefa cerca de 70% menor — uma avaliação feita pela própria OpenAI, sem verificação independente.", "items": []},
-    {"type": "p", "text": "A empresa afirma ainda ter testado o novo índice de busca em dois bancos de teste externos, o FrontierFinance e o Finance Agent v2.1, da Vals AI, com o GPT-6.3 Astra pontuando mais alto do que com o índice anterior em todos os cinco níveis de esforço de raciocínio avaliados.", "items": []},
-    {"type": "h2", "text": "Novas ferramentas e dados", "items": []},
-    {"type": "p", "text": "Entre as novidades está o recurso Email with ChatGPT, que permite a um banqueiro encaminhar a versão original e a revisada de uma proposta de empréstimo e receber de volta uma comparação lado a lado, destacando mudanças em taxas de juros, tarifas e limites de crédito, segundo a OpenAI.", "items": []},
-    {"type": "p", "text": "A empresa também passa a oferecer Earnings Calls & Live Events, que permite a analistas pular diretamente para o trecho de uma teleconferência de resultados correspondente a uma frase da transcrição, antes de revisar uma projeção de receita.", "items": []},
-    {"type": "p", "text": "Os complementos do ChatGPT para Excel, Word e PowerPoint ganharam histórico de conversas compartilhado, habilidades, plugins e memória de conta em comum entre os aplicativos, segundo a empresa.", "items": []},
-    {"type": "p", "text": "A OpenAI incorporou dois novos conjuntos de dados: estimativas de consenso de mercado da LSEG (via I/B/E/S) e perfis de empresas privadas, dados de participação societária e estimativas de receita da Grata Intelligence. Esses dados se somam a fontes já integradas, como Daloopa, PitchBook, LSEG News, Quartr, Crunchbase, Nasdaq, FMP e Fiscal.ai, segundo a empresa.", "items": []},
-    {"type": "p", "text": "A OpenAI cita como clientes do produto instituições como BBVA, Evercore, Millennium, Cantor Fitzgerald e a16z, que participaram do desenvolvimento das ferramentas, segundo a empresa.", "items": []},
-    {"type": "p", "text": "O diretório geral do ChatGPT soma mais de 10 mil plugins, segundo a OpenAI, que não detalha quantos deles são voltados especificamente ao setor financeiro nem como se somam aos dados já citados no comunicado.", "items": []},
-    {"type": "h2", "text": "Na prática", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quem pode usar: clientes do ChatGPT for Financial Services, produto da OpenAI voltado a profissionais de bancos, gestoras e bancos de investimento.",
-      "Desde quando: a atualização foi anunciada agora, incorporando o GPT-6.3 Astra, lançado pela OpenAI no início deste mês.",
-      "O que muda: busca financeira mais precisa, Company Screeners, comparação de contratos por e-mail, acesso a gravações de teleconferências e dois novos bancos de dados (LSEG e Grata Intelligence).",
-      "Clientes citados pela OpenAI: BBVA, Evercore, Millennium, Cantor Fitzgerald e a16z."
-    ]},
-    {"type": "p", "text": "A OpenAI não detalhou preços específicos da atualização nem data de disponibilidade para mercados fora dos citados no comunicado.", "items": []}
+    {
+      "type": "p",
+      "text": "A OpenAI atualizou o ChatGPT for Financial Services, produto voltado a bancos e gestoras, incorporando o modelo GPT-6.3 Astra, lançado neste mês, segundo comunicado da própria empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa diz que o GPT-6.3 Astra foi treinado especificamente para raciocínio e julgamento financeiro, além de usar ferramentas de busca com mais eficiência para encontrar e cruzar informações em documentos financeiros longos.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Como exemplo do tipo de análise que o modelo deve favorecer, a OpenAI cita o caso de uma empresa que reporta crescimento de receita de dois dígitos, mas com boa parte desse avanço vindo de uma aquisição recente — entender quanto do crescimento veio do negócio original muda a avaliação de um analista sobre a empresa, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A OpenAI dá ainda um exemplo de como a nova busca financeira pode revelar informação enterrada em notas de rodapé: um relatório anual pode mostrar US$ 800 milhões em dívida vencendo no ano seguinte, enquanto um balanço trimestral posterior revela que US$ 500 milhões dessa dívida já foram refinanciados, com vencimento adiado em cinco anos, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "O que muda na ferramenta",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A atualização adiciona os chamados Company Screeners, recurso que permite a um investidor montar uma lista de empresas que atendem a critérios específicos — por exemplo, companhias de software de capital aberto com crescimento de receita acima de 10% e margem operacional positiva — e depois perguntar ao ChatGPT o que está impulsionando esse desempenho, com citação das fontes usadas, segundo a OpenAI.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa também criou um novo índice de busca para documentos financeiros, construído sobre a mesma infraestrutura da busca na web do ChatGPT. Segundo a OpenAI, o modelo passa mais tempo processando e resumindo relatórios antes de o usuário pesquisar, o que facilita encontrar detalhes enterrados em notas de rodapé de balanços e prospectos.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Em testes internos com 56 tarefas de banco de investimento, a OpenAI diz que o GPT-6.3 Astra atingiu 50,9% de acerto em média, contra 46,8% do Claude Fable 5.2, da Anthropic, com custo por tarefa cerca de 70% menor — uma avaliação feita pela própria OpenAI, sem verificação independente.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa afirma ainda ter testado o novo índice de busca em dois bancos de teste externos, o FrontierFinance e o Finance Agent v2.1, da Vals AI, com o GPT-6.3 Astra pontuando mais alto do que com o índice anterior em todos os cinco níveis de esforço de raciocínio avaliados.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Novas ferramentas e dados",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Entre as novidades está o recurso Email with ChatGPT, que permite a um banqueiro encaminhar a versão original e a revisada de uma proposta de empréstimo e receber de volta uma comparação lado a lado, destacando mudanças em taxas de juros, tarifas e limites de crédito, segundo a OpenAI.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa também passa a oferecer Earnings Calls & Live Events, que permite a analistas pular diretamente para o trecho de uma teleconferência de resultados correspondente a uma frase da transcrição, antes de revisar uma projeção de receita.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Os complementos do ChatGPT para Excel, Word e PowerPoint ganharam histórico de conversas compartilhado, habilidades, plugins e memória de conta em comum entre os aplicativos, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A OpenAI incorporou dois novos conjuntos de dados: estimativas de consenso de mercado da LSEG (via I/B/E/S) e perfis de empresas privadas, dados de participação societária e estimativas de receita da Grata Intelligence. Esses dados se somam a fontes já integradas, como Daloopa, PitchBook, LSEG News, Quartr, Crunchbase, Nasdaq, FMP e Fiscal.ai, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A OpenAI cita como clientes do produto instituições como BBVA, Evercore, Millennium, Cantor Fitzgerald e a16z, que participaram do desenvolvimento das ferramentas, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O diretório geral do ChatGPT soma mais de 10 mil plugins, segundo a OpenAI, que não detalha quantos deles são voltados especificamente ao setor financeiro nem como se somam aos dados já citados no comunicado.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar: clientes do ChatGPT for Financial Services, produto da OpenAI voltado a profissionais de bancos, gestoras e bancos de investimento.",
+        "Desde quando: a atualização foi anunciada agora, incorporando o GPT-6.3 Astra, lançado pela OpenAI no início deste mês.",
+        "O que muda: busca financeira mais precisa, Company Screeners, comparação de contratos por e-mail, acesso a gravações de teleconferências e dois novos bancos de dados (LSEG e Grata Intelligence).",
+        "Clientes citados pela OpenAI: BBVA, Evercore, Millennium, Cantor Fitzgerald e a16z."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A OpenAI não detalhou preços específicos da atualização nem data de disponibilidade para mercados fora dos citados no comunicado.",
+      "items": []
+    }
   ],
   "image": {
     "query": "financial analyst reviewing stock charts office screens",
-    "alt": "Analista financeiro observando gráficos de ações em múltiplas telas no escritório"
+    "alt": "Analista financeiro observando gráficos de ações em múltiplas telas no escritório",
+    "path": "/assets/img/openai-atualiza-chatgpt-para-area-financ-1f863347.jpg",
+    "credit": "Jakub Żerdzicki / Unsplash",
+    "author": "Jakub Żerdzicki",
+    "author_url": "https://unsplash.com/@jakubzerdzicki?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/someone-analyzes-financial-data-on-a-tablet-EL16ACtwLxg"
   },
   "sources": [
-    {"name": "OpenAI", "owner": "openai", "url": "https://openai.com/index/chatgpt-financial-services-updates", "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"}
+    {
+      "name": "OpenAI",
+      "owner": "openai",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-26T21:44:42+00:00",
+  "updated_at": "2026-12-26T21:44:42+00:00"
 }

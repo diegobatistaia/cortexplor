@@ -7,37 +7,120 @@
   "meta_description": "AWS lança conector com a Harvey Legal AI dentro do AWS Quick, voltado a times jurídicos internos de empresas, segundo comunicado conjunto das duas empresas.",
   "keyword": "aws quick harvey legal ai",
   "category": "aplicacoes",
-  "tags": ["ia", "aws", "amazon", "harvey", "aplicações jurídicas"],
+  "tags": [
+    "ia",
+    "aws",
+    "amazon",
+    "harvey",
+    "aplicações jurídicas"
+  ],
   "fonte_unica": "anuncio_oficial",
   "body": [
-    {"type": "p", "text": "A AWS lançou um conector que liga a plataforma de IA jurídica Harvey à sua ferramenta de agentes AWS Quick, voltado a times jurídicos internos de empresas, segundo publicação conjunta da AWS com funcionários da Harvey.", "items": []},
-    {"type": "p", "text": "O conector Harvey Legal AI está disponível no catálogo de conectores do AWS Quick, que segundo a empresa ainda está em fase de pré-lançamento (preview).", "items": []},
-    {"type": "h2", "text": "Como funciona", "items": []},
-    {"type": "p", "text": "O AWS Quick é descrito pela AWS como um espaço de trabalho com agentes de IA para pesquisa, automação de tarefas e criação de aplicativos sem necessidade de programação. Com o conector, ele passa a chamar as ferramentas da Harvey para combinar a análise jurídica da plataforma com dados próprios da empresa, segundo a AWS.", "items": []},
-    {"type": "p", "text": "A ligação entre as duas plataformas usa o Model Context Protocol (MCP), um padrão aberto que conecta aplicações de IA a ferramentas e dados externos. A Harvey disponibiliza um servidor MCP próprio, hoje em acesso antecipado, e é preciso pedir à Harvey para ativar esse acesso no workspace da empresa antes de usar o conector, segundo a publicação.", "items": []},
-    {"type": "p", "text": "A Harvey é descrita como uma plataforma de IA jurídica usada por escritórios de advocacia e departamentos jurídicos internos para pesquisa, redação e análise de documentos. A ferramenta Harvey Vault armazena documentos de um projeto, como um conjunto de contratos com fornecedores, e responde perguntas sobre eles com citações, segundo a AWS.", "items": []},
-    {"type": "p", "text": "A publicação cita o tipo de pergunta que motivou o projeto: um vendedor pode perguntar se o contrato de um cliente permite rescisão antecipada, um gerente financeiro pode querer saber quais acordos são regidos pela lei inglesa, e um gerente de produto pode pedir uma cláusula de confidencialidade resumida — perguntas que hoje exigem abrir vários sistemas diferentes, segundo a AWS.", "items": []},
-    {"type": "p", "text": "A AWS afirma que advogados continuam usando a aplicação web da própria Harvey para tarefas que vão além do que o conector oferece dentro do AWS Quick.", "items": []},
-    {"type": "p", "text": "A publicação descreve dois fluxos de trabalho possíveis com o conector: responder a uma pergunta de tributação internacional com um memorando jurídico citado, e revisar cláusulas em um conjunto de contratos. Cada processo pode ser salvo como uma \"Skill\" reutilizável dentro do AWS Quick, segundo a AWS.", "items": []},
-    {"type": "p", "text": "Toda resposta da Harvey chega ao Quick com citação ao documento de origem, incluindo nome do arquivo, página, um trecho do texto e um link de volta à fonte na Harvey, segundo a publicação. Cada pergunta feita também é salva como um registro no histórico da Harvey, conforme as regras de retenção de dados do workspace.", "items": []},
-    {"type": "p", "text": "A AWS alerta que os documentos criados no Quick a partir de respostas da Harvey seguem as configurações de compartilhamento do Quick, não as permissões de acesso da Harvey — ou seja, é preciso checar quem pode abrir um documento antes de compartilhá-lo.", "items": []},
-    {"type": "p", "text": "O conector atua como o próprio usuário autenticado: ele só enxerga os repositórios (Vaults) e as bases de conhecimento jurídico aos quais esse usuário já tem acesso dentro da conta da Harvey, segundo a AWS.", "items": []},
-    {"type": "p", "text": "No aspecto técnico, o cliente MCP do AWS Quick se conecta ao servidor hospedado pela Harvey por HTTPS, com login do usuário via OAuth, e cada chamada é roteada para perguntas jurídicas, repositórios de documentos ou bases de conhecimento, conforme o pedido feito, segundo a publicação.", "items": []},
-    {"type": "h2", "text": "Na prática", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quem pode usar: empresas que já são clientes da AWS Quick e da Harvey, com uma conta ativa em ambas as plataformas.",
-      "Desde quando: o conector está disponível agora, mas tanto o catálogo do AWS Quick quanto o servidor MCP da Harvey seguem em fase de pré-lançamento ou acesso antecipado, segundo a AWS.",
-      "O que é preciso fazer antes: pedir à Harvey para ativar o acesso MCP no workspace da empresa.",
-      "O que muda: times jurídicos internos passam a poder combinar a pesquisa da Harvey com dados próprios da empresa dentro de um único espaço de trabalho de agentes, em vez de alternar entre ferramentas separadas."
-    ]},
-    {"type": "p", "text": "A AWS não informou preços específicos para o conector nem data prevista para o fim da fase de preview de ambas as ferramentas.", "items": []}
+    {
+      "type": "p",
+      "text": "A AWS lançou um conector que liga a plataforma de IA jurídica Harvey à sua ferramenta de agentes AWS Quick, voltado a times jurídicos internos de empresas, segundo publicação conjunta da AWS com funcionários da Harvey.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O conector Harvey Legal AI está disponível no catálogo de conectores do AWS Quick, que segundo a empresa ainda está em fase de pré-lançamento (preview).",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como funciona",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O AWS Quick é descrito pela AWS como um espaço de trabalho com agentes de IA para pesquisa, automação de tarefas e criação de aplicativos sem necessidade de programação. Com o conector, ele passa a chamar as ferramentas da Harvey para combinar a análise jurídica da plataforma com dados próprios da empresa, segundo a AWS.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A ligação entre as duas plataformas usa o Model Context Protocol (MCP), um padrão aberto que conecta aplicações de IA a ferramentas e dados externos. A Harvey disponibiliza um servidor MCP próprio, hoje em acesso antecipado, e é preciso pedir à Harvey para ativar esse acesso no workspace da empresa antes de usar o conector, segundo a publicação.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Harvey é descrita como uma plataforma de IA jurídica usada por escritórios de advocacia e departamentos jurídicos internos para pesquisa, redação e análise de documentos. A ferramenta Harvey Vault armazena documentos de um projeto, como um conjunto de contratos com fornecedores, e responde perguntas sobre eles com citações, segundo a AWS.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A publicação cita o tipo de pergunta que motivou o projeto: um vendedor pode perguntar se o contrato de um cliente permite rescisão antecipada, um gerente financeiro pode querer saber quais acordos são regidos pela lei inglesa, e um gerente de produto pode pedir uma cláusula de confidencialidade resumida — perguntas que hoje exigem abrir vários sistemas diferentes, segundo a AWS.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A AWS afirma que advogados continuam usando a aplicação web da própria Harvey para tarefas que vão além do que o conector oferece dentro do AWS Quick.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A publicação descreve dois fluxos de trabalho possíveis com o conector: responder a uma pergunta de tributação internacional com um memorando jurídico citado, e revisar cláusulas em um conjunto de contratos. Cada processo pode ser salvo como uma \"Skill\" reutilizável dentro do AWS Quick, segundo a AWS.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Toda resposta da Harvey chega ao Quick com citação ao documento de origem, incluindo nome do arquivo, página, um trecho do texto e um link de volta à fonte na Harvey, segundo a publicação. Cada pergunta feita também é salva como um registro no histórico da Harvey, conforme as regras de retenção de dados do workspace.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A AWS alerta que os documentos criados no Quick a partir de respostas da Harvey seguem as configurações de compartilhamento do Quick, não as permissões de acesso da Harvey — ou seja, é preciso checar quem pode abrir um documento antes de compartilhá-lo.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O conector atua como o próprio usuário autenticado: ele só enxerga os repositórios (Vaults) e as bases de conhecimento jurídico aos quais esse usuário já tem acesso dentro da conta da Harvey, segundo a AWS.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "No aspecto técnico, o cliente MCP do AWS Quick se conecta ao servidor hospedado pela Harvey por HTTPS, com login do usuário via OAuth, e cada chamada é roteada para perguntas jurídicas, repositórios de documentos ou bases de conhecimento, conforme o pedido feito, segundo a publicação.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar: empresas que já são clientes da AWS Quick e da Harvey, com uma conta ativa em ambas as plataformas.",
+        "Desde quando: o conector está disponível agora, mas tanto o catálogo do AWS Quick quanto o servidor MCP da Harvey seguem em fase de pré-lançamento ou acesso antecipado, segundo a AWS.",
+        "O que é preciso fazer antes: pedir à Harvey para ativar o acesso MCP no workspace da empresa.",
+        "O que muda: times jurídicos internos passam a poder combinar a pesquisa da Harvey com dados próprios da empresa dentro de um único espaço de trabalho de agentes, em vez de alternar entre ferramentas separadas."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A AWS não informou preços específicos para o conector nem data prevista para o fim da fase de preview de ambas as ferramentas.",
+      "items": []
+    }
   ],
   "image": {
     "query": "lawyer office contract documents laptop legal technology",
-    "alt": "Advogado revisando contratos digitais em laptop no escritório"
+    "alt": "Advogado revisando contratos digitais em laptop no escritório",
+    "path": "/assets/img/aws-lanca-conector-juridico-com-ia-da-ha-e48d099c.jpg",
+    "credit": "2H Media / Unsplash",
+    "author": "2H Media",
+    "author_url": "https://unsplash.com/@2hmedia?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-cctfaG6ZUHQ"
   },
   "sources": [
-    {"name": "AWS Machine Learning Blog", "owner": "amazon", "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/", "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey"}
+    {
+      "name": "AWS Machine Learning Blog",
+      "owner": "amazon",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-26T21:44:41+00:00",
+  "updated_at": "2026-12-26T21:44:41+00:00"
 }

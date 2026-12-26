@@ -7,38 +7,125 @@
   "meta_description": "Mistral AI lança a Mistral Discovery, equipe de pesquisa científica aberta com parceiros como CNRS, INRIA e CERN, segundo comunicado da própria empresa.",
   "keyword": "mistral discovery pesquisa científica",
   "category": "mercado",
-  "tags": ["ia", "mistral", "pesquisa", "modelos abertos", "mercado"],
+  "tags": [
+    "ia",
+    "mistral",
+    "pesquisa",
+    "modelos abertos",
+    "mercado"
+  ],
   "fonte_unica": "anuncio_oficial",
   "body": [
-    {"type": "p", "text": "A Mistral AI criou a Mistral Discovery, uma nova equipe dedicada a usar inteligência artificial para acelerar pesquisa científica, segundo comunicado da própria empresa.", "items": []},
-    {"type": "p", "text": "O time já opera há alguns meses e reúne cerca de uma dúzia de cientistas, entre pesquisadores de física e engenheiros de IA, com previsão de crescer de forma significativa no próximo ano, de acordo com a Mistral.", "items": []},
-    {"type": "p", "text": "A empresa justifica a iniciativa com uma crítica ao mercado: diz que avanços recentes em matemática e ciência da computação dependem cada vez mais de modelos controlados por um pequeno grupo de empresas, que decidem quem tem acesso a eles e o que pode ser perguntado.", "items": []},
-    {"type": "h2", "text": "Como funciona", "items": []},
-    {"type": "p", "text": "Segundo a Mistral, a Mistral Discovery tem duas frentes: conduzir pesquisa com cientistas de dentro e de fora da empresa, e usar os problemas científicos mais difíceis para orientar o desenvolvimento dos próprios modelos abertos da companhia.", "items": []},
-    {"type": "p", "text": "A empresa afirma que parte do mercado de IA tem se concentrado em automatizar tarefas técnicas repetitivas, mas defende que o avanço científico de verdade depende de novos instrumentos de simulação e medição — como os que já aceleraram áreas como previsão do tempo e dobramento de proteínas, segundo a Mistral.", "items": []},
-    {"type": "p", "text": "A equipe já apresenta dois resultados concretos. Em parceria com a Escola Politécnica, na França, publicou dois artigos científicos — identificados como arXiv:2612.08449 e arXiv:2612.15105 — com novas arquiteturas de rede neural para prever propriedades de materiais e gases usados em simuladores quânticos, de acordo com a empresa.", "items": []},
-    {"type": "p", "text": "Com o CERN, o laboratório europeu de física de partículas, a Mistral assinou uma carta de intenções para desenvolver um modelo especializado, treinado com bilhões de colisões simuladas do Grande Colisor de Hádrons, para ajudar pesquisas de física de partículas e o projeto do próximo detector, segundo a empresa.", "items": []},
-    {"type": "p", "text": "A Mistral também cita parcerias com a fabricante holandesa de equipamentos para chips ASML e com a sul-coreana Samsung para aplicar IA a problemas de física e engenharia industrial, embora não detalhe prazos ou valores envolvidos.", "items": []},
-    {"type": "p", "text": "Como exemplo do que a equipe pretende viabilizar, a Mistral cita um doutorando em física estatística que partiu de um artigo científico sobre um algoritmo de hidrodinâmica estocástica e, usando o modelo Mistral 5 Flash pela ferramenta de linha de comando vibe-cli, construiu um visualizador interativo rodando no navegador, capaz de simular centenas de milhares de partículas em tempo real, segundo a empresa.", "items": []},
-    {"type": "p", "text": "A Mistral afirma ainda que dois de seus modelos mais leves, o Mistral 5 Flash e o Mistral Nano, lideram bancos de teste abertos de física e matemática, à frente do Claude Fable 5.1, da Anthropic, e do Kimi K3.1, da chinesa Moonshot AI — uma comparação feita pela própria Mistral, sem validação independente.", "items": []},
-    {"type": "p", "text": "A equipe planeja construir novos métodos de simulação para o mundo físico, da matéria quântica a moléculas e materiais macroscópicos, com aplicações voltadas a energia limpa, engenharia química e descoberta de medicamentos, segundo a Mistral.", "items": []},
-    {"type": "p", "text": "A empresa compara a ambição da nova equipe aos antigos Bell Labs, laboratório de pesquisa aplicada responsável por avanços como o transistor, dizendo que o objetivo é reunir cientistas de domínio, pesquisadores de IA e engenheiros em um só time, segundo a Mistral.", "items": []},
-    {"type": "p", "text": "A empresa diz que pretende divulgar os métodos, os conjuntos de dados e os registros de raciocínio por trás dos resultados, para que outros cientistas possam reproduzir e ampliar o trabalho, e afirma que está contratando cientistas e pesquisadores para a equipe.", "items": []},
-    {"type": "h2", "text": "Na prática", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quem pode participar: a Mistral diz estar contratando cientistas e pesquisadores para a equipe; a iniciativa não abre acesso a um produto para usuários finais.",
-      "Desde quando: o time já funciona há alguns meses, com anúncio público feito agora, segundo a empresa.",
-      "Parceiros confirmados: CNRS, INRIA, CERN, ASML, Samsung e a Escola Politécnica, segundo a Mistral.",
-      "O que muda: a Mistral passa a ter uma estrutura dedicada à pesquisa científica aberta, separada do desenvolvimento comercial de seus modelos de linguagem."
-    ]},
-    {"type": "p", "text": "A empresa não informou orçamento destinado à equipe nem data para novos resultados além dos dois artigos já publicados com a Escola Politécnica.", "items": []}
+    {
+      "type": "p",
+      "text": "A Mistral AI criou a Mistral Discovery, uma nova equipe dedicada a usar inteligência artificial para acelerar pesquisa científica, segundo comunicado da própria empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O time já opera há alguns meses e reúne cerca de uma dúzia de cientistas, entre pesquisadores de física e engenheiros de IA, com previsão de crescer de forma significativa no próximo ano, de acordo com a Mistral.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa justifica a iniciativa com uma crítica ao mercado: diz que avanços recentes em matemática e ciência da computação dependem cada vez mais de modelos controlados por um pequeno grupo de empresas, que decidem quem tem acesso a eles e o que pode ser perguntado.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como funciona",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Mistral, a Mistral Discovery tem duas frentes: conduzir pesquisa com cientistas de dentro e de fora da empresa, e usar os problemas científicos mais difíceis para orientar o desenvolvimento dos próprios modelos abertos da companhia.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa afirma que parte do mercado de IA tem se concentrado em automatizar tarefas técnicas repetitivas, mas defende que o avanço científico de verdade depende de novos instrumentos de simulação e medição — como os que já aceleraram áreas como previsão do tempo e dobramento de proteínas, segundo a Mistral.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A equipe já apresenta dois resultados concretos. Em parceria com a Escola Politécnica, na França, publicou dois artigos científicos — identificados como arXiv:2612.08449 e arXiv:2612.15105 — com novas arquiteturas de rede neural para prever propriedades de materiais e gases usados em simuladores quânticos, de acordo com a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Com o CERN, o laboratório europeu de física de partículas, a Mistral assinou uma carta de intenções para desenvolver um modelo especializado, treinado com bilhões de colisões simuladas do Grande Colisor de Hádrons, para ajudar pesquisas de física de partículas e o projeto do próximo detector, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Mistral também cita parcerias com a fabricante holandesa de equipamentos para chips ASML e com a sul-coreana Samsung para aplicar IA a problemas de física e engenharia industrial, embora não detalhe prazos ou valores envolvidos.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Como exemplo do que a equipe pretende viabilizar, a Mistral cita um doutorando em física estatística que partiu de um artigo científico sobre um algoritmo de hidrodinâmica estocástica e, usando o modelo Mistral 5 Flash pela ferramenta de linha de comando vibe-cli, construiu um visualizador interativo rodando no navegador, capaz de simular centenas de milhares de partículas em tempo real, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Mistral afirma ainda que dois de seus modelos mais leves, o Mistral 5 Flash e o Mistral Nano, lideram bancos de teste abertos de física e matemática, à frente do Claude Fable 5.1, da Anthropic, e do Kimi K3.1, da chinesa Moonshot AI — uma comparação feita pela própria Mistral, sem validação independente.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A equipe planeja construir novos métodos de simulação para o mundo físico, da matéria quântica a moléculas e materiais macroscópicos, com aplicações voltadas a energia limpa, engenharia química e descoberta de medicamentos, segundo a Mistral.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa compara a ambição da nova equipe aos antigos Bell Labs, laboratório de pesquisa aplicada responsável por avanços como o transistor, dizendo que o objetivo é reunir cientistas de domínio, pesquisadores de IA e engenheiros em um só time, segundo a Mistral.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A empresa diz que pretende divulgar os métodos, os conjuntos de dados e os registros de raciocínio por trás dos resultados, para que outros cientistas possam reproduzir e ampliar o trabalho, e afirma que está contratando cientistas e pesquisadores para a equipe.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode participar: a Mistral diz estar contratando cientistas e pesquisadores para a equipe; a iniciativa não abre acesso a um produto para usuários finais.",
+        "Desde quando: o time já funciona há alguns meses, com anúncio público feito agora, segundo a empresa.",
+        "Parceiros confirmados: CNRS, INRIA, CERN, ASML, Samsung e a Escola Politécnica, segundo a Mistral.",
+        "O que muda: a Mistral passa a ter uma estrutura dedicada à pesquisa científica aberta, separada do desenvolvimento comercial de seus modelos de linguagem."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A empresa não informou orçamento destinado à equipe nem data para novos resultados além dos dois artigos já publicados com a Escola Politécnica.",
+      "items": []
+    }
   ],
   "image": {
     "query": "scientist research laboratory physics simulation abstract",
-    "alt": "Pesquisador em laboratório analisando simulação científica em tela de computador"
+    "alt": "Pesquisador em laboratório analisando simulação científica em tela de computador",
+    "path": "/assets/img/mistral-cria-time-de-pesquisa-cientifica-4a1ff401.jpg",
+    "credit": "Uriel SC / Unsplash",
+    "author": "Uriel SC",
+    "author_url": "https://unsplash.com/@urielsc26?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/white-mesh-fabric-under-blue-light-11KDtiUWRq4"
   },
   "sources": [
-    {"name": "Mistral AI", "owner": "mistral", "url": "https://mistral.ai/news/mistral-discovery", "title": "Mistral Discovery: Open Science Research Team"}
+    {
+      "name": "Mistral AI",
+      "owner": "mistral",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "title": "Mistral Discovery: Open Science Research Team"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-26T21:44:41+00:00",
+  "updated_at": "2026-12-26T21:44:41+00:00"
 }
