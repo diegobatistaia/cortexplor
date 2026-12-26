@@ -1,0 +1,44 @@
+{
+  "lang": "en",
+  "slug": "mistral-launches-open-science-research-team",
+  "story_id": "8164ca55d94db0da",
+  "title": "Mistral launches research team for open scientific AI",
+  "dek": "Mistral Discovery numbers about a dozen scientists and already partners with CNRS, INRIA, CERN, ASML and Samsung, the company says.",
+  "meta_description": "Mistral AI launches Mistral Discovery, an open-science research team partnering with CNRS, INRIA and CERN, according to the company's own announcement.",
+  "keyword": "mistral discovery research team",
+  "category": "mercado",
+  "tags": ["ai", "mistral", "research", "open models", "ai market"],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {"type": "p", "text": "Mistral AI has created Mistral Discovery, a new team dedicated to using artificial intelligence to speed up scientific research, according to the company's own announcement.", "items": []},
+    {"type": "p", "text": "The team has already been operating for a few months and numbers about a dozen scientists, combining physics researchers and AI engineers, with plans to grow significantly over the next year, Mistral says.", "items": []},
+    {"type": "p", "text": "The company frames the move as a response to a market trend: it argues that recent advances in mathematics and computer science increasingly depend on models controlled by a handful of companies, which decide who gets access and what they are allowed to ask.", "items": []},
+    {"type": "h2", "text": "How it works", "items": []},
+    {"type": "p", "text": "According to Mistral, Mistral Discovery has two mandates: running research with scientists both inside and outside the company, and using the hardest scientific problems to steer the development of its own open models.", "items": []},
+    {"type": "p", "text": "The company says much of the AI market has focused on automating repetitive technical tasks, but argues real scientific progress depends on new instruments for simulation and measurement — the kind that already accelerated fields like weather forecasting and protein folding, Mistral says.", "items": []},
+    {"type": "p", "text": "The team already points to two concrete results. Working with École Polytechnique in France, it published two preprints — listed as arXiv:2612.08449 and arXiv:2612.15105 — introducing new neural-network architectures to predict the dynamical properties of materials and gases used in quantum simulators, according to the company.", "items": []},
+    {"type": "p", "text": "With CERN, the European particle physics laboratory, Mistral signed a statement of intent to build a specialized model trained on billions of simulated collisions from the Large Hadron Collider, to help drive particle physics research and the design of the next detector, the company says.", "items": []},
+    {"type": "p", "text": "Mistral also cites partnerships with Dutch chip-equipment maker ASML and South Korea's Samsung to apply AI to physics and industrial engineering problems, though it does not detail timelines or amounts involved.", "items": []},
+    {"type": "p", "text": "As an example of what the team hopes to enable, Mistral describes a statistical physics PhD student who started from a paper on a stochastic hydrodynamics algorithm and, using the Mistral 5 Flash model through the vibe-cli command-line tool, built an interactive browser-based visualizer that simulates hundreds of thousands of particles in real time, the company says.", "items": []},
+    {"type": "p", "text": "Mistral also claims two of its smaller models, Mistral 5 Flash and Mistral Nano, lead open-weight benchmarks in physics and mathematics, ahead of Anthropic's Claude Fable 5.1 and Moonshot AI's Kimi K3.1 — a comparison made by Mistral itself, without independent verification.", "items": []},
+    {"type": "p", "text": "The team plans to build new simulation methods for the physical world, from quantum matter to macroscopic molecules and materials, with applications aimed at clean energy, chemical engineering and drug discovery, Mistral says.", "items": []},
+    {"type": "p", "text": "The company compares the new team's ambition to the original Bell Labs, the applied-research lab behind breakthroughs such as the transistor, saying the goal is to bring domain scientists, AI researchers and engineers together under one roof, according to Mistral.", "items": []},
+    {"type": "p", "text": "The company says it intends to release the methods, datasets and reasoning traces behind its results so other scientists can reproduce and extend the work, and says it is hiring scientists and researchers to join the team.", "items": []},
+    {"type": "h2", "text": "In practice", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Who can join: Mistral says it is hiring scientists and researchers for the team; the initiative does not open a product to end users.",
+      "Since when: the team has been running for a few months, with the public announcement made now, according to the company.",
+      "Confirmed partners: CNRS, INRIA, CERN, ASML, Samsung and École Polytechnique, Mistral says.",
+      "What changes: Mistral now has a dedicated structure for open scientific research, separate from the commercial development of its language models."
+    ]},
+    {"type": "p", "text": "The company did not disclose a budget for the team or a timeline for new results beyond the two preprints already published with École Polytechnique.", "items": []}
+  ],
+  "image": {
+    "query": "scientist research laboratory physics simulation abstract",
+    "alt": "Researcher in a laboratory analyzing a scientific simulation on a computer screen"
+  },
+  "sources": [
+    {"name": "Mistral AI", "owner": "mistral", "url": "https://mistral.ai/news/mistral-discovery", "title": "Mistral Discovery: Open Science Research Team"}
+  ],
+  "status": "draft"
+}
