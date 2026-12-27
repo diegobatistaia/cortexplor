@@ -7,32 +7,94 @@
   "meta_description": "Google Research built a multi-agent AI system that reads raw NMR spectra and correctly solved 95% of molecular structures in a 20-problem chemistry test.",
   "keyword": "Google AI NMR spectra",
   "category": "aplicacoes",
-  "tags": ["ai", "google", "chemistry", "research"],
+  "tags": [
+    "ai",
+    "google",
+    "chemistry",
+    "research"
+  ],
   "body": [
-    {"type": "p", "text": "Google Research built an AI system that reads raw nuclear magnetic resonance (NMR) data and returns the exact structure of a molecule. The system combines collaborating AI agents, rule-based chemistry checks and 3D machine-learning models, according to the company.", "items": []},
-    {"type": "p", "text": "NMR is the technique chemists use to map how a molecule's atoms connect in space. It works by placing a sample in a strong magnetic field and measuring how atomic nuclei absorb and release radio energy — the resulting pattern reveals the chemical surroundings of each atom, according to Google Research. The problem is that one chemical formula can match millions of possible structures, and overlapping signals in the spectrum often turn it into a puzzle that is hard to solve even for experienced chemists.", "items": []},
-    {"type": "p", "text": "A wrong structure — one misplaced bond or an inverted stereocenter — can turn a drug candidate into an inactive compound after years of lab work, the company says.", "items": []},
-    {"type": "h2", "text": "How the system picks a structure", "items": []},
-    {"type": "p", "text": "The system works on its own, without looking up external databases, according to Google Research. Automated programming tools constantly check whether each candidate molecule is chemically possible and follows the laws of 3D geometry. A team of agents tests dozens to hundreds of candidate structures per round, simulating each one's NMR spectrum with a multi-layer simulator that combines physics principles, cheminformatics tools and NMRNet — an openly released neural model built on Uni-Mol — to compare the simulated result with the real measured spectrum.", "items": []},
-    {"type": "p", "text": "A second team of agents, which the company calls adversarial review, looks for mismatches between the simulated and real spectra. When it finds one, it flags the error, adjusts the candidate's chemical bonds or 3D shape, and sends the structure back for another round of testing, according to Google Research. A final group of agents, described as chemical-reasoning judges, runs the last check, accounting for molecular symmetry, signal overlaps and lab conditions.", "items": []},
-    {"type": "p", "text": "In a test with 20 chemistry problems from the public NMRBank database, verified against papers in the PubMed Central archive, the system correctly solved 95% of the molecular structures, according to Google Research. The company says that result nearly doubles the accuracy of the same system running with a single agent, and beats other models tested on the same task: OpenAI's GPT-6-Astra, Anthropic's Claude Opus 5.5, and two other Gemini versions, Gemini 4 Carbon and Gemini 4 Neon.", "items": []},
-    {"type": "p", "text": "According to Google Research, models that try to predict a structure in one unverified attempt struggle with the hardest cases: similar structures can produce nearly identical spectra, and small differences between peaks get masked by prediction errors or overlapping signals.", "items": []},
-    {"type": "p", "text": "The company also says it built an interactive workbench with the Gemini 4 Argon model, letting chemists explore spectra, test their own structural hypotheses, and compare similar candidate molecules side by side. The results are described in a technical paper titled \"Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data,\" published by Google Research on December 23, 2026. According to the company, each correct match was confirmed through an exact canonical SMILES match — the text notation that describes a molecule's structure — with a Tanimoto similarity score of 1.00, the top of the scale.", "items": []},
-    {"type": "h2", "text": "In practice", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Who can use it: chemists and researchers, through an interactive workbench built with Gemini 4 Argon, according to Google Research.",
-      "Since when: the research was published by Google Research on December 23, 2026.",
-      "What changes: structurally complex molecules used to require extra, time-consuming 2D NMR experiments; the new system uses simulation to flag which of those extra experiments are actually worth running, cutting the instrument time needed, according to the company.",
-      "Who is affected: pharmaceutical development, chemical synthesis and materials-science labs that rely on NMR to confirm compound structures, according to Google Research."
-    ]}
+    {
+      "type": "p",
+      "text": "Google Research built an AI system that reads raw nuclear magnetic resonance (NMR) data and returns the exact structure of a molecule. The system combines collaborating AI agents, rule-based chemistry checks and 3D machine-learning models, according to the company.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "NMR is the technique chemists use to map how a molecule's atoms connect in space. It works by placing a sample in a strong magnetic field and measuring how atomic nuclei absorb and release radio energy — the resulting pattern reveals the chemical surroundings of each atom, according to Google Research. The problem is that one chemical formula can match millions of possible structures, and overlapping signals in the spectrum often turn it into a puzzle that is hard to solve even for experienced chemists.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A wrong structure — one misplaced bond or an inverted stereocenter — can turn a drug candidate into an inactive compound after years of lab work, the company says.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "How the system picks a structure",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The system works on its own, without looking up external databases, according to Google Research. Automated programming tools constantly check whether each candidate molecule is chemically possible and follows the laws of 3D geometry. A team of agents tests dozens to hundreds of candidate structures per round, simulating each one's NMR spectrum with a multi-layer simulator that combines physics principles, cheminformatics tools and NMRNet — an openly released neural model built on Uni-Mol — to compare the simulated result with the real measured spectrum.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A second team of agents, which the company calls adversarial review, looks for mismatches between the simulated and real spectra. When it finds one, it flags the error, adjusts the candidate's chemical bonds or 3D shape, and sends the structure back for another round of testing, according to Google Research. A final group of agents, described as chemical-reasoning judges, runs the last check, accounting for molecular symmetry, signal overlaps and lab conditions.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "In a test with 20 chemistry problems from the public NMRBank database, verified against papers in the PubMed Central archive, the system correctly solved 95% of the molecular structures, according to Google Research. The company says that result nearly doubles the accuracy of the same system running with a single agent, and beats other models tested on the same task: OpenAI's GPT-6-Astra, Anthropic's Claude Opus 5.5, and two other Gemini versions, Gemini 4 Carbon and Gemini 4 Neon.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to Google Research, models that try to predict a structure in one unverified attempt struggle with the hardest cases: similar structures can produce nearly identical spectra, and small differences between peaks get masked by prediction errors or overlapping signals.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company also says it built an interactive workbench with the Gemini 4 Argon model, letting chemists explore spectra, test their own structural hypotheses, and compare similar candidate molecules side by side. The results are described in a technical paper titled \"Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data,\" published by Google Research on December 23, 2026. According to the company, each correct match was confirmed through an exact canonical SMILES match — the text notation that describes a molecule's structure — with a Tanimoto similarity score of 1.00, the top of the scale.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it: chemists and researchers, through an interactive workbench built with Gemini 4 Argon, according to Google Research.",
+        "Since when: the research was published by Google Research on December 23, 2026.",
+        "What changes: structurally complex molecules used to require extra, time-consuming 2D NMR experiments; the new system uses simulation to flag which of those extra experiments are actually worth running, cutting the instrument time needed, according to the company.",
+        "Who is affected: pharmaceutical development, chemical synthesis and materials-science labs that rely on NMR to confirm compound structures, according to Google Research."
+      ]
+    }
   ],
   "image": {
     "query": "NMR spectrometer laboratory molecule structure chemistry",
-    "alt": "NMR spectrometer in a laboratory used to determine molecular structures"
+    "alt": "NMR spectrometer in a laboratory used to determine molecular structures",
+    "path": "/assets/img/google-ai-decodes-nmr-spectra-molecular--2796fa74.jpg",
+    "credit": "Terry Vlisidis / Unsplash",
+    "author": "Terry Vlisidis",
+    "author_url": "https://unsplash.com/@vlisidis?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/molecular-model-with-colorful-spheres-RflgrtzU3Cw"
   },
   "sources": [
-    {"name": "Google Research", "owner": "alphabet", "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/", "title": "Transforming raw NMR spectra into precise molecular structures"}
+    {
+      "name": "Google Research",
+      "owner": "alphabet",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "title": "Transforming raw NMR spectra into precise molecular structures"
+    }
   ],
   "fonte_unica": "anuncio_oficial",
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-27T21:41:23+00:00",
+  "updated_at": "2026-12-27T21:41:23+00:00"
 }
