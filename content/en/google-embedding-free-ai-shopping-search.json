@@ -1,0 +1,112 @@
+{
+  "lang": "en",
+  "slug": "google-embedding-free-ai-shopping-search",
+  "story_id": "93fcac05e820ec69",
+  "title": "Google builds an AI system that skips embeddings to read search intent",
+  "dek": "Calliope replaces vector clustering with a language model that works directly on text, folding privacy guarantees into the step where categories are built.",
+  "meta_description": "Google Research says it built an AI system called Calliope that finds shopping search topics without embeddings, already live in Google Merchant Center.",
+  "keyword": "Google Shopping",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "google",
+    "privacy",
+    "search",
+    "retail"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Google Research says it built an artificial intelligence system that identifies topics and intent behind Google Shopping searches without using the original text of a user's query, according to a post the company published on December 22. The tool, named Calliope, is already running inside \"AI insights,\" a feature in Google Merchant Center aimed at retailers.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to the company, the system replaces an earlier method based on k-anonymity: a minimum repetition threshold a search had to clear in its raw text before appearing in any report, meant to prevent identifying who searched for it. Google Research says that approach discarded much of the search volume, because longer, more specific queries rarely repeat in exactly the same form, and it also failed to group similar queries into intent categories useful to a retailer.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "How it works without vectors",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Most search systems compare text by converting each query into a numerical vector, known as an embedding, and measuring the distance between those vectors to group similar ones. Google Research says Calliope drops that geometric step entirely and processes text directly with a language model, through three repeated operations: it first compresses each search into keywords and intent; then groups those summaries and proposes a candidate category; finally, it classifies every search into the proposed categories, building successive subdivisions from the most general down to the most specific.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company says this design avoids a weakness of earlier approaches: reducing text to a point in vector space discards part of its meaning before grouping even begins. Processing text directly, according to Google Research, preserves more context and makes the final categories easier to interpret, since each one originates from a natural-language description rather than from coordinates.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Privacy built into the grouping step",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "To protect users, Google Research says it built differential privacy — a mathematical guarantee against identifying a person from aggregated data — directly into the step where the system proposes categories. Before suggesting any taxonomy, Calliope tallies the frequency of keywords extracted from searches and adds statistical noise to that count. A frequency threshold then discards rare terms, which could identify someone, and keeps only the most common ones, according to the company.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Because the later steps of the system only see that already-filtered, noised result, classifying millions of searches afterward consumes no additional privacy guarantee, Google Research says — a property of differential-privacy systems the company calls post-processing. The company also says that under tighter privacy settings, the system does not break down: it simply produces a coarser taxonomy, with fewer categories, instead of failing the way geometric clustering methods do under the same constraint.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "An automated check before it reaches retailers",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Before any category reaches a retailer, according to Google Research, an automated AI-based auditor reviews every item in the result for content that would violate Merchant Center policy or legal rules, and removes anything flagged as problematic or borderline.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company says the system already runs across more than a hundred product categories and processes millions of commercial searches on Google Shopping. Through it, retailers receive aggregated purchase-intent signals — Google Research cites examples such as searches tied to \"training for a marathon\" or \"furnishing a small apartment\" — without access to the exact text a user typed.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "What it is: an AI system from Google Research, named Calliope, that identifies topics and intent behind Google Shopping searches without using the original query text, according to the company.",
+        "Who can use it: retailers and advertisers with access to the \"AI insights\" feature in Google Merchant Center.",
+        "Since when: Google Research published the technical description on December 22, 2026; the company did not say when the feature itself went into production.",
+        "Scale: more than a hundred product categories and millions of commercial searches, according to the company.",
+        "What changes: it replaces the earlier method, based on a repetition threshold over raw search text, which discarded long queries and failed to group similar terms into useful categories, according to Google Research."
+      ]
+    }
+  ],
+  "image": {
+    "query": "online shopping search data analytics screen privacy",
+    "alt": "Computer screen showing online shopping search analytics charts",
+    "path": "/assets/img/google-embedding-free-ai-shopping-search-1bec78ab.jpg",
+    "credit": "1981 Digital / Unsplash",
+    "author": "1981 Digital",
+    "author_url": "https://unsplash.com/@1981digital?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-computer-screen-with-a-bunch-of-data-on-it-bf9sZBcGQl4"
+  },
+  "sources": [
+    {
+      "name": "Google Research",
+      "owner": "alphabet",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "title": "Embedding-free topic discovery in Google Shopping"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-12-27T10:39:38+00:00",
+  "updated_at": "2026-12-27T10:39:38+00:00"
+}

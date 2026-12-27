@@ -1,0 +1,101 @@
+{
+  "slug": "google-embedding-free-ai-shopping-search",
+  "lang": "en",
+  "date": "27 Dec 2026",
+  "no": 266,
+  "category": "Applications",
+  "kicker": "Google",
+  "headline": "Google says its AI reads Shopping searches without embeddings",
+  "headline_hl": "without embeddings",
+  "dek": "Google Research says it protects users' privacy.",
+  "image": {
+    "path": "assets/img/google-embedding-free-ai-shopping-search-1bec78ab.jpg",
+    "credit": "1981 Digital / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Calliope<br>system",
+  "sources": [
+    "Google Research"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "What Google announced",
+    "body": [
+      "Google Research says it built Calliope, an AI that groups Shopping search themes (Google Research).",
+      "According to the company, the tool already runs in Merchant Center."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it works",
+    "body": "According to the company, a language model processes the text directly.",
+    "points": [
+      {
+        "h": "Summary",
+        "t": "Each search becomes keywords and intents."
+      },
+      {
+        "h": "Groups",
+        "t": "The model proposes categories and splits them."
+      },
+      {
+        "h": "Noise",
+        "t": "Statistical noise enters before categories."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "Checks before retailers",
+    "body": [
+      "The company says an AI auditor reviews each category before retailers see it (Google Research).",
+      "Retailers see aggregated intent, not the exact text."
+    ],
+    "stat": {
+      "big": "Google only",
+      "cap": "description and results come from the company"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Use",
+        "t": "The feature targets Merchant Center retailers."
+      },
+      {
+        "h": "Scale",
+        "t": "The company cites millions of commercial searches."
+      },
+      {
+        "h": "Proof",
+        "t": "The system still lacks an independent evaluation."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Google says it built an AI that reads Shopping searches without keeping the original text.",
+    "body": [
+      "Google Research described Calliope, a system that finds themes and intents in Shopping searches without using the original query text. According to the company, it already powers a Merchant Center feature, a dashboard for retailers (Google Research).",
+      "Instead of turning each search into vectors, the language model works directly on text. The company says privacy enters where categories are proposed, through statistical noise and the removal of rare terms.",
+      "The description comes from Google itself, with no independent evaluation. The company says an AI auditor reviews each category before retailers see it."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#google",
+      "#privacy",
+      "#artificialintelligence"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about Google's Calliope system",
+    "Slide 2: what Google announced",
+    "Slide 3: how the system works",
+    "Slide 4: the checks before retailers",
+    "Slide 5: what comes next",
+    "Slide 6: invitation to save and share"
+  ]
+}
