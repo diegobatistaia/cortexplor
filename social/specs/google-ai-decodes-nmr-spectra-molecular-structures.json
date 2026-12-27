@@ -1,0 +1,101 @@
+{
+  "slug": "google-ai-decodes-nmr-spectra-molecular-structures",
+  "lang": "en",
+  "date": "27 Dec 2026",
+  "no": 267,
+  "category": "Applications",
+  "kicker": "Google",
+  "headline": "Google's AI agents decode molecules from NMR spectra",
+  "headline_hl": "decode molecules",
+  "dek": "The system joins chemistry rules and agents, the company says.",
+  "image": {
+    "path": "assets/img/google-ai-decodes-nmr-spectra-molecular--2796fa74.jpg",
+    "credit": "Terry Vlisidis / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "AI reads<br>spectra",
+  "sources": [
+    "Google Research"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "What Google described",
+    "body": [
+      "Google Research says it built a system that reads raw NMR data and returns a molecule's exact structure (Google Research).",
+      "It combines AI agents, chemistry rules and machine learning models."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it decides",
+    "body": "According to the company, one agent group tests candidates and another hunts for flaws.",
+    "points": [
+      {
+        "h": "Testing",
+        "t": "Agents simulate each candidate's spectrum."
+      },
+      {
+        "h": "Review",
+        "t": "A second team flags gaps against the real spectrum."
+      },
+      {
+        "h": "Judges",
+        "t": "Agents make the final chemistry check."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "The result, it says",
+    "body": [
+      "Google Research says the system got nearly all structures right in a small test and beat rival models (Google Research).",
+      "The test and the comparison are the company's own."
+    ],
+    "stat": {
+      "big": "Nearly all",
+      "cap": "cases solved in the company's own test"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Use",
+        "t": "The company cites an interactive workspace for chemists."
+      },
+      {
+        "h": "Lab time",
+        "t": "It says simulation could save instrument time."
+      },
+      {
+        "h": "Proof",
+        "t": "Independent labs have yet to check it."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Google says it built an AI agent system that decodes molecules from NMR spectra.",
+    "body": [
+      "Google Research described a system that interprets raw nuclear magnetic resonance data and returns a molecule's exact structure. According to the company, it combines AI agents, chemistry rules and machine learning models (Google Research).",
+      "One team of agents simulates each candidate's spectrum, another looks for mismatches with the real signal, and judges make a final check. The company says this beats models that guess the structure in one pass.",
+      "The test and the comparison come from Google itself, and the set of cases is small. The company mentions an interactive workspace for chemists, without detailing access."
+    ],
+    "cta_variant": "A",
+    "cta": "Would you trust an AI to confirm the structure of a drug?",
+    "hashtags": [
+      "#cortexplor",
+      "#google",
+      "#chemistry",
+      "#artificialintelligence"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about AI agents decoding molecules",
+    "Slide 2: what Google described",
+    "Slide 3: how the system decides",
+    "Slide 4: the result according to the company",
+    "Slide 5: what comes next",
+    "Slide 6: invitation to follow and share"
+  ]
+}
