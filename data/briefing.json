@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:50:51+00:00",
+  "generated_at": "2026-12-27T00:52:50+00:00",
   "posts_per_language_today": 1,
   "daily_cap_per_language": 4,
   "already_written_today": 3,
@@ -80,56 +80,6 @@
   ],
   "stories": [
     {
-      "story_id": "0123cb02872268c1",
-      "title": "Opening an OpenAI Office in Canada",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "owners": [
-        "openai"
-      ],
-      "primary_owners": [
-        "openai"
-      ],
-      "fingerprints": [
-        "28d968d7b7b008c0"
-      ],
-      "sources": [
-        {
-          "name": "OpenAI",
-          "owner": "openai",
-          "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-          "title": "Opening an OpenAI Office in Canada",
-          "published_at": "2026-12-22T00:00:00+00:00",
-          "kind": "primary",
-          "text": "We’re excited to announce a new office in Toronto, deepening our commitment to Canada and its economy. Toronto’s exceptional talent and vibrant technology community make it a natural place for OpenAI to grow. Our expansion will create new opportunities for Canadians to contribute to our mission of ensuring that artificial general intelligence benefits all of humanity. “Canada is one of the go-to places today. It has exceptional talent and a long history of playing a leading role in AI on the global stage. We’re excited to grow our team in Toronto substantially, create new jobs, and open up many more opportunities for Canadians to build their careers in AI at home. OpenAI is proud of our existing partnerships in the Canadian tech and business community, and our dialogue with the government, and we look forward to helping build out the AI economy in Canada and around the world.” —George Osborne, Head of OpenAI for Countries “OpenAI’s expansion of its international offices from London to Singapore and now to Toronto recognizes Toronto’s global importance as a centre of AI research and innovation. Bringing OpenAI’s network to Toronto will create new opportunities for Canadian talent to work at the frontier of AI.” —Sonia Sennik, CEO of Creative Destruction Lab “We are thrilled to see OpenAI expand in Canada with a new office in Toronto, creating good-paying jobs and reinforcing Ontario's position as a global hub for innovation. With more than 26,000 tech and AI firms that employ 450,000 workers, OpenAI's investment is a decisive vote of confidence in Ontario's vibrant tech and AI ecosystem.” —Vic Fedeli, Ontario's Minister of Economic Development, Job Creation, and Trade OpenAI’s business in Canada continues to grow, and the country now ranks among our top 10 markets globally for API developers. Loblaw ⁠ (opens in a new window) used our models to build Robin, an AI assistant that helps store managers spot issues like products sitting in the back room instead of on store shelves. KPMG Canada ⁠ (opens in a new window) has rolled out ChatGPT Enterprise to more than 3,000 employees, and its Deal Advisory teams use Codex to review thousands of pages of financial data and transaction documents. The office opening also builds on our partnership with Creative Destruction Lab ⁠ (opens in a new window) , which gives founders across its global network access to OpenAI credits and technical expertise to help develop and grow their businesses We also partner with Village Media ⁠ (opens in a new window) , a Canadian local news network, to make trusted local information easier to find and support tools like Open Door, which is designed to help people connect with local services such as food assistance, housing and healthcare. We’re hiring in Toronto. Explore opportunities to join our team on our careers page ⁠ ."
-        }
-      ]
-    },
-    {
-      "story_id": "f62aced4e337703b",
-      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
-      "summary": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. However, the generative component is typically used for query-side augmentation, while final matching is...",
-      "owners": [
-        "apple"
-      ],
-      "primary_owners": [
-        "apple"
-      ],
-      "fingerprints": [
-        "b7ba8f403d588ebe"
-      ],
-      "sources": [
-        {
-          "name": "Apple Machine Learning",
-          "owner": "apple",
-          "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
-          "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
-          "published_at": "2026-12-22T00:00:00+00:00",
-          "kind": "primary",
-          "text": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning Authors Runpeng Daiâ **, Kaili Huang, Changsung Kang, Ciya Liao Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. However, the generative component is typically used for query-side augmentation, while final matching is still delegated to a downstream retriever. We introduce CoGR, a retrieval framework that instead trains LLMs to directly construct retrieval representations on both query and item sides. Each generator produces a compact set of keywords, which are matched directly through an inverted index, preserving compatibility with existing keyword-based retrieval infrastructure. CoGR uses a two-stage training pipeline. Supervised fine-tuning first establishes an aligned keyword space, after which co-evolving reinforcement learning alternately optimizes the query- and item-side generators with GRPO against the opposite sideâs frozen index. Both sides optimize the same query-to-item retrieval F1 objective: the query side receives retrieval F1 directly, while the item side receives a counterfactual marginal reward measuring the change in query-side F1 caused by its generated keywords. Across 10 representative sparse, dense, and generative baselines, CoGR achieves the best performance on both an internal APP Marketplace dataset and the public WANDS benchmark, improving F1 over the strongest baseline by 10.9% and 36.1%, respectively. Further analysis shows stable co-evolution and increasingly aligned queryâitem keyword spaces over training. Faster Retrieval for Better, More Efficient RAG Maximum inner product search (MIPS) sits at the core of recommendation systems, search, and retrieval-augmented generation (RAG). Given a query vector, MIPS systems search within a database of millions of candidate key vectors for the one that best matches the query. The original data point associated with that best-matching key is then used to handle the query: in RAG, the document that is best suited to answer the question is typically prefixedâ¦ Context Tuning for Retrieval Augmented Generation December 18, 2023 research area Knowledge Bases and Search , research area Speech and Natural Language Processing Workshop at EACL This paper was accepted at the UncertaiNLP workshop at EACL 2024. Large language models (LLMs) have the remarkable ability to solve new tasks with just a few examples, but they need access to the right tools. Retrieval Augmented Generation (RAG) addresses this problem by retrieving a list of relevant tools for a given task. However, RAGâs tool retrieval step requires all the required information to be explicitly present in the query. This is aâ¦ Our research in machine learning breaks new ground every day."
-        }
-      ]
-    },
-    {
       "story_id": "3da2862bf4823690",
       "title": "Bringing real-time security oversight to AI agents",
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
@@ -151,6 +101,56 @@
           "published_at": "2026-12-22T14:02:46+00:00",
           "kind": "primary",
           "text": ""
+        }
+      ]
+    },
+    {
+      "story_id": "93fcac05e820ec69",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "summary": "Machine Intelligence",
+      "owners": [
+        "alphabet"
+      ],
+      "primary_owners": [
+        "alphabet"
+      ],
+      "fingerprints": [
+        "f3895e62a6bb8729"
+      ],
+      "sources": [
+        {
+          "name": "Google Research",
+          "owner": "alphabet",
+          "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+          "title": "Embedding-free topic discovery in Google Shopping",
+          "published_at": "2026-12-22T15:57:40+00:00",
+          "kind": "primary",
+          "text": "Alexander Knop, Staff Research Scientist, Google Research, and Aymane Lotfi, Software Engineer, Google Shopping Conversational Architecture for LLM-Led Iterative Organization and Partitioning Engine is an embedding-free topic discovery framework that operates entirely within the discrete text domain using LLMs. Here, we share how it powers privacy-preserving shopper intent intelligence across millions of queries in Google Shopping. People shop on Google more than a billion times every day, looking for products that solve real problems in their daily lives. For retailers and merchants, understanding aggregate search and query trends is essential. Understanding the context of what consumers search—whether they are \"preparing for a marathon,\" \"furnishing a small apartment,\" or \"shopping for a summer wedding\"—enables businesses of all sizes to anticipate demand, design better catalogs, and serve customer needs effectively. While AI shopping experiences are helping shoppers find the perfect thing, the added context they're sharing means it’s never been more important that we safeguard user privacy. Historically, analytics systems relied on strict k-anonymity frequency thresholds over raw query strings to prevent leakage. While effective for shorter keyword searches, raw frequency thresholds filtered out a large fraction of search volume because fewer long queries repeat verbatim. Furthermore, raw keyword reports fail to group semantically related queries into actionable, high-level intent categories. To address this, our research and shopping teams developed Conversational Architecture for LLM-Led Iterative Organization and Partitioning Engine . This algorithm represents a paradigm shift in unsupervised topic modeling and intent discovery: rather than relying on geometric clustering over dense vector embeddings, it operates entirely within the discrete text domain using large language models (LLMs), coupled with formal differential privacy (DP) guarantees. In this post, we explore the architectural insights behind the new framework, contrast it with conventional embedding-based approaches, and detail how we deployed it to power the \" AI insights \" feature in Google Merchant Center across hundreds of retail categories and millions of commercial queries. For decades, unsupervised topic discovery in text corpora has followed a standard playbook: While recent systems like our early Urania prototypes use LLMs to extract facets or steer embeddings, they remain fundamentally tethered to geometric vector clustering. We found that this \"geometric detour\" introduces three critical bottlenecks: Inspired by other attempts to use LLMs directly, such as TopicGPT , our algorithm bypasses continuous vector space entirely. Instead of projecting text into geometric points, it conducts the entire hierarchy discovery process through recursive discrete LLM operations: Overview of our framework topic discovery pipeline. Abstraction compresses raw documents or queries into semantic units (keywords, moments, and requirements), Synthesis aggregates those units with an LLM to propose a candidate taxonomy schema, and Assignment classifies the full corpus into that schema to recursively partition topics into subcategories (L1 → L2 → L3). The pipeline is built on three atomic primitives: By applying these three primitives recursively, our algorithm builds an interpretable, top-down topic tree without ever computing a vector distance (for example, Category → Subcategory → Specific Intent). A foundational requirement for Google Shopping was ensuring that published merchant insights provide rigorous mathematical privacy guarantees. We achieve this by integrating DP directly into discrete synthesis stage: The algorithm aggregates extracted semantic keywords into a discrete frequency histogram. Rather than publishing all keywords, it applies private partition selection: Illustrative example of private partition selection on extracted query keywords. Discrete Gaussian noise is added to raw keyword counts before a threshold test (> τ) retains high-frequency terms (\"running\" and \"arch support\") in the safe keyword set while suppressing rare, potentially identifying terms (\"rare_user_detail\") prior to taxonomy synthesis. Under DP, any computation performed purely on the output of a DP mechanism is automatically private at no additional cost. This is known as the post-processing property . Because the synthesized topic taxonomy T is generated exclusively from the privacy-safe keyword set, the taxonomy schema itself is provably differentially private. Consequently, the subsequent assignment step—classifying millions of user queries into this public, safe schema—consumes zero additional privacy budget due to the preprocessing property of DP. Unlike private geometric clustering, which suffers from severe utility cliffs when noise is added to centroids, the new algorithm degrades gracefully. Under tighter privacy parameters (higher noise σ ), the thresholding mechanism simply yields a smaller set of high-confidence keywords. The LLM then synthesizes a slightly coarser, higher-level taxonomy of well-supported topics, maintaining 100% semantic coherence. Deploying our framework to power AI performance insights in Google Merchant Center required solving significant systems and machine learning challenges across over a hundred product categories. To ensure taxonomies were actionable for merchants, we designed prompt instructions emulating a Senior Taxonomy and Consumer Strategy specialist: Before AI-generated taxonomies can be exposed to merchants, they must pass rigorous brand safety, legal, and policy compliance checks . We implemented an automated LLM auditor that scans all generated taxonomy nodes to ensure that the content is safe and aligned with Google Merchant Center policies. Any node flagged as borderline or violating is pruned prior to serving. Once a privacy-safe taxonomy schema is generated via discrete LLM synthesis, classif"
+        }
+      ]
+    },
+    {
+      "story_id": "453ee08ebfe20065",
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "summary": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
+      "owners": [
+        "amazon"
+      ],
+      "primary_owners": [
+        "amazon"
+      ],
+      "fingerprints": [
+        "c0770453036ce2b1"
+      ],
+      "sources": [
+        {
+          "name": "AWS Machine Learning",
+          "owner": "amazon",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+          "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+          "published_at": "2026-12-22T16:48:34+00:00",
+          "kind": "primary",
+          "text": "Amazon Bedrock AgentCore Evaluations , a capability of Amazon Bedrock AgentCore, supports four kinds of evaluators: built-in evaluators, managed third-party evaluators from open-source libraries such as DeepEval, custom LLM-as-a-Judge, and custom code-based evaluators. When built-in or managed third-party evaluators cover the agent behavior you care about, use them directly. But what makes an agent good or bad varies widely from one use case to the next. Agentic applications often embed domain knowledge and best practices that generic metrics can’t capture, so many teams build highly customized evaluators of their own. AgentCore Evaluations hosts these as custom LLM-as-a-Judge or custom code-based evaluators, and the AgentCore Python SDK and CLI provide the building blocks to create them. What remains is the last mile from your existing evaluation script to those building blocks, which comes down to a few details for each evaluator: Across the long tail of evaluators a mature team accumulates, that last mile adds up. The migrating-evaluators-to-agentcore skill, available in Agent Toolkit for AWS , covers that last mile. It works together with AgentCore Evaluations: AgentCore hosts and runs your evaluators, and the skill brings the ones you already have onto it with the AgentCore Python SDK and CLI, then verifies each migration against your original scores. The skill works across agent frameworks, and it can add OpenTelemetry instrumentation to an agent that has none. To evaluate live traffic with AgentCore Evaluations, your agent emits OpenTelemetry or OpenInference traces. In this post, you learn how to set up the migration skill and prepare your existing evaluation scripts, migrate evaluators to three AgentCore deployment paths ( built-in evaluators , custom LLM-as-a-Judge , and custom code-based evaluators ), validate migrated evaluators against baseline scores, and apply best practices for reliable evaluator migration. Before you begin, you need the following: The skill checks these at the start of each migration and suggests fixes for anything missing. The migrating-evaluators-to-agentcore skill works alongside AgentCore Evaluations, not in place of any part of it. It orchestrates Bedrock AgentCore Python SDK , AgentCore CLI , and Strands tooling to carry each evaluator across, and it checks its own work: every migration ends with a per-metric comparison against your original scores. We validated the skill on an internal benchmark, consisting of 47 migration tasks and 89 distinct custom metrics. To test how well the skill generalizes, the metrics span evaluators built on four evaluation libraries (Strands Evals, Phoenix, DeepEval, RAGAS) as well as evaluators written without any library, and run against diverse agent implementations (Strands, LangGraph, LlamaIndex, CrewAI, AutoGen, Anthropic SDK, and so on). The target metric was Session Success Rate (SSR): per-evaluator success within one agent session (1 hour or less) with no significant score difference before- and after-migration. The internal experiments demonstrated that coding agents using the migrating-evaluators-to-agentcore skill outperform no-skill baselines by +45–53 percent absolute SSR, plus 3× cheaper cost per successful migration. The skill effect (about 50 percent improvement) dominates agent differences and instruction detail variations. Figure 1: Effectiveness of the migrating-evaluators-to-agentcore skill, measured as Session Success Rate (SSR) in one session. Each pair contrasts skill-off (red) against skill-on (green) for a coding agent and instruction-detail setting. The bar spans the min–max across the four generalization conditions (seen/unseen evaluators × seen/unseen agents) and the horizontal line marks the average. The skill lifts average SSR by +45-53% across all four settings, and the gain holds whether instructions are detailed or brief, showing the improvement comes from the skill, not from hand-holding prompts. Figure 2: Cost per successful migration with the skill off compared to on, under detailed instructions. Cost per success is per-attempt cost divided by SSR (a retry-until-success model that charges for failed attempts). Because the two agents report cost in different units (Kiro in credits, Claude Code in output tokens), each is shown relative to its own skill-off baseline (1×), with absolute native-unit values annotated on the bars. The skill makes each successful migration 3.7× cheaper on Kiro and 3.3× cheaper on Claude Code, since it both raises the success rate and lowers the cost per attempt. The skill executes a four-stage pipeline. Map classifies evaluators to deployment paths (built-in, LLM-as-a-Judge, or Lambda) and aligns metric keys. Generate produces Lambda handlers for complex evaluators and a self-sufficient client script. Deploy packages evaluators using Amazon Bedrock AgentCore Python SDK and CLI and verifies dependencies. Validate runs migrated evaluators against baseline with no significant score difference. Your workflow follows three steps: prepare your local evaluation script, invoke the skill through a coding agent, then validate the migrated evaluation workflow. Figure 3: The three-step migration workflow and the four-stage skill execution The following sections walk you through each step of the migration workflow, from preparing your local evaluation script to validating the migrated evaluators. The skill expects a runnable local evaluation, that can be a single Python script, or several scripts in a folder, as long as the coding agent can find the evaluators and the inputs they run on. The example below applies three DeepEval evaluators, none of which is in the managed DeepEval catalog of AgentCore Evaluations, to a set of single-turn test cases: In this example, RefundPolicyCompliance is a GEval metric: you write the criteria, and DeepEval uses an LLM to turn them into evaluation steps and score each reply against them. PatternMatchMetric and ToolCorrectnessMetric ar"
         }
       ]
     }
