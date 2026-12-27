@@ -7,35 +7,106 @@
   "meta_description": "Google Research dice haber creado un sistema de IA llamado Calliope que identifica temas de búsqueda en Google Shopping sin usar embeddings ni texto original.",
   "keyword": "Google Shopping",
   "category": "aplicacoes",
-  "tags": ["ia", "google", "privacidad", "busqueda", "comercio"],
+  "tags": [
+    "ia",
+    "google",
+    "privacidad",
+    "busqueda",
+    "comercio"
+  ],
   "body": [
-    {"type": "p", "text": "Google Research afirma haber creado un sistema de inteligencia artificial que identifica temas e intenciones detrás de las búsquedas en Google Shopping sin usar el texto original de la consulta del usuario, según una publicación de la empresa del 22 de diciembre. La herramienta, llamada Calliope, ya funciona dentro de \"AI insights\", una función del Google Merchant Center dirigida a comercios.", "items": []},
-    {"type": "p", "text": "Según la empresa, el sistema reemplaza un método anterior basado en k-anonimato: un umbral mínimo de repeticiones que una búsqueda debía alcanzar en su texto original antes de entrar en cualquier informe, para evitar identificar a quien la escribió. Google Research dice que ese método descartaba buena parte del volumen de búsquedas, porque las consultas más largas y específicas rara vez se repiten de forma idéntica, y tampoco agrupaba búsquedas similares en categorías de intención útiles para el comercio.", "items": []},
-    {"type": "h2", "text": "Cómo funciona sin vectores", "items": []},
-    {"type": "p", "text": "La mayoría de los sistemas de búsqueda comparan textos convirtiendo cada consulta en un vector numérico, llamado embedding, y midiendo la distancia entre esos vectores para agrupar lo parecido. Según Google Research, Calliope abandona por completo ese paso geométrico y procesa el texto directamente con un modelo de lenguaje, mediante tres operaciones repetidas: primero resume cada búsqueda en palabras clave e intenciones; luego agrupa esos resúmenes y propone una categoría candidata; por último, clasifica todas las búsquedas dentro de las categorías propuestas, creando subdivisiones sucesivas, de lo más general a lo más específico.", "items": []},
-    {"type": "p", "text": "La empresa sostiene que este diseño evita una debilidad de los métodos anteriores: reducir el texto a un punto en un espacio vectorial pierde parte del significado antes de que empiece el agrupamiento. Procesar el texto directamente, según Google Research, conserva más contexto y hace que las categorías finales sean más fáciles de interpretar, porque cada una nace de una descripción en lenguaje natural y no de coordenadas.", "items": []},
-    {"type": "h2", "text": "Privacidad incorporada en la etapa de agrupamiento", "items": []},
-    {"type": "p", "text": "Para proteger a los usuarios, Google Research dice haber incorporado privacidad diferencial —una garantía matemática contra la identificación de una persona a partir de datos agregados— directamente en el paso donde el sistema propone las categorías. Antes de sugerir cualquier taxonomía, Calliope suma la frecuencia de las palabras clave extraídas de las búsquedas y agrega ruido estadístico a ese conteo. Un umbral de frecuencia descarta después los términos raros, que podrían identificar a alguien, y conserva solo los más frecuentes, según la empresa.", "items": []},
-    {"type": "p", "text": "Como las etapas siguientes del sistema solo ven ese resultado ya filtrado y con ruido, clasificar después millones de búsquedas no consume ninguna garantía de privacidad adicional, según Google Research, una propiedad de los sistemas de privacidad diferencial que la empresa llama posprocesamiento. La empresa también afirma que, bajo parámetros de privacidad más estrictos, el sistema no se bloquea: solo produce una taxonomía más genérica, con menos categorías, en lugar de fallar como ocurre con los métodos de agrupamiento geométrico bajo la misma restricción.", "items": []},
-    {"type": "h2", "text": "Una revisión automática antes de llegar al comercio", "items": []},
-    {"type": "p", "text": "Antes de que cualquier categoría llegue a un comercio, según Google Research, un auditor automático basado en IA revisa cada elemento del resultado en busca de contenido que viole las políticas de Merchant Center o normas legales, y elimina lo que quede marcado como problemático o límite.", "items": []},
-    {"type": "p", "text": "La empresa afirma que el sistema ya funciona en más de cien categorías de productos y procesa millones de búsquedas comerciales en Google Shopping. Con él, los comercios reciben señales agregadas de intención de compra —Google Research cita como ejemplos búsquedas asociadas a \"entrenar para un maratón\" o \"amueblar un apartamento pequeño\"— sin acceso al texto exacto que escribió cada usuario.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Qué es: un sistema de IA de Google Research, llamado Calliope, que identifica temas e intenciones detrás de las búsquedas en Google Shopping sin usar el texto original de la consulta, según la empresa.",
-      "Quién puede usarlo: comercios y anunciantes con acceso a la función \"AI insights\" de Google Merchant Center.",
-      "Desde cuándo: Google Research publicó la descripción técnica el 22 de diciembre de 2026; la empresa no indicó cuándo la función entró en producción.",
-      "Escala: más de cien categorías de productos y millones de búsquedas comerciales, según la empresa.",
-      "Qué cambia: reemplaza el método anterior, basado en un umbral de repetición sobre el texto original de la búsqueda, que descartaba consultas largas y no agrupaba términos parecidos en categorías útiles, según Google Research."
-    ]}
+    {
+      "type": "p",
+      "text": "Google Research afirma haber creado un sistema de inteligencia artificial que identifica temas e intenciones detrás de las búsquedas en Google Shopping sin usar el texto original de la consulta del usuario, según una publicación de la empresa del 22 de diciembre. La herramienta, llamada Calliope, ya funciona dentro de \"AI insights\", una función del Google Merchant Center dirigida a comercios.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según la empresa, el sistema reemplaza un método anterior basado en k-anonimato: un umbral mínimo de repeticiones que una búsqueda debía alcanzar en su texto original antes de entrar en cualquier informe, para evitar identificar a quien la escribió. Google Research dice que ese método descartaba buena parte del volumen de búsquedas, porque las consultas más largas y específicas rara vez se repiten de forma idéntica, y tampoco agrupaba búsquedas similares en categorías de intención útiles para el comercio.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Cómo funciona sin vectores",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La mayoría de los sistemas de búsqueda comparan textos convirtiendo cada consulta en un vector numérico, llamado embedding, y midiendo la distancia entre esos vectores para agrupar lo parecido. Según Google Research, Calliope abandona por completo ese paso geométrico y procesa el texto directamente con un modelo de lenguaje, mediante tres operaciones repetidas: primero resume cada búsqueda en palabras clave e intenciones; luego agrupa esos resúmenes y propone una categoría candidata; por último, clasifica todas las búsquedas dentro de las categorías propuestas, creando subdivisiones sucesivas, de lo más general a lo más específico.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La empresa sostiene que este diseño evita una debilidad de los métodos anteriores: reducir el texto a un punto en un espacio vectorial pierde parte del significado antes de que empiece el agrupamiento. Procesar el texto directamente, según Google Research, conserva más contexto y hace que las categorías finales sean más fáciles de interpretar, porque cada una nace de una descripción en lenguaje natural y no de coordenadas.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Privacidad incorporada en la etapa de agrupamiento",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para proteger a los usuarios, Google Research dice haber incorporado privacidad diferencial —una garantía matemática contra la identificación de una persona a partir de datos agregados— directamente en el paso donde el sistema propone las categorías. Antes de sugerir cualquier taxonomía, Calliope suma la frecuencia de las palabras clave extraídas de las búsquedas y agrega ruido estadístico a ese conteo. Un umbral de frecuencia descarta después los términos raros, que podrían identificar a alguien, y conserva solo los más frecuentes, según la empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Como las etapas siguientes del sistema solo ven ese resultado ya filtrado y con ruido, clasificar después millones de búsquedas no consume ninguna garantía de privacidad adicional, según Google Research, una propiedad de los sistemas de privacidad diferencial que la empresa llama posprocesamiento. La empresa también afirma que, bajo parámetros de privacidad más estrictos, el sistema no se bloquea: solo produce una taxonomía más genérica, con menos categorías, en lugar de fallar como ocurre con los métodos de agrupamiento geométrico bajo la misma restricción.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Una revisión automática antes de llegar al comercio",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Antes de que cualquier categoría llegue a un comercio, según Google Research, un auditor automático basado en IA revisa cada elemento del resultado en busca de contenido que viole las políticas de Merchant Center o normas legales, y elimina lo que quede marcado como problemático o límite.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La empresa afirma que el sistema ya funciona en más de cien categorías de productos y procesa millones de búsquedas comerciales en Google Shopping. Con él, los comercios reciben señales agregadas de intención de compra —Google Research cita como ejemplos búsquedas asociadas a \"entrenar para un maratón\" o \"amueblar un apartamento pequeño\"— sin acceso al texto exacto que escribió cada usuario.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Qué es: un sistema de IA de Google Research, llamado Calliope, que identifica temas e intenciones detrás de las búsquedas en Google Shopping sin usar el texto original de la consulta, según la empresa.",
+        "Quién puede usarlo: comercios y anunciantes con acceso a la función \"AI insights\" de Google Merchant Center.",
+        "Desde cuándo: Google Research publicó la descripción técnica el 22 de diciembre de 2026; la empresa no indicó cuándo la función entró en producción.",
+        "Escala: más de cien categorías de productos y millones de búsquedas comerciales, según la empresa.",
+        "Qué cambia: reemplaza el método anterior, basado en un umbral de repetición sobre el texto original de la búsqueda, que descartaba consultas largas y no agrupaba términos parecidos en categorías útiles, según Google Research."
+      ]
+    }
   ],
   "image": {
     "query": "online shopping search data analytics screen privacy",
-    "alt": "Pantalla de computadora con gráficos de búsquedas de compras en línea"
+    "alt": "Pantalla de computadora con gráficos de búsquedas de compras en línea",
+    "path": "/assets/img/google-ia-sin-embeddings-busquedas-shopp-1bec78ab.jpg",
+    "credit": "1981 Digital / Unsplash",
+    "author": "1981 Digital",
+    "author_url": "https://unsplash.com/@1981digital?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-computer-screen-with-a-bunch-of-data-on-it-bf9sZBcGQl4"
   },
   "sources": [
-    {"name": "Google Research", "owner": "alphabet", "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/", "title": "Embedding-free topic discovery in Google Shopping"}
+    {
+      "name": "Google Research",
+      "owner": "alphabet",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "title": "Embedding-free topic discovery in Google Shopping"
+    }
   ],
   "fonte_unica": "anuncio_oficial",
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-27T10:39:38+00:00",
+  "updated_at": "2026-12-27T10:39:38+00:00"
 }
