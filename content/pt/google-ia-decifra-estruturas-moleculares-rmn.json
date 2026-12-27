@@ -1,0 +1,38 @@
+{
+  "lang": "pt",
+  "slug": "google-ia-decifra-estruturas-moleculares-rmn",
+  "story_id": "41e328e9de697675",
+  "title": "Google usa agentes de IA para decifrar estruturas moleculares por RMN",
+  "dek": "Sistema combina regras de química e agentes de IA para transformar espectros de RMN em estruturas moleculares exatas, segundo o Google Research.",
+  "meta_description": "O Google Research criou um sistema de agentes de IA que lê espectros de RMN e acerta 95% das estruturas moleculares em teste com 20 problemas de química.",
+  "keyword": "inteligência artificial RMN",
+  "category": "aplicacoes",
+  "tags": ["ia", "google", "quimica", "pesquisa"],
+  "body": [
+    {"type": "p", "text": "O Google Research criou um sistema de inteligência artificial que interpreta dados brutos de ressonância magnética nuclear (RMN) e devolve a estrutura exata de uma molécula. O sistema reúne agentes de IA que colaboram entre si, regras de química e modelos de aprendizado de máquina em três dimensões, segundo a empresa.", "items": []},
+    {"type": "p", "text": "A RMN é a técnica que químicos usam para descobrir como os átomos de uma molécula estão ligados no espaço. Ela funciona colocando a amostra em um campo magnético forte e medindo como os núcleos atômicos absorvem e devolvem energia de rádio — o padrão resultante revela a vizinhança química de cada átomo, segundo o Google Research. O problema é que uma mesma fórmula química pode corresponder a milhões de estruturas diferentes, e os sinais do espectro costumam se sobrepor, formando um quebra-cabeça difícil até para químicos experientes.", "items": []},
+    {"type": "p", "text": "Um erro na estrutura — uma ligação química no lugar errado ou um centro estereoquímico invertido — pode transformar um candidato a remédio em um composto inativo depois de anos de trabalho em laboratório, segundo a empresa.", "items": []},
+    {"type": "h2", "text": "Como o sistema decide entre as estruturas", "items": []},
+    {"type": "p", "text": "O sistema funciona sozinho, sem consultar bancos de dados externos, segundo o Google Research. Ferramentas de programação automatizada checam, a cada etapa, se uma molécula candidata é quimicamente possível e respeita as leis da geometria tridimensional. Uma equipe de agentes testa dezenas a centenas de estruturas candidatas por rodada, simulando o espectro de RMN de cada uma com um simulador que combina princípios de física, ferramentas de química computacional e o NMRNet — um modelo de rede neural aberto, construído sobre o Uni-Mol — para comparar o resultado simulado com o espectro medido de verdade.", "items": []},
+    {"type": "p", "text": "Uma segunda equipe de agentes, chamada pela empresa de revisão adversarial, procura divergências entre o espectro simulado e o real. Ao encontrar uma, ela aponta o erro, ajusta a ligação química ou o formato tridimensional da molécula candidata e devolve a estrutura para nova rodada de testes, segundo o Google Research. Por fim, um grupo de agentes descrito como juízes de raciocínio químico faz a checagem final, considerando a simetria da molécula, a sobreposição de sinais e as condições do laboratório.", "items": []},
+    {"type": "p", "text": "Em um teste com 20 problemas de química do banco de dados público NMRBank, verificados contra artigos da base PubMed Central, o sistema acertou 95% das estruturas moleculares, segundo o Google Research. A empresa afirma que o resultado quase dobra a taxa de acerto do mesmo sistema rodando com um único agente, e supera outros modelos testados na mesma tarefa: o GPT-6-Astra, da OpenAI, o Claude Opus 5.5, da Anthropic, e duas versões do próprio Gemini, o Gemini 4 Carbon e o Gemini 4 Neon.", "items": []},
+    {"type": "p", "text": "Segundo o Google Research, modelos que tentam prever a estrutura em uma única tentativa, sem verificação, têm dificuldade nos casos mais difíceis: estruturas parecidas podem produzir espectros quase idênticos, e pequenas diferenças entre os picos acabam mascaradas por erros de previsão ou por sinais sobrepostos.", "items": []},
+    {"type": "p", "text": "A empresa também diz ter construído um ambiente de trabalho interativo com o modelo Gemini 4 Argon, para que químicos explorem espectros, testem suas próprias hipóteses de estrutura e comparem lado a lado as moléculas candidatas mais parecidas entre si. Os resultados foram descritos em um artigo técnico intitulado \"Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data\", publicado pelo Google Research em 23 de dezembro de 2026. Segundo a empresa, cada acerto foi conferido por correspondência exata na notação SMILES — o código de texto que descreve a estrutura de uma molécula — com índice de similaridade Tanimoto igual a 1,00, o valor máximo da escala.", "items": []},
+    {"type": "h2", "text": "Na prática", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Quem pode usar: químicos e pesquisadores, por meio de um ambiente de trabalho interativo construído com o Gemini 4 Argon, segundo o Google Research.",
+      "Desde quando: a pesquisa foi publicada pelo Google Research em 23 de dezembro de 2026.",
+      "O que muda: moléculas estruturalmente complexas costumavam exigir experimentos extras de RMN bidimensional, mais demorados; o novo sistema usa simulação para indicar quais desses experimentos extras realmente valem a pena, reduzindo o tempo de instrumento necessário, segundo a empresa.",
+      "Quem é afetado: laboratórios de desenvolvimento farmacêutico, síntese química e ciência de materiais que dependem de RMN para confirmar a estrutura de compostos, segundo o Google Research."
+    ]}
+  ],
+  "image": {
+    "query": "NMR spectrometer laboratory molecule structure chemistry",
+    "alt": "Espectrômetro de RMN em laboratório usado para determinar a estrutura de moléculas"
+  },
+  "sources": [
+    {"name": "Google Research", "owner": "alphabet", "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/", "title": "Transforming raw NMR spectra into precise molecular structures"}
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
