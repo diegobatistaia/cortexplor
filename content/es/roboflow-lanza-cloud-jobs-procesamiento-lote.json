@@ -7,31 +7,90 @@
   "meta_description": "Roboflow lanzó Cloud Jobs, que ejecuta un workflow sobre lotes de imágenes o video a mitad del precio de su Cloud API, cobrado por cada llamada de modelo.",
   "keyword": "Roboflow Cloud Jobs",
   "category": "aplicacoes",
-  "tags": ["ia", "roboflow", "vision por computadora", "precios", "automatizacion"],
+  "tags": [
+    "ia",
+    "roboflow",
+    "vision por computadora",
+    "precios",
+    "automatizacion"
+  ],
   "fonte_unica": "anuncio_oficial",
   "body": [
-    {"type": "p", "text": "Roboflow lanzó Cloud Jobs, una forma de ejecutar un flujo de trabajo (workflow) de visión por computadora ya publicado sobre un lote de imágenes o videos almacenados, según la empresa. El equipo elige los archivos y el workflow, envía el trabajo a la nube de Roboflow y descarga el resultado cuando termina.", "items": []},
-    {"type": "p", "text": "La empresa dice haber creado la función para quienes ya probaron un workflow en un puñado de imágenes y necesitan aplicarlo a un conjunto mucho más grande, como una temporada completa de imágenes de partidos o un catálogo de 20.000 fotos de productos, según Roboflow. Sin Cloud Jobs, la alternativa era escribir un script para miles de llamadas individuales a la API o alquilar y administrar una GPU propia.", "items": []},
-    {"type": "p", "text": "Entre los usos típicos que menciona la empresa están preetiquetar un conjunto de datos antes de la anotación, etiquetar un catálogo de productos, contar objetos en imágenes de estudios, localizar eventos en videos grabados y ejecutar un modelo de lenguaje visual sobre un archivo para extraer campos específicos.", "items": []},
-    {"type": "h2", "text": "Precio y qué reemplaza", "items": []},
-    {"type": "p", "text": "En los planes por crédito, un Cloud Job cuesta la mitad del precio estándar de la Cloud API de Roboflow por llamada de modelo, de acuerdo con la empresa. Una llamada se define como un modelo que corre una vez sobre una imagen, cuadro de video, recorte o bloque (tile), y no hay cobro separado por la máquina usada: la propia Roboflow elige el hardware. El formulario del trabajo muestra una estimación de costo en cuanto el equipo elige los archivos y el workflow; en la mayoría de los casos esa estimación es un total, pero los workflows que se ramifican, recortan o dividen la imagen en bloques pueden generar más llamadas en algunos archivos que en otros, por lo que la empresa trata la cifra como una guía y no como un valor cerrado.", "items": []},
-    {"type": "p", "text": "Cloud Jobs reemplaza la función que Roboflow llamaba Batch Processing, cobrada por tiempo de máquina en CPU o GPU elegida por el cliente, según la empresa. Roboflow afirma que el tiempo en CPU costaba menos por hora, pero los trabajos corrían lo bastante lento como para que el costo total terminara siendo mayor que en GPU; Cloud Jobs elimina esa elección al cobrar por llamada de modelo. Los trabajos que ya estaban en curso antes del cambio mantienen el precio original por tiempo de máquina si se reanudan, y la API y la herramienta de línea de comandos de la empresa todavía usan el nombre \"batch-processing\" de forma interna.", "items": []},
-    {"type": "p", "text": "Por ahora, el nuevo servicio corre a una sola velocidad. Roboflow dice que un trabajo en curso no muestra su posición en la cola ni una hora estimada de finalización, y que los clientes que necesiten alguno de esos datos deben contactar al equipo de la empresa directamente.", "items": []},
-    {"type": "h2", "text": "En la práctica", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quién puede usarlo y dónde: clientes de Roboflow en planes por crédito, mediante el formulario de trabajo de Roboflow Cloud, la línea de comandos o la API de la empresa, según Roboflow.",
-      "Desde cuándo: lanzado ahora, en lugar de la anterior función Batch Processing; los trabajos iniciados antes del cambio mantienen el precio original si se reanudan.",
-      "Cuánto cuesta: la mitad del precio estándar de la Cloud API por llamada de modelo, sin cobro separado de máquina, según la empresa.",
-      "Qué cambia respecto de antes: el precio deja de calcularse por tiempo de máquina (CPU o GPU) y pasa a cobrarse por llamada; Roboflow, y ya no el cliente, elige el hardware usado en cada trabajo."
-    ]},
-    {"type": "p", "text": "Roboflow no publicó la posición en cola ni una estimación de hora de finalización para Cloud Jobs, y dice que los clientes que necesiten una respuesta más rápida o visibilidad de la cola deben contactar al equipo directamente.", "items": []}
+    {
+      "type": "p",
+      "text": "Roboflow lanzó Cloud Jobs, una forma de ejecutar un flujo de trabajo (workflow) de visión por computadora ya publicado sobre un lote de imágenes o videos almacenados, según la empresa. El equipo elige los archivos y el workflow, envía el trabajo a la nube de Roboflow y descarga el resultado cuando termina.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "La empresa dice haber creado la función para quienes ya probaron un workflow en un puñado de imágenes y necesitan aplicarlo a un conjunto mucho más grande, como una temporada completa de imágenes de partidos o un catálogo de 20.000 fotos de productos, según Roboflow. Sin Cloud Jobs, la alternativa era escribir un script para miles de llamadas individuales a la API o alquilar y administrar una GPU propia.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Entre los usos típicos que menciona la empresa están preetiquetar un conjunto de datos antes de la anotación, etiquetar un catálogo de productos, contar objetos en imágenes de estudios, localizar eventos en videos grabados y ejecutar un modelo de lenguaje visual sobre un archivo para extraer campos específicos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Precio y qué reemplaza",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "En los planes por crédito, un Cloud Job cuesta la mitad del precio estándar de la Cloud API de Roboflow por llamada de modelo, de acuerdo con la empresa. Una llamada se define como un modelo que corre una vez sobre una imagen, cuadro de video, recorte o bloque (tile), y no hay cobro separado por la máquina usada: la propia Roboflow elige el hardware. El formulario del trabajo muestra una estimación de costo en cuanto el equipo elige los archivos y el workflow; en la mayoría de los casos esa estimación es un total, pero los workflows que se ramifican, recortan o dividen la imagen en bloques pueden generar más llamadas en algunos archivos que en otros, por lo que la empresa trata la cifra como una guía y no como un valor cerrado.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Cloud Jobs reemplaza la función que Roboflow llamaba Batch Processing, cobrada por tiempo de máquina en CPU o GPU elegida por el cliente, según la empresa. Roboflow afirma que el tiempo en CPU costaba menos por hora, pero los trabajos corrían lo bastante lento como para que el costo total terminara siendo mayor que en GPU; Cloud Jobs elimina esa elección al cobrar por llamada de modelo. Los trabajos que ya estaban en curso antes del cambio mantienen el precio original por tiempo de máquina si se reanudan, y la API y la herramienta de línea de comandos de la empresa todavía usan el nombre \"batch-processing\" de forma interna.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Por ahora, el nuevo servicio corre a una sola velocidad. Roboflow dice que un trabajo en curso no muestra su posición en la cola ni una hora estimada de finalización, y que los clientes que necesiten alguno de esos datos deben contactar al equipo de la empresa directamente.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién puede usarlo y dónde: clientes de Roboflow en planes por crédito, mediante el formulario de trabajo de Roboflow Cloud, la línea de comandos o la API de la empresa, según Roboflow.",
+        "Desde cuándo: lanzado ahora, en lugar de la anterior función Batch Processing; los trabajos iniciados antes del cambio mantienen el precio original si se reanudan.",
+        "Cuánto cuesta: la mitad del precio estándar de la Cloud API por llamada de modelo, sin cobro separado de máquina, según la empresa.",
+        "Qué cambia respecto de antes: el precio deja de calcularse por tiempo de máquina (CPU o GPU) y pasa a cobrarse por llamada; Roboflow, y ya no el cliente, elige el hardware usado en cada trabajo."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Roboflow no publicó la posición en cola ni una estimación de hora de finalización para Cloud Jobs, y dice que los clientes que necesiten una respuesta más rápida o visibilidad de la cola deben contactar al equipo directamente.",
+      "items": []
+    }
   ],
   "image": {
     "query": "batch of product photos being processed by computer vision AI pipeline",
-    "alt": "Cuadrícula de fotos de productos siendo analizadas por un sistema de visión por computadora en procesamiento por lotes"
+    "alt": "Cuadrícula de fotos de productos siendo analizadas por un sistema de visión por computadora en procesamiento por lotes",
+    "path": "/assets/img/roboflow-lanza-cloud-jobs-procesamiento--5018a110.jpg",
+    "credit": "Adrien / Unsplash",
+    "author": "Adrien",
+    "author_url": "https://unsplash.com/@add_rien_20?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/blue-light-streaks-in-long-exposure-q-mH2zk9NGc"
   },
   "sources": [
-    {"name": "Roboflow", "owner": "roboflow", "url": "https://roboflow.com/blog/cloud-jobs", "title": "Introducing Cloud Jobs: Batch Processing for Your Workflows, Priced per Model Call"}
+    {
+      "name": "Roboflow",
+      "owner": "roboflow",
+      "url": "https://roboflow.com/blog/cloud-jobs",
+      "title": "Introducing Cloud Jobs: Batch Processing for Your Workflows, Priced per Model Call"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-28T21:42:09+00:00",
+  "updated_at": "2026-12-28T21:42:09+00:00"
 }
