@@ -1,0 +1,102 @@
+{
+  "slug": "google-restricts-gemini-cryptography-breaking",
+  "lang": "en",
+  "date": "28 Dec 2026",
+  "no": 268,
+  "category": "Policy",
+  "kicker": "Google",
+  "headline": "Google restricts Gemini to stop it breaking cryptography",
+  "headline_hl": "breaking cryptography",
+  "dek": "The change follows a warning from US agencies.",
+  "image": {
+    "path": "assets/img/google-restricts-gemini-cryptography-bre-e1d0375f.jpg",
+    "credit": "lesha tuman / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "New<br>safeguard",
+  "sources": [
+    "Google DeepMind",
+    "SiliconANGLE"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "What Google did",
+    "body": [
+      "Google says it applied Gemini safeguards against breaking widely used cryptography (Google DeepMind).",
+      "Its prohibited use policy was also updated."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "What is blocked",
+    "body": "According to Google DeepMind, the safeguards target three types of request.",
+    "points": [
+      {
+        "h": "Breaking",
+        "t": "Cracking widely used cryptographic schemes."
+      },
+      {
+        "h": "Bases",
+        "t": "Weakening those schemes' math assumptions."
+      },
+      {
+        "h": "Theory",
+        "t": "Narrowing gaps between complexity classes."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "What stays allowed",
+    "body": [
+      "Defense, teaching and math proofs stay permitted, the company says (Google DeepMind).",
+      "It admits the rules may cause needless refusals."
+    ],
+    "stat": {
+      "big": "Refusals",
+      "cap": "Google admits false positives in the filters"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What comes next",
+    "items": [
+      {
+        "h": "Rivals",
+        "t": "Anthropic and OpenAI made similar moves."
+      },
+      {
+        "h": "Alert",
+        "t": "The change follows a warning from US agencies."
+      },
+      {
+        "h": "Data",
+        "t": "Google did not say how many requests were blocked."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Google restricts Gemini so the AI cannot be used to break cryptography.",
+    "body": [
+      "Google DeepMind says it switched on safeguards in its Gemini models against requests that break widely used encryption schemes. Its prohibited use policy was also updated (Google DeepMind).",
+      "According to SiliconANGLE, Anthropic and OpenAI made similar decisions. The change follows a warning from US agencies about moving to quantum-resistant cryptography.",
+      "Google says defense, teaching and math proofs stay allowed and admits some needless refusals. It did not say how many requests have been blocked so far."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#google",
+      "#gemini",
+      "#cybersecurity"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about Gemini's new restriction",
+    "Slide 2: what Google did",
+    "Slide 3: what is blocked",
+    "Slide 4: what stays allowed",
+    "Slide 5: what comes next",
+    "Slide 6: invitation to save and share"
+  ]
+}
