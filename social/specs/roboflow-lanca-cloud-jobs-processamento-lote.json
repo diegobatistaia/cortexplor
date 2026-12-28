@@ -1,0 +1,101 @@
+{
+  "slug": "roboflow-lanca-cloud-jobs-processamento-lote",
+  "lang": "pt",
+  "date": "28 dez 2026",
+  "no": 275,
+  "category": "Aplicações",
+  "kicker": "Roboflow · Visão",
+  "headline": "Roboflow lança Cloud Jobs para processar lotes de imagens",
+  "headline_hl": "Cloud Jobs",
+  "dek": "Recurso roda um workflow sobre arquivos guardados e cobra por chamada, diz a empresa.",
+  "image": {
+    "path": "assets/img/roboflow-lanca-cloud-jobs-processamento--5018a110.jpg",
+    "credit": "Adrien / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Segundo a<br>Roboflow",
+  "sources": [
+    "Roboflow"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "Lote na nuvem",
+    "body": [
+      "A Roboflow lançou o Cloud Jobs, que roda um workflow de visão computacional sobre imagens ou vídeos guardados, segundo a empresa.",
+      "A equipe escolhe arquivos e workflow, envia o trabalho e baixa o resultado no fim."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "Como cobra",
+    "body": "O preço deixa de ser por tempo de máquina e passa a ser por chamada de modelo.",
+    "points": [
+      {
+        "h": "Metade",
+        "t": "Nos planos por crédito, custa metade da Cloud API por chamada, diz a empresa."
+      },
+      {
+        "h": "Chamada",
+        "t": "É um modelo rodando uma vez sobre imagem, quadro, recorte ou bloco."
+      },
+      {
+        "h": "Hardware",
+        "t": "Não há cobrança de máquina; a própria Roboflow escolhe."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Menos script e menos GPU",
+    "body": [
+      "Antes, a equipe escrevia um script para milhares de chamadas ou alugava uma GPU própria, segundo a Roboflow.",
+      "O Cloud Jobs substitui o antigo Batch Processing, cobrado por tempo de máquina."
+    ],
+    "stat": {
+      "big": "Metade",
+      "cap": "do preço da API, segundo a Roboflow"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "O que fica de fora",
+    "items": [
+      {
+        "h": "Fila",
+        "t": "O trabalho não mostra posição na fila nem horário de término."
+      },
+      {
+        "h": "Velocidade",
+        "t": "Por enquanto, o serviço roda em uma única velocidade."
+      },
+      {
+        "h": "Custo",
+        "t": "A estimativa é um guia: workflows que ramificam podem gerar mais chamadas."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Roboflow troca cobrança por tempo de máquina por preço por chamada de modelo.",
+    "body": [
+      "A Roboflow diz que o Cloud Jobs roda um workflow de visão computacional já publicado sobre um lote de imagens ou vídeos guardados. A equipe envia o trabalho para a nuvem da empresa e baixa o resultado quando ele termina.",
+      "Nos planos por crédito, o custo é metade do preço padrão da Cloud API por chamada de modelo, segundo a empresa, sem cobrança separada de máquina. O recurso substitui o Batch Processing, que cobrava por tempo em CPU ou GPU.",
+      "A Roboflow afirma que o serviço ainda não mostra posição na fila nem estimativa de término. Os dados vêm do blog da própria empresa e não foram verificados por terceiros."
+    ],
+    "cta_variant": "A",
+    "cta": "Você já precisou processar milhares de imagens de uma vez?",
+    "hashtags": [
+      "#cortexplor",
+      "#roboflow",
+      "#visaocomputacional",
+      "#machinelearning"
+    ]
+  },
+  "alt": [
+    "Slide 1: título sobre o Cloud Jobs da Roboflow para processar lotes de imagens.",
+    "Slide 2: o recurso roda um workflow sobre arquivos guardados na nuvem.",
+    "Slide 3: cobrança por chamada de modelo, a metade do preço da API.",
+    "Slide 4: substitui o Batch Processing, cobrado por tempo de máquina.",
+    "Slide 5: sem posição na fila nem horário de término por enquanto.",
+    "Slide 6: pergunta final sobre processar muitas imagens de uma vez."
+  ]
+}

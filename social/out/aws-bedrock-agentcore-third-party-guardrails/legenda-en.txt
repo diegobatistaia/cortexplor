@@ -1,0 +1,13 @@
+AWS agents can now route security checks through outside providers at the gateway.
+
+AWS says AgentCore policy now accepts guardrails from five security providers. Instead of building each provider into every agent, a team registers the provider once and reuses the profile its security staff already manages.
+
+According to the company, detection can be probabilistic, but enforcement is deterministic: if a provider cannot be reached, errors out or rejects its credentials, the request is denied. Decisions are logged in CloudWatch.
+
+AWS has not shared pricing or a date for the pre-announced CrowdStrike integration. Details come from the company's own blog and have not been independently tested.
+
+Save it for later and send it to someone following AI.
+
+Full story: link in bio.
+
+#cortexplor #aws #aiagents #security

@@ -1,0 +1,101 @@
+{
+  "slug": "aws-bedrock-agentcore-third-party-guardrails",
+  "lang": "en",
+  "date": "28 Dec 2026",
+  "no": 270,
+  "category": "Applications",
+  "kicker": "AWS · Agents",
+  "headline": "AWS opens AgentCore to third-party guardrails",
+  "headline_hl": "third-party guardrails",
+  "dek": "Five security providers now run inside AgentCore policy, AWS says.",
+  "image": {
+    "path": "assets/img/aws-bedrock-agentcore-third-party-guardr-50f3894f.jpg",
+    "credit": "Zulfugar Karimov / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "According<br>to AWS",
+  "sources": [
+    "AWS Machine Learning"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "Checks without per-agent code",
+    "body": [
+      "AWS says third-party guardrails are now generally available in the Amazon Bedrock AgentCore policy engine.",
+      "Teams can run provider checks on each prompt, model output and tool call without wiring each one into every agent."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it works",
+    "body": "A provider is registered once with the gateway's policy engine, the company says.",
+    "points": [
+      {
+        "h": "Setup",
+        "t": "A team uses its existing license and sets credentials through AgentCore Identity."
+      },
+      {
+        "h": "Rules",
+        "t": "Each provider appears under its own namespace in the policy rules."
+      },
+      {
+        "h": "Failure",
+        "t": "If a provider errors or times out, the request is denied, AWS says."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "No more repeated wiring",
+    "body": [
+      "Before, each agent needed its own integration with each provider, AWS says.",
+      "Now the decision happens once, at the gateway, and is logged in one place."
+    ],
+    "stat": {
+      "big": "Five",
+      "cap": "launch providers, according to AWS"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What is still open",
+    "items": [
+      {
+        "h": "Providers",
+        "t": "Check Point, Netskope, Rubrik, SentinelOne and Zscaler are in at launch."
+      },
+      {
+        "h": "Crowd",
+        "t": "Support was pre-announced, with no release date given."
+      },
+      {
+        "h": "Pricing",
+        "t": "AWS has not disclosed what the feature costs."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "AWS agents can now route security checks through outside providers at the gateway.",
+    "body": [
+      "AWS says AgentCore policy now accepts guardrails from five security providers. Instead of building each provider into every agent, a team registers the provider once and reuses the profile its security staff already manages.",
+      "According to the company, detection can be probabilistic, but enforcement is deterministic: if a provider cannot be reached, errors out or rejects its credentials, the request is denied. Decisions are logged in CloudWatch.",
+      "AWS has not shared pricing or a date for the pre-announced CrowdStrike integration. Details come from the company's own blog and have not been independently tested."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#aws",
+      "#aiagents",
+      "#security"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about third-party guardrails in AWS Bedrock AgentCore.",
+    "Slide 2: AWS makes security provider checks available in AgentCore policy.",
+    "Slide 3: how a provider is registered and how failures deny the request.",
+    "Slide 4: five providers at launch, according to AWS.",
+    "Slide 5: what is still open: CrowdStrike and pricing.",
+    "Slide 6: invitation to save it and send it to someone following AI."
+  ]
+}

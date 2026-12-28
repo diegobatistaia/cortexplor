@@ -1,0 +1,13 @@
+Agentes de IA da AWS ganham verificação de segurança de terceiros no gateway.
+
+A AWS afirma que o AgentCore agora aceita guardrails de cinco provedores de segurança na política do gateway. Em vez de integrar cada provedor ao código de cada agente, a equipe registra o provedor uma vez e reaproveita o perfil do time de segurança.
+
+Segundo a empresa, a detecção pode ser probabilística, mas a aplicação da regra é determinística: se o provedor não responde, dá erro ou rejeita a credencial, a requisição é negada. As decisões ficam no CloudWatch.
+
+A AWS não informou preço nem data para a integração pré-anunciada com a CrowdStrike. Os dados vêm do blog da própria empresa, sem teste independente.
+
+Salve para consultar depois e envie a quem acompanha IA.
+
+Matéria completa no link da bio.
+
+#cortexplor #aws #agentesdeia #seguranca

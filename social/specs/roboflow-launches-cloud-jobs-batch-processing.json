@@ -1,0 +1,101 @@
+{
+  "slug": "roboflow-launches-cloud-jobs-batch-processing",
+  "lang": "en",
+  "date": "28 Dec 2026",
+  "no": 271,
+  "category": "Applications",
+  "kicker": "Roboflow · Vision",
+  "headline": "Roboflow launches Cloud Jobs for batch image runs",
+  "headline_hl": "Cloud Jobs",
+  "dek": "The feature runs a workflow over stored files and bills per call, the company says.",
+  "image": {
+    "path": "assets/img/roboflow-launches-cloud-jobs-batch-proce-5018a110.jpg",
+    "credit": "Adrien / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "According to<br>Roboflow",
+  "sources": [
+    "Roboflow"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "Batches in the cloud",
+    "body": [
+      "Roboflow has launched Cloud Jobs, which runs a computer-vision workflow over stored images or video, according to the company.",
+      "A team picks files and a workflow, sends the job and downloads the results when it finishes."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How it bills",
+    "body": "Pricing moves from machine time to a charge per model call.",
+    "points": [
+      {
+        "h": "Half",
+        "t": "On credit plans it costs half of the Cloud API price per call, the company says."
+      },
+      {
+        "h": "Call",
+        "t": "One model running once on an image, frame, crop or tile."
+      },
+      {
+        "h": "Hardware",
+        "t": "No separate machine charge; Roboflow picks the hardware."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "Less scripting, less GPU",
+    "body": [
+      "Before, teams scripted thousands of API calls or rented their own GPU, Roboflow says.",
+      "Cloud Jobs replaces Batch Processing, which billed by machine time."
+    ],
+    "stat": {
+      "big": "Half",
+      "cap": "the API price, according to Roboflow"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What is missing",
+    "items": [
+      {
+        "h": "Queue",
+        "t": "A running job shows no queue position or finish time."
+      },
+      {
+        "h": "Speed",
+        "t": "For now the service runs at a single speed."
+      },
+      {
+        "h": "Cost",
+        "t": "The estimate is a guide: branching workflows can add calls."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Roboflow swaps machine-time billing for a price per model call.",
+    "body": [
+      "Roboflow says Cloud Jobs runs an already published computer-vision workflow over a batch of stored images or videos. A team sends the job to the company's cloud and downloads the results when it finishes.",
+      "On credit plans the cost is half of the standard Cloud API price per model call, according to the company, with no separate machine charge. It replaces Batch Processing, which billed by time on a CPU or GPU.",
+      "Roboflow says the service does not yet show queue position or an estimated finish time. The figures come from the company's own blog and have not been verified by third parties."
+    ],
+    "cta_variant": "A",
+    "cta": "Have you ever had to process thousands of images at once?",
+    "hashtags": [
+      "#cortexplor",
+      "#roboflow",
+      "#computervision",
+      "#machinelearning"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about Roboflow Cloud Jobs for batch image processing.",
+    "Slide 2: the feature runs a workflow over stored files in the cloud.",
+    "Slide 3: billing per model call at half the API price.",
+    "Slide 4: it replaces Batch Processing, billed by machine time.",
+    "Slide 5: no queue position or finish time for now.",
+    "Slide 6: closing question about processing many images at once."
+  ]
+}
