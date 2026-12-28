@@ -1,0 +1,109 @@
+{
+  "lang": "en",
+  "slug": "google-restricts-gemini-cryptography-breaking",
+  "story_id": "e28dba39070d3b46",
+  "title": "Google Restricts Gemini to Block Cryptography-Breaking Use",
+  "dek": "The move updates Google's prohibited-use policy and follows a US security advisory plus similar steps already taken by Anthropic and OpenAI.",
+  "meta_description": "Google now blocks Gemini 4 Carbon and Neon from helping break widely used cryptography, following a US NSA advisory and similar steps by Anthropic and OpenAI.",
+  "keyword": "Gemini cryptography safeguards",
+  "category": "politica",
+  "tags": [
+    "ai",
+    "google",
+    "gemini",
+    "security",
+    "cryptography"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Google has begun rolling out safeguards on its Gemini 4 Carbon and Gemini 4 Neon models to prevent them from being used to break widely used cryptographic schemes, according to a Google DeepMind announcement.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The company also updated its Generative AI Prohibited Use Policy to state explicitly that using its models to reduce the security of widely used cryptography is banned, the same announcement says.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "What the restriction targets",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to Google DeepMind, the safeguards target three kinds of request: breaking widely used cryptographic schemes, weakening the hardness assumptions (the mathematical premises) that underpin those schemes, and narrowing the gap between computational complexity classes in ways that affect cryptography. In practice, that covers requests that would help find mathematical shortcuts to decrypt protected data.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The decision follows a joint advisory issued on December 2 by the US National Security Agency (NSA), the Cybersecurity and Infrastructure Security Agency (CISA) and the Office of the National Cyber Director, urging an accelerated migration to post-quantum encryption (cryptography designed to resist attacks from quantum computers), according to Google DeepMind. The company says it joined seven other AI labs and internet companies in pledging support for that transition.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Anthropic and OpenAI moved first",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google's move follows similar steps already taken by Anthropic and OpenAI. In a joint statement on December 5, the two companies said their researchers had separately found weaknesses in some internet cryptography while testing unreleased models, according to SiliconANGLE. Anthropic went further on December 8, changing its own usage policy to bar using Claude to develop novel or improved methods for breaking widely used cryptography, the outlet reported.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google says it has tried to limit the impact of the new rules on defensive security, education and other areas of science. Cyberdefenders can still use Gemini to port code to post-quantum cryptography, run security reviews and rewrite parts of a system for stronger security, according to Google DeepMind. Educational and textbook study of cryptography and cryptanalysis remains allowed, as does generating and checking mathematical proofs — including the work that formally verified the Signal protocol using the AlphaProof Code tool, which the company cites as an example of what still qualifies.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google acknowledges that this kind of guardrail can produce unnecessary refusals on legitimate requests, since the line between offensive and defensive cryptanalysis is not always clear. Google DeepMind says it is continuously refining its filters to cut down on false positives, and that it keeps working with the Fairwind Program, a group of cybersecurity organizations that got early access to Gemini 4 Carbon ahead of its wider release.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The restriction applies specifically to Gemini 4 Carbon, the flagship model Google released in October, and Gemini 4 Neon, a midtier model that followed in November, according to SiliconANGLE. Google has not said whether the safeguards will extend to earlier Gemini models or to future releases once they ship.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Models affected: Gemini 4 Carbon and Gemini 4 Neon, according to Google DeepMind.",
+        "Since when: the restriction began rolling out in the past few days, alongside the update to Google's Generative AI Prohibited Use Policy.",
+        "What is now banned: asking Gemini to break widely used cryptography, weaken its mathematical hardness assumptions, or narrow the gap between complexity classes in ways that affect cryptography.",
+        "What is still allowed: porting code to post-quantum cryptography, defensive security reviews, educational study of cryptography, and generating or checking mathematical proofs.",
+        "Context: the change follows the December 2 advisory from the NSA, CISA and the Office of the National Cyber Director, and similar steps already taken by Anthropic and OpenAI, according to SiliconANGLE."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Google says it expects the safeguards to affect only \"a limited number of very specific requests,\" but has not disclosed how many requests have been blocked since the rollout began.",
+      "items": []
+    }
+  ],
+  "image": {
+    "query": "cryptography encryption digital security abstract",
+    "alt": "Abstract digital illustration of cryptography with code lines and a padlock"
+  },
+  "sources": [
+    {
+      "name": "Google DeepMind",
+      "owner": "alphabet",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "title": "Dedicated cryptanalysis safeguards for Gemini"
+    },
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/",
+      "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography"
+    }
+  ],
+  "status": "draft"
+}
