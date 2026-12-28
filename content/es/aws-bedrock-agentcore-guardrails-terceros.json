@@ -1,0 +1,38 @@
+{
+  "lang": "es",
+  "slug": "aws-bedrock-agentcore-guardrails-terceros",
+  "story_id": "ccae00b0a3426e03",
+  "title": "AWS habilita guardrails de terceros en la política de Bedrock AgentCore",
+  "dek": "Las verificaciones de cinco proveedores de seguridad ya corren dentro de la política de AgentCore, sin código propio en cada agente, según AWS.",
+  "meta_description": "AWS puso en disponibilidad general los guardrails de terceros en la política de Bedrock AgentCore, con cinco proveedores, tras preanunciar la función.",
+  "keyword": "guardrails de terceros Bedrock AgentCore",
+  "category": "aplicacoes",
+  "tags": ["ia", "aws", "bedrock", "agentcore", "seguridad"],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {"type": "p", "text": "AWS puso a disposición general el uso de guardrails (barreras de seguridad) de terceros dentro de la política de Amazon Bedrock AgentCore, según la empresa. Con esto, los equipos que construyen agentes de inteligencia artificial en la nube de AWS pueden aplicar, a cada instrucción, respuesta del modelo y llamada a herramientas, verificaciones de proveedores de seguridad que ya utilizan, en lugar de integrar cada proveedor dentro del código de cada agente.", "items": []},
+    {"type": "p", "text": "AWS había incorporado sus propios Amazon Bedrock Guardrails a la política de AgentCore en junio de 2026, cuando ya preanunció el soporte para proveedores externos, de acuerdo con la empresa. La ampliación se hizo oficial en el AWS re:Invent 2026.", "items": []},
+    {"type": "p", "text": "En el lanzamiento están disponibles cinco proveedores: Check Point AI Guardrails, Netskope AI Guardrails, Rubrik Agent Cloud, SentinelOne Prompt Security y Zscaler AI Guard, según AWS. La empresa también preanunció soporte futuro para CrowdStrike, sin fecha de disponibilidad.", "items": []},
+    {"type": "h2", "text": "Cómo funciona la verificación", "items": []},
+    {"type": "p", "text": "Para usar la función, el equipo registra un proveedor en el motor de políticas asociado a su gateway de AgentCore, con la licencia que ya posee, y configura las credenciales de API mediante AgentCore Identity, según AWS. Cada proveedor registrado aparece bajo su propio espacio de nombres dentro de las reglas de política, lo que permite invocar detectores específicos o reutilizar un perfil que el equipo de seguridad ya administra en la consola propia del proveedor.", "items": []},
+    {"type": "p", "text": "AWS resuelve un problema que los equipos de agentes ya enfrentaban. Antes de que la política de AgentCore cubriera proveedores externos, quien quería un proveedor delante de cada agente debía repetir la integración agente por agente, porque cada proveedor tiene API, credenciales, formato de resultado y comportamiento de reintento propios, y no existía un lugar único para aplicar la política o auditar por qué se permitió o se negó una solicitud, según la empresa. Con los guardrails de terceros, esa decisión ocurre ahora una sola vez, en el gateway: el motor de políticas envía el contenido correspondiente al proveedor registrado, evalúa el resultado contra las reglas del equipo y permite, niega o edita la respuesta, ocultando partes cuando corresponde, antes de que llegue a su destino, como un agente que corre en AgentCore runtime.", "items": []},
+    {"type": "p", "text": "AWS ilustra el funcionamiento con el ejemplo de un agente de atención al cliente detrás de un gateway de AgentCore. En ese ejemplo, el equipo de seguridad ya mantiene un perfil de guardrail que define qué puede aparecer en una instrucción en el resto de las herramientas de IA de la empresa; al registrar el proveedor, el agente de atención pasa a seguir ese mismo perfil sin recibir código específico del proveedor, según la compañía.", "items": []},
+    {"type": "p", "text": "La detección que hace un proveedor puede ser probabilística, pero AWS afirma que la aplicación de la regla que sigue es determinista: si un proveedor no responde, se agota el tiempo de espera, rechaza la credencial o devuelve un error, la solicitud se niega. Las decisiones de política, incluida la latencia total y por proveedor, quedan registradas en AgentCore Observability y en Amazon CloudWatch, según la empresa.", "items": []},
+    {"type": "h2", "text": "En la práctica", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Quién puede usarlo y dónde: clientes de Amazon Bedrock AgentCore que ya tienen licencia con uno de los cinco proveedores de lanzamiento, Check Point, Netskope, Rubrik, SentinelOne o Zscaler, aplicado por el motor de políticas del gateway de AgentCore, según AWS.",
+      "Desde cuándo: disponibilidad general anunciada en el AWS re:Invent 2026, tras el preanuncio de junio de 2026.",
+      "Qué cambia respecto de antes: las verificaciones de guardrail exigían código propio en cada agente; ahora se ejecutan una sola vez, en el gateway, con la decisión registrada de forma centralizada en AgentCore Observability y Amazon CloudWatch.",
+      "Quién se ve afectado: los equipos de seguridad y de plataforma que operan agentes de IA en Amazon Bedrock AgentCore y ya usan uno de los proveedores de guardrail compatibles, además de los clientes de CrowdStrike cuando esa integración se lance."
+    ]},
+    {"type": "p", "text": "AWS no reveló precio para la función ni fecha de lanzamiento de la integración preanunciada con CrowdStrike.", "items": []}
+  ],
+  "image": {
+    "query": "cybersecurity shield icons overlaid on cloud data center server racks",
+    "alt": "Iconos de seguridad superpuestos a servidores de un centro de datos en la nube, que representan verificaciones de política de agentes de IA"
+  },
+  "sources": [
+    {"name": "AWS Machine Learning", "owner": "amazon", "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/", "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore"}
+  ],
+  "status": "draft"
+}
