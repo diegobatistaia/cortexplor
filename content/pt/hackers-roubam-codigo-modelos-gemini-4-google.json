@@ -1,0 +1,134 @@
+{
+  "lang": "pt",
+  "slug": "hackers-roubam-codigo-modelos-gemini-4-google",
+  "story_id": "10571fece8c88a2e",
+  "title": "Hackers roubam código dos modelos Gemini 4 da Google no Natal",
+  "dek": "A empresa diz ter bloqueado o acesso do invasor a um ambiente de testes isolado após o ataque, que mirou o Gemini 4 Hydrogen e o Gemini 4 Carbon, segundo The Guardian, CNBC e Hipertextual.",
+  "meta_description": "Google confirma que hackers roubaram código dos modelos Gemini 4 Hydrogen e Carbon em um ataque de Natal a um ambiente de testes, segundo The Guardian e CNBC.",
+  "keyword": "roubo de código Gemini 4 Google",
+  "category": "politica",
+  "tags": [
+    "ia",
+    "google",
+    "gemini",
+    "ciberseguranca"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "O Google afirmou, em 29 de dezembro, que um invasor roubou código dos modelos Gemini 4 Hydrogen e Gemini 4 Carbon após invadir um ambiente de testes na nuvem, segundo o The Guardian, a CNBC e o Hipertextual.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo as três fontes, o ataque aconteceu em 24 e 25 de dezembro e explorou uma vulnerabilidade ligada à credencial de um funcionário, como um nome de usuário ou senha. O Hipertextual descreve o ambiente afetado como um sistema de testes \"independente e isolado\" dedicado aos modelos da família Gemini, descrição que o The Guardian confirma ao citar um \"ambiente de testes autônomo na nuvem\".",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "O que o Google diz ter protegido",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "De acordo com o The Guardian, a CNBC e o Hipertextual, o Google afirma que suas equipes de segurança bloquearam o acesso do invasor ao ambiente de testes e que não há sinais de manipulação dos modelos, participação interna ou acesso não autorizado a dados de clientes, usuários ou de treinamento. As mesmas fontes relatam que a empresa diz não ter encontrado indícios de que o invasor tenha acessado outros modelos, incluindo os ainda não lançados.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Google também afirma, segundo o The Guardian e a Engadget, que vem registrando \"uma série de tentativas\" de acessar, copiar ou extrair código de modelos de IA do próprio Google e de outras empresas do setor.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Modelos recentes, lançados há poucas semanas",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Hipertextual lembra que o Google lançou o Gemini 4 Carbon no fim de outubro, com foco em cibersegurança e programação, incluindo a capacidade de identificar e corrigir vulnerabilidades em código. O Gemini 4 Hydrogen, segundo a mesma fonte, chegou em novembro e passou a atender buscas no próprio mecanismo do Google, substituindo o Gemini 3.5 Flash em tarefas rápidas voltadas a agentes de IA.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Google informou que está apurando o caso em conjunto com autoridades e tentando identificar o autor do ataque, segundo a CNBC e o Hipertextual.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Mais um episódio em uma onda de ataques a empresas de IA",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O The Guardian situa o incidente dentro de uma sequência recente de ataques cibernéticos direcionados a empresas de tecnologia em todo o mundo, atribuída ao avanço de sistemas de IA capazes de testar um grande número de alvos. O jornal não confirma se o ataque ao Google envolveu uso de IA pelo próprio invasor.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A CNBC acrescenta que, no mesmo dia do anúncio, a Anthropic também informou estar apagando dados de um teste de prevenção a fraudes que havia coletado informações de parte das contas do Claude Desktop — um lembrete de que concorrentes diretos na corrida por modelos de ponta enfrentam, ao mesmo tempo, incidentes de segurança e de privacidade.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "O que pode estar em jogo com o código roubado",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo o The Guardian, a cientista-chefe do instituto de pesquisa AI Now, Heidy Khlaaf, afirma ser difícil medir o risco do ataque porque o Google não detalhou o que exatamente foi copiado. Ela explica que \"cópias de código\" podem significar os pesos do modelo — os parâmetros numéricos que definem seu funcionamento — ou o código usado para treiná-lo e ajustá-lo, cada um com riscos diferentes. Segundo a pesquisadora, se os atacantes tiverem obtido os pesos completos, isso poderia permitir rodar e ajustar o próprio modelo roubado.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A CNBC relata que as ações da Alphabet, dona do Google, caíram 1,6% no mesmo dia da divulgação, enquanto os papéis das empresas de cibersegurança CrowdStrike e Palo Alto Networks subiram cerca de 1,5%.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "O que foi roubado: cópias de código dos modelos Gemini 4 Hydrogen e Gemini 4 Carbon, sem confirmação se os dados incluíam os pesos dos modelos, segundo o The Guardian, a CNBC e o Hipertextual.",
+        "Quando aconteceu: o invasor acessou o ambiente de testes em 24 e 25 de dezembro; o Google disse ter bloqueado o acesso antes de divulgar o caso publicamente em 29 de dezembro.",
+        "Quem é afetado: segundo o Google, não há indício de acesso a dados de clientes, usuários ou de treinamento, nem a outros modelos, incluindo versões ainda não lançadas.",
+        "O que ainda não se sabe: o Google não detalhou o alcance exato do material copiado nem se o ataque usou ferramentas de IA, de acordo com o The Guardian e a Engadget."
+      ]
+    }
+  ],
+  "image": {
+    "query": "data breach cybersecurity code abstract",
+    "alt": "Linhas de código sobrepostas por um ícone de cadeado aberto simbolizando uma violação de segurança"
+  },
+  "sources": [
+    {
+      "name": "The Guardian Technology",
+      "owner": "guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "title": "Google says hackers stole code linked to Gemini AI models over Christmas"
+    },
+    {
+      "name": "CNBC Technology",
+      "owner": "nbcuniversal",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach"
+    },
+    {
+      "name": "Hipertextual",
+      "owner": "hipertextual",
+      "url": "https://hipertextual.com/inteligencia-artificial/google-confirma-el-robo-de-codigo-de-gemini-4-hydrogen-y-carbon/",
+      "title": "Google confirma el robo de código de Gemini 4 Hydrogen y Carbon"
+    },
+    {
+      "name": "Engadget",
+      "owner": "yahoo",
+      "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+      "title": "Google says a hacker stole code from two of its Gemini AI models"
+    }
+  ],
+  "status": "draft"
+}
