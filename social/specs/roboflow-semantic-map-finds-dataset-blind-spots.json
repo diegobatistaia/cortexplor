@@ -1,0 +1,101 @@
+{
+  "slug": "roboflow-semantic-map-finds-dataset-blind-spots",
+  "lang": "en",
+  "date": "29 Dec 2026",
+  "no": 273,
+  "category": "Applications",
+  "kicker": "Roboflow · Data",
+  "headline": "Roboflow launches a photo map that finds dataset gaps",
+  "headline_hl": "photo map",
+  "dek": "Semantic Map groups images by visual similarity, without labels, the company says.",
+  "image": {
+    "path": "assets/img/roboflow-semantic-map-finds-dataset-blin-9c798bbb.jpg",
+    "credit": "Egor Komarov / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "According to<br>Roboflow",
+  "sources": [
+    "Roboflow"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "Photos grouped by look",
+    "body": [
+      "Roboflow launched Semantic Map, which clusters a dataset by visual similarity instead of by labels, according to the company.",
+      "Each photo becomes a numeric vector, and similar images land together on the map."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "The company's test",
+    "body": "Roboflow used a penguin classifier on aquarium photos.",
+    "points": [
+      {
+        "h": "Miss",
+        "t": "The model caught only six of seventeen photos with a penguin."
+      },
+      {
+        "h": "Cause",
+        "t": "Every training photo showed a penguin standing on a rock."
+      },
+      {
+        "h": "Swap",
+        "t": "Five photos were swapped for others from the same dataset."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "No new photos collected",
+    "body": [
+      "Roboflow says the catch rate rose to nearly every validation photo after the swap.",
+      "The test is the company's own and has not been independently verified."
+    ],
+    "stat": {
+      "big": "No labels",
+      "cap": "groups by look, the company says"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "Where the map falls short",
+    "items": [
+      {
+        "h": "Gap",
+        "t": "A similar-looking bird photo kept fooling the model."
+      },
+      {
+        "h": "Fix",
+        "t": "With no similar photo in the dataset, a new one is needed."
+      },
+      {
+        "h": "Price",
+        "t": "The company gave no price or required plan."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Roboflow says a photo map showed why its model kept missing.",
+    "body": [
+      "Roboflow launched Semantic Map, which groups a dataset's images by visual similarity without relying on labels. In the company's test, a penguin classifier missed most of the photos taken in the water.",
+      "The map showed that every training photo had the animal standing on a rock. After swapping half of them for photos already in the dataset, recall rose sharply, Roboflow says, with no new images collected.",
+      "The result comes from the company's own test and has not been verified by third parties. Roboflow has not disclosed a price for the feature."
+    ],
+    "cta_variant": "A",
+    "cta": "Has your model ever failed because the training photos looked too alike?",
+    "hashtags": [
+      "#cortexplor",
+      "#roboflow",
+      "#computervision",
+      "#datasets"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about Roboflow's Semantic Map.",
+    "Slide 2: photos grouped by visual similarity, without labels.",
+    "Slide 3: test with a penguin classifier on aquarium photos.",
+    "Slide 4: recall rises after the swap, in the company's own test.",
+    "Slide 5: where the map falls short and what is missing.",
+    "Slide 6: closing question about near-identical training photos."
+  ]
+}

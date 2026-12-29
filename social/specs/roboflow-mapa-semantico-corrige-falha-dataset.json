@@ -1,0 +1,101 @@
+{
+  "slug": "roboflow-mapa-semantico-corrige-falha-dataset",
+  "lang": "pt",
+  "date": "29 dez 2026",
+  "no": 277,
+  "category": "Aplicações",
+  "kicker": "Roboflow · Dados",
+  "headline": "Roboflow lança mapa que agrupa fotos para achar falhas",
+  "headline_hl": "mapa",
+  "dek": "O Semantic Map organiza imagens por semelhança, sem rótulos, diz a empresa.",
+  "image": {
+    "path": "assets/img/roboflow-mapa-semantico-corrige-falha-da-9c798bbb.jpg",
+    "credit": "Egor Komarov / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Segundo a<br>Roboflow",
+  "sources": [
+    "Roboflow"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "Fotos agrupadas por aparência",
+    "body": [
+      "A Roboflow lançou o Semantic Map, que organiza um dataset por semelhança visual e não pelos rótulos, segundo a empresa.",
+      "Cada foto vira um vetor numérico, e imagens parecidas ficam juntas no mapa."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "O teste da empresa",
+    "body": "A Roboflow usou um classificador de pinguins em fotos de aquário.",
+    "points": [
+      {
+        "h": "Falha",
+        "t": "O modelo acertou pouco: só seis de dezessete fotos com pinguim."
+      },
+      {
+        "h": "Causa",
+        "t": "Todas as fotos de treino mostravam pinguins parados numa pedra."
+      },
+      {
+        "h": "Troca",
+        "t": "Cinco fotos foram trocadas por outras do mesmo dataset."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Sem coletar fotos novas",
+    "body": [
+      "Segundo a Roboflow, o acerto subiu para quase todas as fotos de validação depois da troca.",
+      "O teste é da própria empresa e não foi verificado por terceiros."
+    ],
+    "stat": {
+      "big": "Sem rótulos",
+      "cap": "agrupa por aparência, diz a empresa"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "Onde o mapa não resolve",
+    "items": [
+      {
+        "h": "Lacuna",
+        "t": "Uma foto de ave parecida continuou enganando o modelo."
+      },
+      {
+        "h": "Solução",
+        "t": "Sem foto parecida no dataset, é preciso coletar uma nova."
+      },
+      {
+        "h": "Preço",
+        "t": "A empresa não informou preço nem plano exigido."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Roboflow diz que um mapa de fotos revelou por que o modelo errava.",
+    "body": [
+      "A Roboflow lançou o Semantic Map, que agrupa as imagens de um dataset por semelhança visual, sem depender dos rótulos. No teste da empresa, um classificador de pinguins errava a maioria das fotos na água.",
+      "O mapa mostrou que todas as fotos de treino traziam o animal parado numa pedra. Ao trocar metade delas por fotos que já estavam no dataset, o acerto subiu muito, segundo a Roboflow, sem coletar imagens novas.",
+      "O resultado vem de um teste da própria empresa e não foi verificado por terceiros. A Roboflow não divulgou preço do recurso."
+    ],
+    "cta_variant": "A",
+    "cta": "Seu modelo já errou por causa de fotos de treino parecidas demais?",
+    "hashtags": [
+      "#cortexplor",
+      "#roboflow",
+      "#visaocomputacional",
+      "#datasets"
+    ]
+  },
+  "alt": [
+    "Slide 1: título sobre o Semantic Map da Roboflow.",
+    "Slide 2: fotos agrupadas por semelhança visual, sem rótulos.",
+    "Slide 3: teste com classificador de pinguins em fotos de aquário.",
+    "Slide 4: acerto sobe depois da troca, em teste da própria empresa.",
+    "Slide 5: onde o mapa não resolve e o que falta informar.",
+    "Slide 6: pergunta final sobre fotos de treino parecidas demais."
+  ]
+}

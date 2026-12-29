@@ -1,0 +1,94 @@
+{
+  "lang": "en",
+  "slug": "roboflow-agent-voice-dictation-workflows",
+  "story_id": "bac5a2a6ee896c36",
+  "title": "Roboflow adds voice dictation to Agent for building vision workflows",
+  "dek": "The new feature lets users build and refine computer vision workflows by speaking commands instead of typing, the company says.",
+  "meta_description": "Roboflow adds voice dictation to its Agent tool, letting users build and refine computer vision workflows by speaking instead of typing, the company says.",
+  "keyword": "Roboflow Agent voice dictation",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "roboflow",
+    "computer vision",
+    "ai agents",
+    "applications"
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {
+      "type": "p",
+      "text": "Roboflow added voice dictation to Roboflow Agent, letting users build and edit computer vision workflows by speaking commands instead of typing them, according to the company.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "To turn it on, a user clicks the microphone icon next to Agent's chat box, or uses the keyboard shortcut Option+Shift+D on Mac and Alt+Shift+D on Windows, Roboflow says. Spoken words appear in the message box in real time, and the user can review the text before sending or hit Enter to send as soon as they stop talking. The company says a single message can run up to two minutes of speech, and typing and dictation can be mixed in the same command.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Why Roboflow built the example around counting",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Roboflow chose a counting task to illustrate a problem that a plain count can hide: a workflow asked to count cardboard boxes in a photo could find every box correctly and still answer the real question wrong, because \"ready to ship\" depends on a condition — in this case, whether the box sits on the blue pallet — that a raw count does not check, according to the company. A workflow that reports four boxes could be masking a mistake: it might have missed one box that is actually on the pallet and picked up one sitting on the floor instead, Roboflow says.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "To show how voice commands address that, Roboflow described a demo built around counting shipping-ready boxes in a warehouse photo. The user told Agent, by voice: \"Build a workflow that counts the cardboard boxes on the blue pallet. Ignore the boxes on the floor.\" Agent built the workflow and ran it on the sample image, according to the company.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "To check the result, the user gave a second spoken command in the same chat: \"Draw a green box around each one you counted and show me the total in the top left corner.\" The updated workflow let the user visually confirm Agent had marked only the pallet boxes and ignored the ones sitting on the floor, Roboflow says. The company adds that if floor boxes still showed up in the count, a user could ask Agent, again by voice, to draw a zone around the pallet and count only boxes whose center falls inside it — a fix Roboflow says works best when the camera and the pallet stay in the same place.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "On how dictation itself behaves, Roboflow says Agent waits for the last spoken words to come through before sending a message, even if the user presses Enter while still talking, so a command is not cut off mid-sentence. The company cites an unnamed lab study of iPhone users, without identifying who ran it, that found dictation nearly three times faster than typing on the on-screen keyboard: 153 words per minute by voice versus 52 words per minute typing short English phrases.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it: Roboflow Agent users with browser microphone access.",
+        "Since when: the company announced the feature on December 28, 2026.",
+        "How to turn it on: click the microphone icon next to the send box, or use Option+Shift+D (Mac) / Alt+Shift+D (Windows).",
+        "Limit: up to two minutes of speech per message, according to Roboflow.",
+        "What changes: building or editing an Agent workflow used to require typing every command; it can now be done by voice, including a sequence of follow-up voice corrections in the same chat.",
+        "Known limit: the zone-based fix for stray boxes works best when the camera and the object being tracked stay in a fixed position, according to the company.",
+        "Mixed input: a user can also type part of a command, such as a project name, and dictate the rest, Roboflow says."
+      ]
+    }
+  ],
+  "image": {
+    "query": "person speaking into laptop microphone building software with voice",
+    "alt": "Person speaking near a laptop microphone to give a voice command to an AI tool",
+    "path": "/assets/img/roboflow-agent-voice-dictation-workflows-411008c9.jpg",
+    "credit": "CoWomen / Unsplash",
+    "author": "CoWomen",
+    "author_url": "https://unsplash.com/@cowomen?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/black-condenser-microphone-UUPpu2sYV6E"
+  },
+  "sources": [
+    {
+      "name": "Roboflow",
+      "owner": "roboflow",
+      "url": "https://roboflow.com/blog/agent-dictation",
+      "title": "Build a Computer Vision App by Voice with Roboflow Agent"
+    }
+  ],
+  "status": "published",
+  "published_at": "2026-12-29T10:41:36+00:00",
+  "updated_at": "2026-12-29T10:41:36+00:00"
+}
