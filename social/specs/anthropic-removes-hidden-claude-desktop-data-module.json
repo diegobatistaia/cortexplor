@@ -1,0 +1,105 @@
+{
+  "slug": "anthropic-removes-hidden-claude-desktop-data-module",
+  "lang": "en",
+  "date": "29 Dec 2026",
+  "no": 274,
+  "category": "Policy",
+  "kicker": "Anthropic · Privacy",
+  "headline": "Anthropic removes hidden Claude Desktop module",
+  "headline_hl": "Claude Desktop module",
+  "dek": "The test collected data from some users' PCs, according to press reports.",
+  "image": {
+    "path": "assets/img/anthropic-removes-hidden-claude-desktop--93322457.jpg",
+    "credit": "Mohamed Marey / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "According to<br>press reports",
+  "sources": [
+    "SiliconANGLE",
+    "Engadget",
+    "Canaltech",
+    "Olhar Digital IA",
+    "Xataka"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "Module disabled",
+    "body": [
+      "Anthropic disabled a hidden Claude Desktop module called Umber Finch, according to SiliconANGLE and Engadget.",
+      "It gathered data from some users' computers without clear notice, the outlets say."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "What it collected",
+    "body": "Per SiliconANGLE, Engadget and Canaltech, the list included:",
+    "points": [
+      {
+        "h": "System",
+        "t": "OS version, antivirus and disk-encryption status."
+      },
+      {
+        "h": "Network",
+        "t": "Connection type and VPN or proxy use."
+      },
+      {
+        "h": "Usage",
+        "t": "Key and mouse activity counts, not the typed text."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "The company's account",
+    "body": [
+      "Anthropic says the test targeted resold fake accounts and did not read chats or documents.",
+      "It admits the code was broader than the test needed, per Engadget and Xataka."
+    ],
+    "stat": {
+      "big": "A minority",
+      "cap": "of accounts, per the outlets"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What is still open",
+    "items": [
+      {
+        "h": "Data",
+        "t": "The company says it is deleting what it collected."
+      },
+      {
+        "h": "Mobile",
+        "t": "Similar app code leaves only in future updates."
+      },
+      {
+        "h": "Notice",
+        "t": "Researchers criticized the lack of disclosure, per reports."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A hidden Claude Desktop module collected PC data, tech outlets report.",
+    "body": [
+      "According to SiliconANGLE, Engadget, Canaltech, Olhar Digital and Xataka, Anthropic disabled a module called Umber Finch that gathered technical data from some Claude Desktop users' computers without clear notice.",
+      "The company says it was a test against resold fake accounts and that it did not read chats, documents or typed text. It also admits the code was broader than needed and says it is deleting the data it collected.",
+      "Details come from the outlets cited and from the company, with no independent verification."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#anthropic",
+      "#claude",
+      "#privacy"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about the hidden module removed from Claude Desktop.",
+    "Slide 2: Anthropic disables the Umber Finch module, per press reports.",
+    "Slide 3: what the module collected, per the outlets.",
+    "Slide 4: the company's account: a test against fake accounts.",
+    "Slide 5: what is still open: data, mobile apps and notice.",
+    "Slide 6: invitation to save it and send it to someone following AI."
+  ]
+}

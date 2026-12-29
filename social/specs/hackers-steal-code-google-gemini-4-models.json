@@ -1,0 +1,104 @@
+{
+  "slug": "hackers-steal-code-google-gemini-4-models",
+  "lang": "en",
+  "date": "29 Dec 2026",
+  "no": 275,
+  "category": "Policy",
+  "kicker": "Google · Security",
+  "headline": "Google says an intruder stole code from Gemini models",
+  "headline_hl": "stole code",
+  "dek": "The attack hit a testing environment over Christmas, Google and press reports say.",
+  "image": {
+    "path": "assets/img/hackers-steal-code-google-gemini-4-model-e42d0daa.jpg",
+    "credit": "lesha tuman / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "According<br>to Google",
+  "sources": [
+    "The Guardian Technology",
+    "CNBC Technology",
+    "Hipertextual",
+    "Engadget"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "Testing environment breached",
+    "body": [
+      "Google said an attacker stole code from two Gemini models after entering a cloud testing environment, per the Guardian and CNBC.",
+      "The outlets say it exploited an employee credential."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "What Google says",
+    "body": "The company says its security team acted, according to press reports.",
+    "points": [
+      {
+        "h": "Access",
+        "t": "The attacker's access to the environment was blocked."
+      },
+      {
+        "h": "Data",
+        "t": "No sign customer, user or training data was reached."
+      },
+      {
+        "h": "Models",
+        "t": "No sign other models were reached, even unreleased ones."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "Risk still unclear",
+    "body": [
+      "A researcher told the Guardian the risk depends on what was copied: model weights or training code.",
+      "Google has not detailed what was taken."
+    ],
+    "stat": {
+      "big": "No detail",
+      "cap": "on what was copied, says Google"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What is still open",
+    "items": [
+      {
+        "h": "Weights",
+        "t": "No confirmation that the weights were copied."
+      },
+      {
+        "h": "AI",
+        "t": "It is unclear whether the attacker used AI tools."
+      },
+      {
+        "h": "Culprit",
+        "t": "Google is working with law enforcement to identify them."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Google says it blocked an intruder who copied code from Gemini models.",
+    "body": [
+      "According to the Guardian, CNBC and Hipertextual, Google said an attacker stole code from two Gemini models after entering a cloud testing environment over Christmas, through a vulnerability tied to an employee credential.",
+      "The company says it blocked the access and sees no sign of model tampering or of access to customer, user or training data. It has not detailed what was copied, and the attacker has not been identified.",
+      "The information comes from Google and the outlets cited, with no independent verification."
+    ],
+    "cta_variant": "A",
+    "cta": "Does code theft from AI models change how you think about security?",
+    "hashtags": [
+      "#cortexplor",
+      "#google",
+      "#gemini",
+      "#cybersecurity"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about code stolen from Gemini models, per Google.",
+    "Slide 2: a cloud testing environment was breached.",
+    "Slide 3: what Google says it protected.",
+    "Slide 4: unclear risk because the copied material was not detailed.",
+    "Slide 5: what is still open: weights, AI use and the culprit.",
+    "Slide 6: closing question about the security of AI models."
+  ]
+}

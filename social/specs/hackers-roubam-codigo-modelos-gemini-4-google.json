@@ -1,0 +1,104 @@
+{
+  "slug": "hackers-roubam-codigo-modelos-gemini-4-google",
+  "lang": "pt",
+  "date": "29 dez 2026",
+  "no": 279,
+  "category": "Regulação",
+  "kicker": "Google · Segurança",
+  "headline": "Google diz que invasor roubou código de modelos Gemini",
+  "headline_hl": "roubou código",
+  "dek": "Ataque a ambiente de testes foi no Natal, segundo o Google e a imprensa.",
+  "image": {
+    "path": "assets/img/hackers-roubam-codigo-modelos-gemini-4-g-e42d0daa.jpg",
+    "credit": "lesha tuman / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Segundo o<br>Google",
+  "sources": [
+    "The Guardian Technology",
+    "CNBC Technology",
+    "Hipertextual",
+    "Engadget"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "Invasão em ambiente de testes",
+    "body": [
+      "O Google afirmou que um invasor roubou código de dois modelos Gemini ao entrar em um ambiente de testes na nuvem, segundo The Guardian e CNBC.",
+      "O ataque usou uma credencial de funcionário, dizem os veículos."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "O que o Google diz",
+    "body": "A empresa afirma que sua equipe de segurança agiu, segundo a imprensa.",
+    "points": [
+      {
+        "h": "Acesso",
+        "t": "O acesso do invasor ao ambiente foi bloqueado."
+      },
+      {
+        "h": "Dados",
+        "t": "Sem sinal de acesso a dados de clientes, usuários ou treino."
+      },
+      {
+        "h": "Modelos",
+        "t": "Sem indício de acesso a outros modelos, nem aos inéditos."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Risco ainda incerto",
+    "body": [
+      "Uma pesquisadora disse ao Guardian que o risco depende do que foi copiado: os pesos do modelo ou o código de treino.",
+      "O Google não detalhou o que foi levado."
+    ],
+    "stat": {
+      "big": "Sem detalhe",
+      "cap": "do que foi copiado, diz o Google"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "O que fica em aberto",
+    "items": [
+      {
+        "h": "Pesos",
+        "t": "Não há confirmação de que os pesos foram copiados."
+      },
+      {
+        "h": "IA",
+        "t": "Não se sabe se o invasor usou ferramentas de IA."
+      },
+      {
+        "h": "Autor",
+        "t": "O Google apura o caso com autoridades para achar o autor."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "O Google diz ter bloqueado um invasor que copiou código de modelos Gemini.",
+    "body": [
+      "Segundo The Guardian, CNBC e Hipertextual, o Google afirmou que um invasor roubou código de dois modelos Gemini ao entrar em um ambiente de testes na nuvem durante o Natal, usando uma vulnerabilidade ligada à credencial de um funcionário.",
+      "A empresa diz que bloqueou o acesso e que não há sinais de manipulação dos modelos nem de acesso a dados de clientes, usuários ou de treino. Ela não detalhou o que foi copiado, e o autor ainda não foi identificado.",
+      "As informações vêm do Google e dos veículos citados, sem verificação independente."
+    ],
+    "cta_variant": "A",
+    "cta": "Cópias de código de modelos de IA mudam o que você pensa sobre segurança?",
+    "hashtags": [
+      "#cortexplor",
+      "#google",
+      "#gemini",
+      "#ciberseguranca"
+    ]
+  },
+  "alt": [
+    "Slide 1: título sobre o roubo de código de modelos Gemini, segundo o Google.",
+    "Slide 2: invasão de um ambiente de testes na nuvem.",
+    "Slide 3: o que o Google diz ter protegido.",
+    "Slide 4: risco incerto porque o material copiado não foi detalhado.",
+    "Slide 5: o que fica em aberto: pesos, uso de IA e autor.",
+    "Slide 6: pergunta final sobre segurança de modelos de IA."
+  ]
+}
