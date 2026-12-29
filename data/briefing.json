@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T09:42:31+00:00",
-  "posts_per_language_today": 2,
+  "generated_at": "2026-12-29T14:42:59+00:00",
+  "posts_per_language_today": 1,
   "daily_cap_per_language": 4,
-  "already_written_today": 0,
+  "already_written_today": 2,
   "min_independent_sources": 2,
   "official_announcement_alone": true,
   "languages": [
@@ -80,65 +80,6 @@
   ],
   "stories": [
     {
-      "story_id": "d24e01de16bb44d6",
-      "title": "Anthropic removes Claude Desktop module that collected user device data",
-      "summary": "Anthropic PBC today removed a component of Claude’s desktop client that collected data about users’ computers without informing them. The module, which the company reportedly referred to as Umber Finch, was flagged by an anonymous X user on Sunday. The user posted a link to the GitHub repository of an open-source tool called LiteLoaderCC. The […] The post Anthropic removes Claude Desktop module...",
-      "owners": [
-        "axel-springer",
-        "siliconangle"
-      ],
-      "primary_owners": [],
-      "fingerprints": [
-        "cfa51aeddcfa6e94",
-        "f7ecb1127771b96c"
-      ],
-      "sources": [
-        {
-          "name": "SiliconANGLE",
-          "owner": "siliconangle",
-          "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
-          "title": "Anthropic removes Claude Desktop module that collected user device data",
-          "published_at": "2026-12-28T23:14:19+00:00",
-          "kind": "press",
-          "text": "Anthropic PBC today removed a component of Claude’s desktop client that collected data about users’ computers without informing them. The module, which the company reportedly referred to as Umber Finch, was flagged by an anonymous X user on Sunday. The user posted a link to the GitHub repository of an open-source tool called LiteLoaderCC. The tool was created to identify what data Umber Finch collected and block it. The telemetry gathered by LiteLoaderCC reportedly indicates that the module shipped with the Windows, macOS and Linux versions of Claude Desktop. Umber Finch is believed to have gathered more than 130 different data points. The information included the host computer’s country code, time zone and default language. Earlier this year, Claude Code was found to have contained a module that checked whether users were based in China. It was reportedly designed to identify Claude Code use by artificial intelligence labs based in the country. The discovery led Alibaba Group Ltd. to prohibit employees from using the tool. The Claude Code module included features seemingly aimed at making it difficult to detect. In particular, it transmitted data about users’ computers in an obfuscated format. Anthropic removed the component after it came to light. The newly discovered Claude Desktop module was also difficult to spot. It shipped as an encrypted file, which means that users had no way of inspecting its source code. Anthropic’s backend servers activated Umber Finch by sending decryption instructions to users’ desktops. In addition to non-technical details such as the user’s default language, the module collected data about host computers’ network configurations. In particular, it checked whether Claude Desktop users ran a program that monitored port 7890. Port 7890 is commonly used by proxies, applications that make it possible to mask the IP address and location of a device. Umber Finch also checked the host machine’s TPM and Secure Boot setups. Those are two cybersecurity features that operating systems often use to run virtual machines. The presence of multiple virtual machines on a desktop is often indicative of bot activity. Addy Osmani, a member of Anthropic’s technical staff, wrote on X that the module was designed “to help us catch account farms and people who resell access to Claude.” He added that Umber Finch only ran on a subset of Claude Desktop installations and that it “didn’t read your chats.” Anthropic disabled the feature on Windows, macOS and Linux with an update that rolled out today. The patch reverted Claude Desktop installations to an earlier version without Umber Finch. Support our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network , where technology leaders connect, share intelligence and create opportunities. Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals. Our new proprietary theCUBE AI Video Cloud is breaking ground in audience interaction, leveraging theCUBEai.com neural network to help technology companies make data-driven decisions and stay at the forefront of industry conversations. OpenAI's Codex Cloud adds support for live app previews on iPhones and iPads Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan Hackers breach Ansible Galaxy automation workflow registry Donut Robotics to show off a humanoid robot users control with their brain waves Singapore charges Megaspeed over Nvidia server shipments Myndlab's AI app builder now has users approve designs before its agents start coding OpenAI's Codex Cloud adds support for live app previews on iPhones and iPads Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan Hackers breach Ansible Galaxy automation workflow registry SECURITY - BY MARIA DEUTSCHER . 8 HOURS AGO Donut Robotics to show off a humanoid robot users control with their brain waves EMERGING TECH - BY DUNCAN RILEY . 10 HOURS AGO Singapore charges Megaspeed over Nvidia server shipments POLICY - BY MARIA DEUTSCHER . 10 HOURS AGO Myndlab's AI app builder now has users approve designs before its agents start coding"
-        },
-        {
-          "name": "Business Insider",
-          "owner": "axel-springer",
-          "url": "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12",
-          "title": "Anthropic broke down how much device data it collected in its controversial test",
-          "published_at": "2026-12-29T02:47:13+00:00",
-          "kind": "press",
-          "text": ""
-        }
-      ]
-    },
-    {
-      "story_id": "664e7b255b743e15",
-      "title": "How to Improve a Computer Vision Model with Vector Analysis",
-      "summary": "You can now improve the performance of your vision models without collecting a single new image, thanks to the new Semantic Map in Roboflow. It maps a whole dataset of up to 200,000 images and groups similar images together, so you can see what the dataset holds at a glance. That is valuable when you’re fine-tuning a model and already have plenty of images. The map shows which kinds of images the...",
-      "owners": [
-        "roboflow"
-      ],
-      "primary_owners": [
-        "roboflow"
-      ],
-      "fingerprints": [
-        "4685a9d5286fae8b"
-      ],
-      "sources": [
-        {
-          "name": "Roboflow",
-          "owner": "roboflow",
-          "url": "https://roboflow.com/blog/how-to-improve-a-computer-vision-model-with-vector-analysis",
-          "title": "How to Improve a Computer Vision Model with Vector Analysis",
-          "published_at": "2026-12-25T16:00:00+00:00",
-          "kind": "primary",
-          "text": "You can now improve the performance of your vision models without collecting a single new image, thanks to the new Semantic Map (opens in a new tab) in Roboflow. It maps a whole dataset of up to 200,000 images and groups similar images together, so you can see what the dataset holds at a glance. That is valuable when you’re fine-tuning a model and already have plenty of images. The map shows which kinds of images the training set is short on, and which of the images you already have would fill those gaps. I have a classifier that looks at aquarium photos and tells me whether there’s a penguin in them. It works from a small training set of ten photos with penguins and 401 without. On its first run, it found the penguins in only 6 of 17 validation photos. I took that classifier from 35% to 94% recall (16 of 17 photos) by swapping five training photos for five others I already had. Here’s what it predicted for the exact same photo before and after the swap. The penguin on the left is swimming so close to the glass that you can actually see the yellow patch on its neck. How on earth did my classifier miss that? To answer that, it helps to know how the classifier works. It’s a nearest-neighbor classifier. For a new photo, it finds the most similar training photo and copies its answer to “Is there a penguin here?” That means every prediction can be traced back to one training photo. In this case, it came back with a photo of puffins. I checked the other ten misses. Puffins again, every time. When I laid the 11 photos side by side, something else stood out. Every single penguin was in the water. For the first run, I deliberately picked ten shots of penguins on the same rocky ledge. You can end up with a batch like that just by pulling frames from a few seconds of video. It’s easy enough to look through the 47 penguin photos in the Aquarium Combined (opens in a new tab) training set by hand. What about 47,000? Roboflow’s new Semantic Map groups similar photos without using their class labels. After the local experiment, I forked the dataset on Roboflow Universe and clicked Explore Clusters and Outliers in Dataset to see where the penguins landed among all 638 photos. Back in Dataset , I typed penguin into the Cluster menu. The pattern that took me 11 photos to spot was right there in a dropdown, puffins and all. All ten of my original penguin photos were in “Penguins on rocky shore.” I opened “Penguins and puffins in water” and checked the 74 filenames. There were 10 of my 11 misses , all five replacements and the puffin photo that fooled my classifier. The map includes all three splits, but only training photos were eligible for the swap. To see the 47 candidates, click Show All , switch to Raw and search (opens in a new tab) for class:penguin split:train . You’ll find IMG_2311 there. IMG_2334 stays in validation. I picked two of those 47 photos by eye, one of the ledge and one of a swimmer. The first set paired the ledge shot with its nine closest neighbors. For the second, each of the two photos got four neighbors of its own. Both sets were ready before I scored either one. CLIP ViT-L/14 turns each photo into a vector, or embedding . The nearest neighbors are the photos with the highest cosine similarity to the one you started with. Remember the penguin with the yellow patch? Its closest match was now another penguin swimming past the glass. On the same validation set, the classifier went from finding 6 of 17 penguin photos to 16 of 17 . Both runs had zero false positives on the other 110 photos. I was feeling pretty good about those five swimmers until I tried 1,000 random sets of ten penguin photos. Even the worst draw found 11. The median was 15 of 17 , with one false positive. Random sampling worked because the swimmers were already there. If your video ends a second before the first penguin jumps in, you can sample frames all day and still get ten pictures of that rock. On a separate test set, the first version found 4 of 7 penguin photos. The second found all 7. Both splits are small and show the same exhibits. I kept CLIP frozen, so I can’t say how much a trained detector would improve. I couldn’t resist trying all 47 penguin photos. The classifier found the same 16 as before and picked up one false positive. With 448 training images to choose from, it still matched that dive to the exact same photo of puffins. The puffin photo beat every single penguin in the training set. With the same classifier and the same 401 negatives, no combination of ten penguin photos could fix that miss. When a model gets a photo wrong, the usual next step is to collect more data. Before you do, open the Semantic Map in Roboflow and find the photos that look like the one it missed. If only a few of them are in the training set, that’s the gap. You may already have the photos that fill it, sitting in an unlabeled batch or in the Asset Library. On a batch’s map, click vs. Dataset to see which of its images are unlike anything in the dataset, and label those first. Sometimes the photos you need don’t exist yet. No penguin photo in my training set looks like that last dive, so for that one I do need new photos. The original stays in validation, so it’s back to the glass to wait for another penguin to dive headfirst, trailing bubbles. I think I’ve got enough pictures of that rock. Photos and labels by Roboflow, Aquarium Combined (opens in a new tab) ( CC BY 4.0 (opens in a new tab) ). I cropped and arranged photos from the public copy on Hugging Face (opens in a new tab) ."
-        }
-      ]
-    },
-    {
       "story_id": "ba052745247531f1",
       "title": "Running SAM 3 on Video with Roboflow Cloud Jobs",
       "summary": "How often is the loading zone outside your store empty? If you have a day’s worth of footage from a street camera, you can use Roboflow Cloud Jobs to run a Workflow over the recording. Draw a polygon around the loading zone and give SAM 3 the prompt “vehicle.” For each frame, your Workflow can check whether a vehicle mask overlaps the polygon. Running SAM 3 on Roboflow Is Now 50% Less Expensive...",
@@ -160,31 +101,6 @@
           "published_at": "2026-12-28T14:27:47+00:00",
           "kind": "primary",
           "text": "How often is the loading zone outside your store empty? If you have a day’s worth of footage from a street camera, you can use Roboflow Cloud Jobs to run a Workflow over the recording. Draw a polygon around the loading zone and give SAM 3 the prompt “vehicle.” For each frame, your Workflow can check whether a vehicle mask overlaps the polygon. When you want to check a single frame and get a prediction right away, you can still use the Serverless Cloud API (opens in a new tab) . For a full day of recorded footage, you can now run the same Workflow in a Cloud Job for half the price per eligible SAM 3 call. Say you sample 10,000 frames and run SAM 3 once on each one. At list price, that’s 5 credits on Serverless or 2.5 credits on Cloud Jobs . The Cloud Jobs rate (opens in a new tab) applies to eligible calls in the US region on credit-based billing. If you’re estimating how often the loading zone is empty over a full day, you might be comfortable with results for 99% of the frames you sample. If you’re timing a delivery down to the second, you may want a result for every sampled frame. When you create a video job through the API (opens in a new tab) , use maxImageFailureRate to set that tolerance. Set it to 0.01 to allow up to 1% of sampled frames to fail, or 0 to require every sampled frame to process successfully. For a job with footage from three cameras, Roboflow checks each recording separately and fails the job if any one exceeds the limit. With a 1% tolerance on 10,000 frames, the job can succeed with 100 unprocessed frames. At 101, it fails. A frame where SAM 3 finds no vehicles still counts as processed. This example samples up to five frames per second and sets a 1% tolerance. Replace the batch, Workspace and Workflow IDs with yours. Frames skipped by sampling don’t count as failures. The limit doesn’t change billing for frames the job already attempted. Open Cloud in Roboflow , select Jobs , and click a job to see its progress. If the progress bar stops moving, check the logs for a warning that video processing has stalled. A second entry tells you when processing resumes. Once the job finishes, open Results to download your predictions. If you enabled Save Visualizations , you can also download the annotated video to check the predictions against the footage. If you’ve connected your AI assistant to the Roboflow MCP server (opens in a new tab) , you can ask it to check progress and read the job logs. For example, “How far along is my latest Cloud Job for the check-loading-zone Workflow? If processing stalled, did it resume?” To check the job’s status (opens in a new tab) from your terminal, set WORKSPACE , JOB_ID , and ROBOFLOW_API_KEY in your environment, then run this command with curl and jq . While the job runs, currentStage tells you what it’s working on. Once isTerminal is true , check error to see whether the job finished with an error."
-        }
-      ]
-    },
-    {
-      "story_id": "bac5a2a6ee896c36",
-      "title": "Build a Computer Vision App by Voice with Roboflow Agent",
-      "summary": "Dictation was nearly three times as fast as typing in a lab study of iPhone users. Participants transcribed short English phrases at 153 words per minute by voice and 52 with the on-screen keyboard. With dictation in Roboflow Agent, you can say exactly what you want your Workflow to do. In the example below, it takes about five seconds to tell Agent which boxes to count and which to ignore. There...",
-      "owners": [
-        "roboflow"
-      ],
-      "primary_owners": [
-        "roboflow"
-      ],
-      "fingerprints": [
-        "88c995df4aac5ed4"
-      ],
-      "sources": [
-        {
-          "name": "Roboflow",
-          "owner": "roboflow",
-          "url": "https://roboflow.com/blog/agent-dictation",
-          "title": "Build a Computer Vision App by Voice with Roboflow Agent",
-          "published_at": "2026-12-28T14:34:09+00:00",
-          "kind": "primary",
-          "text": "Dictation was nearly three times as fast as typing in a lab study of iPhone users (opens in a new tab) . Participants transcribed short English phrases at 153 words per minute by voice and 52 with the on-screen keyboard. With dictation in Roboflow Agent (opens in a new tab) , you can say exactly what you want your Workflow to do. In the example below, it takes about five seconds to tell Agent which boxes to count and which to ignore. There are six boxes in this photo. How many are ready to ship? At this packing station, a box is ready once it’s on the blue pallet. Ask a model to count cardboard boxes and it could find all six and still give you the wrong answer. Let’s build a Workflow in two voice prompts and check which boxes it counted. Open Agent in your Roboflow workspace and drag the sample image into the chat. Click the microphone next to Send and allow microphone access if your browser asks. Start by telling Agent which boxes to count and which to ignore. “Build a Workflow that counts the cardboard boxes on the blue pallet. Ignore the boxes on the floor.” Your words appear in the chat box as you speak. Click Stop dictation to review them. Click Send. Once Agent builds the Workflow, run it on the sample image. Even a total of four could hide a mistake. The Workflow could miss a box on the pallet and pick up one on the floor. In the same chat, dictate a follow-up. “Draw a green box around each one you counted and show me the total in the top left corner.” Run the updated Workflow on the same image. Check that each carton on the pallet has one green outline and that both cartons on the floor are unmarked. If the floor boxes still show up, try asking Agent to draw a zone around the pallet and count only boxes whose centers fall inside it. A fixed zone works best when the camera and pallet stay in the same place. Press Option + Shift + D on Mac or Alt + Shift + D on Windows to start dictating. Press the same keys again to stop and review. If you’re ready to send while you’re speaking, press Enter. Agent waits for the last words to come through before sending. You can speak for up to two minutes per message. You can also mix typing and speech. Try typing a project name, then dictating what you want to build with it."
         }
       ]
     },
