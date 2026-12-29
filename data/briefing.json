@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T14:42:59+00:00",
-  "posts_per_language_today": 1,
+  "generated_at": "2026-12-29T17:25:12+00:00",
+  "posts_per_language_today": 2,
   "daily_cap_per_language": 4,
   "already_written_today": 2,
   "min_independent_sources": 2,
@@ -79,6 +79,119 @@
     160
   ],
   "stories": [
+    {
+      "story_id": "8ff0c90d184de7c7",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+      "owners": [
+        "guardian",
+        "nbcuniversal",
+        "yahoo"
+      ],
+      "primary_owners": [],
+      "fingerprints": [
+        "e39d2f6c83ca6a6e",
+        "a7a72a43f57240a6",
+        "61f619191d1c2ca4"
+      ],
+      "sources": [
+        {
+          "name": "CNBC Technology",
+          "owner": "nbcuniversal",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "published_at": "2026-12-29T16:11:44+00:00",
+          "kind": "press",
+          "text": "Alphabet said on Tuesday that an attacker last week stole code from versions of two of Google's Gemini models by breaking into a cloud testing environment. The hacker \"exploited a vulnerability involving an employee credential\" on Dec. 24 and Dec. 25, procuring copies of code from versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models, Alphabet said in a filing with the Securities and Exchange Commission. \"Google's security teams blocked the attacker's access to the testing environment,\" the company said in the filing. \"There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.\" It's the latest in a growing stream of cyberattacks as rapid advancements in artificial intelligence overwhelm security teams to such a degree that some of the largest companies need to formally inform shareholders via regulatory filings. Google is trying to keep pace with Anthropic and OpenAI in the race to develop the most powerful frontier models, and all three companies are dealing with a simultaneous rise in AI-related cybersecurity incidents. Anthropic on Tuesday said it's deleting data from a fraud prevention test that drew privacy criticism for collecting information from some Claude Desktop accounts. The company said the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15 and Dec. 27, and \"did not read your chats, documents, or anything you typed.\" Google said of its latest cyberattack that there's no indication that other models, \"including its unreleased, next-generation offerings,\" were accessed, and that \"its products and operations continue to operate normally.\" \"Google is working with law enforcement to investigate the incident and to identify the attacker,\" the company said. Alphabet shares were down about 1.6% on Tuesday, while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks were up roughly 2%. WATCH: CNBC's full interview with Bessemer's Byron Deeter"
+        },
+        {
+          "name": "The Guardian Technology",
+          "owner": "guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+          "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
+          "published_at": "2026-12-29T16:12:23+00:00",
+          "kind": "press",
+          "text": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a hacker broke into ⁠a testing environment hosting its Gemini models on Christmas Eve and Christmas Day. They ⁠stole copies of code from two of its widely available AI ⁠models, Gemini 4 Hydrogen and Gemini 4 ​Carbon. In a ‌ blogpost , ‌the company said the rogue actor ‌exploited a vulnerability “involving an employee credential” – such as a username or password – to obtain the code. The company did not detail the scope of the theft and has been contacted for comment by the Guardian. The breach is the latest in a series of cyber-attacks on companies around the world which have been attributed to the emergence of powerful new AI systems that can pepper an unprecedented number of targets with hacking attempts. Hackers are known to use modified AI tools, known as “forking”, to improve their utility for cyber-intrusions. Recent hacking victims include the UK’s Department for Work and Pensions, state unemployment insurance systems in the US, and the retailer Woolworths in Australia. Last month, the FBI warned that an AI tool called Artex was being used by hackers “with minimal technical expertise” to launch attacks against numerous targets at once. Google, which is owned by Alphabet , did not confirm whether the hack was AI-enabled. In its post, Google ​said the breach came amid “a number of attempts” to access or exfiltrate the code used by ⁠AI models belonging to Google “as well ​as ​other AI companies”. The attack on the Gemini models was carried out by accessing “standalone cloud testing environment”, meaning the hackers got into remote servers used to test AI models – the technology that underpins tools such as chatbots and image generators. Google said ​it was working with ​law enforcement ‌to investigate the ​incident ​and identify the attacker. It said there was no sign of insider involvement, model tampering, or unauthorised access to customer, user or training data. No other Google models were accessed, the company said, including unreleased next-generation models. Heidy Khlaaf, a chief scientist at the AI Now Institute research body, said it was “difficult” to gauge the level of risk created by the attack because Google had not confirmed the exact details of what was taken. “Copies of code could mean weights, which are the numerical parameters that underpin how a model functions, or could mean the actual code using to train or fine-tune these models, both also having different risks,” she said. “The latter would ultimately mean an attacker could have had access to Google’s IP in understanding how they build and train their frontier models.”"
+        },
+        {
+          "name": "Engadget",
+          "owner": "yahoo",
+          "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+          "title": "Google says a hacker stole code from two of its Gemini AI models",
+          "published_at": "2026-12-29T16:10:24+00:00",
+          "kind": "press",
+          "text": "It’s unclear exactly what the attacker obtained. On Tuesday, Google disclosed a security indecent that targeted its latest Gemini AI models. Over the Christmas holiday, the search giant says an attacker \"exploited a vulnerability involving an employee credential\" to access a cloud testing environment where it was storing code for its Gemini 4 Hydrogen and Carbon models . The company has since blocked the attacker's access, but not before they obtained some part of the code for those models. Google did not specify if the hacker obtained the underlying architecture. \"Our security teams blocked the attacker's access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,\" the company wrote in a terse blog post short on details . \"We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings. Our products and operations continue to operate normally.\" Google says it's working with law enforcement to investigate the incident and identify the attacker. That Gemini 4 Carbon was a target of the attack is notable. Over the weekend, Google said it would add stronger guardrails to its Carbon and Neon models to prevent their use in breaking common cryptographic schemes. On Tuesday, the company said it has recently seen \"a number of attempts\" to access, distill or exfiltrate code related to its AI models and that of other AI labs. \"Countering fast-moving adversaries targeting leading AI companies requires collective defense,\" the company said. \"We'll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry.\""
+        }
+      ]
+    },
+    {
+      "story_id": "e23b523e30733122",
+      "title": "Anthropic removes Claude Desktop module that collected user device data",
+      "summary": "Anthropic PBC today removed a component of Claude’s desktop client that collected data about users’ computers without informing them. The module, which the company reportedly referred to as Umber Finch, was flagged by an anonymous X user on Sunday. The user posted a link to the GitHub repository of an open-source tool called LiteLoaderCC. The […] The post Anthropic removes Claude Desktop module...",
+      "owners": [
+        "siliconangle",
+        "yahoo"
+      ],
+      "primary_owners": [],
+      "fingerprints": [
+        "cfa51aeddcfa6e94",
+        "27632e2a75872a1e"
+      ],
+      "sources": [
+        {
+          "name": "SiliconANGLE",
+          "owner": "siliconangle",
+          "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+          "title": "Anthropic removes Claude Desktop module that collected user device data",
+          "published_at": "2026-12-28T23:14:19+00:00",
+          "kind": "press",
+          "text": "Anthropic PBC today removed a component of Claude’s desktop client that collected data about users’ computers without informing them. The module, which the company reportedly referred to as Umber Finch, was flagged by an anonymous X user on Sunday. The user posted a link to the GitHub repository of an open-source tool called LiteLoaderCC. The tool was created to identify what data Umber Finch collected and block it. The telemetry gathered by LiteLoaderCC reportedly indicates that the module shipped with the Windows, macOS and Linux versions of Claude Desktop. Umber Finch is believed to have gathered more than 130 different data points. The information included the host computer’s country code, time zone and default language. Earlier this year, Claude Code was found to have contained a module that checked whether users were based in China. It was reportedly designed to identify Claude Code use by artificial intelligence labs based in the country. The discovery led Alibaba Group Ltd. to prohibit employees from using the tool. The Claude Code module included features seemingly aimed at making it difficult to detect. In particular, it transmitted data about users’ computers in an obfuscated format. Anthropic removed the component after it came to light. The newly discovered Claude Desktop module was also difficult to spot. It shipped as an encrypted file, which means that users had no way of inspecting its source code. Anthropic’s backend servers activated Umber Finch by sending decryption instructions to users’ desktops. In addition to non-technical details such as the user’s default language, the module collected data about host computers’ network configurations. In particular, it checked whether Claude Desktop users ran a program that monitored port 7890. Port 7890 is commonly used by proxies, applications that make it possible to mask the IP address and location of a device. Umber Finch also checked the host machine’s TPM and Secure Boot setups. Those are two cybersecurity features that operating systems often use to run virtual machines. The presence of multiple virtual machines on a desktop is often indicative of bot activity. Addy Osmani, a member of Anthropic’s technical staff, wrote on X that the module was designed “to help us catch account farms and people who resell access to Claude.” He added that Umber Finch only ran on a subset of Claude Desktop installations and that it “didn’t read your chats.” Anthropic disabled the feature on Windows, macOS and Linux with an update that rolled out today. The patch reverted Claude Desktop installations to an earlier version without Umber Finch. Support our mission to keep content open and free by engaging with theCUBE community. Join theCUBE’s Alumni Trust Network , where technology leaders connect, share intelligence and create opportunities. Founded by tech visionaries John Furrier and Dave Vellante, SiliconANGLE Media has built a dynamic ecosystem of industry-leading digital media brands that reach 15+ million elite tech professionals. Our new proprietary theCUBE AI Video Cloud is breaking ground in audience interaction, leveraging theCUBEai.com neural network to help technology companies make data-driven decisions and stay at the forefront of industry conversations. Robbyant raises $890M to build a general-purpose robot “brain” OpenAI's Codex Cloud adds support for live app previews on iPhones and iPads Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan Hackers breach Ansible Galaxy automation workflow registry Donut Robotics to show off a humanoid robot users control with their brain waves Singapore charges Megaspeed over Nvidia server shipments Robbyant raises $890M to build a general-purpose robot “brain” OpenAI's Codex Cloud adds support for live app previews on iPhones and iPads Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan Hackers breach Ansible Galaxy automation workflow registry SECURITY - BY MARIA DEUTSCHER . 16 HOURS AGO Donut Robotics to show off a humanoid robot users control with their brain waves EMERGING TECH - BY DUNCAN RILEY . 18 HOURS AGO Singapore charges Megaspeed over Nvidia server shipments POLICY - BY MARIA DEUTSCHER . 18 HOURS AGO"
+        },
+        {
+          "name": "Engadget",
+          "owner": "yahoo",
+          "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+          "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+          "published_at": "2026-12-29T16:40:41+00:00",
+          "kind": "press",
+          "text": "The company says fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test. Anthropic has disabled a previously undisclosed device fingerprinting test in Claude's desktop app after a software developer uncovered a module called Umber Finch. In an offline test of the Windows app, a Chinese software developer who goes by the X handle Wild Variable found the module could gather 136 fields of information , including unique machine identifiers and the status of the computer's Windows license. The code could also count keyboard and mouse activity within the Claude app, though Wild Variable found it did not capture the contents of keystrokes or cursor coordinates. As BleepingComputer notes , the data Anthropic was capable of collecting extended \"well beyond conventional application telemetry.\" Anthropic has since acknowledged that the code could access more information than the company says it collected. The company says it's removing the module from its desktop and mobile apps. On December 27, Addy Osmani, a member of Anthropic's Claude Code team, responded to Wild Variable's findings . \"This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn't read your chats and we've turned off the test,\" he wrote on X , adding Anthropic would share more information \"if we decide to make this part of our abuse prevention.\" The company has since published a support page detailing what happened. Like Osmani, Anthropic says the module was part of a fraud prevention test it was carrying out. According to the company, it had rolled out that test to fewer than 10 percent of Free, Pro, Max and Ultra Claude accounts using the Claude desktop app, and that it had not enrolled Team and Enterprise users in it. The company says it ran the test from December 15 to December 27, 2026. \"The test did not read your chats, documents or anything you typed,\" Anthropic states. \"We are deleting the information collected as part of this test.\" The company adds users should update to the latest version of the Claude desktop app to remove the inactive code from their client. The Claude mobile apps on Android and iOS contained code for similar tests. Anthropic says it is stopping those tests and deleting associated data. Anthropic claims it designed the test after observing an increase in account abuse. Specifically, the company noted \"concerted efforts\" by some actors to create fake accounts in bulk and sell them to people who were either previously banned by the company or lived in regions where it doesn't offer Claude. \"Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why,\" the company wrote. \"While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect. We will find ways to be more transparent with users when conducting similar tests in the future.\" Understandably, the inclusion of a fingerprinting module inside of Claude's desktop app, even if it was just a test, was met with swift backlash. In a widely shared X post , Dan Woods, the vice president of AI platforms for CVS Health, described the inclusion as \"insane.\" Osmani later wrote an apology post. \"People have every right to be upset based on the code they found, and the lack of communication from us. You shouldn't have to rely on extra tools or scripts to understand how Claude is using your data. I don't think that's right and you deserve a better developer experience,\" he wrote on X ."
+        }
+      ]
+    },
+    {
+      "story_id": "12f4f58bb5ccfc89",
+      "title": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
+      "summary": "La compañía asegura que los atacantes obtuvieron material de Gemini 4 Hydrogen y Carbon, que salieron en noviembre",
+      "owners": [
+        "hipertextual",
+        "prisa"
+      ],
+      "primary_owners": [],
+      "fingerprints": [
+        "0604b67514281cfd",
+        "6cb1f5d529869ed8"
+      ],
+      "sources": [
+        {
+          "name": "El País Tecnología",
+          "owner": "prisa",
+          "url": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html",
+          "title": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
+          "published_at": "2026-12-29T17:20:33+00:00",
+          "kind": "press",
+          "text": "La compañía asegura que los atacantes obtuvieron material de Gemini 4 Hydrogen y Carbon, que salieron en noviembre Google ha anunciado este martes en un comunicado de cuatro párrafos que los días de Nochebuena y Navidad unos hackers atacaron servidores donde alojaban modelos Gemini. Los atacantes accedieron gracias a “una vulnerabilidad relacionada con una credencial de un empleado”, según la compañía. Los modelos afectados son Gemini 4 Hydrogen y Carbon. “No hay indicios de manipulación de los modelos, de participación de personal interno ni de acceso no autorizado a datos de clientes, de usuarios o de entrenamiento”, señala la nota de Google. Carbon es precisamente el modelo que Google había presentado como el más avanzado para tareas de ciberseguridad. La compañía dice que está colaborando con las autoridades para “identificar al atacante”. Mistral AI, gigante europeo de la IA, también anunció este domingo que había detenido un “incidente de seguridad” mediante el que habían intentado acceder a su entorno de pruebas de modelos. La compañía francesa asegura que lo detuvo en unas horas. No se sabe si hay conexión entre ambos casos aunque Mistral admitió que les robaron también alguna credencial de acceso de sus empleados. La intrusión contra Google coincide con una enorme ola de ciberataques que están sufriendo miles de organizaciones y empresas del mundo debido a la expansión de la IA. Google tiene una de las seguridades más sólidas del mundo. Su fragilidad demuestra que nadie está a salvo. “Hemos observado diversos intentos de acceder al código de modelos de IA de Google y de otras empresas del sector, destilarlo [entrenar un modelo de IA con las respuestas de otro más potente, es algo habitual excepto si se hace sin permiso; se ha acusado a menudo a empresas chinas de entrenar así sus modelos] o exfiltrarlo [robar datos sin permiso]”, dice Google. El motivo que argumentan como causa del ataque, la vulnerabilidad en una credencial, podría tener también otro origen aparte de la IA (o no solo en la IA): podrían haber obtenido la contraseña de un lugar donde no debería estar, haber accedido con un programa malicioso a un dispositivo del empleado con la sesión ya iniciada y haber robado esa identificación o con un phishing sofisticado, donde el empleado da o pone sus contraseñas en una página falsa."
+        },
+        {
+          "name": "Hipertextual",
+          "owner": "hipertextual",
+          "url": "https://hipertextual.com/inteligencia-artificial/google-confirma-el-robo-de-codigo-de-gemini-4-hydrogen-y-carbon/",
+          "title": "Navidad accidentada en Google: roban código de Gemini 4 en un hackeo",
+          "published_at": "2026-12-29T16:53:29+00:00",
+          "kind": "press",
+          "text": "Google informó que fue víctima de un hackeo durante las fechas navideñas que derivó en el robo de código perteneciente a dos de sus más recientes modelos de IA: Gemini 4 Hydrogen y Carbon . La compañía indicó que el ataque se produjo el 24 y 25 de diciembre mediante una vulnerabilidad vinculada con las credenciales de acceso de un empleado. Los de Mountain View indicaron que el sistema afectado por el ciberataque fue un entorno de pruebas \"independiente y aislado\" de modelos pertenecientes a la familia Gemini. La empresa no brinda detalles técnicos más profundos sobre el asunto, pero sí reconoce que el ingreso sin autorización permitió la obtención de copias del código de las variantes Hydrogen y Carbon de Gemini 4. Más allá de la obtención de código, no se aclara si dentro de lo exfiltrado están los pesos de Geminy 4 Hydrogen y Carbon, que son los parámetros que los modelos ajustan durante su entrenamiento. Google indicó que dentro del entorno se encontraban sus IA de próxima generación todavía no lanzadas, pero que no han encontrado registros de que el autor (o los autores) del ciberataque hayan accedido a estas. \"Nuestros equipos de seguridad bloquearon el acceso del atacante al entorno de prueba. No hay signos de manipulación de los modelos, participación interna o acceso no autorizado a datos de clientes, usuarios o capacitación\", agregaron desde la firma californiana. A pesar del robo de código perteneciente a Gemini 4 Hydrogen y Carbon, Google menciona que sus sistemas continúan funcionando con total normalidad . Los de Mountain View están trabajando para identificar al atacante en colaboración con las fuerzas de seguridad estadounidense, según se reporta. Google anunció Gemini 4 Carbon a finales de octubre y la puso a disposición de todos sus usuarios en noviembre. Este modelo destaca especialmente por contar con importantes avances en materia de ciberseguridad y programación. También, por ser capaz de identificar vulnerabilidades en el código y generar correcciones en el caso de que se puedan explotar en el mundo real. En el caso de Gemini 4 Hydrogen , Google lo lanzó en noviembre y lo integró en su buscador web para ofrecer respuestas más completas e inteligentes. Este modelo tomó el testigo de Gemini 3.5 Flash, destacando además por estar preparado para ejecutar tareas con rapidez en flujos de trabajo destinados a agentes de IA. Todavía no se sabe si el ataque contra Google se produjo con ayuda de modelos de IA generativa. La empresa tampoco dice si planea publicar un informe más extenso y profundo del tema. No es la primera vez que los de Mountain View tienen que lidiar con el intento de robo de sus modelos más potentes. La propia compañía ha reconocido que en el último tiempo ha registrado intentos de acceder, destilar y extraer el código de sus desarrollos . \"Hacer frente a adversarios ágiles que tienen como objetivo a las principales empresas de IA requiere una defensa colectiva. Seguiremos aportando nuestra parte mediante el intercambio de información sobre amenazas, la coordinación con socios, la restricción del uso indebido, el fortalecimiento de nuestras defensas y la contribución a elevar los estándares en todo el sector\", explica Google. Ya veremos si el código exfiltrado de Gemini 4 Hydrogen y Carbon deriva en la aparición de modelos similares en el corto plazo."
+        }
+      ]
+    },
     {
       "story_id": "ba052745247531f1",
       "title": "Running SAM 3 on Video with Roboflow Cloud Jobs",
