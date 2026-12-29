@@ -1,0 +1,90 @@
+{
+  "lang": "en",
+  "slug": "roboflow-semantic-map-finds-dataset-blind-spots",
+  "story_id": "664e7b255b743e15",
+  "title": "Roboflow launches tool that clusters photos to fix dataset gaps",
+  "dek": "Semantic Map groups up to 200,000 images by visual similarity, without labels, so teams can spot training gaps without collecting new photos.",
+  "meta_description": "Roboflow launches Semantic Map, a tool that clusters dataset images by visual similarity to find training gaps without collecting new photos, it says.",
+  "keyword": "Roboflow Semantic Map",
+  "category": "aplicacoes",
+  "tags": [
+    "ai",
+    "roboflow",
+    "computer vision",
+    "dataset",
+    "applications"
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {
+      "type": "p",
+      "text": "Roboflow launched Semantic Map, a feature that clusters image datasets by visual similarity instead of by the class labels attached to each photo, according to the company.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The tool turns every image into a numeric vector, or embedding, produced by the CLIP ViT-L/14 model, which captures a photo's visual characteristics. Images with similar vectors land near each other on the map regardless of their labels, Roboflow says, and the feature handles datasets of up to 200,000 images at once.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "How the classifier actually decides",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The classifier type used in Roboflow's test works by direct comparison: for every new photo, it finds the single most similar image in the training set and copies that image's answer. That design means every prediction traces back to one specific training photo, the company says — a property Roboflow used to investigate why the model was wrong, instead of just noting that it was.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "To demonstrate the feature, Roboflow published its own test case: a classifier trained to spot penguins in aquarium photos correctly flagged only 6 of 17 validation images that contained the animal, a 35% recall rate, the company says. The test used the public Aquarium Combined dataset, with 638 photos total, hosted on Roboflow Universe.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Reviewing the misses with Semantic Map, Roboflow says it found that all ten penguin photos used in training showed the same setup: the animal standing on a rock, out of the water. The model had never learned what a swimming penguin looked like, and it kept confusing those validation photos with a visually similar seabird, the puffin, according to the company. Typing \"penguin\" into the map's cluster search turned up two separate groups inside the same dataset: one labeled penguins on a rocky shore, holding the ten original training photos, and another labeled penguins and puffins in water, with 74 photos — including all ten misses and the puffin photo that had fooled the classifier.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "After using the map to locate penguin-in-water photos that already existed in the dataset but sat outside the training set, Roboflow swapped five of the ten original training images. Recall rose to 94%, or 16 of 17 photos, without adding a single new image, the company says. On a separate test set, the same swap took recall from 4 of 7 photos to 7 of 7, according to Roboflow. Neither version produced a false positive on the other 110 validation photos that had no penguin, the company adds.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Roboflow also says it repeated the experiment with 1,000 random draws of ten penguin photos from the same dataset: even the worst draw caught 11 of 17 validation photos, and the median result reached 15 of 17. When the company ran the classifier with all 47 penguin photos available in the full dataset, it matched the earlier 16 correct results but added one false positive — and the same puffin photo still fooled the model, even with every available penguin photo in training. Roboflow says that result shows reshuffling data cannot fix a gap the dataset simply does not cover: when no training photo resembles the missing case, the only fix is collecting a new photo of that specific kind.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it: Roboflow customers, inside the platform, under Explore Clusters and Outliers in Dataset.",
+        "Since when: the company announced the feature on December 25, 2026.",
+        "Technical limit: Semantic Map processes datasets of up to 200,000 images at a time, according to Roboflow.",
+        "What changes: spotting a bias such as training photos all shot from the same angle used to require manual review; the company says the feature now surfaces that pattern automatically, without relying on class labels.",
+        "Another use: when reviewing an unlabeled batch of photos, Semantic Map also flags images that look unlike anything already in the dataset, so teams can prioritize labeling those first, according to Roboflow.",
+        "Pricing: Roboflow has not disclosed a specific price for Semantic Map or said whether it is limited to a paid tier."
+      ]
+    }
+  ],
+  "image": {
+    "query": "data scientist reviewing image dataset clusters on screen",
+    "alt": "Computer screen showing clusters of images grouped by visual similarity"
+  },
+  "sources": [
+    {
+      "name": "Roboflow",
+      "owner": "roboflow",
+      "url": "https://roboflow.com/blog/how-to-improve-a-computer-vision-model-with-vector-analysis",
+      "title": "How to Improve a Computer Vision Model with Vector Analysis"
+    }
+  ],
+  "status": "draft"
+}
