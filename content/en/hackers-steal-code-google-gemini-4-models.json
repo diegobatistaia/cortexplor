@@ -1,0 +1,139 @@
+{
+  "lang": "en",
+  "slug": "hackers-steal-code-google-gemini-4-models",
+  "story_id": "10571fece8c88a2e",
+  "title": "Hackers Steal Code From Google's Gemini 4 Models Over Christmas",
+  "dek": "Google says it blocked the attacker's access to an isolated testing environment after a breach that targeted Gemini 4 Hydrogen and Gemini 4 Carbon, according to the Guardian, CNBC and Hipertextual.",
+  "meta_description": "Google confirms hackers stole code from its Gemini 4 Hydrogen and Carbon models in a Christmas breach of a testing environment, the Guardian and CNBC report.",
+  "keyword": "Google Gemini 4 code theft",
+  "category": "politica",
+  "tags": [
+    "ai",
+    "google",
+    "gemini",
+    "cybersecurity"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Google said on December 29 that an attacker stole code from its Gemini 4 Hydrogen and Gemini 4 Carbon models after breaking into a cloud testing environment, according to the Guardian, CNBC and Hipertextual.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "All three outlets report the breach happened on December 24 and 25 and exploited a vulnerability tied to an employee credential, such as a username or password. Hipertextual describes the affected system as an \"independent and isolated\" testing environment for Gemini-family models, a description the Guardian echoes by citing a \"standalone cloud testing environment.\"",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "What Google says it contained",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Per the Guardian, CNBC and Hipertextual, Google says its security teams blocked the attacker's access to the testing environment and that there are no signs of model tampering, insider involvement, or unauthorized access to customer, user or training data. The same outlets report Google found no indication the attacker reached other models, including unreleased ones.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google also says, according to the Guardian and Engadget, that it has recently seen \"a number of attempts\" to access, distill or exfiltrate code belonging to its own AI models and to those of other companies in the industry.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Recently launched models",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Hipertextual notes that Google released Gemini 4 Carbon in late October, built around cybersecurity and coding, including the ability to find and fix vulnerabilities in code. Gemini 4 Hydrogen, per the same outlet, arrived in November and now handles search queries on Google's own engine, replacing Gemini 3.5 Flash for fast tasks aimed at AI agents.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Google says it is working with law enforcement to investigate the incident and identify the attacker, according to CNBC and Hipertextual.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "One more incident in a wave of attacks on AI companies",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The Guardian places the breach within a recent string of cyber-attacks against technology companies worldwide, which it links to the rise of AI systems capable of probing large numbers of targets at once. The paper does not confirm whether the attacker used AI tools in this specific case.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "CNBC adds that, the same day, Anthropic also said it was deleting data gathered through a fraud-prevention test that had collected information from some Claude Desktop accounts — a reminder that direct rivals in the race to build frontier models are facing security and privacy incidents at the same time.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "What the stolen code could mean",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Heidy Khlaaf, chief scientist at the AI Now Institute, told the Guardian it is difficult to gauge the risk created by the attack because Google has not confirmed exactly what was taken. She said \"copies of code\" could mean model weights, the numerical parameters that shape how a model behaves, or the code used to train and fine-tune it, each carrying different risks. If attackers obtained the full weights, Khlaaf said, they could potentially deploy and fine-tune the stolen model themselves.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Isaac Evans, co-founder and chief executive of the security firm Semgrep, told the Guardian the breach marks the first publicly known case of code theft from a leading AI company. He said that may simply reflect how good Google is at detecting intrusions, rather than how rare such breaches actually are across the industry.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "CNBC reports that Alphabet shares fell 1.6% on the day of the disclosure, while shares of cybersecurity vendors CrowdStrike and Palo Alto Networks rose about 1.5%.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "What was taken: copies of code from the Gemini 4 Hydrogen and Gemini 4 Carbon models, with no confirmation on whether model weights were included, according to the Guardian, CNBC and Hipertextual.",
+        "When it happened: the attacker accessed the testing environment on December 24 and 25; Google says it blocked the access before disclosing the breach publicly on December 29.",
+        "Who is affected: per Google, there is no indication that customer, user or training data were accessed, nor other models, including unreleased ones.",
+        "What's still unknown: Google has not detailed the exact scope of the copied material or whether the attack involved AI tools, according to the Guardian and Engadget."
+      ]
+    }
+  ],
+  "image": {
+    "query": "data breach cybersecurity code abstract",
+    "alt": "Lines of code overlaid with an open padlock icon symbolizing a security breach"
+  },
+  "sources": [
+    {
+      "name": "The Guardian Technology",
+      "owner": "guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+      "title": "Google says hackers stole code linked to Gemini AI models over Christmas"
+    },
+    {
+      "name": "CNBC Technology",
+      "owner": "nbcuniversal",
+      "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "title": "Google says attacker stole code of Gemini AI models in cyber breach"
+    },
+    {
+      "name": "Hipertextual",
+      "owner": "hipertextual",
+      "url": "https://hipertextual.com/inteligencia-artificial/google-confirma-el-robo-de-codigo-de-gemini-4-hydrogen-y-carbon/",
+      "title": "Google confirma el robo de código de Gemini 4 Hydrogen y Carbon"
+    },
+    {
+      "name": "Engadget",
+      "owner": "yahoo",
+      "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+      "title": "Google says a hacker stole code from two of its Gemini AI models"
+    }
+  ],
+  "status": "draft"
+}

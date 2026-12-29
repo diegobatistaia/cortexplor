@@ -1,0 +1,140 @@
+{
+  "lang": "en",
+  "slug": "anthropic-removes-hidden-claude-desktop-data-module",
+  "story_id": "d5fdfc2d804b8a1c",
+  "title": "Anthropic Removes Hidden Claude Desktop Module That Collected User Data",
+  "dek": "The module, called Umber Finch, ran on some Claude Desktop accounts without clear notice and similar code also shipped in the mobile apps, according to SiliconANGLE, Engadget and Canaltech.",
+  "meta_description": "Anthropic disables a hidden Claude Desktop module that gathered device data to fight account fraud, after it was flagged, SiliconANGLE and Engadget report.",
+  "keyword": "Claude Desktop data collection",
+  "category": "politica",
+  "tags": [
+    "ai",
+    "anthropic",
+    "claude",
+    "privacy"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "Anthropic disabled a hidden Claude Desktop module that collected data about users' computers without clear notice, rolling out the fix on December 28, according to SiliconANGLE and Engadget.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The module, internally called \"Umber Finch,\" was uncovered by a developer who published the code for an open-source tool called LiteLoaderCC, built to detect and block the collection, SiliconANGLE and Engadget report. The developer goes by the handle Wild Variable on X, according to Engadget and Olhar Digital.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "How the module operated",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to SiliconANGLE and Canaltech, the code shipped as an encrypted file inside the app. After a user logged in, Anthropic's servers sent a decryption key that activated the module in the background, which made it difficult for anyone to inspect from the outside.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Per SiliconANGLE, Engadget and Canaltech, the module gathered hardware identifiers converted into codes before transmission, the operating system version, antivirus and disk-encryption status, network connection type, and whether the device used a VPN or proxy, along with whether it was under remote management by a company or school. The same outlets say it also counted keyboard and mouse activity within five-second windows, without recording keystroke content or cursor position.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Anthropic says the test did not read chats, documents, or anything users typed, according to Engadget and Canaltech.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Why Anthropic says it ran the test",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Anthropic says the module was part of a fraud-prevention effort aimed at catching bulk-created fake accounts resold to people previously banned from the platform or living in regions where Claude isn't offered, Canaltech and Engadget report. Addy Osmani, a member of Anthropic's technical staff, wrote on X that the goal was to \"catch account farms and people who resell access to Claude,\" according to Engadget, SiliconANGLE and Olhar Digital.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Anthropic has acknowledged the code it shipped was broader than the test required and could have allowed access to data the company says it did not actually collect, Engadget and Xataka report.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Swift backlash from users and researchers",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The discovery drew quick criticism from security researchers and developers over the lack of disclosure, according to Olhar Digital and Engadget. Both outlets report that Osmani followed up publicly after the backlash, acknowledging the lack of communication and saying Anthropic would aim for clearer disclosure the next time it runs a similar test.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "A limited rollout, but no direct heads-up",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Per Canaltech, Engadget and Xataka, the test ran from December 15 to 27 and reached fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop, excluding Team and Enterprise customers. The same outlets say the Android and iOS apps carried code for a similar test, which has also been disabled, though removing the code from mobile apps will happen in future updates.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "This isn't the first time this has happened at Anthropic this year. SiliconANGLE and Olhar Digital report that the company previously pulled an undisclosed Claude Code module in July that checked whether usage came from China or from proxy services tied to Chinese AI labs — an episode that led Alibaba to bar employees from using the tool.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who is affected: fewer than 10% of Free, Pro, Max and Ultra accounts that used Claude Desktop between December 15 and 27, excluding Team and Enterprise, according to Canaltech, Engadget and Xataka; Android and iOS app users also had code for a similar test.",
+        "Since when: the test ran December 15-27, and Anthropic disabled the desktop module on December 28, per SiliconANGLE and Canaltech.",
+        "What changes: Anthropic says it is deleting the data collected during the test and recommends updating Claude Desktop to remove the inactive code; mobile removal depends on future app updates, Canaltech and Engadget report.",
+        "What the company says it did not collect: chats, documents, or anything users typed, according to Canaltech, Xataka and Engadget."
+      ]
+    }
+  ],
+  "image": {
+    "query": "laptop computer privacy security abstract",
+    "alt": "Open laptop with a glowing digital lock symbolizing data privacy and security"
+  },
+  "sources": [
+    {
+      "name": "SiliconANGLE",
+      "owner": "siliconangle",
+      "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+      "title": "Anthropic removes Claude Desktop module that collected user device data"
+    },
+    {
+      "name": "Engadget",
+      "owner": "yahoo",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "title": "Anthropic removes device fingerprinting code from Claude apps"
+    },
+    {
+      "name": "Canaltech",
+      "owner": "canaltech",
+      "url": "https://canaltech.com.br/inteligencia-artificial/app-do-claude-tinha-ferramenta-oculta-que-coletava-dados-do-pc-dos-usuarios/",
+      "title": "App do Claude tinha ferramenta oculta que coletava dados do PC dos usuários"
+    },
+    {
+      "name": "Olhar Digital IA",
+      "owner": "olhar-digital",
+      "url": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/anthropic-remove-ferramenta-que-monitorava-computadores-de-usuarios-do-claude/",
+      "title": "Anthropic remove ferramenta que monitorava computadores de usuários do Claude"
+    },
+    {
+      "name": "Xataka",
+      "owner": "webedia",
+      "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+      "title": "Anthropic retira vigilante oculto: Claude admite que podía acceder a datos que no recogió"
+    }
+  ],
+  "status": "draft"
+}
