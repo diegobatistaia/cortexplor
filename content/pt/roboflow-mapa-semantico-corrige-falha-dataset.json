@@ -1,0 +1,90 @@
+{
+  "lang": "pt",
+  "slug": "roboflow-mapa-semantico-corrige-falha-dataset",
+  "story_id": "664e7b255b743e15",
+  "title": "Roboflow lança mapa que agrupa fotos para achar falha em dataset",
+  "dek": "Recurso Semantic Map organiza até 200 mil imagens por semelhança visual, sem usar rótulos, para encontrar lacunas no treino sem precisar coletar fotos novas.",
+  "meta_description": "A Roboflow lança o Semantic Map, recurso que agrupa fotos por semelhança visual e ajuda a achar falhas em datasets de treino sem coletar imagens novas.",
+  "keyword": "Semantic Map Roboflow",
+  "category": "aplicacoes",
+  "tags": [
+    "ia",
+    "roboflow",
+    "visão computacional",
+    "dataset",
+    "aplicações"
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {
+      "type": "p",
+      "text": "A Roboflow lançou o Semantic Map, um recurso que organiza datasets de imagens por semelhança visual sem usar os rótulos de classe atribuídos a cada foto, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A ferramenta converte cada imagem em um vetor numérico (embedding) gerado pelo modelo CLIP ViT-L/14, que descreve as características visuais da foto. Imagens com vetores parecidos ficam agrupadas no mesmo ponto do mapa, mesmo que tragam rótulos diferentes ou nenhum rótulo, segundo a Roboflow. A empresa afirma que o recurso processa conjuntos de até 200 mil imagens de uma vez.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como o classificador decide",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O tipo de classificador usado no teste da Roboflow funciona por comparação direta: para cada foto nova, o sistema procura a imagem mais parecida dentro do próprio conjunto de treino e copia a resposta associada a ela. Isso significa que cada previsão pode ser rastreada até uma única foto de treino específica, segundo a empresa — uma característica que a Roboflow usou para investigar os próprios erros do modelo, em vez de apenas constatar que ele errava.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Roboflow apresentou um teste próprio para demonstrar o recurso: um classificador treinado para identificar pinguins em fotos de aquário acertava apenas 6 das 17 fotos de validação que continham o animal, uma taxa de acerto (recall) de 35%, segundo a empresa. O conjunto usado foi o dataset público Aquarium Combined, com 638 fotos ao todo, hospedado no Roboflow Universe.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Ao revisar os erros com o Semantic Map, a Roboflow diz ter descoberto que as dez fotos de pinguim usadas no treino mostravam sempre o mesmo cenário: o animal parado numa pedra, fora da água. O modelo não tinha, portanto, aprendido a reconhecer pinguins nadando, e passou a confundi-los com aves marinhas parecidas (frailecillos, ou puffins) nas fotos de validação, de acordo com a empresa. Ao digitar \"pinguim\" no menu de busca do mapa, a Roboflow encontrou dois agrupamentos distintos dentro do mesmo dataset: um chamado \"pinguins na pedra\", onde estavam as dez fotos originais de treino, e outro chamado \"pinguins e frailecillos na água\", com 74 fotos — entre elas, os dez erros do classificador e a foto de frailecillo que o confundia.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Depois de localizar, no próprio dataset, fotos de pinguins na água que já existiam fora do conjunto de treino, a Roboflow trocou cinco das dez imagens originais. O recall subiu para 94% (16 de 17 fotos), sem que nenhuma imagem nova fosse coletada, segundo a empresa. Em um segundo conjunto de teste, separado do primeiro, o resultado foi de 4 acertos em 7 fotos antes da troca e de 7 em 7 depois, segundo a Roboflow. Nenhuma das duas versões testadas gerou falso positivo nas outras 110 fotos de validação sem pinguim, afirma a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Roboflow afirma ainda ter repetido o experimento com 1.000 combinações aleatórias de dez fotos de pinguim retiradas do mesmo dataset: mesmo a pior combinação acertou 11 das 17 fotos de validação, e a mediana das combinações chegou a 15 de 17. Ao testar o classificador com as 47 fotos de pinguim disponíveis no dataset inteiro, a empresa diz ter obtido os mesmos 16 acertos de antes, mas com um falso positivo a mais — e a mesma foto de frailecillo continuou enganando o modelo, mesmo com todas as fotos de pinguim disponíveis incluídas no treino. Segundo a Roboflow, isso mostra que, quando o dataset simplesmente não tem uma foto parecida com o caso que falta, nem reorganizar os dados resolve: é preciso coletar uma imagem nova daquele tipo específico.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar: clientes da Roboflow, dentro da própria plataforma, na opção \"Explore Clusters and Outliers in Dataset\".",
+        "Desde quando: recurso anunciado pela empresa em 25 de dezembro de 2026.",
+        "Limite técnico: o Semantic Map processa datasets de até 200 mil imagens por vez, segundo a Roboflow.",
+        "O que muda: antes, identificar um viés como fotos de treino tiradas sempre do mesmo ângulo exigia revisão manual; a empresa diz que o recurso expõe esse padrão automaticamente, sem depender dos rótulos de classe.",
+        "Outro uso: ao analisar um lote de fotos ainda sem rótulo, o Semantic Map também aponta quais imagens são diferentes de tudo que já existe no dataset, para priorizar a rotulagem delas primeiro, segundo a Roboflow.",
+        "Quanto custa: a Roboflow não divulgou preço específico para o Semantic Map; a empresa não informa se o recurso está restrito a algum plano pago da plataforma."
+      ]
+    }
+  ],
+  "image": {
+    "query": "data scientist reviewing image dataset clusters on screen",
+    "alt": "Tela de computador mostrando grupos de fotos organizadas por semelhança visual"
+  },
+  "sources": [
+    {
+      "name": "Roboflow",
+      "owner": "roboflow",
+      "url": "https://roboflow.com/blog/how-to-improve-a-computer-vision-model-with-vector-analysis",
+      "title": "How to Improve a Computer Vision Model with Vector Analysis"
+    }
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,85 @@
+{
+  "lang": "pt",
+  "slug": "roboflow-agent-comando-por-voz",
+  "story_id": "bac5a2a6ee896c36",
+  "title": "Roboflow leva comando por voz ao Agent para criar fluxos de visão",
+  "dek": "Novo recurso de ditado permite construir e ajustar workflows de visão computacional falando em vez de digitar, segundo a empresa.",
+  "meta_description": "A Roboflow lança ditado por voz no Agent, permitindo criar e ajustar fluxos de visão computacional falando em vez de digitar, segundo a própria empresa.",
+  "keyword": "Roboflow Agent ditado por voz",
+  "category": "aplicacoes",
+  "tags": [
+    "ia",
+    "roboflow",
+    "visão computacional",
+    "agentes de ia",
+    "aplicações"
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "body": [
+    {
+      "type": "p",
+      "text": "A Roboflow adicionou ditado por voz ao Roboflow Agent, permitindo criar e ajustar fluxos de visão computacional (workflows) falando os comandos em vez de digitá-los, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para ativar, o usuário clica no ícone de microfone ao lado do campo de envio da conversa com o Agent, ou usa o atalho de teclado Option+Shift+D no Mac e Alt+Shift+D no Windows, segundo a Roboflow. O texto falado aparece em tempo real na caixa de mensagem, e é possível revisar antes de enviar ou apertar Enter para enviar assim que terminar de falar. A empresa afirma que dá para falar por até dois minutos em uma única mensagem, e também misturar digitação com fala no mesmo comando.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Por que a empresa escolheu um exemplo de contagem",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Roboflow montou o exemplo em torno de um problema que uma contagem simples pode esconder: um workflow que conta caixas de papelão numa foto pode encontrar todas as caixas certinho e ainda assim responder errado à pergunta real, porque \"pronta para envio\" depende de uma condição — nesse caso, estar sobre o palete azul — que uma contagem bruta não verifica, segundo a empresa. Um resultado de quatro caixas pode esconder um erro: o fluxo pode ter deixado passar uma caixa que de fato está no palete e contado por engano outra que está no chão, afirma a Roboflow.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para mostrar como o comando por voz resolve isso, a Roboflow descreveu um exemplo de uso: para contar caixas de papelão prontas para envio em uma foto de um depósito, o usuário disse ao Agent, por voz, \"construa um workflow que conte as caixas de papelão no palete azul; ignore as caixas no chão\". O Agent criou o fluxo e o executou na imagem de teste, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para verificar se o resultado estava certo, o usuário deu um segundo comando por voz, na mesma conversa: \"desenhe um retângulo verde ao redor de cada caixa contada e mostre o total no canto superior esquerdo\". O fluxo atualizado permitiu conferir visualmente se o Agent havia marcado só as caixas do palete, sem incluir as que estavam no chão, de acordo com a Roboflow. A empresa acrescenta que, se ainda assim uma caixa do chão aparecesse na contagem, o usuário poderia pedir ao Agent, de novo por voz, para desenhar uma zona ao redor do palete e contar só as caixas cujo centro cai dentro dela — um ajuste que, segundo a Roboflow, funciona melhor quando a câmera e o palete ficam sempre no mesmo lugar.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Sobre o próprio funcionamento do ditado, a Roboflow diz que o Agent espera as últimas palavras faladas chegarem antes de enviar a mensagem, mesmo que o usuário aperte Enter ainda falando, para que o comando não seja cortado no meio da frase. A empresa cita um estudo de laboratório com usuários de iPhone, sem detalhar quem o conduziu, segundo o qual ditar por voz foi quase três vezes mais rápido que digitar no teclado na tela: 153 palavras por minuto por voz, contra 52 por minuto digitando frases curtas em inglês.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar: usuários do Roboflow Agent com acesso a microfone pelo navegador.",
+        "Desde quando: recurso anunciado pela empresa em 28 de dezembro de 2026.",
+        "Como ativar: clique no ícone de microfone ao lado do campo de envio, ou atalho Option+Shift+D (Mac) / Alt+Shift+D (Windows).",
+        "Limite: até dois minutos de fala por mensagem, segundo a Roboflow.",
+        "O que muda: antes, era preciso digitar os comandos para o Agent construir ou editar um workflow; agora dá para fazer isso falando, inclusive em comandos de ajuste sucessivos na mesma conversa.",
+        "Limitação conhecida: o ajuste por zona para evitar contar objetos fora do lugar certo funciona melhor quando a câmera e o objeto monitorado ficam numa posição fixa, segundo a Roboflow."
+      ]
+    }
+  ],
+  "image": {
+    "query": "person speaking into laptop microphone building software with voice",
+    "alt": "Pessoa falando perto do microfone de um notebook para dar comando a um sistema de IA"
+  },
+  "sources": [
+    {
+      "name": "Roboflow",
+      "owner": "roboflow",
+      "url": "https://roboflow.com/blog/agent-dictation",
+      "title": "Build a Computer Vision App by Voice with Roboflow Agent"
+    }
+  ],
+  "status": "draft"
+}
