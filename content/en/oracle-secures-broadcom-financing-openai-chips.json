@@ -1,0 +1,40 @@
+{
+  "lang": "en",
+  "slug": "oracle-secures-broadcom-financing-openai-chips",
+  "story_id": "6da09fa024b244ae",
+  "title": "Oracle Secures Up to $15.7 Billion in Financing From Broadcom",
+  "dek": "CNBC and SiliconANGLE, citing The Information, say the deal is tied to OpenAI's custom Jalapeño inference chips.",
+  "meta_description": "Oracle secured up to $15.7 billion in financing from Broadcom, linked to OpenAI custom Jalapeño chips, according to CNBC, SiliconANGLE and The Information.",
+  "keyword": "Oracle Broadcom OpenAI chips financing",
+  "category": "mercado",
+  "tags": ["ai", "oracle", "broadcom", "openai", "chips", "nvidia"],
+  "body": [
+    {"type": "p", "text": "Oracle has lined up financing of up to $15.7 billion from Broadcom to purchase data center hardware, according to separate regulatory filings the two companies disclosed in the United States and reported by CNBC and SiliconANGLE. Neither filing names the other party involved or specifies which hardware will be bought.", "items": []},
+    {"type": "p", "text": "Oracle can draw on the facility through March 29, 2029, at a fixed 5.5% annual interest rate, repaying it in up to 20 quarterly installments spread over five years, CNBC and SiliconANGLE both reported. As of November 30, the company had not yet drawn any funds under the agreement, per the filing CNBC cited.", "items": []},
+    {"type": "p", "text": "Citing a report from The Information, both outlets say the money is meant for OpenAI's custom Jalapeño chips: Oracle would buy the processors and lease them back to the ChatGPT maker.", "items": []},
+    {"type": "h2", "text": "A challenger to Nvidia's inference dominance", "items": []},
+    {"type": "p", "text": "Jalapeño is OpenAI's first custom AI chip, developed with Broadcom and unveiled in June. It's built for inference — the stage where an already-trained model answers a request, as opposed to training, when a model learns from new data. In August, OpenAI released benchmark results claiming Jalapeño processes responses at roughly three times the decoding throughput of what it called the \"existing best\" hardware, without naming that reference chip, SiliconANGLE reported.", "items": []},
+    {"type": "p", "text": "CNBC quoted Yole Group analyst Adrien Sanchez, who said the August figures show that \"a hyperscaler-designed chip can now match or beat Nvidia's Blackwell-class GPUs on inference efficiency.\" Sanchez added that Jalapeño could pressure what CNBC describes as Nvidia's near-monopoly over the most advanced AI chips. Google, Meta and Amazon Web Services are also developing their own processors for their data centers, CNBC noted.", "items": []},
+    {"type": "p", "text": "OpenAI has already started work on the next two generations of Jalapeño, according to SiliconANGLE, which reported that Tuesday's financing deal raises the possibility that Oracle could deploy those future chips once they're ready. Citing The Information, SiliconANGLE also noted that Nvidia graphics processors have so far made up most of the chips running in Oracle's data centers.", "items": []},
+    {"type": "h2", "text": "Part of a larger Oracle commitment", "items": []},
+    {"type": "p", "text": "OpenAI had already committed to spending roughly $300 billion on Oracle cloud services over about five years, according to an earlier Wall Street Journal report cited by both CNBC and SiliconANGLE. This month, Oracle finished building the Stargate data center campus in Abilene, Texas, ahead of schedule, CNBC reported. The site currently hosts 455,000 of Nvidia's 2024-era GB200 accelerators, according to SiliconANGLE.", "items": []},
+    {"type": "p", "text": "As of November 30, Oracle had disclosed $263 billion in additional lease commitments, almost all tied to data centers, CNBC reported. Oracle finance chief Hilary Maxson said this month the company had already secured the funding it needs for its buildout through fiscal 2030, excluding refinancing of existing debt, and that the plan relies partly on customer prepayments, supplier financing and customers supplying their own hardware, per CNBC.", "items": []},
+    {"type": "p", "text": "CNBC said Oracle, Broadcom and OpenAI had not responded to requests for comment on the terms of the deal by the time of its report. SiliconANGLE added that the deal hints OpenAI may be open to selling its custom chips to cloud providers other than Oracle, which the outlet said could help OpenAI offset a recent slowdown in revenue growth ahead of its planned public offering.", "items": []},
+    {"type": "h2", "text": "In practice", "items": []},
+    {"type": "list", "text": "", "items": [
+      "Who: Oracle and Broadcom, in a deal CNBC and SiliconANGLE tie to OpenAI's chip purchases.",
+      "How much: up to $15.7 billion, at a fixed 5.5% annual interest rate.",
+      "Timeline: draws allowed through March 29, 2029; repayment in up to 20 quarterly installments over five years.",
+      "What it changes: OpenAI gains another path to inference chips beyond Nvidia GPUs, inside the $300 billion cloud commitment it already made to Oracle, per the Wall Street Journal."
+    ]}
+  ],
+  "image": {
+    "query": "data center server racks semiconductor chips",
+    "alt": "Rows of server racks in a data center lit with blue light"
+  },
+  "sources": [
+    {"name": "CNBC Technology", "owner": "nbcuniversal", "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html", "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"},
+    {"name": "SiliconANGLE", "owner": "siliconangle", "url": "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/", "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips"}
+  ],
+  "status": "draft"
+}
