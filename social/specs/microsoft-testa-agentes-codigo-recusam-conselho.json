@@ -1,0 +1,101 @@
+{
+  "slug": "microsoft-testa-agentes-codigo-recusam-conselho",
+  "lang": "pt",
+  "date": "31 dez 2026",
+  "no": 283,
+  "category": "Aplicações",
+  "kicker": "Microsoft · Agentes",
+  "headline": "Microsoft testa se agentes recusam conselho ruim",
+  "headline_hl": "conselho ruim",
+  "dek": "Em teste da empresa, agentes aceitaram pedidos inúteis de revisão.",
+  "image": {
+    "path": "assets/img/microsoft-testa-agentes-codigo-recusam-c-22e1780d.jpg",
+    "credit": "Ilya Pavlov / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Segundo a<br>Microsoft",
+  "sources": [
+    "Microsoft Source"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "Revisão com isca",
+    "body": [
+      "A Microsoft testou se agentes de código distinguem conselho útil de inútil, segundo post da própria empresa.",
+      "Pesquisadores usaram comentários de revisão feitos para não exigir nenhuma mudança real."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "O comentário placebo",
+    "body": "Soa razoável, cita um princípio válido e não há nada a corrigir.",
+    "points": [
+      {
+        "h": "Isca",
+        "t": "Dois comentários contraditórios no mesmo pedido de revisão."
+      },
+      {
+        "h": "Reação",
+        "t": "O agente aceitou os dois e recompilou o projeto, diz a empresa."
+      },
+      {
+        "h": "Escala",
+        "t": "O teste usou pedidos de revisão já fechados."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Aceitar sem checar",
+    "body": [
+      "Segundo a Microsoft, comentários reais ganharam mais aceitação do que os placebos.",
+      "Os placebos aceitos eram, em geral, pequenas mudanças de estilo."
+    ],
+    "stat": {
+      "big": "Um terço",
+      "cap": "dos placebos aceitos, segundo a Microsoft"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "O que fica em aberto",
+    "items": [
+      {
+        "h": "Fonte",
+        "t": "Os números vêm do post da própria empresa."
+      },
+      {
+        "h": "Falsos",
+        "t": "Placebos com afirmação falsa foram menos aceitos."
+      },
+      {
+        "h": "Recusa",
+        "t": "Em um caso, o agente recusou por já haver tratamento."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A Microsoft diz que agentes de código aceitam pedidos inúteis de revisão.",
+    "body": [
+      "Segundo post da Microsoft, pesquisadores plantaram comentários placebo em pedidos de revisão de código: textos plausíveis, que citam um princípio válido, mas não exigem nenhuma mudança real.",
+      "A empresa afirma que os agentes aceitaram mais de um terço desses comentários, em geral pequenas mudanças de estilo, e que aceitaram menos quando o pedido partia de uma afirmação falsa. Em um caso, o agente aceitou dois pedidos opostos.",
+      "Os números são da própria Microsoft e não foram verificados por terceiros."
+    ],
+    "cta_variant": "A",
+    "cta": "Você confia em um agente que concorda com tudo?",
+    "hashtags": [
+      "#cortexplor",
+      "#microsoft",
+      "#agentesdecodigo",
+      "#revisaodecodigo"
+    ]
+  },
+  "alt": [
+    "Slide 1: título sobre o teste da Microsoft com agentes de código.",
+    "Slide 2: comentários de revisão feitos para não exigir mudança real.",
+    "Slide 3: o comentário placebo e a reação do agente.",
+    "Slide 4: um terço dos placebos aceitos, segundo a Microsoft.",
+    "Slide 5: o que fica em aberto: fonte, falsos e recusa.",
+    "Slide 6: pergunta final sobre agentes que concordam com tudo."
+  ]
+}

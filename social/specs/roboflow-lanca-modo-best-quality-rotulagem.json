@@ -1,0 +1,101 @@
+{
+  "slug": "roboflow-lanca-modo-best-quality-rotulagem",
+  "lang": "pt",
+  "date": "31 dez 2026",
+  "no": 284,
+  "category": "Aplicações",
+  "kicker": "Roboflow · Rotulagem",
+  "headline": "Roboflow lança modo com cinco modelos para rotular fotos",
+  "headline_hl": "cinco modelos",
+  "dek": "O Best Quality faz os modelos votarem, e só as divergências vão para revisão.",
+  "image": {
+    "path": "assets/img/roboflow-lanca-modo-best-quality-rotulag-82d394f2.jpg",
+    "credit": "Google DeepMind / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Segundo a<br>Roboflow",
+  "sources": [
+    "Roboflow"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "Votação entre modelos",
+    "body": [
+      "A Roboflow lançou o Best Quality, novo modo do Auto Label que roda cinco modelos de IA ao mesmo tempo, segundo a empresa.",
+      "Os modelos votam nas caixas de cada objeto; quando a maioria concorda, a caixa é marcada sozinha."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "Como é a revisão",
+    "body": "Só as caixas em desacordo vão para uma pessoa, diz a Roboflow.",
+    "points": [
+      {
+        "h": "Prévia",
+        "t": "O modo roda antes numa amostra do lote."
+      },
+      {
+        "h": "Aba",
+        "t": "As divergências aparecem na aba Disagreements."
+      },
+      {
+        "h": "Decisão",
+        "t": "A pessoa mantém a caixa ou marca que não é objeto."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Menos correções",
+    "body": [
+      "A empresa diz ter testado em cem conjuntos públicos e achado menos falsos positivos que com um só modelo.",
+      "O teste é da própria Roboflow."
+    ],
+    "stat": {
+      "big": "Cinco modelos",
+      "cap": "votam nas caixas, segundo a Roboflow"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "O que fica em aberto",
+    "items": [
+      {
+        "h": "Teste",
+        "t": "Os resultados vêm da própria empresa."
+      },
+      {
+        "h": "Plano",
+        "t": "O recurso está a partir do plano Core, diz a empresa."
+      },
+      {
+        "h": "Dados",
+        "t": "A ordem de acerto dos modelos pode mudar por conjunto."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Roboflow faz cinco modelos de IA votarem para rotular imagens.",
+    "body": [
+      "A Roboflow lançou o Best Quality, modo do Auto Label que roda cinco modelos de IA ao mesmo tempo para rotular imagens de treino. Quando a maioria concorda com uma caixa, ela é marcada sozinha.",
+      "As caixas em que os modelos discordam vão para uma aba de revisão, onde uma pessoa decide em um passo. A empresa diz que, em teste próprio com conjuntos públicos, houve menos falsos positivos e menos correções do que com um só modelo.",
+      "Os números vêm da própria Roboflow e não foram verificados por terceiros."
+    ],
+    "cta_variant": "B",
+    "cta": "Salve para consultar depois e envie a quem acompanha IA.",
+    "hashtags": [
+      "#cortexplor",
+      "#roboflow",
+      "#visaocomputacional",
+      "#rotulagem"
+    ]
+  },
+  "alt": [
+    "Slide 1: título sobre o modo Best Quality da Roboflow.",
+    "Slide 2: cinco modelos votam nas caixas de cada objeto.",
+    "Slide 3: só as divergências vão para revisão humana.",
+    "Slide 4: menos correções em teste da própria empresa.",
+    "Slide 5: o que fica em aberto: teste, plano e dados.",
+    "Slide 6: convite para salvar e enviar a quem acompanha IA."
+  ]
+}

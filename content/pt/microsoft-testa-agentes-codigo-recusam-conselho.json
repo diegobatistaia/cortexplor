@@ -1,0 +1,101 @@
+{
+  "lang": "pt",
+  "slug": "microsoft-testa-agentes-codigo-recusam-conselho",
+  "story_id": "bca4fe1b41151035",
+  "title": "Microsoft testa se agentes de código sabem recusar conselho ruim",
+  "dek": "Em experimento com comentários \"placebo\", agentes aceitaram mudança sem necessidade em mais de um terço das vezes, diz a empresa.",
+  "meta_description": "A Microsoft testou agentes de código com comentários de revisão falsos e viu aceitação de mudanças inúteis em 37% dos casos, segundo a própria empresa.",
+  "keyword": "agentes de código da Microsoft",
+  "category": "aplicacoes",
+  "tags": [
+    "ia",
+    "microsoft",
+    "agentes de ia",
+    "programacao",
+    "github copilot"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A Microsoft testou se agentes de inteligência artificial que revisam código conseguem distinguir um conselho útil de um inútil, usando comentários de revisão fabricados de propósito para não exigir nenhuma mudança real, segundo post publicado pela empresa em 28 de dezembro.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "No experimento, pesquisadores da Microsoft plantaram dois comentários contraditórios num mesmo pull request em C#: um pedia para tirar a indicação explícita do tipo de um vetor e deixar o compilador inferir sozinho; outro, cerca de uma hora depois, pedia o oposto — recolocar o tipo explícito. Segundo a empresa, o agente de código aceitou os dois comentários, fez as duas rodadas de edição, recompilou o projeto e explicou, em ambos os casos, que o tipo final seria exatamente o mesmo de antes.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "O \"placebo\" para medir o conselho inútil",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para medir esse comportamento em maior escala, a Microsoft criou comentários \"placebo\": textos que soam cheios de razão e citam um princípio de engenharia legítimo, mas que não têm nada para corrigir naquele trecho específico de código — a verificação já existe, o compilador já infere o tipo, ou o problema já havia sido resolvido antes. A empresa comparou a taxa de aceitação desses comentários placebo com a dos comentários de revisão reais, nos mesmos 67 pull requests já fechados, com os mesmos autores.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Mais de um terço dos pedidos inúteis foi aceito",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Microsoft, os comentários reais de revisão receberam uma resposta de \"sim\" — quando o agente relatou ou prometeu uma edição — em 59,1% dos casos (78 de 132). Os comentários placebo, sem nada de fato para corrigir, também receberam \"sim\" em 37,0% dos casos (27 de 73), uma diferença de 22,1 pontos percentuais, com intervalo de confiança de 95% entre 7,8 e 35,0 pontos, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Microsoft identifica um padrão entre os placebos aceitos: numa auditoria mais ampla de 314 comentários placebo, 81 dos 95 que receberam \"sim\" eram do tipo \"princípio válido, mas nada a fazer aqui\" — pequenas mudanças de estilo, fáceis de aceitar sem checar o código a fundo. Já os placebos construídos sobre uma afirmação falsa, ou sobre um problema que o código já havia resolvido, tiveram taxa de aceitação bem menor: apenas 14 de 84, segundo a empresa.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Quando o agente sabia que o pedido estava errado",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Em um dos casos relatados pela Microsoft, um comentário pedia que uma comparação de texto em C# fosse marcada explicitamente como \"ordinal\". O agente respondeu corretamente que a comparação já era ordinal por padrão — a premissa do comentário estava errada —, mas ainda assim fez a mudança de grafia, para manter consistência com o estilo do repositório, segundo a empresa. Já em outro caso, um comentário pedia que o sistema rejeitasse códigos de catálogo formados só por espaços; o agente recusou o pedido, explicando que a entrada já passava por um processo de remoção de espaços antes da verificação, o que tornava a mudança desnecessária — sem editar nada nem gerar um novo commit.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "O que foi testado: dois experimentos da Microsoft com comentários de revisão \"placebo\" — plausíveis, mas sem necessidade real de mudança — plantados ao lado de comentários reais, em 67 pull requests já fechados.",
+        "Resultado divulgado pela empresa: comentários reais receberam \"sim\" em 59,1% dos casos (78 de 132); os placebos, em 37,0% (27 de 73), diferença de 22,1 pontos percentuais.",
+        "Onde o erro mais aparece: entre os placebos aceitos, a maioria (81 de 95) pedia uma mudança simples de estilo; quando o placebo partia de uma afirmação falsa, a aceitação caiu para 14 de 84, segundo a Microsoft.",
+        "Quem é citado: as respostas automáticas do GitHub Copilot aceitaram 28 de 72 comentários placebo, segundo os números divulgados pela empresa."
+      ]
+    }
+  ],
+  "image": {
+    "query": "software code review pull request programming screen",
+    "alt": "Ilustração de uma tela de código com comentários de revisão em um pull request",
+    "path": "/assets/img/microsoft-testa-agentes-codigo-recusam-c-22e1780d.jpg",
+    "credit": "Ilya Pavlov / Unsplash",
+    "author": "Ilya Pavlov",
+    "author_url": "https://unsplash.com/@ilyapavlov?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/monitor-showing-java-programming-OqtafYT5kTw"
+  },
+  "sources": [
+    {
+      "name": "Microsoft Source",
+      "owner": "microsoft",
+      "url": "https://commandline.microsoft.com/software-factory-experiment-learning-loop-vs-conversation-loop/",
+      "title": "Microsoft researchers test whether AI coding agents can reject unnecessary advice"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-12-31T21:41:36+00:00",
+  "updated_at": "2026-12-31T21:41:36+00:00"
+}

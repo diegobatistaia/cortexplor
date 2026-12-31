@@ -1,0 +1,117 @@
+{
+  "lang": "pt",
+  "slug": "roboflow-lanca-modo-best-quality-rotulagem",
+  "story_id": "a911219b214e8afb",
+  "title": "Roboflow lança modo que roda cinco modelos de IA para rotular fotos",
+  "dek": "Best Quality roda cinco modelos de IA ao mesmo tempo no Auto Label e reduz revisão manual, segundo a empresa.",
+  "meta_description": "A Roboflow lança o Best Quality, modo do Auto Label que roda cinco modelos de IA ao mesmo tempo e reduz em 40% os falsos positivos na rotulagem, diz a empresa.",
+  "keyword": "Best Quality da Roboflow",
+  "category": "aplicacoes",
+  "tags": [
+    "ia",
+    "roboflow",
+    "visao computacional",
+    "rotulagem",
+    "automacao"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A Roboflow lançou o Best Quality, novo modo da ferramenta Auto Label que roda cinco modelos de inteligência artificial ao mesmo tempo para rotular as imagens usadas no treino de sistemas de visão computacional, segundo comunicado da empresa publicado em 28 de dezembro.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Os modelos analisam a mesma imagem e \"votam\" nas caixas delimitadoras desenhadas sobre cada objeto. Quando a maioria concorda com uma caixa, ela é marcada automaticamente. Quando discordam, a caixa vai para revisão de uma pessoa, em vez de todas as imagens passarem por checagem manual.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Antes, era preciso testar modelo por modelo",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Roboflow, a plataforma já integra mais de uma dezena de modelos de base da OpenAI, da Google, da Anthropic e da Meta, mas até agora cada um precisava ser testado separadamente nas imagens do próprio cliente para descobrir qual errava menos. A empresa afirma que o padrão de erro muda de um conjunto de imagens para outro: um modelo pode encontrar todo carro próximo e perder os carros distantes, enquanto outro acerta os carros distantes e confunde uma placa de trânsito com um veículo.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Queda de 40% nos falsos positivos, segundo a empresa",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Roboflow diz ter testado o Best Quality em 100 conjuntos de dados públicos, comparando o resultado com rótulos desenhados à mão por pessoas. Segundo a empresa, mantendo o mesmo nível de recall — a proporção de objetos reais que o sistema de fato encontra —, o novo modo reduziu em cerca de 40% os falsos positivos e em 20% o total de correções de anotação necessárias, na comparação com o uso de um único modelo.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Como funciona a revisão",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Antes de processar o lote inteiro de imagens, o Best Quality roda uma prévia numa amostra. As caixas em que a maioria dos modelos concorda já saem rotuladas; as que geram divergência aparecem numa aba chamada Disagreements, com uma ampliação da caixa e a contagem de quantos modelos a encontraram. A pessoa decide com um clique — manter a caixa ou marcar como \"não é um objeto\" — sem precisar conferir todas as imagens do lote.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Roboflow, as decisões tomadas durante a prévia são aplicadas ao restante do lote assim que o usuário clica em \"Label Batch\". O sistema também ajusta como vai rotular as imagens seguintes a partir dessas escolhas: pode passar a exigir que menos modelos concordem para aceitar uma caixa, acrescentar uma verificação extra ou usar as caixas mantidas como exemplo para o resto do lote. Quem preferir usar apenas um modelo específico continua podendo escolher essa opção no menu, afirma a empresa.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Por que rotular imagens era o gargalo",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Auto Label já existia antes do Best Quality. Segundo a Roboflow, a ferramenta substituiu o trabalho de desenhar caixas à mão em dezenas, centenas ou milhares de imagens — o que consumia muito tempo e recursos — por um processo em que um único modelo de IA rotula tudo em minutos, com revisão humana no fim. O Best Quality soma mais quatro modelos a esse mesmo processo, em vez de depender de um só.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para mostrar onde os modelos mais discordam, a Roboflow rotulou quadros de uma câmera de rodovia com duas classes, carro e caminhão. Segundo a empresa, os carros próximos a um pórtico suspenso sobre a pista aparecem na imagem com poucos pixels de largura, e é justamente aí que os cinco modelos param de concordar entre si — em outro conjunto de imagens, afirma a Roboflow, a ordem de qual modelo acerta mais pode se inverter.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem pode usar: clientes da Roboflow com o plano Core ou superior, segundo a empresa.",
+        "Desde quando: o recurso foi anunciado em 28 de dezembro de 2026.",
+        "Quanto custa: está incluído a partir do plano Core, sem cobrança adicional divulgada pela empresa.",
+        "O que muda: antes era preciso testar cada modelo separadamente nas próprias imagens para achar o que errava menos; agora cinco modelos rodam juntos e só as divergências entre eles exigem revisão humana.",
+        "Resultado do teste da Roboflow: 40% menos falsos positivos e 20% menos correções de anotação em comparação com um único modelo, mantendo o mesmo recall."
+      ]
+    }
+  ],
+  "image": {
+    "query": "computer vision object detection bounding boxes technology",
+    "alt": "Ilustração de caixas delimitadoras sobre objetos detectados por inteligência artificial",
+    "path": "/assets/img/roboflow-lanca-modo-best-quality-rotulag-82d394f2.jpg",
+    "credit": "Google DeepMind / Unsplash",
+    "author": "Google DeepMind",
+    "author_url": "https://unsplash.com/@googledeepmind?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/a-group-of-computers-D_YZmKGSyic"
+  },
+  "sources": [
+    {
+      "name": "Roboflow",
+      "owner": "roboflow",
+      "url": "https://roboflow.com/blog/best-quality-labeling-multi-model",
+      "title": "Introducing Best Quality: Automatically label data with multiple frontier models"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "published",
+  "published_at": "2026-12-31T21:41:36+00:00",
+  "updated_at": "2026-12-31T21:41:36+00:00"
+}

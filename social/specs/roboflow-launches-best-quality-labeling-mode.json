@@ -1,0 +1,101 @@
+{
+  "slug": "roboflow-launches-best-quality-labeling-mode",
+  "lang": "en",
+  "date": "31 Dec 2026",
+  "no": 280,
+  "category": "Applications",
+  "kicker": "Roboflow · Labeling",
+  "headline": "Roboflow launches five-model mode for labeling",
+  "headline_hl": "five-model mode",
+  "dek": "Best Quality has models vote, and only disagreements go to review.",
+  "image": {
+    "path": "assets/img/roboflow-launches-best-quality-labeling--82d394f2.jpg",
+    "credit": "Google DeepMind / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "According to<br>Roboflow",
+  "sources": [
+    "Roboflow"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "Models vote",
+    "body": [
+      "Roboflow launched Best Quality, a new Auto Label mode that runs five AI models at once, according to the company.",
+      "The models vote on each object's box; when most agree, the box is labeled automatically."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "How review works",
+    "body": "Only boxes in dispute go to a person, Roboflow says.",
+    "points": [
+      {
+        "h": "Preview",
+        "t": "The mode first runs on a sample of the batch."
+      },
+      {
+        "h": "Tab",
+        "t": "Disputes show up in a tab called Disagreements."
+      },
+      {
+        "h": "Decision",
+        "t": "A person keeps the box or marks it as not an object."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "Fewer corrections",
+    "body": [
+      "The company says it tested on a hundred public datasets and saw fewer false positives than with one model.",
+      "The test is Roboflow's own."
+    ],
+    "stat": {
+      "big": "Five models",
+      "cap": "vote on each box, says Roboflow"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "What is still open",
+    "items": [
+      {
+        "h": "Test",
+        "t": "The results come from the company itself."
+      },
+      {
+        "h": "Plan",
+        "t": "It is included from the Core plan up, says the company."
+      },
+      {
+        "h": "Data",
+        "t": "Which model wins can flip from one dataset to another."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Roboflow has five AI models vote to label images.",
+    "body": [
+      "Roboflow launched Best Quality, an Auto Label mode that runs five AI models at once to label training images. When most agree on a box, it is labeled automatically.",
+      "Boxes where the models disagree go to a review tab, where a person decides in one step. The company says that in its own test on public datasets there were fewer false positives and fewer corrections than with a single model.",
+      "The figures come from Roboflow itself and have not been verified by third parties."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#roboflow",
+      "#computervision",
+      "#datalabeling"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about Roboflow's Best Quality mode.",
+    "Slide 2: five models vote on each object's box.",
+    "Slide 3: only disagreements go to human review.",
+    "Slide 4: fewer corrections in the company's own test.",
+    "Slide 5: what is still open: test, plan and data.",
+    "Slide 6: invitation to save it and send it to someone following AI."
+  ]
+}
