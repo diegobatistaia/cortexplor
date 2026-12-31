@@ -1,0 +1,103 @@
+{
+  "lang": "en",
+  "slug": "roboflow-launches-best-quality-labeling-mode",
+  "story_id": "a911219b214e8afb",
+  "title": "Roboflow Launches Best Quality Mode for AI Data Labeling",
+  "dek": "The new Auto Label mode runs five AI models at once and cuts manual review, the company says.",
+  "meta_description": "Roboflow launches Best Quality, an Auto Label mode that runs five AI models at once and cuts false positives in image labeling by 40%, the company says.",
+  "keyword": "Roboflow Best Quality",
+  "category": "aplicacoes",
+  "tags": ["ai", "roboflow", "computer vision", "data labeling", "automation"],
+  "body": [
+    {
+      "type": "p",
+      "text": "Computer vision company Roboflow has launched Best Quality, a new mode for its Auto Label tool that runs five AI models at the same time to label the images used to train computer vision systems, according to a company announcement published on December 28.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "The models analyze the same image and vote on the bounding boxes drawn around each object. When most models agree on a box, it gets labeled automatically. When they disagree, the box goes to a person for review, instead of every image needing a manual check.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Before, each model had to be tested separately",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to Roboflow, its platform already integrates more than a dozen foundation models from OpenAI, Google, Anthropic and Meta, but until now each one had to be tested separately on a customer's own images to find which one made fewer mistakes. The company says the error pattern changes from one dataset to another: one model can catch every nearby car but miss distant ones, while another catches the distant cars and mistakes a road sign for a vehicle.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "40% fewer false positives, company says",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Roboflow says it tested Best Quality on 100 public datasets, comparing the results against labels drawn by hand. According to the company, at the same recall level — the share of real objects the system actually finds — the new mode cut false positives by about 40% and the total number of annotation corrections by 20%, compared with using a single model.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "How the review works",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Before processing a full batch of images, Best Quality runs a preview on a sample. Boxes most models agree on are already labeled; boxes where models disagree appear in a tab called Disagreements, with a close-up of the box and a count of how many models found it. A person decides with one click — keep the box or mark it as not an object — without checking every image in the batch.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "According to Roboflow, the decisions made during the preview carry over to the rest of the batch once the user clicks Label Batch. The system also adjusts how it labels the remaining images based on those choices: it can require fewer models to agree before accepting a box, add an extra check, or use the kept boxes as examples for the rest of the batch. Anyone who prefers a single specific model can still choose that option from the menu, the company says.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Why labeling used to be the bottleneck",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Auto Label already existed before Best Quality. According to Roboflow, the tool replaced the work of drawing boxes by hand on dozens, hundreds or thousands of images — which took a lot of time and resources — with a process in which a single AI model labels everything in minutes, followed by human review. Best Quality adds four more models to that same process instead of relying on just one.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "To show where the models disagree most, Roboflow labeled frames from a highway camera with two classes, car and truck. According to the company, cars near an overhead gantry above the road appear only a few pixels wide in the image, and that's exactly where the five models stop agreeing with each other — on a different dataset, the company says, the order of which model performs best can flip.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "In practice",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Who can use it: Roboflow customers on the Core plan or above, according to the company.",
+        "Since when: the feature was announced on December 28, 2026.",
+        "Cost: included starting with the Core plan, with no additional charge disclosed by the company.",
+        "What changes: previously, finding the model with fewer errors meant testing each one separately on a customer's own images; now five models run together, and only their disagreements require human review.",
+        "Roboflow's own test results: 40% fewer false positives and 20% fewer annotation corrections compared with a single model, at the same recall level."
+      ]
+    }
+  ],
+  "image": {
+    "query": "computer vision object detection bounding boxes technology",
+    "alt": "Illustration of bounding boxes drawn around objects detected by artificial intelligence"
+  },
+  "sources": [
+    {
+      "name": "Roboflow",
+      "owner": "roboflow",
+      "url": "https://roboflow.com/blog/best-quality-labeling-multi-model",
+      "title": "Introducing Best Quality: Automatically label data with multiple frontier models"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}

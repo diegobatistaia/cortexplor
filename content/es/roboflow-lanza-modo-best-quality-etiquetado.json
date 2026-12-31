@@ -1,0 +1,103 @@
+{
+  "lang": "es",
+  "slug": "roboflow-lanza-modo-best-quality-etiquetado",
+  "story_id": "a911219b214e8afb",
+  "title": "Roboflow lanza Best Quality, modo que usa cinco modelos de IA",
+  "dek": "El nuevo modo de Auto Label corre cinco modelos de IA a la vez y reduce la revisión manual, según la empresa.",
+  "meta_description": "Roboflow lanza Best Quality, modo de Auto Label que corre cinco modelos de IA a la vez y reduce 40% los falsos positivos al etiquetar, según la empresa.",
+  "keyword": "Best Quality de Roboflow",
+  "category": "aplicacoes",
+  "tags": ["ia", "roboflow", "vision artificial", "etiquetado", "automatizacion"],
+  "body": [
+    {
+      "type": "p",
+      "text": "La empresa de visión por computadora Roboflow lanzó Best Quality, un nuevo modo de su herramienta Auto Label que ejecuta cinco modelos de inteligencia artificial al mismo tiempo para etiquetar las imágenes usadas en el entrenamiento de sistemas de visión artificial, según un comunicado de la empresa publicado el 28 de diciembre.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Los modelos analizan la misma imagen y \"votan\" sobre los cuadros delimitadores dibujados alrededor de cada objeto. Cuando la mayoría coincide en un cuadro, este se etiqueta automáticamente. Cuando discrepan, el cuadro pasa a revisión de una persona, en lugar de que todas las imágenes requieran una revisión manual.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Antes había que probar modelo por modelo",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Roboflow, su plataforma ya integra más de una decena de modelos base de OpenAI, Google, Anthropic y Meta, pero hasta ahora cada uno debía probarse por separado en las imágenes propias del cliente para saber cuál se equivocaba menos. La empresa afirma que el patrón de error cambia de un conjunto de datos a otro: un modelo puede detectar todos los autos cercanos y perder los lejanos, mientras otro detecta los lejanos y confunde una señal de tránsito con un vehículo.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "40% menos falsos positivos, según la empresa",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Roboflow dice haber probado Best Quality en 100 conjuntos de datos públicos, comparando el resultado con etiquetas dibujadas a mano por personas. Según la empresa, manteniendo el mismo nivel de recall —la proporción de objetos reales que el sistema realmente encuentra—, el nuevo modo redujo en cerca de 40% los falsos positivos y en 20% el total de correcciones de anotación necesarias, en comparación con el uso de un solo modelo.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Cómo funciona la revisión",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Antes de procesar el lote completo de imágenes, Best Quality ejecuta una vista previa sobre una muestra. Los cuadros en los que coincide la mayoría de los modelos ya quedan etiquetados; los que generan discrepancia aparecen en una pestaña llamada Disagreements, con un acercamiento del cuadro y el número de modelos que lo encontraron. La persona decide con un clic —mantener el cuadro o marcarlo como \"no es un objeto\"— sin tener que revisar todas las imágenes del lote.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Según Roboflow, las decisiones tomadas durante la vista previa se aplican al resto del lote en cuanto el usuario hace clic en \"Label Batch\". El sistema también ajusta cómo etiquetará las imágenes restantes a partir de esas decisiones: puede exigir que menos modelos coincidan para aceptar un cuadro, añadir una verificación adicional o usar los cuadros mantenidos como ejemplo para el resto del lote. Quien prefiera usar un solo modelo específico puede seguir eligiendo esa opción en el menú, afirma la empresa.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Por qué etiquetar imágenes era el cuello de botella",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Auto Label ya existía antes de Best Quality. Según Roboflow, la herramienta reemplazó el trabajo de dibujar cuadros a mano en decenas, cientos o miles de imágenes —que consumía mucho tiempo y recursos— por un proceso en el que un solo modelo de IA etiqueta todo en minutos, con revisión humana al final. Best Quality suma cuatro modelos más a ese mismo proceso, en lugar de depender de uno solo.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Para mostrar dónde los modelos discrepan más, Roboflow etiquetó cuadros de una cámara de autopista con dos clases, auto y camión. Según la empresa, los autos cercanos a un pórtico suspendido sobre la vía aparecen en la imagen con apenas unos pocos píxeles de ancho, y es justo ahí donde los cinco modelos dejan de coincidir entre sí —en otro conjunto de datos, afirma Roboflow, el orden de qué modelo acierta más puede invertirse.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "En la práctica",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quién puede usarlo: clientes de Roboflow con el plan Core o superior, según la empresa.",
+        "Desde cuándo: la función se anunció el 28 de diciembre de 2026.",
+        "Cuánto cuesta: está incluido desde el plan Core, sin cargo adicional divulgado por la empresa.",
+        "Qué cambia: antes había que probar cada modelo por separado en las propias imágenes para encontrar el que menos se equivocaba; ahora cinco modelos funcionan juntos y solo sus discrepancias requieren revisión humana.",
+        "Resultado de la prueba de Roboflow: 40% menos falsos positivos y 20% menos correcciones de anotación en comparación con un solo modelo, manteniendo el mismo nivel de recall."
+      ]
+    }
+  ],
+  "image": {
+    "query": "computer vision object detection bounding boxes technology",
+    "alt": "Ilustración de cuadros delimitadores alrededor de objetos detectados por inteligencia artificial"
+  },
+  "sources": [
+    {
+      "name": "Roboflow",
+      "owner": "roboflow",
+      "url": "https://roboflow.com/blog/best-quality-labeling-multi-model",
+      "title": "Introducing Best Quality: Automatically label data with multiple frontier models"
+    }
+  ],
+  "fonte_unica": "anuncio_oficial",
+  "status": "draft"
+}
