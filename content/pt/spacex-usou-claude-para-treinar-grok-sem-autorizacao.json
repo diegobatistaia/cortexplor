@@ -7,36 +7,121 @@
   "meta_description": "SpaceX usou o Claude para treinar o Grok por destilação sem autorização por mais de um ano, diz o NYT. Anthropic cortou acesso de funcionários mais de uma vez.",
   "keyword": "SpaceX Claude Grok destilação",
   "category": "mercado",
-  "tags": ["ia", "anthropic", "spacex", "grok", "xai"],
+  "tags": [
+    "ia",
+    "anthropic",
+    "spacex",
+    "grok",
+    "xai"
+  ],
   "body": [
-    {"type": "p", "text": "Engenheiros da SpaceX usaram, por mais de um ano, modelos da Anthropic para treinar o Grok, chatbot da xAI controlada por Elon Musk, segundo reportagem do The New York Times citada por Engadget, Olhar Digital e Computer Hoy. A prática violava os termos de serviço da Anthropic, que proíbem usar o Claude para treinar sistemas concorrentes.", "items": []},
-    {"type": "p", "text": "A técnica usada se chama destilação (distillation): consiste em pegar respostas de um modelo de IA e usá-las para ensinar outro sistema a reproduzir a mesma capacidade. Segundo o NYT, mais de uma dúzia de funcionários atuais e ex-funcionários da SpaceX contaram que equipes comparavam as respostas do Claude e do Grok e, em certos casos, alimentavam o treinamento do Grok diretamente com o que o Claude produzia.", "items": []},
-    {"type": "p", "text": "Um dos projetos pretendia reunir 1 milhão de exemplos de como o Claude resolvia tarefas de programação passo a passo — o equivalente a cerca de 500 bilhões de tokens, segundo a Computer Hoy. A iniciativa foi interrompida depois de reunir cerca de 100 mil exemplos.", "items": []},
-    {"type": "h2", "text": "Acesso cortado e restabelecido várias vezes", "items": []},
-    {"type": "p", "text": "Quando a Anthropic percebeu a extensão da prática, sua liderança reclamou diretamente com a da SpaceX, que suspendeu os projetos envolvendo centenas de funcionários. As três fontes concordam que o acesso ao Claude foi revogado e devolvido a funcionários da SpaceX e da Tesla em diferentes momentos nos últimos anos, o mais recente em novembro — quando a liderança da empresa voltou a revogar o acesso de parte dos times. Depois disso, parte dos engenheiros recuperou o acesso, mas quem estava diretamente envolvido na destilação ficou de fora definitivamente, segundo Engadget e Computer Hoy.", "items": []},
-    {"type": "p", "text": "Segundo a Engadget, a Anthropic também passou a ter o direito de auditar como a SpaceX usa seus modelos. Olhar Digital e Engadget relatam ainda que, neste mês, a SpaceX restringiu de forma semelhante o uso interno dos modelos da OpenAI, monitorando tentativas de acesso às ferramentas das duas concorrentes — mesmo período em que fechou um novo acordo para manter os modelos da OpenAI disponíveis no Grok Build, sua ferramenta de programação.", "items": []},
-    {"type": "p", "text": "Quando a Anthropic cortava o acesso oficial, parte dos engenheiros da xAI contornava a restrição por conta própria. Engadget e Computer Hoy relatam que alguns funcionários passaram a usar contas pessoais do Claude e, quando essas também foram bloqueadas, recorreram à Blackbox AI, serviço que oferece acesso criptografado a modelos de outras empresas de IA, driblando a proibição interna.", "items": []},
-    {"type": "h2", "text": "Rivais e clientes ao mesmo tempo", "items": []},
-    {"type": "p", "text": "A relação entre as duas empresas já havia passado por fases opostas antes do episódio revelado pelo NYT. Segundo a Engadget, Musk chegou a chamar o Claude de \"misantrópico e maligno\" em um post na rede social X, no início do ano, quando a Anthropic suspendeu temporariamente o acesso da SpaceX aos seus modelos. A relação melhorou em abril, quando a SpaceX passou a fornecer capacidade computacional à Anthropic, e, em maio, a Anthropic anunciou publicamente um acordo para usar toda a capacidade do data center Colossus 1, da SpaceX, segundo a Olhar Digital. Em um evento do próprio New York Times no mês passado, Musk voltou a elogiar a concorrente: \"Ninguém que conheci na Anthropic acionou meu detector de maldade\", disse, segundo a Olhar Digital.", "items": []},
-    {"type": "p", "text": "A Engadget lembra ainda que, em fevereiro, a própria Anthropic acusou publicamente três laboratórios chineses de IA — DeepSeek, Moonshot e MiniMax — de destilar seus modelos em escala industrial. O caso da SpaceX marca a primeira vez que a empresa aponta o mesmo tipo de prática vindo de um de seus principais fornecedores de infraestrutura.", "items": []},
-    {"type": "h2", "text": "Musk minimiza sem negar o uso", "items": []},
-    {"type": "p", "text": "Procurado pelo NYT, Musk não negou expressamente que o Claude tenha sido usado no treinamento do Grok. Segundo a Computer Hoy, ele chamou a reportagem de \"medias verdades y mentiras\" e disse considerar insignificantes os exemplos citados diante dos 130 trilhões de tokens usados para treinar o Grok. A Anthropic não comentou publicamente as alegações, de acordo com a Engadget.", "items": []},
-    {"type": "h2", "text": "Na prática", "items": []},
-    {"type": "list", "text": "", "items": [
-      "Quem é afetado: engenheiros da SpaceX e da Tesla, que tiveram o acesso ao Claude revogado mais de uma vez, a última em novembro; a Anthropic, que depende de infraestrutura de dados da SpaceX.",
-      "Desde quando: a prática de usar o Claude para treinar o Grok ocorria há mais de um ano, segundo o NYT.",
-      "O que muda: funcionários ligados diretamente à destilação perderam acesso ao Claude de forma permanente; a Anthropic passou a ter direito de auditar o uso de seus modelos pela SpaceX, segundo a Engadget.",
-      "O episódio expõe a relação dupla entre as empresas: concorrentes no mercado de IA e, ao mesmo tempo, clientes uma da outra em infraestrutura de dados."
-    ]}
+    {
+      "type": "p",
+      "text": "Engenheiros da SpaceX usaram, por mais de um ano, modelos da Anthropic para treinar o Grok, chatbot da xAI controlada por Elon Musk, segundo reportagem do The New York Times citada por Engadget, Olhar Digital e Computer Hoy. A prática violava os termos de serviço da Anthropic, que proíbem usar o Claude para treinar sistemas concorrentes.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A técnica usada se chama destilação (distillation): consiste em pegar respostas de um modelo de IA e usá-las para ensinar outro sistema a reproduzir a mesma capacidade. Segundo o NYT, mais de uma dúzia de funcionários atuais e ex-funcionários da SpaceX contaram que equipes comparavam as respostas do Claude e do Grok e, em certos casos, alimentavam o treinamento do Grok diretamente com o que o Claude produzia.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Um dos projetos pretendia reunir 1 milhão de exemplos de como o Claude resolvia tarefas de programação passo a passo — o equivalente a cerca de 500 bilhões de tokens, segundo a Computer Hoy. A iniciativa foi interrompida depois de reunir cerca de 100 mil exemplos.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Acesso cortado e restabelecido várias vezes",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Quando a Anthropic percebeu a extensão da prática, sua liderança reclamou diretamente com a da SpaceX, que suspendeu os projetos envolvendo centenas de funcionários. As três fontes concordam que o acesso ao Claude foi revogado e devolvido a funcionários da SpaceX e da Tesla em diferentes momentos nos últimos anos, o mais recente em novembro — quando a liderança da empresa voltou a revogar o acesso de parte dos times. Depois disso, parte dos engenheiros recuperou o acesso, mas quem estava diretamente envolvido na destilação ficou de fora definitivamente, segundo Engadget e Computer Hoy.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Engadget, a Anthropic também passou a ter o direito de auditar como a SpaceX usa seus modelos. Olhar Digital e Engadget relatam ainda que, neste mês, a SpaceX restringiu de forma semelhante o uso interno dos modelos da OpenAI, monitorando tentativas de acesso às ferramentas das duas concorrentes — mesmo período em que fechou um novo acordo para manter os modelos da OpenAI disponíveis no Grok Build, sua ferramenta de programação.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Quando a Anthropic cortava o acesso oficial, parte dos engenheiros da xAI contornava a restrição por conta própria. Engadget e Computer Hoy relatam que alguns funcionários passaram a usar contas pessoais do Claude e, quando essas também foram bloqueadas, recorreram à Blackbox AI, serviço que oferece acesso criptografado a modelos de outras empresas de IA, driblando a proibição interna.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Rivais e clientes ao mesmo tempo",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A relação entre as duas empresas já havia passado por fases opostas antes do episódio revelado pelo NYT. Segundo a Engadget, Musk chegou a chamar o Claude de \"misantrópico e maligno\" em um post na rede social X, no início do ano, quando a Anthropic suspendeu temporariamente o acesso da SpaceX aos seus modelos. A relação melhorou em abril, quando a SpaceX passou a fornecer capacidade computacional à Anthropic, e, em maio, a Anthropic anunciou publicamente um acordo para usar toda a capacidade do data center Colossus 1, da SpaceX, segundo a Olhar Digital. Em um evento do próprio New York Times no mês passado, Musk voltou a elogiar a concorrente: \"Ninguém que conheci na Anthropic acionou meu detector de maldade\", disse, segundo a Olhar Digital.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Engadget lembra ainda que, em fevereiro, a própria Anthropic acusou publicamente três laboratórios chineses de IA — DeepSeek, Moonshot e MiniMax — de destilar seus modelos em escala industrial. O caso da SpaceX marca a primeira vez que a empresa aponta o mesmo tipo de prática vindo de um de seus principais fornecedores de infraestrutura.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Musk minimiza sem negar o uso",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Procurado pelo NYT, Musk não negou expressamente que o Claude tenha sido usado no treinamento do Grok. Segundo a Computer Hoy, ele chamou a reportagem de \"medias verdades y mentiras\" e disse considerar insignificantes os exemplos citados diante dos 130 trilhões de tokens usados para treinar o Grok. A Anthropic não comentou publicamente as alegações, de acordo com a Engadget.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem é afetado: engenheiros da SpaceX e da Tesla, que tiveram o acesso ao Claude revogado mais de uma vez, a última em novembro; a Anthropic, que depende de infraestrutura de dados da SpaceX.",
+        "Desde quando: a prática de usar o Claude para treinar o Grok ocorria há mais de um ano, segundo o NYT.",
+        "O que muda: funcionários ligados diretamente à destilação perderam acesso ao Claude de forma permanente; a Anthropic passou a ter direito de auditar o uso de seus modelos pela SpaceX, segundo a Engadget.",
+        "O episódio expõe a relação dupla entre as empresas: concorrentes no mercado de IA e, ao mesmo tempo, clientes uma da outra em infraestrutura de dados."
+      ]
+    }
   ],
   "image": {
     "query": "data center server racks artificial intelligence",
-    "alt": "Fileiras de servidores em um data center usado para treinar modelos de inteligência artificial"
+    "alt": "Fileiras de servidores em um data center usado para treinar modelos de inteligência artificial",
+    "path": "/assets/img/spacex-usou-claude-para-treinar-grok-sem-7f2f385d.jpg",
+    "credit": "Taylor Vick / Unsplash",
+    "author": "Taylor Vick",
+    "author_url": "https://unsplash.com/@tvick?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/cable-network-M5tzZtFCOfs"
   },
   "sources": [
-    {"name": "Engadget", "owner": "yahoo", "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/", "title": "SpaceX reportedly used Anthropic's AI models to train Grok"},
-    {"name": "Olhar Digital IA", "owner": "olhar-digital", "url": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/elon-musk-teria-usado-ia-da-anthropic-para-treinar-o-grok-sem-autorizacao/", "title": "Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização"},
-    {"name": "Computer Hoy", "owner": "henneo", "url": "https://computerhoy.20minutos.es/tecnologia/spacex-habria-utilizado-secreto-ia-anthropic-para-entrenar-grok-durante-mas-un-ano-elon-musk-responde-fui-yo-quien-les-corto-acceso_7079023_0.html", "title": "SpaceX habría utilizado en secreto la IA de Anthropic para entrenar a Grok durante más de un año y Elon Musk responde"}
+    {
+      "name": "Engadget",
+      "owner": "yahoo",
+      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok"
+    },
+    {
+      "name": "Olhar Digital IA",
+      "owner": "olhar-digital",
+      "url": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/elon-musk-teria-usado-ia-da-anthropic-para-treinar-o-grok-sem-autorizacao/",
+      "title": "Elon Musk teria usado IA da Anthropic para treinar o Grok sem autorização"
+    },
+    {
+      "name": "Computer Hoy",
+      "owner": "henneo",
+      "url": "https://computerhoy.20minutos.es/tecnologia/spacex-habria-utilizado-secreto-ia-anthropic-para-entrenar-grok-durante-mas-un-ano-elon-musk-responde-fui-yo-quien-les-corto-acceso_7079023_0.html",
+      "title": "SpaceX habría utilizado en secreto la IA de Anthropic para entrenar a Grok durante más de un año y Elon Musk responde"
+    }
   ],
-  "status": "draft"
+  "status": "published",
+  "published_at": "2026-12-31T10:38:23+00:00",
+  "updated_at": "2026-12-31T10:38:23+00:00"
 }
