@@ -1,0 +1,115 @@
+{
+  "lang": "pt",
+  "slug": "anthropic-diz-ter-enviado-dados-claude-sift",
+  "story_id": "d5b8fab4012bdf55",
+  "title": "Anthropic diz ter enviado dados do Claude à Sift por 2 anos",
+  "dek": "A empresa afirma ter repassado por engano títulos de conversas e, em alguns casos, a localização do usuário ao fornecedor antifraude Sift, segundo a Verge e o Engadget.",
+  "meta_description": "Anthropic afirma ter enviado por engano títulos de chats e dados de localização do Claude à Sift por mais de 2 anos, segundo a Verge e o Engadget nos EUA.",
+  "keyword": "Anthropic dados Claude Sift",
+  "category": "politica",
+  "tags": [
+    "ia",
+    "anthropic",
+    "claude",
+    "privacidade"
+  ],
+  "body": [
+    {
+      "type": "p",
+      "text": "A Anthropic afirmou ter enviado, por engano, títulos de conversas, de projetos e de artefatos do Claude para a Sift, fornecedora terceirizada usada pela empresa para detectar fraudes, ao longo de mais de dois anos, segundo a Verge e o Engadget.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "As duas publicações dizem que a prática atingiu os aplicativos do Claude na web e no desktop, em todos os planos, entre junho de 2024 e dezembro de 2026. A Verge acrescenta que o problema também alcançou o Claude Code e o Claude Duet em partes de 2026; o Engadget detalha esse período: o Claude Code na web, de janeiro a maio de 2026; o Claude Code no aplicativo de desktop, de janeiro a dezembro de 2026; e o Claude Duet na web e no desktop, de setembro a dezembro de 2026.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "O que foi parar na Sift",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Em um artigo de suporte citado pela Verge e pelo Engadget, a Anthropic escreveu: \"a Sift não precisa de todos esses dados, e não deveríamos tê-los enviado\". A empresa afirma que os títulos de conversa costumam ser resumos gerados automaticamente pelo Claude, mas, segundo a Verge, \"também podem citar os prompts palavra por palavra\".",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "As duas fontes dizem que a Anthropic também enviou à Sift endereços de páginas associados a prompts pré-preenchidos, o que pode revelar parte do conteúdo de uma conversa. A Verge acrescenta que, entre setembro de 2025 e julho de 2026, o aplicativo do Claude para celular pode ter repassado a localização do usuário à Sift nos casos em que o acesso à localização estava autorizado.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "Segundo a Verge, o próprio site da Sift descreve o serviço como uma ferramenta que reúne informações sobre a forma como os usuários interagem com uma plataforma — o tipo de dado que, pela fala da própria Anthropic, não precisava ter sido repassado. Procurada pela publicação para comentar o caso, a Anthropic não deu mais detalhes.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Segundo incidente de privacidade em poucos dias",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O episódio chega dias depois de a Anthropic desativar o módulo oculto batizado de \"Umber Finch\", que coletava dados de hardware de parte dos computadores com Claude Desktop sem aviso claro, como o <a href=\"https://cortexplor.com/pt/anthropic-remove-modulo-oculto-claude-desktop-dados/\">Cortexplor mostrou</a>. A Verge e o Engadget citam ainda a remoção de uma ferramenta chamada \"Glistening Summit\", que também reunia informações do dispositivo.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "A Anthropic diz estar apagando os dados já enviados à Sift, que garantiu à empresa não usar essas informações para treinar seus próprios modelos, segundo as duas publicações. A Verge relata que o diretor de tecnologia da Anthropic, Rahul Patil, escreveu na rede X que a empresa encontrou \"alguns erros\" nos sistemas antifraude e vai publicar princípios de privacidade, além de auditar a relação com outros fornecedores.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Engadget observa que a Anthropic afirma não ter compartilhado os títulos de conversa com a API do Claude, a Amazon Bedrock, o Google Vertex AI, o Microsoft Foundry, o Claude Code no terminal, o Claude Desktop em modo de terceiros nem o Claude for Government. Segundo o mesmo veículo, a empresa não informou quantos usuários foram afetados nem se pretende notificá-los diretamente.",
+      "items": []
+    },
+    {
+      "type": "p",
+      "text": "O Engadget acrescenta que a Anthropic está auditando o que compartilha com o restante de seus fornecedores e promete divulgar atualizações à medida que a revisão avançar.",
+      "items": []
+    },
+    {
+      "type": "h2",
+      "text": "Na prática",
+      "items": []
+    },
+    {
+      "type": "list",
+      "text": "",
+      "items": [
+        "Quem é afetado: contas do Claude na web e no desktop, em todos os planos, entre junho de 2024 e dezembro de 2026; o Claude Code e o Claude Duet também foram atingidos em partes de 2026, segundo a Verge e o Engadget.",
+        "O que fazer: o Engadget recomenda atualizar os aplicativos do Claude para iOS e Android para a versão 1.260709 ou posterior, e reiniciar as abas abertas ou o aplicativo de desktop.",
+        "O que muda: a Anthropic diz estar apagando os dados já enviados à Sift e promete publicar princípios de privacidade e auditar outros fornecedores, segundo a Verge.",
+        "Contexto: o caso ocorre dias depois da remoção do módulo oculto Umber Finch do Claude Desktop, como o Cortexplor mostrou."
+      ]
+    }
+  ],
+  "image": {
+    "query": "data privacy security padlock laptop abstract",
+    "alt": "Ícone de cadeado digital sobre teclado representando vazamento de dados do Claude",
+    "path": "/assets/img/anthropic-diz-ter-enviado-dados-claude-s-4558ebcb.jpg",
+    "credit": "Route4design / Unsplash",
+    "author": "Route4design",
+    "author_url": "https://unsplash.com/@route4design?utm_source=cortexplor&utm_medium=referral",
+    "provider": "Unsplash",
+    "source_url": "https://unsplash.com/photos/laptop-on-pedestal-with-abstract-sculptures-and-spherical-art-lCkT6g3U16I"
+  },
+  "sources": [
+    {
+      "name": "The Verge AI",
+      "owner": "vox-media",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party"
+    },
+    {
+      "name": "Engadget",
+      "owner": "yahoo",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "title": "Anthropic says Claude user data was unintentionally sent to a fraud detection vendor"
+    }
+  ],
+  "status": "published",
+  "published_at": "2027-01-02T10:41:31+00:00",
+  "updated_at": "2027-01-02T10:41:31+00:00"
+}

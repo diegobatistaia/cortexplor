@@ -1,0 +1,101 @@
+{
+  "slug": "anthropic-sent-claude-chat-location-data-sift",
+  "lang": "en",
+  "date": "02 Jan 2027",
+  "no": 282,
+  "category": "Policy",
+  "kicker": "Privacy",
+  "headline": "Anthropic Says It Sent Claude Data to Sift",
+  "headline_hl": "Claude Data",
+  "dek": "Chat titles and, in some cases, location reached a fraud vendor, the company says.",
+  "image": {
+    "path": "assets/img/anthropic-sent-claude-chat-location-data-4558ebcb.jpg",
+    "credit": "Route4design / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Anthropic<br>says it sent",
+  "sources": [
+    "The Verge AI",
+    "Engadget"
+  ],
+  "s2": {
+    "label": "What happened",
+    "title": "Data reached Sift by mistake",
+    "body": [
+      "Anthropic says it passed chat, project and artifact titles from Claude to Sift, a fraud-detection vendor, for more than two years.",
+      "According to The Verge and Engadget, the sharing covered web and desktop apps on every plan, plus parts of Claude Code and Claude Duet."
+    ]
+  },
+  "s3": {
+    "label": "How it works",
+    "title": "What reached the vendor",
+    "body": "The company itself admits Sift did not need this data.",
+    "points": [
+      {
+        "h": "Titles",
+        "t": "Auto-generated summaries that, The Verge says, can quote prompts word for word."
+      },
+      {
+        "h": "Links",
+        "t": "Addresses of pre-filled prompts, which can reveal part of a topic."
+      },
+      {
+        "h": "Location",
+        "t": "On mobile, device location may have been sent when access was granted."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Why it matters",
+    "title": "A second case within days",
+    "body": [
+      "It follows the removal of the hidden Umber Finch module from Claude Desktop, also tied to data collection.",
+      "Anthropic has not said how many people were affected or whether it will notify them directly, Engadget reports."
+    ],
+    "stat": {
+      "big": "Two years",
+      "cap": "Length of sharing, per Anthropic itself"
+    }
+  },
+  "s5": {
+    "label": "What comes next",
+    "title": "The company's promises",
+    "items": [
+      {
+        "h": "Deletion",
+        "t": "Anthropic says it is deleting what Sift already received."
+      },
+      {
+        "h": "Principles",
+        "t": "Its technology chief plans to publish privacy principles."
+      },
+      {
+        "h": "Audit",
+        "t": "The company is reviewing what it shares with other vendors."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "Anthropic admits it gave a third party user information from Claude that the vendor never needed.",
+    "body": [
+      "In a support notice, the company wrote that its anti-fraud supplier did not require everything it received. The material included names of conversations and, on some phones, the geographic position of whoever was using the app.",
+      "All of this comes from Anthropic itself, as relayed by The Verge and Engadget, and none of it is independently verified. The company says it is erasing what was delivered, will audit other partners and promised to release privacy rules. How many users were hit is still unclear."
+    ],
+    "cta_variant": "B",
+    "cta": "Save it for later and send it to someone following AI.",
+    "hashtags": [
+      "#cortexplor",
+      "#privacy",
+      "#claude",
+      "#anthropic"
+    ]
+  },
+  "alt": [
+    "Slide 1: headline about Anthropic sending Claude data to Sift",
+    "Slide 2: summary of sharing for over two years",
+    "Slide 3: titles, links and location sent",
+    "Slide 4: second privacy case within days",
+    "Slide 5: promises of deletion, principles and audit",
+    "Slide 6: invitation to save and share"
+  ]
+}

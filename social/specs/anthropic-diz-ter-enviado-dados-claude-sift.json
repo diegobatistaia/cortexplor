@@ -1,0 +1,101 @@
+{
+  "slug": "anthropic-diz-ter-enviado-dados-claude-sift",
+  "lang": "pt",
+  "date": "02 jan 2027",
+  "no": 286,
+  "category": "Regulação",
+  "kicker": "Privacidade",
+  "headline": "Anthropic diz ter enviado dados do Claude à Sift",
+  "headline_hl": "dados do Claude",
+  "dek": "Títulos de conversas e, em alguns casos, localização foram a um fornecedor antifraude, diz a empresa.",
+  "image": {
+    "path": "assets/img/anthropic-diz-ter-enviado-dados-claude-s-4558ebcb.jpg",
+    "credit": "Route4design / Unsplash",
+    "pos": "50% 50%"
+  },
+  "stamp": "Anthropic<br>diz que enviou",
+  "sources": [
+    "The Verge AI",
+    "Engadget"
+  ],
+  "s2": {
+    "label": "O que aconteceu",
+    "title": "Dados foram à Sift por engano",
+    "body": [
+      "A Anthropic afirma ter repassado à Sift, fornecedora antifraude, títulos de conversas, projetos e artefatos do Claude por mais de dois anos.",
+      "Segundo a Verge e o Engadget, o envio atingiu os apps web e desktop em todos os planos, além de partes do Claude Code e do Claude Duet."
+    ]
+  },
+  "s3": {
+    "label": "Como funciona",
+    "title": "O que chegou ao fornecedor",
+    "body": "A própria empresa reconhece que a Sift não precisava desses dados.",
+    "points": [
+      {
+        "h": "Títulos",
+        "t": "Resumos automáticos que, segundo a Verge, podem citar prompts palavra por palavra."
+      },
+      {
+        "h": "Endereços",
+        "t": "Links de prompts pré-preenchidos, que podem revelar parte do assunto."
+      },
+      {
+        "h": "Local",
+        "t": "No app de celular, a localização pode ter sido enviada quando autorizada."
+      }
+    ]
+  },
+  "s4": {
+    "label": "Por que importa",
+    "title": "Segundo caso em poucos dias",
+    "body": [
+      "O episódio vem após a remoção do módulo oculto Umber Finch do Claude Desktop, também ligado a coleta de dados.",
+      "A Anthropic não informou quantas pessoas foram afetadas nem se vai avisá-las diretamente, segundo o Engadget."
+    ],
+    "stat": {
+      "big": "Dois anos",
+      "cap": "Tempo de envio, segundo a própria Anthropic"
+    }
+  },
+  "s5": {
+    "label": "O que vem agora",
+    "title": "Promessas da empresa",
+    "items": [
+      {
+        "h": "Exclusão",
+        "t": "A Anthropic diz estar apagando o que já foi enviado à Sift."
+      },
+      {
+        "h": "Princípios",
+        "t": "O diretor de tecnologia prometeu divulgar princípios de privacidade."
+      },
+      {
+        "h": "Auditoria",
+        "t": "A empresa revisa o que compartilha com outros fornecedores."
+      }
+    ]
+  },
+  "caption": {
+    "hook": "A Anthropic admite que mandou a um terceiro informações de usuários do Claude sem necessidade.",
+    "body": [
+      "Em um aviso de suporte, a empresa escreveu que o fornecedor de combate a fraudes não precisava de tudo o que recebeu. O material incluía nomes de conversas e, em certos aparelhos, a posição geográfica de quem usava o app.",
+      "Tudo isso vem da própria Anthropic, relatada pela Verge e pelo Engadget, e nada foi verificado de forma independente. A empresa diz que apaga o que já foi entregue, vai auditar outros parceiros e prometeu divulgar regras de privacidade. Ainda falta saber quantos usuários foram atingidos."
+    ],
+    "cta_variant": "B",
+    "cta": "Salve para consultar depois e envie a quem acompanha IA.",
+    "hashtags": [
+      "#cortexplor",
+      "#privacidade",
+      "#claude",
+      "#anthropic"
+    ]
+  },
+  "alt": [
+    "Slide 1: manchete sobre a Anthropic e o envio de dados do Claude à Sift",
+    "Slide 2: resumo do envio por mais de dois anos",
+    "Slide 3: títulos, endereços e localização enviados",
+    "Slide 4: segundo caso de privacidade em poucos dias",
+    "Slide 5: promessas de exclusão, princípios e auditoria",
+    "Slide 6: convite para salvar e compartilhar"
+  ]
+}
